@@ -1,0 +1,2611 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<title>Građevinski poslovi — Zagreb i okolica</title>
+<style>
+:root {
+  --bg:#eef1f5; --card:#ffffff; --text:#0f172a; --muted:#64748b; --line:#e2e8f0;
+  --accent:#ea580c; --green:#0f766e; --blue:#1d4ed8; --amber:#b45309;
+  --shadow:0 1px 3px rgba(15,23,42,.08), 0 8px 24px rgba(15,23,42,.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#0b1220; --card:#111a2b; --text:#e5e7eb; --muted:#94a3b8; --line:#1f2a3a;
+    --accent:#fb923c; --green:#2dd4bf; --blue:#93c5fd; --amber:#fbbf24;
+    --shadow:0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.25);
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+header {
+  background:linear-gradient(135deg,#0f172a 0%,#1e293b 60%,#334155 100%);
+  color:#fff; padding:22px 16px 20px; border-bottom:4px solid var(--accent);
+}
+header h1 { margin:0 0 6px; font-size:22px; line-height:1.2; letter-spacing:-.02em; }
+header p { margin:0; color:#cbd5e1; font-size:13px; line-height:1.45; }
+.stats { display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px; scrollbar-width:none; }
+.stats::-webkit-scrollbar { display:none; }
+.stat {
+  flex:0 0 auto; background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:8px 12px; box-shadow:var(--shadow); min-width:84px;
+}
+.stat b { display:block; font-size:18px; line-height:1.1; }
+.stat span { display:block; font-size:11px; color:var(--muted); margin-top:2px; }
+.controls {
+  position:sticky; top:0; z-index:20; background:var(--bg); background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  padding:10px 16px 8px; border-bottom:1px solid var(--line);
+}
+.search {
+  width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--line);
+  background:var(--card); color:var(--text); font-size:16px; outline:none;
+}
+.search:focus { border-color:var(--accent); box-shadow:0 0 0 3px rgba(234,88,12,.15); }
+.chips { display:flex; gap:6px; overflow-x:auto; padding:8px 0 4px; scrollbar-width:none; }
+.chips::-webkit-scrollbar { display:none; }
+.chip {
+  flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:999px; padding:8px 12px; font-size:13px; font-weight:600; cursor:pointer;
+}
+.chip.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+.row2 { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:6px; flex-wrap:wrap; }
+.switch { display:flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); }
+.switch input { width:18px; height:18px; accent-color:var(--accent); }
+select {
+  border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:10px; padding:8px 10px; font-size:13px;
+}
+.showing { font-size:12px; color:var(--muted); padding:8px 16px 0; }
+main { padding:8px 12px 28px; max-width:900px; margin:0 auto; }
+@media (min-width:700px) { main { display:grid; grid-template-columns:1fr 1fr; gap:12px; } }
+.card {
+  background:var(--card); border:1px solid var(--line); border-radius:16px;
+  padding:14px; margin:10px 0; box-shadow:var(--shadow);
+}
+@media (min-width:700px) { .card { margin:0; } }
+.card-head { display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
+.card h2 { margin:0 0 4px; font-size:17px; line-height:1.25; letter-spacing:-.01em; }
+.employer { font-size:12.5px; color:var(--muted); line-height:1.35; }
+.loc { font-size:12px; font-weight:700; color:var(--accent); text-align:right; white-space:nowrap; line-height:1.3; }
+.loc span { color:var(--muted); font-weight:500; font-size:11px; }
+.badges { display:flex; flex-wrap:wrap; gap:5px; margin:10px 0 8px; align-items:center; }
+.badge {
+  display:inline-flex; align-items:center; gap:4px; padding:4px 8px; border-radius:999px;
+  font-size:11.5px; font-weight:600; border:1px solid var(--line); background:transparent; color:var(--muted);
+}
+.badge.green { color:var(--green); border-color:var(--line); border-color:color-mix(in srgb, var(--green) 40%, transparent); }
+.badge.blue { color:var(--blue); border-color:var(--line); border-color:color-mix(in srgb, var(--blue) 40%, transparent); }
+.badge.amber { color:var(--amber); border-color:var(--line); border-color:color-mix(in srgb, var(--amber) 40%, transparent); }
+.badge.trade { color:var(--text); }
+.deadline { margin-left:auto; font-size:11.5px; font-weight:700; color:var(--muted); }
+.deadline.urgent { color:#dc2626; }
+.call-primary {
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  width:100%; min-height:50px; border-radius:13px; background:var(--green); color:#fff;
+  text-decoration:none; font-weight:800; font-size:17px; letter-spacing:.01em;
+  margin:8px 0 0; padding:12px 10px;
+}
+.call-primary:active { transform:scale(.99); }
+.alt-phones { display:flex; flex-wrap:wrap; gap:6px; margin-top:7px; }
+.alt-phones a {
+  color:var(--green); border:1px solid var(--line); border-color:color-mix(in srgb, var(--green) 45%, transparent);
+  border-radius:9px; padding:8px 10px; font-size:13px; font-weight:700; text-decoration:none;
+}
+.meta { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:10px 0 0; }
+.meta div { background:var(--bg); border-radius:10px; padding:7px 9px; }
+.meta span { display:block; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:.05em; }
+.meta b { font-size:12.5px; }
+.note { font-size:12px; color:var(--muted); background:var(--bg); border-radius:10px; padding:7px 9px; margin-top:8px; line-height:1.35; }
+details { border-top:1px solid var(--line); margin-top:10px; padding-top:8px; }
+summary { cursor:pointer; font-weight:700; color:var(--accent); font-size:13px; }
+details p { margin:8px 0 0; font-size:13.5px; line-height:1.5; color:var(--text); }
+.actions { display:flex; gap:7px; flex-wrap:wrap; margin-top:11px; }
+.btn {
+  flex:1; min-width:110px; text-align:center; padding:10px 8px; border-radius:10px;
+  border:1px solid var(--line); color:var(--text); text-decoration:none; font-weight:600; font-size:13px;
+}
+.btn.hzz { border-color:var(--accent); color:var(--accent); }
+.visit { flex-basis:100%; font-size:12px; color:var(--muted); }
+.empty { text-align:center; padding:40px 16px; color:var(--muted); }
+footer { padding:18px 16px 30px; text-align:center; color:var(--muted); font-size:11.5px; line-height:1.5; }
+footer a { color:var(--accent); }
+@media print {
+  header, .controls, .stats, footer, .actions { display:none !important; }
+  main { display:block; padding:0; }
+  .card { break-inside:avoid; box-shadow:none; border:1px solid #ccc; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Građevinski poslovi — Zagreb i okolica</h1>
+  <p><strong>85 oglasa s telefonom</strong> · HZZ Burza rada · prikupljeno 19.11.2026.<br>
+  Dodirni broj za poziv. Crveni rok = istječe danas/sutra.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>85</b><span>oglasa</span></div>
+  <div class="stat"><b>64</b><span>Grad Zagreb</span></div>
+  <div class="stat"><b>8</b><span>Zagrebačka</span></div>
+  <div class="stat"><b>13</b><span>inozemstvo</span></div>
+  <div class="stat"><b>34</b><span>sa smještajem</span></div>
+  <div class="stat"><b>74</b><span>puni prijevoz</span></div>
+</div>
+
+<div class="controls">
+  <input class="search" id="q" type="search" placeholder="Traži posao, poslodavca, mjesto…" autocomplete="off">
+  <div class="chips" id="chips">
+    <button class="chip active" data-loc="all">Sve (85)</button>
+    <button class="chip" data-loc="Grad Zagreb">Grad Zagreb (64)</button>
+    <button class="chip" data-loc="Zagrebačka županija">Zagrebačka (8)</button>
+    <button class="chip" data-loc="Inozemstvo">Inozemstvo (13)</button>
+  </div>
+  <div class="row2">
+    <label class="switch"><input type="checkbox" id="accOnly"> Samo sa smještajem</label>
+    <select id="sort" aria-label="Sortiranje">
+      <option value="deadline">Rok — najprije</option>
+      <option value="title">Naziv A–Ž</option>
+      <option value="place">Mjesto A–Ž</option>
+    </select>
+  </div>
+</div>
+
+<div class="showing" id="count" aria-live="polite">Prikazano 85 od 85 oglasa</div>
+
+<main id="list">
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261211"
+ data-title="monter/ka pe-hd cjevovoda (plastika)" data-place="zagreb"
+ data-search="monter/ka pe-hd cjevovoda (plastika) montmontaza - zavartek d.o.o., zavarivanje, tehnologija i kontrola zagreb grad zagreb cjevar/monter cjevovoda opis poslova: sudjelovanje u pripremi, izradi i montazi pe-hd cjevovoda (plin), koristenje rucnih alata (brusilica, busilica...) u radu. lokacija grad zagreb. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA PE-HD CJEVOVODA (PLASTIKA)</h2>
+      <div class="employer">MONTMONTAŽA - ZAVARTEK d.o.o., zavarivanje, tehnologija i kontrola</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Cjevar/monter cjevovoda</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38516168815" aria-label="Pozovi +385 1 616 8815">📞 +385 1 616 8815</a>
+  <div class="alt-phones"><a href="tel:+385916650628">+385 91 665 0628</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: sudjelovanje u pripremi, izradi i montaži PE-HD cjevovoda (plin), korištenje ručnih alata (brusilica, bušilica...) u radu. Lokacija Grad Zagreb.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:filip.strsoglavec@montmontaza.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168157211" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261210"
+ data-title="fasader/ka" data-place="zagreb"
+ data-search="fasader/ka iko, obrt za zavrsne gradevinske radove, vl. ivan ivankovic, zagreb, trnac i. odvojak 6 zagreb grad zagreb fasader/zbuker opis poslovca: rad na izradi fasda. poslodavac trazi majstore/ice fasadere za rad u zagrebu i na moru. kontakt 098 1349273 u cijelosti zajednicki smjestaj 3 godine ">
+  <div class="card-head">
+    <div>
+      <h2>FASADER/KA</h2>
+      <div class="employer">IKO, OBRT ZA ZAVRŠNE GRAĐEVINSKE RADOVE, VL. IVAN IVANKOVIĆ, ZAGREB, TRNAC I. ODVOJAK 6</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Fasader/žbuker</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 10.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385981349273" aria-label="Pozovi +385 98 134 9273">📞 +385 98 134 9273</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslovca: rad na izradi fasda. Poslodavac traži majstore/ice fasadere za rad u Zagrebu i na moru. Kontakt 098 1349273</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167284424" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="fasader/ka" data-place="zagreb-slobostina"
+ data-search="fasader/ka gosa. usluge j.d.o.o. za trgovinu i usluge zagreb-slobostina grad zagreb fasader/zbuker opis posla : fasaderski poslovi. djelomicno nema smjestaja 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>FASADER/KA</h2>
+      <div class="employer">GOŠA. USLUGE j.d.o.o. za trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB-SLOBOŠTINA<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Fasader/žbuker</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38512066602" aria-label="Pozovi +385 1 206 6602">📞 +385 1 206 6602</a>
+  <div class="alt-phones"><a href="tel:+385916020511">+385 91 602 0511</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : fasaderski poslovi.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:gosausluge@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167467542" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261206"
+ data-title="fasader/ka" data-place="zagreb"
+ data-search="fasader/ka eukons d.o.o. za usluge i trgovinu zagreb grad zagreb fasader/zbuker opis posla: fasaderski poslovi. pozeljna vozacka b kategorije. u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>FASADER/KA</h2>
+      <div class="employer">EUKONS d.o.o. za usluge i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Fasader/žbuker</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 6.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385959043476" aria-label="Pozovi +385 95 904 3476">📞 +385 95 904 3476</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: fasaderski poslovi. Poželjna vozačka B kategorije.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:prosolutionzg@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167760610" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261130"
+ data-title="soboslikar/ica - fasader/ka" data-place="zagreb"
+ data-search="soboslikar/ica - fasader/ka ab design j.d.o.o. za soboslikarske i fasaderske radove zagreb grad zagreb fasader/zbuker opis posla: izvodenje fasaderskih i soboslikarskih radova u zagrebu i okolici (teren). u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR/ICA - FASADER/KA</h2>
+      <div class="employer">AB DESIGN j.d.o.o. za soboslikarske i fasaderske radove</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Fasader/žbuker</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385989556472" aria-label="Pozovi +385 98 955 6472">📞 +385 98 955 6472</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje fasaderskih i soboslikarskih radova u Zagrebu i okolici (teren).</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:bozicalen90@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167882363" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="gips monter/ka" data-place="zagreb"
+ data-search="gips monter/ka color-dom d.o.o. za graditeljstvo i usluge zagreb grad zagreb gips/suha gradnja zaposljavamo u stalni radni odnos gips montere. odlicni uvjeti rada i primanja, mogucnost napredovanja. u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>GIPS MONTER/KA</h2>
+      <div class="employer">COLOR-DOM d.o.o. za graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385913354251" aria-label="Pozovi +385 91 335 4251">📞 +385 91 335 4251</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>4 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Zapošljavamo u stalni radni odnos gips montere. Odlični uvjeti rada i primanja, mogućnost napredovanja.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@color-dom.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167994204" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261130"
+ data-title="monter/ka suhe gradnje / soboslikar/ica" data-place="zagreb"
+ data-search="monter/ka suhe gradnje / soboslikar/ica imh interijeri j.d.o.o. za usluge zagreb grad zagreb gips/suha gradnja opis posla : montaza potkonstrukcija za zidove, stropove i potkrovlja (knauf/rigips sustavi). oblaganje zidova, stropova i izrada pregradnih zidova gipskartonskim plocama. izrada spustenih stropova (ravnih, kaskadnih, akusticnih). izolacija prostora (postavljanje kamene/staklene vune i parne brane). bandaziranje (ispunjavanje fuga), armiranje spojeva, gletanje i priprema povrsina za licenje. izrada revizijskih otvora, nisa, skrivaca svjetla i ostalih dekorativnih elemenata. odrzavanje urednosti gradilista i racionalna potrosnja materijala. u cijelosti nema smjestaja 1 godinu i 6 mjeseci ">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA SUHE GRADNJE / SOBOSLIKAR/ICA</h2>
+      <div class="employer">IMH INTERIJERI j.d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385994104652" aria-label="Pozovi +385 99 410 4652">📞 +385 99 410 4652</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu i 6 mjeseci</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : Montaža potkonstrukcija za zidove, stropove i potkrovlja (Knauf/Rigips sustavi). Oblaganje zidova, stropova i izrada pregradnih zidova gipskartonskim pločama. Izrada spuštenih stropova (ravnih, kaskadnih, akustičnih). Izolacija prostora (postavljanje kamene/staklene vune i parne brane). Bandažiranje (ispunjavanje fuga), armiranje spojeva, gletanje i priprema površina za ličenje. Izrada revizijskih otvora, niša, skrivača svjetla i ostalih dekorativnih elemenata. Održavanje urednosti gradilišta i racionalna potrošnja materijala.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:imhinterijeri@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168179442" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="soboslikar/ica - licilac/teljica - monter/ka suhe gradnje" data-place="zagreb"
+ data-search="soboslikar/ica - licilac/teljica - monter/ka suhe gradnje planigrad projekt d.o.o. za gradenje i trgovinu zagreb grad zagreb gips/suha gradnja opis posla: •soboslikarski i licilacki poslovi •bojanje fasada •gletanje zidova •brusenje i obrada zidova •gips-kartonski radovi •postavljanje i obrada pregradnih i akusticnih zidova i stropova •zidnih obloga i izolacija, pozarnih konzola, revizija •postavljanje profila •primjena mjera zastite na radu uvjeti: •poznavanje gradevinskih materijala (boje, glet mase, sustavi suhe gradnje) •razvijena radna etika i samostalnost u radu •rad sa suradnicima i nadredenima - timski rad •vozacka dozvola b kat je pozeljna u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR/ICA - LIČILAC/TELJICA - MONTER/KA SUHE GRADNJE</h2>
+      <div class="employer">PLANIGRAD PROJEKT d.o.o. za građenje i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385993089100" aria-label="Pozovi +385 99 308 9100">📞 +385 99 308 9100</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: •soboslikarski i ličilački poslovi •bojanje fasada •gletanje zidova •brušenje i obrada zidova •gips-kartonski radovi •postavljanje i obrada pregradnih i akustičnih zidova i stropova •zidnih obloga i izolacija, požarnih konzola, revizija •postavljanje profila •primjena mjera zaštite na radu Uvjeti: •Poznavanje građevinskih materijala (boje, glet mase, sustavi suhe gradnje) •Razvijena radna etika i samostalnost u radu •Rad sa suradnicima i nadređenima - timski rad •Vozačka dozvola B kat je poželjna</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:planigrad@planigrad.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167861794" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261128"
+ data-title="gradevinski limar/gradevinska limarica" data-place="zagreb"
+ data-search="gradevinski limar/gradevinska limarica rakusic corporation d.o.o. za proizvodnju,montazu i trgovinu zagreb grad zagreb gradevinski limar opis poslova: djelatnik ce obavljati poslove kao gradevinski samostalni limar. limarski poslovi ukljucuju rezanje i krojenje lima, njegovu obradbu te montazu. djelatnik ce obavljati poslove: u cijelosti zajednicki smjestaj 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI LIMAR/GRAĐEVINSKA LIMARICA</h2>
+      <div class="employer">RAKUŠIĆ CORPORATION d.o.o. za proizvodnju,montažu i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski limar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 28.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385911225512" aria-label="Pozovi +385 91 122 5512">📞 +385 91 122 5512</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: Djelatnik će obavljati poslove kao građevinski samostalni limar. Limarski poslovi uključuju rezanje i krojenje lima, njegovu obradbu te montažu. Djelatnik će obavljati poslove:</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:mario.dubrava@rakusic-corporation.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167835323" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="limar/limarica" data-place="zagreb-dubrava"
+ data-search="limar/limarica dpl holding d.o.o. za usluge zagreb-dubrava grad zagreb gradevinski limar opis posla: - izvodenje limarskih radova na gradevinskim objektima - izrada, postavljanje i montaza vapnenih elemenata - izrada i montaza krovnih opsava, zljebova i odvodnih cijevi - obrada i ugradnja limenih pokrova - popravak i sanacija limarije na krovovima - samostalno obavljanje poslova iz podrucja gradevinske limarije. uvjeti: prethodno radno iskustvo na poslovima gradevinskog limara, poznavanje limarskih radova i materijala, odgovornost, preciznost i ozbiljnost u radu. u cijelosti samacki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>LIMAR/LIMARICA</h2>
+      <div class="employer">DPL Holding d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB-DUBRAVA<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski limar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Samački smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385959999922" aria-label="Pozovi +385 95 999 9922">📞 +385 95 999 9922</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Samački smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: - izvođenje limarskih radova na građevinskim objektima - izrada, postavljanje i montaža vapnenih elemenata - izrada i montaža krovnih opšava, žljebova i odvodnih cijevi - obrada i ugradnja limenih pokrova - popravak i sanacija limarije na krovovima - samostalno obavljanje poslova iz područja građevinske limarije. Uvjeti: prethodno radno iskustvo na poslovima građevinskog limara, poznavanje limarskih radova i materijala, odgovornost, preciznost i ozbiljnost u radu.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167938914" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="gradevinski/a radnik/ca davor inzenjering, drustvo s ogranicenom odgovornoscu za inzenjering, unutarnju i vanjsku trgovinu zagreb grad zagreb gradevinski radnik opis posla : rad u gradevini. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">DAVOR INŽENJERING, društvo s ograničenom odgovornošću za inženjering, unutarnju i vanjsku trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598210414" aria-label="Pozovi +385 98 210 414">📞 +385 98 210 414</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : rad u građevini.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:davor-inzenjering@zg.t-com.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=165776858" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261121"
+ data-title="gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="gradevinski/a radnik/ca parketmont jug d.o.o. za zavrsne radove u graditeljstvu zagreb grad zagreb gradevinski radnik parketmont jug d.o.o. gradevinska je tvrtka s 15 godina iskustva i vise od 130 zaposlenih. izvodimo radove na projektima u zagrebu, okolici i na jadranu. pozicije koje popunjavamo (m/z): tesar armirac zbuker fasader parketar pomocni gradevinski radnik nudimo: - placu od 1.800 do 3.000 eur neto , ovisno o struci, kvalifikaciji i iskustvu - prijavu na puno radno vrijeme i redovitu isplatu - osiguran smjestaj i prijevoz za rad izvan zagreba - kompletnu zastitnu opremu i alat - stabilan posao u tvrtki s dugogodisnjim projektima i mogucnost napredovanja ocekujemo: - iskustvo na gradevinskim radovima (prednost — primamo i radnike bez iskustva uz obuku) - samostalnost, odgovornost i rad u timu u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">PARKETMONT JUG d.o.o. za završne radove u graditeljstvu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 21.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385917695878" aria-label="Pozovi +385 91 769 5878">📞 +385 91 769 5878</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>40 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Parketmont Jug d.o.o. građevinska je tvrtka s 15 godina iskustva i više od 130 zaposlenih. Izvodimo radove na projektima u Zagrebu, okolici i na Jadranu. Pozicije koje popunjavamo (m/ž): Tesar Armirač Žbuker Fasader Parketar Pomoćni građevinski radnik Nudimo: - Plaću od 1.800 do 3.000 EUR neto , ovisno o struci, kvalifikaciji i iskustvu - Prijavu na puno radno vrijeme i redovitu isplatu - Osiguran smještaj i prijevoz za rad izvan Zagreba - Kompletnu zaštitnu opremu i alat - Stabilan posao u tvrtki s dugogodišnjim projektima i mogućnost napredovanja Očekujemo: - Iskustvo na građevinskim radovima (prednost — primamo i radnike bez iskustva uz obuku) - Samostalnost, odgovornost i rad u timu</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:parketmontzg@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166509671" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261122"
+ data-title="gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="gradevinski/a radnik/ca kojo d.o.o. za graditeljstvo, trgovinu i usluge zagreb grad zagreb gradevinski radnik opis posla: zavrsni radovi u gradevni, gispskartonski, zidarski i soboslikarski radovi. u cijelosti nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">KOJO d.o.o. za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 22.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598814979" aria-label="Pozovi +385 98 814 979">📞 +385 98 814 979</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: završni radovi u građevni, gispskartonski, zidarski i soboslikarski radovi.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@kojodoo.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167434482" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261126"
+ data-title="gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="gradevinski/a radnik/ca dumaz24 d.o.o. za gradnju i usluge zagreb grad zagreb gradevinski radnik opis posla: izvodenje gradevinskih radova visokogradnje u razlicitim fazama u obzir dolaze tesari/ce, armiraci/ce, fasaderi/ke, zbukeri/ce i pomocni/e gradevinski/e radnici/e. ovisno o struci i iskustvu raspon place moze ici od 1800 do 3000€. uvjeti: iskustvo u gradevinskim radovima, samostalnost, odgovornost i rad u timu u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">DUMAZ24 d.o.o. za gradnju i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385993010564" aria-label="Pozovi +385 99 301 0564">📞 +385 99 301 0564</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>20 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje građevinskih radova visokogradnje u različitim fazama U obzir dolaze tesari/ce, armirači/ce, fasaderi/ke, žbukeri/ce i pomoćni/e građevinski/e radnici/e. Ovisno o struci i iskustvu raspon plaće može ići od 1800 do 3000€. Uvjeti: iskustvo u građevinskim radovima, samostalnost, odgovornost i rad u timu</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:dumaz24.95@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167745770" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="gradevinski/a radnik/ca zgradnja drustvo s ogranicenom odgovornoscu za graditeljstvo i usluge zagreb grad zagreb gradevinski radnik trazi se radnik/ca za obavljanje gradevinskih radova – fasader/ka. radno iskustvo uvjet. mogucnost stalnog zaposlenja. vozacka dozvola b kategorije uvjet. satnica izmedu 10 i 12€. posao se odvija na podrucju grada zagreba i zagrebacke zupanije. mogucnost smjestaja za radnike. djelomicno zajednicki smjestaj nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">ZGradnja društvo s ograničenom odgovornošću za Graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38512750069" aria-label="Pozovi +385 1 275 0069">📞 +385 1 275 0069</a>
+  <div class="alt-phones"><a href="tel:+385923785727">+385 92 378 5727</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; B kategorija vozačke dozvole obavezna (navedeno u opisu)</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Traži se radnik/ca za obavljanje građevinskih radova – fasader/ka. Radno iskustvo uvjet. Mogućnost stalnog zaposlenja. Vozačka dozvola B kategorije uvjet. Satnica između 10 i 12€. Posao se odvija na području grada Zagreba i Zagrebačke županije. Mogućnost smještaja za radnike.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167969796" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261213"
+ data-title="pomocni/a gradevinski/a radnik/ca" data-place="zagreb"
+ data-search="pomocni/a gradevinski/a radnik/ca zg-euro gradenje d.o.o. za usluge zagreb grad zagreb gradevinski radnik opis posla: izvodenje pomocnih gradevinskih radova na rucnim iskopima. povremeni terenski rad na podrucju rh. u tom slucaju, poslodavac osigurava smjestaj i prijevoz. u cijelosti zajednicki smjestaj nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI/A GRAĐEVINSKI/A RADNIK/CA</h2>
+      <div class="employer">ZG-EURO GRAĐENJE d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 13.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598361366" aria-label="Pozovi +385 98 361 366">📞 +385 98 361 366</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje pomoćnih građevinskih radova na ručnim iskopima. Povremeni terenski rad na području RH. U tom slučaju, poslodavac osigurava smještaj i prijevoz.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168218861" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="instalater/ka grijanja i hladenja" data-place="zagreb"
+ data-search="instalater/ka grijanja i hladenja termo-ing d.o.o. za gradenje i usluge zagreb grad zagreb instalater grijanja/klimatizacije opis posla: izrada strojarnica, montaza strojarske opreme (radijatora), ugradnja ventilokonvektora, crpki i drugi poslovi u skladu s opisom radnog mjesta. pozeljna vjestina zavarivanja crnih cijevi i samostalnost u radu. mjesto rada: zagreb i okolica. u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>INSTALATER/KA GRIJANJA I HLAĐENJA</h2>
+      <div class="employer">TERMO-ING d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Instalater grijanja/klimatizacije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385997787945" aria-label="Pozovi +385 99 778 7945">📞 +385 99 778 7945</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izrada strojarnica, montaža strojarske opreme (radijatora), ugradnja ventilokonvektora, crpki i drugi poslovi u skladu s opisom radnog mjesta. Poželjna vještina zavarivanja crnih cijevi i samostalnost u radu. Mjesto rada: Zagreb i okolica.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petar.cibaric@termo-ing.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167496018" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="instalater/ka strojarskih instalacija klimatizacije i ventilacije" data-place="zagreb"
+ data-search="instalater/ka strojarskih instalacija klimatizacije i ventilacije termo-ing d.o.o. za gradenje i usluge zagreb grad zagreb instalater grijanja/klimatizacije opis posla: izrada instalacija ventilacije i klimatizacije, montaza klima komora, rekuperatora, vrf uredaja, montaza limenih kanala, spiro cijevi, izrada instalacije bakrenim cijevima vrf-a i multi-split sustava. pozeljna samostalnost u radu. mjesto rada: zagreb i okolica. u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>INSTALATER/KA STROJARSKIH INSTALACIJA KLIMATIZACIJE I VENTILACIJE</h2>
+      <div class="employer">TERMO-ING d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Instalater grijanja/klimatizacije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385997787945" aria-label="Pozovi +385 99 778 7945">📞 +385 99 778 7945</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>7 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izrada instalacija ventilacije i klimatizacije, montaža klima komora, rekuperatora, VRF uređaja, montaža limenih kanala, spiro cijevi, izrada instalacije bakrenim cijevima VRF-a i multi-split sustava. Poželjna samostalnost u radu. Mjesto rada: Zagreb i okolica.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petar.cibaric@termo-ing.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167495788" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261202"
+ data-title="monter/ka vode, grijanja i klimatizacije" data-place="zagreb-novi zagreb"
+ data-search="monter/ka vode, grijanja i klimatizacije instaban 2023 j.d.o.o. za usluge zagreb-novi zagreb grad zagreb instalater grijanja/klimatizacije opis poslova: montaza vode, grijanja i klimatizacije. uz placu naknada za prijevoz i ostali dodatci. posao se bazira na zagreb i okolicu. u cijelosti nema smjestaja 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA VODE, GRIJANJA I KLIMATIZACIJE</h2>
+      <div class="employer">Instaban 2023 j.d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB-NOVI ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Instalater grijanja/klimatizacije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 2.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385922860383" aria-label="Pozovi +385 92 286 0383">📞 +385 92 286 0383</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: montaža vode, grijanja i klimatizacije. Uz plaću naknada za prijevoz i ostali dodatci. Posao se bazira na Zagreb i okolicu.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@instaban2023.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167920637" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="poslovoda/tkinja strojarskih instalacija - grijanje i hladenje" data-place="zagreb"
+ data-search="poslovoda/tkinja strojarskih instalacija - grijanje i hladenje termo-ing d.o.o. za gradenje i usluge zagreb grad zagreb instalater grijanja/klimatizacije opis posla: vodenje projekta, evidencija radnih sati djelatnika, narudzba materijala, gradilisna koordinacija i razrada detalja instalacija grijanja i hladenja. uvjeti: poznavanje alata/materijala i postupka rada s crnim cijevima, izrade strojarnica i montaze strojarske opreme, citanje nacrta u dwg-u te informaticka pismenost (e-mail korespondencija i narudzba materijala). radno mjesto poslovode/tkinje podrazumijeva sluzbeni telefon, laptop i vozilo. u cijelosti nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>POSLOVOĐA/TKINJA STROJARSKIH INSTALACIJA - GRIJANJE I HLAĐENJE</h2>
+      <div class="employer">TERMO-ING d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Instalater grijanja/klimatizacije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385997787945" aria-label="Pozovi +385 99 778 7945">📞 +385 99 778 7945</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: vođenje projekta, evidencija radnih sati djelatnika, narudžba materijala, gradilišna koordinacija i razrada detalja instalacija grijanja i hlađenja. Uvjeti: poznavanje alata/materijala i postupka rada s crnim cijevima, izrade strojarnica i montaže strojarske opreme, čitanje nacrta u DWG-u te informatička pismenost (e-mail korespondencija i narudžba materijala). Radno mjesto poslovođe/tkinje podrazumijeva službeni telefon, laptop i vozilo.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petar.cibaric@termo-ing.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167495387" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261211"
+ data-title="radnik/ca na unutarnjem uredenju" data-place="zagreb"
+ data-search="radnik/ca na unutarnjem uredenju stratos protech d.o.o. za usluge zagreb grad zagreb interijeri/zavrsni radovi opis posla: rad na unutarnjim uredenjima – gletanje, bojanje, busenje, postavljanje knaufa, postavljanje plocica i ostali srodni poslovi uvjeti: - strucna sprema nkv, kv ili sss - samostalnost i odgovornost u obavljanju radnih zadataka - pouzdanost i posvecenost kvaliteti izvedenih radova - fleksibilnost i sposobnost prilagodbe razlicitim projektima - pozeljna vozacka dozvola b kategorije - pozeljno iskustvo u struci poslodavac nudi: - stabilan i siguran posao na neodredeno vrijeme (uz probni rok) - osiguranu svu potrebnu opremu, zastitnu odjecu i profesionalni alat za rad - redovita i stimulativna primanja (ovisno o znanju i iskustvu) - rad u korektnom i podrzavajucem okruzenju mjesto rada: gradilista na raznim lokacijama u zagrebu i po potrebi unutar rh zainteresirani kandidati/kinje mogu se javiti na broj telefona 099/2996060 ili poslati zivotopis / kratki opis dosadasnjeg radnog iskustva na e-mail info@stratos-protech . djelomicno zajednicki smjestaj nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>RADNIK/CA NA UNUTARNJEM UREĐENJU</h2>
+      <div class="employer">STRATOS ProTech d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Interijeri/završni radovi</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385992996060" aria-label="Pozovi +385 99 299 6060">📞 +385 99 299 6060</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>10 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: rad na unutarnjim uređenjima – gletanje, bojanje, bušenje, postavljanje knaufa, postavljanje pločica i ostali srodni poslovi Uvjeti: - stručna sprema NKV, KV ili SSS - samostalnost i odgovornost u obavljanju radnih zadataka - pouzdanost i posvećenost kvaliteti izvedenih radova - fleksibilnost i sposobnost prilagodbe različitim projektima - poželjna vozačka dozvola B kategorije - poželjno iskustvo u struci Poslodavac nudi: - stabilan i siguran posao na neodređeno vrijeme (uz probni rok) - osiguranu svu potrebnu opremu, zaštitnu odjeću i profesionalni alat za rad - redovita i stimulativna primanja (ovisno o znanju i iskustvu) - rad u korektnom i podržavajućem okruženju Mjesto rada: gradilišta na raznim lokacijama u Zagrebu i po potrebi unutar RH Zainteresirani kandidati/kinje mogu se javiti na broj telefona 099/2996060 ili poslati životopis / kratki opis dosadašnjeg radnog iskustva na e-mail info@stratos-protech .</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@stratos-protech.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168204537" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261207"
+ data-title="hidroizolater / hidroizolaterka" data-place="zagreb"
+ data-search="hidroizolater / hidroizolaterka hidro-lim drustvo s ogranicenom odgovornoscu za hidroizolaciju, trgovinu i usluge zagreb grad zagreb izolater rad na ravnim krovovima, terasama i sl. rad u zagrebu i okolici, terenski rad (na moru) vecinom u zimskim mjesecima. poslodavac organizira i snosi troskove zajednickog smjestaja te placa naknadu za prijevoz u cijelosti. b kategorija. kontakt: 098/1759-282 , 092/2464-095 u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>HIDROIZOLATER / HIDROIZOLATERKA</h2>
+      <div class="employer">HIDRO-LIM društvo s ograničenom odgovornošću za hidroizolaciju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Izolater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 7.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385922464095" aria-label="Pozovi +385 92 246 4095">📞 +385 92 246 4095</a>
+  <div class="alt-phones"><a href="tel:+385981759282">+385 98 175 9282</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Rad na ravnim krovovima, terasama i sl. Rad u Zagrebu i okolici, terenski rad (na moru) većinom u zimskim mjesecima. Poslodavac organizira i snosi troškove zajedničkog smještaja te plaća naknadu za prijevoz u cijelosti. B kategorija. Kontakt: 098/1759-282 , 092/2464-095</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:dubravko.kasaj@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166223421" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261217"
+ data-title="hidroizolater/hidroizolaterka" data-place="zagreb"
+ data-search="hidroizolater/hidroizolaterka dry home izolacije d.o.o. za gradenje i usluge zagreb grad zagreb izolater opis posla: - sanacija kapilarne vlage - izvedba ravnih krovova i terasa - sanacije ravnih krovova i terasa - injektiranje aktivnih prodora vode - staticka ojacanja objekta. od kandidata/kinje poslodavac ocekuje tocnost, marljivost, pedantnost, kolegijalnost i poznavanje sistema izolacije. u cijelosti nema smjestaja 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>HIDROIZOLATER/HIDROIZOLATERKA</h2>
+      <div class="employer">DRY HOME IZOLACIJE d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Izolater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 17.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385914061166" aria-label="Pozovi +385 91 406 1166">📞 +385 91 406 1166</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: - sanacija kapilarne vlage - izvedba ravnih krovova i terasa - sanacije ravnih krovova i terasa - injektiranje aktivnih prodora vode - statička ojačanja objekta. Od kandidata/kinje poslodavac očekuje točnost, marljivost, pedantnost, kolegijalnost i poznavanje sistema izolacije.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@dryhome-izo.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168269854" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="gradevinski/a pomocnik/ca - keramicar/ka" data-place="zagreb"
+ data-search="gradevinski/a pomocnik/ca - keramicar/ka nibox-ing d.o.o. za graditeljstvo, trgovinu i usluge zagreb grad zagreb keramicar/kamenopolagac trazimo odgovorne i motivirane radnike za pomocne poslove keramike i srodnih poslova. posao ukljucuje izvodenje svih vrsta keramickih radova i ostale popratne radove. od kandidata ocekujemo dozu samostalnosti u radu, preciznost, odgovornost te pozeljno prethodno radno iskustvo na slicnim poslovima. sposobnost rada u timu i pridrzavanje rokova su vazni za uspjesno obavljanje zadataka. nudimo stabilno zaposlenje, redovita i konkurentna primanja, sigurne uvjete rada te ugodnu i korektnu radnu atmosferu. dugorocnim i kvalitetnim radnicima omogucujemo kontinuiran rad i mogucnost napredovanja. djelomicno nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A POMOĆNIK/CA - KERAMIČAR/KA</h2>
+      <div class="employer">NIBOX-ING d.o.o. za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385912380777" aria-label="Pozovi +385 91 238 0777">📞 +385 91 238 0777</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tražimo odgovorne i motivirane radnike za pomoćne poslove keramike i srodnih poslova. Posao uključuje izvođenje svih vrsta keramičkih radova i ostale popratne radove. Od kandidata očekujemo dozu samostalnosti u radu, preciznost, odgovornost te poželjno prethodno radno iskustvo na sličnim poslovima. Sposobnost rada u timu i pridržavanje rokova su važni za uspješno obavljanje zadataka. Nudimo stabilno zaposlenje, redovita i konkurentna primanja, sigurne uvjete rada te ugodnu i korektnu radnu atmosferu. Dugoročnim i kvalitetnim radnicima omogućujemo kontinuiran rad i mogućnost napredovanja.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:fran@nibox.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167785189" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261218"
+ data-title="keramicar/ka" data-place="zagreb"
+ data-search="keramicar/ka mi bo gorup d.o.o. za trgovinu i usluge zagreb grad zagreb keramicar/kamenopolagac opis posla: - pripremanje podova - nanosenje impregnacije - stavljanje ljepila - postavljanje keramire mjesto rada: zagreb i okolica terenski rad po potrebi unutar rh. u cijelosti zajednicki smjestaj 6 mjeseci kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>KERAMIČAR/KA</h2>
+      <div class="employer">MI BO GORUP d.o.o. za trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 18.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385915087229" aria-label="Pozovi +385 91 508 7229">📞 +385 91 508 7229</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>6 mjeseci</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: - pripremanje podova - nanošenje impregnacije - stavljanje ljepila - postavljanje keramire Mjesto rada: Zagreb i okolica Terenski rad po potrebi unutar RH.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:mibo.gorup@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168264812" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261204"
+ data-title="keramicar/ka" data-place="zagreb"
+ data-search="keramicar/ka keramicarstvo radic, obrt za keramicarske usluge, vl. janko radic, klinca sela, donja purgarija 2c zagreb grad zagreb keramicar/kamenopolagac opis posla: -manji zidarski radovi -priprema materijala i alata -fugiranje plocica -silikoniranje uvjeti: samostalnost u radu i preciznost. djelomicno nema smjestaja 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>KERAMIČAR/KA</h2>
+      <div class="employer">KERAMIČARSTVO RADIĆ, OBRT ZA KERAMIČARSKE USLUGE, VL. JANKO RADIĆ, KLINČA SELA, DONJA PURGARIJA 2C</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 4.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385998553980" aria-label="Pozovi +385 99 855 3980">📞 +385 99 855 3980</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: -manji zidarski radovi -priprema materijala i alata -fugiranje pločica -silikoniranje Uvjeti: samostalnost u radu i preciznost.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:keramicarstvoradic@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168298044" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261130"
+ data-title="keramicar/ka- kamenopolagac/ica" data-place="zagreb"
+ data-search="keramicar/ka- kamenopolagac/ica keramika i kamen dumic, obrt za obradu i polaganje keramike i kamena, vl. dumic tomislav, gornja greda, zagrebacka 97 zagreb grad zagreb keramicar/kamenopolagac opis poslova: postavljanje keramike i kamena. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>KERAMIČAR/KA- KAMENOPOLAGAČ/ICA</h2>
+      <div class="employer">KERAMIKA I KAMEN DUMIĆ, OBRT ZA OBRADU I POLAGANJE KERAMIKE I KAMENA, VL. DUMIĆ TOMISLAV, GORNJA GREDA, ZAGREBAČKA 97</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385994121562" aria-label="Pozovi +385 99 412 1562">📞 +385 99 412 1562</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: postavljanje keramike i kamena.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:tomi.dumic1@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167895656" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261211"
+ data-title="gradevinski/a limar/ica - krovopokrivac/ica" data-place="zagreb"
+ data-search="gradevinski/a limar/ica - krovopokrivac/ica rasic, obrt za izradu i montazu gradevinske limarije, vl. ivica rasic, zagreb, hercegnovski put 40 zagreb grad zagreb krovopokrivac opis posla: postavljanje limarije na ravnim krovovima zgrada i sanacija krovista. rad se odvija na podrucja grada zagreba. u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI/A LIMAR/ICA - KROVOPOKRIVAČ/ICA</h2>
+      <div class="employer">RAŠIĆ, OBRT ZA IZRADU I MONTAŽU GRAĐEVINSKE LIMARIJE, VL. IVICA RAŠIĆ, ZAGREB, HERCEGNOVSKI PUT 40</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Krovopokrivač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385981669862" aria-label="Pozovi +385 98 166 9862">📞 +385 98 166 9862</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: postavljanje limarije na ravnim krovovima zgrada i sanacija krovišta. Rad se odvija na područja grada Zagreba.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168026405" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261130"
+ data-title="krovopokrivac/ica" data-place="zagreb"
+ data-search="krovopokrivac/ica nord berg d.o.o. za graditeljstvo zagreb grad zagreb krovopokrivac rad na postavljanju i demontazi krovista. u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>KROVOPOKRIVAČ/ICA</h2>
+      <div class="employer">NORD BERG d.o.o. za graditeljstvo</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Krovopokrivač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955590561" aria-label="Pozovi +385 95 559 0561">📞 +385 95 559 0561</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Rad na postavljanju i demontaži krovišta.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:dalibor@nordberg.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167607229" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261210"
+ data-title="krovopokrivac/krovopokrivacica" data-place="zagreb-dubrava"
+ data-search="krovopokrivac/krovopokrivacica dpl holding d.o.o. za usluge zagreb-dubrava grad zagreb krovopokrivac opis posla: izvodenje krovopokrivackih radova, postavljanje krovnih pokrova, popravak i sanacija krovista te izvodenje ostalih poslova vezanih uz krovopokrivacku djelatnost. uvjeti: prethodno radno iskustvo, odgovornost, strucnost i ozbiljnost u radu. u cijelosti samacki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>KROVOPOKRIVAČ/KROVOPOKRIVAČICA</h2>
+      <div class="employer">DPL Holding d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB-DUBRAVA<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Krovopokrivač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Samački smještaj</span>
+    <span class="deadline">Rok: 10.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385959999922" aria-label="Pozovi +385 95 999 9922">📞 +385 95 999 9922</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Samački smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje krovopokrivačkih radova, postavljanje krovnih pokrova, popravak i sanacija krovišta te izvođenje ostalih poslova vezanih uz krovopokrivačku djelatnost. Uvjeti: prethodno radno iskustvo, odgovornost, stručnost i ozbiljnost u radu.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167934330" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261130"
+ data-title="monter/ka gradevinskih elemenata" data-place="zagreb"
+ data-search="monter/ka gradevinskih elemenata 3md facility management d.o.o. za usluge zagreb grad zagreb monter gradevinskih elemenata/skela tvrtka smo koja se bavi unutranjim uredenjima i manjim gradevinskim zahvatima. obzirom na ugovorene vece poslove trazimo pojacanje nase ekipe. poslove izvodimo trenutno u zagrebu, no postoji opcija i kracih terenskih poslova. firma je relativno novo otvorena, no slijednik je obrta koji uspjesno posluje od 2003.godine. trenutno uposaljvamo 10 osoba i tendencija nam je ostati mala obiteljska tvrtka sa osobnim pristupom svakom radniku. predvidena placa 1300 - 1700, ovisno o kvalifikacijama. vise detalja na www.3mdfm.hr u cijelosti nema smjestaja 5 godina kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA GRAĐEVINSKIH ELEMENATA</h2>
+      <div class="employer">3MD Facility Management d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Monter građevinskih elemenata/skela</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385913102018" aria-label="Pozovi +385 91 310 2018">📞 +385 91 310 2018</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>5 godina</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tvrtka smo koja se bavi unutranjim uređenjima i manjim građevinskim zahvatima. Obzirom na ugovorene veće poslove tražimo pojačanje naše ekipe. Poslove izvodimo trenutno u Zagrebu, no postoji opcija i kraćih terenskih poslova. Firma je relativno novo otvorena, no slijednik je obrta koji uspješno posluje od 2003.godine. Trenutno upošaljvamo 10 osoba i tendencija nam je ostati mala obiteljska tvrtka sa osobnim pristupom svakom radniku. Predviđena plaća 1300 - 1700, ovisno o kvalifikacijama. Više detalja na www.3mdfm.hr</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@3mdfm.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167985381" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261211"
+ data-title="radnik/ca nisko i visokogradnje" data-place="zagreb"
+ data-search="radnik/ca nisko i visokogradnje curdo gradnja jednostavno drustvo s ogranicenom odgovornoscu za graditeljstvo zagreb grad zagreb niskogradnja/visokogradnja opis poslova: roh bau gradnja. poslodavac osigurava smjestaj i prijevoz do radnog mjesta. bez naknade zajednicki smjestaj 5 godina kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>RADNIK/CA NISKO I VISOKOGRADNJE</h2>
+      <div class="employer">ĆURDO GRADNJA jednostavno društvo s ograničenom odgovornošću za graditeljstvo</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Niskogradnja/visokogradnja</span>
+    <span class="badge gray">Prijevoz: Bez naknade</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385919465442" aria-label="Pozovi +385 91 946 5442">📞 +385 91 946 5442</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>5 godina</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>8 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; U opisu posla navedeno: poslodavac osigurava smještaj i prijevoz do radnog mjesta</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: roh bau gradnja. Poslodavac osigurava smještaj i prijevoz do radnog mjesta.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:curdojosip95@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167990022" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261202"
+ data-title="radnik/ca u gradevini / niskogradnja" data-place="zagreb"
+ data-search="radnik/ca u gradevini / niskogradnja kodeks graditeljstvo d.o.o. za gradenje i usluge zagreb grad zagreb niskogradnja/visokogradnja opis posla: trazimo pouzdanog i odgovornog radnika za poslove u gradevini i niskogradnji. posao ukljucuje pripremne i pomocne gradevinske radove na cestama, nogostupima, sanaciji klizista, rad na terenu (zagreb i zagrebacka zupanija), rukovanje osnovnim gradevinskim alatima te suradnju s ostalim clanovima tima. uvjeti: • iskustvo u gradevini ili niskogradnji (prednost, ali nije uvjet) • spremnost na rad na otvorenom i fizicke zadatke • odgovornost, tocnost i timski rad • vozacka dozvola b kategorije je prednost nudimo: • zaposlenje na puno radno vrijeme • stabilna i redovna primanja • rad u motiviranom i iskusnom timu • mogucnost napredovanja i dodatnih edukacija u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>RADNIK/CA U GRAĐEVINI / NISKOGRADNJA</h2>
+      <div class="employer">KODEKS GRADITELJSTVO d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Niskogradnja/visokogradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 2.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385916005850" aria-label="Pozovi +385 91 600 5850">📞 +385 91 600 5850</a>
+  <div class="alt-phones"><a href="tel:+385981887056">+385 98 188 7056</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Tražimo pouzdanog i odgovornog radnika za poslove u građevini i niskogradnji. Posao uključuje pripremne i pomoćne građevinske radove na cestama, nogostupima, sanaciji klizišta, rad na terenu (Zagreb i Zagrebačka županija), rukovanje osnovnim građevinskim alatima te suradnju s ostalim članovima tima. Uvjeti: • Iskustvo u građevini ili niskogradnji (prednost, ali nije uvjet) • Spremnost na rad na otvorenom i fizičke zadatke • Odgovornost, točnost i timski rad • Vozačka dozvola B kategorije je prednost Nudimo: • Zaposlenje na puno radno vrijeme • Stabilna i redovna primanja • Rad u motiviranom i iskusnom timu • Mogućnost napredovanja i dodatnih edukacija</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@kodeksgraditeljstvo.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167634043" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261217"
+ data-title="radnik/ca u visokogradnji" data-place="zagreb-novi zagreb"
+ data-search="radnik/ca u visokogradnji estim d.o.o. za projektiranje, gradenje i nadzor zagreb-novi zagreb grad zagreb niskogradnja/visokogradnja trazimo kvalificiranog gradevinskog radnika – visokogradnja tvrtka estim d.o.o. trazi iskusnog i odgovornog radnika za rad na gradilistima u zagrebu i okolici. opis posla: u cijelosti samacki smjestaj 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>RADNIK/CA U VISOKOGRADNJI</h2>
+      <div class="employer">ESTIM d.o.o. za projektiranje, građenje i nadzor</div>
+    </div>
+    <div class="loc">ZAGREB-NOVI ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Niskogradnja/visokogradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Samački smještaj</span>
+    <span class="deadline">Rok: 17.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598644661" aria-label="Pozovi +385 98 644 661">📞 +385 98 644 661</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Samački smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>TRAŽIMO KVALIFICIRANOG GRAĐEVINSKOG RADNIKA – VISOKOGRADNJA Tvrtka Estim d.o.o. traži iskusnog i odgovornog radnika za rad na gradilištima u Zagrebu i okolici. Opis posla:</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@estim.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168238743" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261124"
+ data-title="radnik/ca visokogradnje" data-place="zagreb"
+ data-search="radnik/ca visokogradnje almedin gradnja drustvo s ogranicenom odgovornoscu za gradenje zagreb grad zagreb niskogradnja/visokogradnja opis posla: priprema i organizacija gradilista: razvrstavanje, prenosenje i priprema gradevinske grade (daske, grede, oplatni sistemi) te briga o ispravnosti i dostupnosti tesarskog alata. rad s oplatama (visokogradnja): pomoc pri montazi i demontazi sistemskih i klasicnih oplata za betoniranje temelja, stupova, zidova i medukatnih konstrukcija (ploca). obrada materijala: pomocno rezanje, busenje i krojenje drveta, vodonepropusnih ploca i drugih materijala. odrzavanje i zastita: ciscenje i premazivanje oplata oplatnim uljem nakon skidanja (razoplacivanja) kako bi se sacuvale za ponovnu upotrebu. sigurnost na radu: striktno pridrzavanje mjera zastite na radu, pravilno koristenje osobne zastitne opreme i odrzavanje radnog prostora cistim i sigurnim. u cijelosti zajednicki smjestaj nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>RADNIK/CA VISOKOGRADNJE</h2>
+      <div class="employer">ALMEDIN GRADNJA društvo s ograničenom odgovornošću za građenje</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Niskogradnja/visokogradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 24.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955276334" aria-label="Pozovi +385 95 527 6334">📞 +385 95 527 6334</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Priprema i organizacija gradilišta: Razvrstavanje, prenošenje i priprema građevinske građe (daske, grede, oplatni sistemi) te briga o ispravnosti i dostupnosti tesarskog alata. Rad s oplatama (visokogradnja): Pomoć pri montaži i demontaži sistemskih i klasičnih oplata za betoniranje temelja, stupova, zidova i međukatnih konstrukcija (ploča). Obrada materijala: Pomoćno rezanje, bušenje i krojenje drveta, vodonepropusnih ploča i drugih materijala. Održavanje i zaštita: Čišćenje i premazivanje oplata oplatnim uljem nakon skidanja (razoplaćivanja) kako bi se sačuvale za ponovnu upotrebu. Sigurnost na radu: Striktno pridržavanje mjera zaštite na radu, pravilno korištenje osobne zaštitne opreme i održavanje radnog prostora čistim i sigurnim.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166765611" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261122"
+ data-title="monter/ka aluminijske stolarije" data-place="sesvete"
+ data-search="monter/ka aluminijske stolarije a.t.a. drustvo s ogranicenom odgovornoscu za trgovinu i usluge sesvete grad zagreb pvc/alu stolarija izrada i ugradnja alu stolarije i ventiliranih fasada u cijelosti nema smjestaja 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA ALUMINIJSKE STOLARIJE</h2>
+      <div class="employer">A.T.A. društvo s ograničenom odgovornošću za trgovinu i usluge</div>
+    </div>
+    <div class="loc">SESVETE<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">PVC/ALU stolarija</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 22.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385912331074" aria-label="Pozovi +385 91 233 1074">📞 +385 91 233 1074</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>4 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Izrada i ugradnja alu stolarije i ventiliranih fasada</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:alen@ata.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168235420" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261221"
+ data-title="samostalni/a radnik/ca za postavu parketa, laminata i vinila" data-place="zagreb"
+ data-search="samostalni/a radnik/ca za postavu parketa, laminata i vinila parketi i podovi mikovic drustvo s ogranicenom odgovornoscu za graditeljstvo, trgovinu i usluge zagreb grad zagreb parketar opis posla: posao ukljucuje pripremu podloge, postavu parketa, laminata i vinila te ostale povezane parketarske radove. uvjeti: •pozeljno je prethodno radno iskustvo u navedenim poslovima. •sposobnost samostalnog obavljanja radnih zadataka. •odgovornost, ozbiljnost i urednost u radu. poslodavac nudi: •zaposlenje na puno radno vrijeme. •stalan posao i kontinuiran obujam posla tijekom cijele godine. •placu prema dogovoru, ovisno o iskustvu i znanju. •placen gablec. •korektan i dobar odnos u radnom okruzenju. •ugodnu radnu atmosferu i dugorocnu suradnju. mjesto rada: prema dogovoru i lokacijama izvodenja radova, vecinom zagreb i okolica. prijava i dodatne informacije: zainteresirani kandidati mogu se javiti na broj mobitela 099 2183782. djelomicno nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>SAMOSTALNI/A RADNIK/CA ZA POSTAVU PARKETA, LAMINATA I VINILA</h2>
+      <div class="employer">PARKETI I PODOVI MIKOVIĆ društvo s ograničenom odgovornošću za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Parketar</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 21.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385992183782" aria-label="Pozovi +385 99 218 3782">📞 +385 99 218 3782</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: posao uključuje pripremu podloge, postavu parketa, laminata i vinila te ostale povezane parketarske radove. Uvjeti: •Poželjno je prethodno radno iskustvo u navedenim poslovima. •Sposobnost samostalnog obavljanja radnih zadataka. •Odgovornost, ozbiljnost i urednost u radu. Poslodavac nudi: •Zaposlenje na puno radno vrijeme. •Stalan posao i kontinuiran obujam posla tijekom cijele godine. •Plaću prema dogovoru, ovisno o iskustvu i znanju. •Plaćen gablec. •Korektan i dobar odnos u radnom okruženju. •Ugodnu radnu atmosferu i dugoročnu suradnju. Mjesto rada: prema dogovoru i lokacijama izvođenja radova, većinom Zagreb i okolica. Prijava i dodatne informacije: Zainteresirani kandidati mogu se javiti na broj mobitela 099 2183782.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168088513" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261211"
+ data-title="bravar/ica - pomocni/a radnik/ca" data-place="zagreb"
+ data-search="bravar/ica - pomocni/a radnik/ca montmontaza - zavartek d.o.o., zavarivanje, tehnologija i kontrola zagreb grad zagreb pomocni radnik opis poslova: sudjelovanje u pripremi, izradi i montazi celicnih cjevovoda i konstrukcija. lokacija grad zagreb. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>BRAVAR/ICA - POMOĆNI/A RADNIK/CA</h2>
+      <div class="employer">MONTMONTAŽA - ZAVARTEK d.o.o., zavarivanje, tehnologija i kontrola</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38516168815" aria-label="Pozovi +385 1 616 8815">📞 +385 1 616 8815</a>
+  <div class="alt-phones"><a href="tel:+385916650628">+385 91 665 0628</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: sudjelovanje u pripremi, izradi i montaži čeličnih cjevovoda i konstrukcija. Lokacija Grad Zagreb.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:filip.strsoglavec@montmontaza.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168157039" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261122"
+ data-title="pomocni radnik/ca" data-place="zagreb"
+ data-search="pomocni radnik/ca zavrsni gradevinski radovi &quot;dubravac&quot;, vl. zoran dubravac, soblinec, prigorska 12 zagreb grad zagreb pomocni radnik gradnja stambenih i nestambenih objekata u cijelosti nema smjestaja  ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI RADNIK/CA</h2>
+      <div class="employer">ZAVRŠNI GRAĐEVINSKI RADOVI &quot;DUBRAVAC&quot;, vl. ZORAN DUBRAVAC, SOBLINEC, PRIGORSKA 12</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 22.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598659234" aria-label="Pozovi +385 98 659 234">📞 +385 98 659 234</a>
+  
+  <div class="meta"><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Gradnja stambenih i nestambenih objekata</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:graditeljstvo.dubravac@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167700793" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261129"
+ data-title="pomocni/a radnik/ca" data-place="zagreb"
+ data-search="pomocni/a radnik/ca magrad zagreb d.o.o. za usluge zagreb grad zagreb pomocni radnik tvrtka koja se bavi zavrsnim radovima u gradevinarstvu trazi 2 pomocna radnika za rad na poslovima fasaderskih, soboslikarskih i suhomontaznih radova. opis posla: priprema materijala i alata za rad, priprema i ciscenje radnog prostora, ostale pomocne poslove u gradevinarstvu prema uputama voditelja radova. u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI/A RADNIK/CA</h2>
+      <div class="employer">MAGRAD ZAGREB d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 29.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598242153" aria-label="Pozovi +385 98 242 153">📞 +385 98 242 153</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tvrtka koja se bavi završnim radovima u građevinarstvu traži 2 pomoćna radnika za rad na poslovima fasaderskih, soboslikarskih i suhomontažnih radova. Opis posla: priprema materijala i alata za rad, priprema i čišćenje radnog prostora, ostale pomoćne poslove u građevinarstvu prema uputama voditelja radova.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167839334" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261211"
+ data-title="pomocni/a radnik/ca" data-place="zagreb"
+ data-search="pomocni/a radnik/ca montmontaza - zavartek d.o.o., zavarivanje, tehnologija i kontrola zagreb grad zagreb pomocni radnik opis poslova: pomocni radnik u niskogradnji. pomocni poslovi uz gradevinski iskop. lokacija zagrebacka zupanija. u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI/A RADNIK/CA</h2>
+      <div class="employer">MONTMONTAŽA - ZAVARTEK d.o.o., zavarivanje, tehnologija i kontrola</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 11.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385994650506" aria-label="Pozovi +385 99 465 0506">📞 +385 99 465 0506</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis poslova: pomoćni radnik u niskogradnji. Pomoćni poslovi uz građevinski iskop. Lokacija Zagrebačka županija.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:f.strsoglavec@montmontaza.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168156982" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261207"
+ data-title="pomocni/a radnik/ca za hidroizolacije" data-place="zagreb"
+ data-search="pomocni/a radnik/ca za hidroizolacije hidro-lim drustvo s ogranicenom odgovornoscu za hidroizolaciju, trgovinu i usluge zagreb grad zagreb pomocni radnik rad na ravnim krovovima,terasama i sl. rad u zagrebu i okolici, terenski rad (na moru) vecinom u zimskim mjesecima. b kategorija. kontakt: 098/1759-282 , 092/2464-095 u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI/A RADNIK/CA ZA HIDROIZOLACIJE</h2>
+      <div class="employer">HIDRO-LIM društvo s ograničenom odgovornošću za hidroizolaciju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 7.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385922464095" aria-label="Pozovi +385 92 246 4095">📞 +385 92 246 4095</a>
+  <div class="alt-phones"><a href="tel:+385981759282">+385 98 175 9282</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Rad na ravnim krovovima,terasama i sl. Rad u Zagrebu i okolici, terenski rad (na moru) većinom u zimskim mjesecima. B kategorija. Kontakt: 098/1759-282 , 092/2464-095</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:dubravko.kasaj@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166223478" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261210"
+ data-title="poslovoda/tkinja" data-place="hrvatski leskovac"
+ data-search="poslovoda/tkinja gedzic gradnja d.o.o. za gradevinarstvo i trgovinu hrvatski leskovac grad zagreb poslovoda opis posla: citanje plana armature i oplate, raspodjela radnika na radna mjesta i ostali poslovi poslovode/tkinje. uvjet: posjedovanje vozacke dozvole b kategorije. u cijelosti samacki smjestaj 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>POSLOVOĐA/TKINJA</h2>
+      <div class="employer">GEDŽIĆ GRADNJA D.O.O. ZA GRAĐEVINARSTVO I TRGOVINU</div>
+    </div>
+    <div class="loc">HRVATSKI LESKOVAC<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Poslovođa</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Samački smještaj</span>
+    <span class="deadline">Rok: 10.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38516578951" aria-label="Pozovi +385 1 657 8951">📞 +385 1 657 8951</a>
+  <div class="alt-phones"><a href="tel:+385992158236">+385 99 215 8236</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Samački smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: čitanje plana armature i oplate, raspodjela radnika na radna mjesta i ostali poslovi poslovođe/tkinje. Uvjet: posjedovanje vozačke dozvole B kategorije.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@gedzic-gradnja.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167858299" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="rukovatelj / ica gradevinskim strojevima - strojar/ka" data-place="zagreb-novi zagreb"
+ data-search="rukovatelj / ica gradevinskim strojevima - strojar/ka davor inzenjering, drustvo s ogranicenom odgovornoscu za inzenjering, unutarnju i vanjsku trgovinu zagreb-novi zagreb grad zagreb rukovatelj strojevima trazimo strojara/ku za poslove u niskogradnji. pozeljno radno iskustvo na: -kombinirka ( brza spojka) -utovarivac -valjak -grejder u cijelosti nema smjestaja 3 godine ">
+  <div class="card-head">
+    <div>
+      <h2>RUKOVATELJ / ICA GRAĐEVINSKIM STROJEVIMA - STROJAR/KA</h2>
+      <div class="employer">DAVOR INŽENJERING, društvo s ograničenom odgovornošću za inženjering, unutarnju i vanjsku trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB-NOVI ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Rukovatelj strojevima</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598210414" aria-label="Pozovi +385 98 210 414">📞 +385 98 210 414</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tražimo strojara/ku za poslove u niskogradnji. Poželjno radno iskustvo na: -kombinirka ( brza spojka) -utovarivač -valjak -grejder</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:davor-inzenjering@zg.t-com.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=165776915" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261217"
+ data-title="rukovatelj/ica radnih strojeva sa c kategorijom" data-place="zagreb"
+ data-search="rukovatelj/ica radnih strojeva sa c kategorijom montmontaza - zavartek d.o.o., zavarivanje, tehnologija i kontrola zagreb grad zagreb rukovatelj strojevima opis posla: upravljanje, rukovanje i manipuliranje tereta srednjim bagerom - utovarivacem te dnevno odrzavanje stroja. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>RUKOVATELJ/ICA RADNIH STROJEVA SA C KATEGORIJOM</h2>
+      <div class="employer">MONTMONTAŽA - ZAVARTEK d.o.o., zavarivanje, tehnologija i kontrola</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Rukovatelj strojevima</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 17.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385994650506" aria-label="Pozovi +385 99 465 0506">📞 +385 99 465 0506</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  <div class="note">ℹ️ Potrebna C kategorija vozačke dozvole</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: upravljanje, rukovanje i manipuliranje tereta srednjim bagerom - utovarivačem te dnevno održavanje stroja.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:f.strsoglavec@montmontaza.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168287845" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261129"
+ data-title="soboslikar/ica - licilac/teljica" data-place="zagreb"
+ data-search="soboslikar/ica - licilac/teljica filipovic usluge j.d.o.o. za usluge zagreb grad zagreb soboslikar/licilac opis posla: trazimo samostalnog/u soboslikara/icu – licioca/teljicu. u cijelosti nema smjestaja 1 godinu kategorija a">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR/ICA - LIČILAC/TELJICA</h2>
+      <div class="employer">FILIPOVIĆ USLUGE j.d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Soboslikar/ličilac</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 29.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955780885" aria-label="Pozovi +385 95 578 0885">📞 +385 95 578 0885</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija A</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Tražimo samostalnog/u soboslikara/icu – ličioca/teljicu.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@filipovic-usluge.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167744567" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="soboslikar/ica-licilac/teljica" data-place="zagreb"
+ data-search="soboslikar/ica-licilac/teljica color-dom d.o.o. za graditeljstvo i usluge zagreb grad zagreb soboslikar/licilac zaposljavamo u stalni radni odnos soboslikare/ice. odlicni uvjeti rada i primanja, mogucnost napredovanja. u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR/ICA-LIČILAC/TELJICA</h2>
+      <div class="employer">COLOR-DOM d.o.o. za graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Soboslikar/ličilac</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385913354251" aria-label="Pozovi +385 91 335 4251">📞 +385 91 335 4251</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>4 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Zapošljavamo u stalni radni odnos soboslikare/ice. Odlični uvjeti rada i primanja, mogućnost napredovanja.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@color-dom.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167994319" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261206"
+ data-title="kv tesar/ica" data-place="zagreb"
+ data-search="kv tesar/ica eukons d.o.o. za usluge i trgovinu zagreb grad zagreb tesar opis posla: izvodenje tesarskih radova na obiteljskim kucama. u cijelosti zajednicki smjestaj 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>KV TESAR/ICA</h2>
+      <div class="employer">EUKONS d.o.o. za usluge i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Tesar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 6.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385959043476" aria-label="Pozovi +385 95 904 3476">📞 +385 95 904 3476</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje tesarskih radova na obiteljskim kućama.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167760896" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261119"
+ data-title="tesar/ica" data-place="zagreb"
+ data-search="tesar/ica juric - projekt drustvo s ogranicenom odgovornoscu za graditeljstvo, trgovinu i usluge zagreb grad zagreb tesar opis posla : izvodenje tesarskih radova u visokogradnji. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>TESAR/ICA</h2>
+      <div class="employer">JURIĆ - PROJEKT društvo s ograničenom odgovornošću za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Tesar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline urgent">Istječe danas</span>
+  </div>
+  <a class="call-primary" href="tel:+385989811545" aria-label="Pozovi +385 98 981 1545">📞 +385 98 981 1545</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe danas (19.11.2026.)</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : izvođenje tesarskih radova u visokogradnji.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167410704" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="tesar/ica" data-place="zagreb"
+ data-search="tesar/ica planigrad projekt d.o.o. za gradenje i trgovinu zagreb grad zagreb tesar opis posla: •tesarski poslovi na gradilistu •izrada, montaza i podizanje drvene ili zeljezne konstrukcije na gradilistu •montiranje skele i radne platforme •oplate za sve vrste konstruktivnih i nekonstruktivnih elemenata na objektu •izrada grad konstrukcije i toplinske izolacije uvjeti: •poznavanje gradevinskih materijala •razvijena radna etika •rad sa suradnicima i nadredenima - timski rad •vozacka dozvola b kat pozeljna u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>TESAR/ICA</h2>
+      <div class="employer">PLANIGRAD PROJEKT d.o.o. za građenje i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Tesar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385993089100" aria-label="Pozovi +385 99 308 9100">📞 +385 99 308 9100</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: •tesarski poslovi na gradilištu •izrada, montaža i podizanje drvene ili željezne konstrukcije na gradilištu •montiranje skele i radne platforme •oplate za sve vrste konstruktivnih i nekonstruktivnih elemenata na objektu •Izrada građ konstrukcije i toplinske izolacije Uvjeti: •Poznavanje građevinskih materijala •Razvijena radna etika •Rad sa suradnicima i nadređenima - timski rad •Vozačka dozvola B kat poželjna</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:planigrad@planigrad.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167860705" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261127"
+ data-title="monter/monterka centralnog grijanja-vodoinstalater/vodoinstalaterka" data-place="zagreb-novi zagreb"
+ data-search="monter/monterka centralnog grijanja-vodoinstalater/vodoinstalaterka tsf-termo d.o.o. za usluge zagreb-novi zagreb grad zagreb vodoinstalater opis posla: uvodenje instalacija vodovoda,kanalizacije i plina te instalacije za grijanje i klimatizaciju u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/MONTERKA CENTRALNOG GRIJANJA-VODOINSTALATER/VODOINSTALATERKA</h2>
+      <div class="employer">TSF-termo d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB-NOVI ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 27.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385915971647" aria-label="Pozovi +385 91 597 1647">📞 +385 91 597 1647</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: uvođenje instalacija vodovoda,kanalizacije i plina te instalacije za grijanje i klimatizaciju</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167834406" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="poslovoda/tkinja vodoinstalaterskih radova" data-place="zagreb"
+ data-search="poslovoda/tkinja vodoinstalaterskih radova termo-ing d.o.o. za gradenje i usluge zagreb grad zagreb vodoinstalater opis posla: vodenje projekta, evidencija radnih sati djelatnika, narudzba materijala, gradilisna koordinacija i razrada detalja instalacija vodovoda i kanalizacije. uvjeti: poznavanje alata/materijala i postupka rada s crnim cijevima, izrade strojarnica i montaze strojarske opreme, citanje nacrta u dwg-u te informaticka pismenost (e-mail korespondencija i narudzba materijala). radno mjesto poslovode/tkinje podrazumijeva sluzbeni telefon, laptop i vozilo. u cijelosti nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>POSLOVOĐA/TKINJA VODOINSTALATERSKIH RADOVA</h2>
+      <div class="employer">TERMO-ING d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385997787945" aria-label="Pozovi +385 99 778 7945">📞 +385 99 778 7945</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: vođenje projekta, evidencija radnih sati djelatnika, narudžba materijala, gradilišna koordinacija i razrada detalja instalacija vodovoda i kanalizacije. Uvjeti: poznavanje alata/materijala i postupka rada s crnim cijevima, izrade strojarnica i montaže strojarske opreme, čitanje nacrta u DWG-u te informatička pismenost (e-mail korespondencija i narudžba materijala). Radno mjesto poslovođe/tkinje podrazumijeva službeni telefon, laptop i vozilo.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petar.cibaric@termo-ing.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167496533" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261210"
+ data-title="samostalni/a vodoinstalater/ka" data-place="zagreb"
+ data-search="samostalni/a vodoinstalater/ka energo-biro d.o.o. za odrzavanje i zastitu termoenergetskih postrojenja i posuda pod tlakom zagreb grad zagreb vodoinstalater opis posla: montaza manjih cjevovoda, instalacionih cijevi oko kotlova, bojlera te omeksivaca. terenski rad na podrucju cijele rh, a u tom slucaju poslodavac osigurava i snosi troskove prijevoza i smjestaja. djelomicno nema smjestaja 5 godina kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>SAMOSTALNI/A VODOINSTALATER/KA</h2>
+      <div class="employer">ENERGO-BIRO D.O.O. ZA ODRŽAVANJE I ZAŠTITU TERMOENERGETSKIH POSTROJENJA I POSUDA POD TLAKOM</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 10.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38513865323" aria-label="Pozovi +385 1 386 5323">📞 +385 1 386 5323</a>
+  <div class="alt-phones"><a href="tel:+38598347516">+385 98 347 516</a><a href="tel:+38598740124">+385 98 740 124</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>5 godina</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: montaža manjih cjevovoda, instalacionih cijevi oko kotlova, bojlera te omekšivača. Terenski rad na području cijele RH, a u tom slučaju poslodavac osigurava i snosi troškove prijevoza i smještaja.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@energobiro.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167876175" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="vodoinstalater/ka" data-place="zagreb"
+ data-search="vodoinstalater/ka termo-ing d.o.o. za gradenje i usluge zagreb grad zagreb vodoinstalater opis posla: izvodenje radova na instalacijama hidrantske i sanitarne instalacije te instalacije odvodnje u objektu i okolisu. mjesto rada: zagreb i okolica. u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>VODOINSTALATER/KA</h2>
+      <div class="employer">TERMO-ING d.o.o. za građenje i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385997787945" aria-label="Pozovi +385 99 778 7945">📞 +385 99 778 7945</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>10 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: izvođenje radova na instalacijama hidrantske i sanitarne instalacije te instalacije odvodnje u objektu i okolišu. Mjesto rada: Zagreb i okolica.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petar.cibaric@termo-ing.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167495731" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261213"
+ data-title="vodoinstalater/ka" data-place="zagreb-novi zagreb"
+ data-search="vodoinstalater/ka instaban 2023 j.d.o.o. za usluge zagreb-novi zagreb grad zagreb vodoinstalater poslodavac trazi pomocnog radnika na poslovima vodovoda i grijanja na neodredeno vrijeme. poslodavac isplacuje naknadu za prijevoz, bozicnicu i ostale dodatke. radi se u zagrebu i okolici. u cijelosti nema smjestaja 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>VODOINSTALATER/KA</h2>
+      <div class="employer">Instaban 2023 j.d.o.o. za usluge</div>
+    </div>
+    <div class="loc">ZAGREB-NOVI ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 13.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385922860383" aria-label="Pozovi +385 92 286 0383">📞 +385 92 286 0383</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Poslodavac traži pomoćnog radnika na poslovima vodovoda i grijanja na neodređeno vrijeme. Poslodavac isplaćuje naknadu za prijevoz, Božićnicu i ostale dodatke. Radi se u Zagrebu i okolici.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@instaban2023.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168151481" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261216"
+ data-title="vodoinstalater/ka" data-place="zagreb"
+ data-search="vodoinstalater/ka petrovod projekt d.o.o. za gradnju i usluge zagreb grad zagreb vodoinstalater opis posla: posao ukljucuje montazu, instalaciju te odrzavanje vodovodnih i odvodnih sustava. poslodavac nudi stimulativna novcana primanja uz godisnje bonuse i prijevoz. prijava pozivom na 091 464 3367 ili e-mailom na petrovod.projekt@gmail.com u cijelosti nema smjestaja 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>VODOINSTALATER/KA</h2>
+      <div class="employer">PETROVOD PROJEKT d.o.o. za gradnju i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 16.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38512986239" aria-label="Pozovi +385 1 298 6239">📞 +385 1 298 6239</a>
+  <div class="alt-phones"><a href="tel:+385914643367">+385 91 464 3367</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Posao uključuje montažu, instalaciju te održavanje vodovodnih i odvodnih sustava. Poslodavac nudi stimulativna novčana primanja uz godišnje bonuse i prijevoz. Prijava pozivom na 091 464 3367 ili e-mailom na petrovod.projekt@gmail.com</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:petrovod.projekt@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168233529" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261218"
+ data-title="vodoinstalater/ka - instalater/ka grijanja i klimatizacije" data-place="zagreb"
+ data-search="vodoinstalater/ka - instalater/ka grijanja i klimatizacije instal in drustvo s ogranicenom odgovornoscu za gradevinu i usluge zagreb grad zagreb vodoinstalater trazimo samostalne majstore za obavljanje instalaterskih majstorskih poslova u zagrebu. pocetna placa je 10€/h, ako zaposlenik zadovolji kriterije firme moze ocekivati i ostale pogodnosti (sluzbeno vozilo, regres i sl.) u cijelosti nema smjestaja 8 godina ">
+  <div class="card-head">
+    <div>
+      <h2>VODOINSTALATER/KA - INSTALATER/KA GRIJANJA I KLIMATIZACIJE</h2>
+      <div class="employer">INSTAL IN društvo s ograničenom odgovornošću za građevinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 18.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955617927" aria-label="Pozovi +385 95 561 7927">📞 +385 95 561 7927</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>8 godina</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tražimo samostalne majstore za obavljanje instalaterskih majstorskih poslova u Zagrebu. Početna plaća je 10€/h, ako zaposlenik zadovolji kriterije firme može očekivati i ostale pogodnosti (službeno vozilo, regres i sl.)</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166282608" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261217"
+ data-title="vodoinstalater/ka, instalater/ka grijanja i klimatizacije" data-place="sesvete"
+ data-search="vodoinstalater/ka, instalater/ka grijanja i klimatizacije shk solutions jednostavno drustvo s ogranicenom odgovornoscu za graditeljstvo sesvete grad zagreb vodoinstalater - samostalna montaza, servis i odrzavanje sustava vodovoda, grijanja, dizalica topline i klimatizacije - dijagnostika i otklanjanje kvarova - citanje tehnicke dokumentacije i shema te rad prema nacrtima - vodenje dokumentacije o izvrsenim radovima djelomicno nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>VODOINSTALATER/KA, INSTALATER/KA GRIJANJA I KLIMATIZACIJE</h2>
+      <div class="employer">SHK SOLUTIONS jednostavno društvo s ograničenom odgovornošću za graditeljstvo</div>
+    </div>
+    <div class="loc">SESVETE<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Vodoinstalater</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 17.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385915630301" aria-label="Pozovi +385 91 563 0301">📞 +385 91 563 0301</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>- Samostalna montaža, servis i održavanje sustava vodovoda, grijanja, dizalica topline i klimatizacije - Dijagnostika i otklanjanje kvarova - Čitanje tehničke dokumentacije i shema te rad prema nacrtima - Vođenje dokumentacije o izvršenim radovima</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@shk.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168272375" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261206"
+ data-title="kv zidar/ica" data-place="zagreb"
+ data-search="kv zidar/ica eukons d.o.o. za usluge i trgovinu zagreb grad zagreb zidar opis posla: zidarski poslovi. u cijelosti zajednicki smjestaj 1 godinu kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>KV ZIDAR/ICA</h2>
+      <div class="employer">EUKONS d.o.o. za usluge i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 6.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385959043476" aria-label="Pozovi +385 95 904 3476">📞 +385 95 904 3476</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>4 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: zidarski poslovi.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:prosolutionzg@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167760667" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="zidar i tesar (m/z)" data-place="zagreb"
+ data-search="zidar i tesar (m/z) nering drustvo s ogranicenom odgovornoscu za graditeljstvo, trgovinu i usluge zagreb grad zagreb zidar zidarski i tesarski poslovi niskogradnje. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>ZIDAR I TESAR (M/Ž)</h2>
+      <div class="employer">NERING društvo s ograničenom odgovornošću za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385913330581" aria-label="Pozovi +385 91 333 0581">📞 +385 91 333 0581</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Zidarski I tesarski poslovi niskogradnje.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:nering@nering.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167769949" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261126"
+ data-title="zidar/ica" data-place="zagreb"
+ data-search="zidar/ica davor inzenjering, drustvo s ogranicenom odgovornoscu za inzenjering, unutarnju i vanjsku trgovinu zagreb grad zagreb zidar opis posla : zidarski radovi. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>ZIDAR/ICA</h2>
+      <div class="employer">DAVOR INŽENJERING, društvo s ograničenom odgovornošću za inženjering, unutarnju i vanjsku trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 26.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598210414" aria-label="Pozovi +385 98 210 414">📞 +385 98 210 414</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : zidarski radovi.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:davor-inzenjering@zg.t-com.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=165776800" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261119"
+ data-title="zidar/ica" data-place="zagreb"
+ data-search="zidar/ica juric - projekt drustvo s ogranicenom odgovornoscu za graditeljstvo, trgovinu i usluge zagreb grad zagreb zidar opis posla : izvodenje zidarskih radova u visokogradnji. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>ZIDAR/ICA</h2>
+      <div class="employer">JURIĆ - PROJEKT društvo s ograničenom odgovornošću za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline urgent">Istječe danas</span>
+  </div>
+  <a class="call-primary" href="tel:+385989811545" aria-label="Pozovi +385 98 981 1545">📞 +385 98 981 1545</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe danas (19.11.2026.)</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla : izvođenje zidarskih radova u visokogradnji.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167410933" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="1"
+ data-deadline="20261203"
+ data-title="zidar/ica" data-place="zagreb"
+ data-search="zidar/ica planigrad projekt d.o.o. za gradenje i trgovinu zagreb grad zagreb zidar opis posla: •zidanje svih vrsta zidova, gruba i fina obrada povrsina •sudjelovanje u izradnji, gradenju objekata u visokogradnji/niskogradnji, iskopima sa materijalima sukladno nacrtima i/ili po uputama nadredenog •poznavanje i rad sa svim danim materijalima, alatima uvjeti: •poznavanje gradevinskih materijala •razvijena radna etika •rad sa suradnicima i nadredenima - timski rad •vozacka dozvola b kat je pozeljna u cijelosti zajednicki smjestaj 5 godina ">
+  <div class="card-head">
+    <div>
+      <h2>ZIDAR/ICA</h2>
+      <div class="employer">PLANIGRAD PROJEKT d.o.o. za građenje i trgovinu</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385993089100" aria-label="Pozovi +385 99 308 9100">📞 +385 99 308 9100</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>5 godina</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: •zidanje svih vrsta zidova, gruba i fina obrada površina •sudjelovanje u izradnji, građenju objekata u visokogradnji/niskogradnji, iskopima sa materijalima sukladno nacrtima i/ili po uputama nadređenog •poznavanje i rad sa svim danim materijalima, alatima Uvjeti: •Poznavanje građevinskih materijala •Razvijena radna etika •Rad sa suradnicima i nadređenima - timski rad •Vozačka dozvola B kat je poželjna</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:planigrad@planigrad.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167860763" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Grad Zagreb" data-acc="0"
+ data-deadline="20261122"
+ data-title="zidar/ka" data-place="zagreb"
+ data-search="zidar/ka zavrsni gradevinski radovi &quot;dubravac&quot;, vl. zoran dubravac, soblinec, prigorska 12 zagreb grad zagreb zidar gradnja stambenih i nestambenih objekata u cijelosti nema smjestaja  ">
+  <div class="card-head">
+    <div>
+      <h2>ZIDAR/KA</h2>
+      <div class="employer">ZAVRŠNI GRAĐEVINSKI RADOVI &quot;DUBRAVAC&quot;, vl. ZORAN DUBRAVAC, SOBLINEC, PRIGORSKA 12</div>
+    </div>
+    <div class="loc">ZAGREB<br><span>Grad Zagreb</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Zidar</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 22.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38598659234" aria-label="Pozovi +385 98 659 234">📞 +385 98 659 234</a>
+  
+  <div class="meta"><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Gradnja stambenih i nestambenih objekata</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:graditeljstvo.dubravac@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167700735" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261219"
+ data-title="monter/ka suhe gradnje" data-place="rugvica, zagrebacka zupanija"
+ data-search="monter/ka suhe gradnje peco - interijer unutarnja i vanjska trgovina i usluge, drustvo s ogranicenom odgovornoscu rugvica, zagrebacka zupanija zagrebacka zupanija gips/suha gradnja montiranje zidnih,stropnih i podnih obloga suhe gradnje gipskartonskim plocama na konstrukciju-metalnu ili drvenu, sistemom ljepljenja i sl.,fugiranje,bandaziranje,gletanje,montiranje vidljivih zidnih i stropnih konstrukcija i obloga i sl. pozeljno poznavanje citanja tehnickih nacrta. obavezna b kategorija. djelomicno nema smjestaja 3 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/KA SUHE GRADNJE</h2>
+      <div class="employer">PEĆO - INTERIJER unutarnja i vanjska trgovina i usluge, društvo s ograničenom odgovornošću</div>
+    </div>
+    <div class="loc">RUGVICA, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 19.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385992190122" aria-label="Pozovi +385 99 219 0122">📞 +385 99 219 0122</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>3 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ B kategorija vozačke dozvole obavezna (navedeno u opisu)</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Montiranje zidnih,stropnih i podnih obloga suhe gradnje gipskartonskim pločama na konstrukciju-metalnu ili drvenu, sistemom ljepljenja i sl.,fugiranje,bandažiranje,gletanje,montiranje vidljivih zidnih i stropnih konstrukcija i obloga i sl. Poželjno poznavanje čitanja tehničkih nacrta. Obavezna B kategorija.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@pecointerijer.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168272719" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261130"
+ data-title="gradevinski radnik/ica" data-place="velika gorica, zagrebacka zupanija"
+ data-search="gradevinski radnik/ica igp bozuric drustvo s ogranicenom odgovornoscu za graditeljstvo i usluge velika gorica, zagrebacka zupanija zagrebacka zupanija gradevinski radnik opis posla: poslovi niskogradnje u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI RADNIK/ICA</h2>
+      <div class="employer">IGP BOŽURIĆ društvo s ograničenom odgovornošću za graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">VELIKA GORICA, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+38516225335" aria-label="Pozovi +385 1 622 5335">📞 +385 1 622 5335</a>
+  <div class="alt-phones"><a href="tel:+38598781570">+385 98 781 570</a></div>
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: poslovi niskogradnje</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:igp.bozuric@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167701022" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261219"
+ data-title="gradevinski radnik/ica" data-place="vrbovec, zagrebacka zupanija"
+ data-search="gradevinski radnik/ica izni gradnja jednostavno drustvo s ogranicenom odgovornoscu za graditeljstvo i usluge vrbovec, zagrebacka zupanija zagrebacka zupanija gradevinski radnik opis posla: fasaderski, krovopokrivacki i ostali radovi u gradevini. u cijelosti nema smjestaja 6 mjeseci ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI RADNIK/ICA</h2>
+      <div class="employer">IZNI GRADNJA jednostavno društvo s ograničenom odgovornošću za graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">VRBOVEC, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 19.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385917858543" aria-label="Pozovi +385 91 785 8543">📞 +385 91 785 8543</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>6 mjeseci</b></div><div><span>Traži se</span><b>10 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: fasaderski, krovopokrivački i ostali radovi u građevini.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:nikola.nido2@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168312826" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261219"
+ data-title="pomocni gradevinski radnik/ica" data-place="vrbovec, zagrebacka zupanija"
+ data-search="pomocni gradevinski radnik/ica izni gradnja jednostavno drustvo s ogranicenom odgovornoscu za graditeljstvo i usluge vrbovec, zagrebacka zupanija zagrebacka zupanija gradevinski radnik opis posla: pomocni poslovi na gradilistu. u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI GRAĐEVINSKI RADNIK/ICA</h2>
+      <div class="employer">IZNI GRADNJA jednostavno društvo s ograničenom odgovornošću za graditeljstvo i usluge</div>
+    </div>
+    <div class="loc">VRBOVEC, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 19.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385917858543" aria-label="Pozovi +385 91 785 8543">📞 +385 91 785 8543</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: pomoćni poslovi na gradilištu.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:nikola.nido2@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168312482" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261206"
+ data-title="izolater/ka" data-place="zapresic, zagrebacka zupanija"
+ data-search="izolater/ka izo maris drustvo s ogranicenom odgovornoscu za graditeljstvo, trgovinu i usluge zapresic, zagrebacka zupanija zagrebacka zupanija izolater opis posla: izvodenje svih vrsta hidroizolaterskih radova na stambenim, poslovnim i industrijskim objektima. priprema i obrada podloga, nanosenje hidroizolacijskih premaza, postavljanje bitumenskih traka i membrana te izvodenje hidroizolacije temelja, podruma, terasa, balkona, ravnih krovova, kupaonica i drugih povrsina izlozenih vlazi i vodi. obuhvat radova: hidroizolacija temelja i podrumskih prostora hidroizolacija ravnih i kosih krovova hidroizolacija terasa i balkona hidroizolacija kupaonica i sanitarnih prostora hidroizolacija bazena i drugih vodenih objekata sanacija postojece i ostecene hidroizolacije zastita objekata od kapilarne vlage i prodora vode u cijelosti nema smjestaja nije vazno kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>IZOLATER/KA</h2>
+      <div class="employer">IZO MARIS društvo s ograničenom odgovornošću za graditeljstvo, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ZAPREŠIĆ, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Izolater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 6.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385993814747" aria-label="Pozovi +385 99 381 4747">📞 +385 99 381 4747</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Izvođenje svih vrsta hidroizolaterskih radova na stambenim, poslovnim i industrijskim objektima. Priprema i obrada podloga, nanošenje hidroizolacijskih premaza, postavljanje bitumenskih traka i membrana te izvođenje hidroizolacije temelja, podruma, terasa, balkona, ravnih krovova, kupaonica i drugih površina izloženih vlazi i vodi. Obuhvat radova: Hidroizolacija temelja i podrumskih prostora Hidroizolacija ravnih i kosih krovova Hidroizolacija terasa i balkona Hidroizolacija kupaonica i sanitarnih prostora Hidroizolacija bazena i drugih vodenih objekata Sanacija postojeće i oštećene hidroizolacije Zaštita objekata od kapilarne vlage i prodora vode</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@izo-maris.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168058376" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261231"
+ data-title="keramicar/ka - polagac/ica keramickih plocica" data-place="velika gorica, zagrebacka zupanija"
+ data-search="keramicar/ka - polagac/ica keramickih plocica kamen i keramika &quot;palorec&quot; vl.zlatko palorec, micevec, radiceva 58 velika gorica, zagrebacka zupanija zagrebacka zupanija keramicar/kamenopolagac opis posla:trazimo samostalnog keramicara sa iskustvom u cijelosti nema smjestaja 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>KERAMIČAR/KA - POLAGAČ/ICA KERAMIČKIH PLOČICA</h2>
+      <div class="employer">KAMEN I KERAMIKA &quot;PALOREC&quot; VL.ZLATKO PALOREC, MIČEVEC, RADIĆEVA 58</div>
+    </div>
+    <div class="loc">VELIKA GORICA, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 31.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385915224703" aria-label="Pozovi +385 91 522 4703">📞 +385 91 522 4703</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla:Tražimo samostalnog keramičara sa iskustvom</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@keramika-palorec.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168233643" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261231"
+ data-title="pomocni/a radnik/ica" data-place="velika gorica, zagrebacka zupanija"
+ data-search="pomocni/a radnik/ica kamen i keramika &quot;palorec&quot; vl.zlatko palorec, micevec, radiceva 58 velika gorica, zagrebacka zupanija zagrebacka zupanija pomocni radnik opis posla: pomocni poslovi u gradevini u cijelosti nema smjestaja nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI/A RADNIK/ICA</h2>
+      <div class="employer">KAMEN I KERAMIKA &quot;PALOREC&quot; VL.ZLATKO PALOREC, MIČEVEC, RADIĆEVA 58</div>
+    </div>
+    <div class="loc">VELIKA GORICA, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Pomoćni radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 31.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385915224703" aria-label="Pozovi +385 91 522 4703">📞 +385 91 522 4703</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: pomoćni poslovi u građevini</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@keramika-palorec.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168233586" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Zagrebačka županija" data-acc="0"
+ data-deadline="20261219"
+ data-title="soboslikar/ica-licilac/teljica" data-place="rugvica, zagrebacka zupanija"
+ data-search="soboslikar/ica-licilac/teljica peco - interijer unutarnja i vanjska trgovina i usluge, drustvo s ogranicenom odgovornoscu rugvica, zagrebacka zupanija zagrebacka zupanija soboslikar/licilac pripremanje zidova za bojanje (struganjem, izravnavanjem, ciscenjem). zasticivanje cijevi za instalacije,uticnica,namjestaja,okvira vrata. premazivanje zidova sredstvima za impregnaciju. gletanje povrsina. premazivanje povrsina gotovim ili djelomicno gotovima bojama. djelomicno nema smjestaja 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR/ICA-LIČILAC/TELJICA</h2>
+      <div class="employer">PEĆO - INTERIJER unutarnja i vanjska trgovina i usluge, društvo s ograničenom odgovornošću</div>
+    </div>
+    <div class="loc">RUGVICA, ZAGREBAČKA ŽUPANIJA<br><span>Zagrebačka županija</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Soboslikar/ličilac</span>
+    <span class="badge amber">Prijevoz: Djelomično</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 19.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385992190122" aria-label="Pozovi +385 99 219 0122">📞 +385 99 219 0122</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  
+  <details>
+    <summary>Opis posla</summary>
+    <p>Pripremanje zidova za bojanje (struganjem, izravnavanjem, čišćenjem). Zaštićivanje cijevi za instalacije,utičnica,namještaja,okvira vrata. Premazivanje zidova sredstvima za impregnaciju. Gletanje površina. Premazivanje površina gotovim ili djelomično gotovima bojama.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@pecointerijer.hr">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=168283032" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261203"
+ data-title="cjevar/cjevarica izometricar/izometricarka" data-place="njemacka"
+ data-search="cjevar/cjevarica izometricar/izometricarka bv product drustvo s ogranicenom odgovornoscu za graditeljstvo, proizvodnju metalnih dijelova i usluge njemacka inozemstvo cjevar/monter cjevovoda naziv radnog mjesta: cjevar izometricar opis poslova: montaza cjevovoda prema izometrijama mjesto rada: austrija, njemacka radnika u mjestu rada docekuje poslovoda i uvodi u posao smjestaj je zajednicki, placa i organizira poslodavac prijevoz iz hr do mjesta rada te dnevni prijevoz od stana do mjesta rada organizira i snosi poslodavac poznavanje njemackog jezika pozeljno, ali nije uvjet u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>CJEVAR/CJEVARICA IZOMETRIČAR/IZOMETRIČARKA</h2>
+      <div class="employer">BV Product društvo s ograničenom odgovornošću za graditeljstvo, proizvodnju metalnih dijelova i usluge</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Cjevar/monter cjevovoda</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385958750312" aria-label="Pozovi +385 95 875 0312">📞 +385 95 875 0312</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>NAZIV RADNOG MJESTA: CJEVAR IZOMETRIČAR OPIS POSLOVA: MONTAŽA CJEVOVODA PREMA IZOMETRIJAMA MJESTO RADA: AUSTRIJA, NJEMAČKA RADNIKA U MJESTU RADA DOČEKUJE POSLOVOĐA I UVODI U POSAO SMJEŠTAJ JE ZAJEDNIČKI, PLAĆA I ORGANIZIRA POSLODAVAC PRIJEVOZ IZ HR DO MJESTA RADA TE DNEVNI PRIJEVOZ OD STANA DO MJESTA RADA ORGANIZIRA I SNOSI POSLODAVAC POZNAVANJE NJEMAČKOG JEZIKA POŽELJNO, ALI NIJE UVJET</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:product.bv@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167046819" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="0"
+ data-deadline="20261212"
+ data-title="knauf majstor – monter suhe gradnje u proizvodnji (m/z)" data-place="slovenija"
+ data-search="knauf majstor – monter suhe gradnje u proizvodnji (m/z) lumont industrieservice drustvo s ogranicenom odgovornoscu za proizvodnju, trgovinu i usluge slovenija inozemstvo gips/suha gradnja trazimo vjeste i precizne majstore suhe gradnje koji ce se pridruziti nasem timu u proizvodnom pogonu na izradi i oblikovanju kupaonskih jedinica. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>KNAUF MAJSTOR – MONTER SUHE GRADNJE U PROIZVODNJI (M/Ž)</h2>
+      <div class="employer">LUMONT INDUSTRIESERVICE društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">SLOVENIJA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 12.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955553131" aria-label="Pozovi +385 95 555 3131">📞 +385 95 555 3131</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tražimo vješte i precizne majstore suhe gradnje koji će se pridružiti našem timu u proizvodnom pogonu na izradi i oblikovanju kupaonskih jedinica.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:damir@lumont.net">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167237957" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261203"
+ data-title="knaufer/knauferica - monter/monterka suhe gradnje" data-place="njemacka"
+ data-search="knaufer/knauferica - monter/monterka suhe gradnje bv product drustvo s ogranicenom odgovornoscu za graditeljstvo, proizvodnju metalnih dijelova i usluge njemacka inozemstvo gips/suha gradnja naziv radnog mjesta: knaufer (monter suhe gradnje) opis poslova: knauferski radovi na vecim poslovnim objektima mjesto rada: munchen, njemacka radnika u mjestu rada docekuje poslovoda i uvodi u posao smjestaj je zajednicki, placa i organizira poslodavac prijevoz iz hr do mjesta rada te dnevni prijevoz od stana do mjesta rada organizira i snosi poslodavac poznavanje njemackog jezika prednost, ali nije uvjet u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>KNAUFER/KNAUFERICA - MONTER/MONTERKA SUHE GRADNJE</h2>
+      <div class="employer">BV Product društvo s ograničenom odgovornošću za graditeljstvo, proizvodnju metalnih dijelova i usluge</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 3.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385958750312" aria-label="Pozovi +385 95 875 0312">📞 +385 95 875 0312</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>NAZIV RADNOG MJESTA: KNAUFER (MONTER SUHE GRADNJE) OPIS POSLOVA: KNAUFERSKI RADOVI NA VEĆIM POSLOVNIM OBJEKTIMA MJESTO RADA: MÜNCHEN, NJEMAČKA RADNIKA U MJESTU RADA DOČEKUJE POSLOVOĐA I UVODI U POSAO SMJEŠTAJ JE ZAJEDNIČKI, PLAĆA I ORGANIZIRA POSLODAVAC PRIJEVOZ IZ HR DO MJESTA RADA TE DNEVNI PRIJEVOZ OD STANA DO MJESTA RADA ORGANIZIRA I SNOSI POSLODAVAC POZNAVANJE NJEMAČKOG JEZIKA PREDNOST, ALI NIJE UVJET</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:product.bv@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167046761" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261119"
+ data-title="monter/monterka suhe gradnje" data-place="austrija"
+ data-search="monter/monterka suhe gradnje specijalist interijera drustvo s ogranicenom odgovornoscu za zavrsne radove u graditeljstvu austrija inozemstvo gips/suha gradnja trazimo radnika/radnicu za poslove montaze suhe gradnje (knauf) na podrucju austrije. organiziran prijevoz sluzbenim kombijem tvrtke. redovita i sigurna primanja. pozeljno radno iskustvo i b kategorija vozacke dozvole. zainteresirani i ozbiljni kandidati mogu se javiti na broj 0955155950 . u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/MONTERKA SUHE GRADNJE</h2>
+      <div class="employer">SPECIJALIST INTERIJERA društvo s ograničenom odgovornošću za završne radove u graditeljstvu</div>
+    </div>
+    <div class="loc">AUSTRIJA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline urgent">Istječe danas</span>
+  </div>
+  <a class="call-primary" href="tel:+385955155950" aria-label="Pozovi +385 95 515 5950">📞 +385 95 515 5950</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe danas (19.11.2026.); Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Tražimo radnika/radnicu za poslove montaže suhe gradnje (knauf) na području Austrije. Organiziran prijevoz službenim kombijem tvrtke. Redovita i sigurna primanja. Poželjno radno iskustvo i B kategorija vozačke dozvole. Zainteresirani i ozbiljni kandidati mogu se javiti na broj 0955155950 .</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:s.interijera@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167556579" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261120"
+ data-title="monter/monterka suhe gradnje" data-place="svedska"
+ data-search="monter/monterka suhe gradnje sistemi suhe gradnje j.d.o.o. za gradenje, trgovinu i usluge svedska inozemstvo gips/suha gradnja opis posla: montaza gipskartonskih ploca, postavljanje podkonstrukcije - poslodavac snosi sve troskove prijevoza do svedske - poslodavac organizira prijevoz od smjestaja do gradilista - poslodavac snosi troskove smjestaja u cijelosti zajednicki smjestaj  kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/MONTERKA SUHE GRADNJE</h2>
+      <div class="employer">SISTEMI SUHE GRADNJE j.d.o.o. za građenje, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ŠVEDSKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Gips/suha gradnja</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline urgent">Istječe sutra</span>
+  </div>
+  <a class="call-primary" href="tel:+385912167071" aria-label="Pozovi +385 91 216 7071">📞 +385 91 216 7071</a>
+  
+  <div class="meta"><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe sutra (20.11.2026.); Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: montaža gipskartonskih ploča, postavljanje podkonstrukcije - poslodavac snosi sve troškove prijevoza do Švedske - poslodavac organizira prijevoz od smještaja do gradilišta - poslodavac snosi troškove smještaja</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167611469" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261204"
+ data-title="gradevinski radnik/radnica" data-place="njemacka"
+ data-search="gradevinski radnik/radnica bv product drustvo s ogranicenom odgovornoscu za graditeljstvo, proizvodnju metalnih dijelova i usluge njemacka inozemstvo gradevinski radnik naziv radnog mjesta: gradevinski radnik opis poslova: pomocni gradevinski poslovi mjesto rada: austrija, njemacka radnika u mjestu rada docekuje poslovoda i uvodi u posao smjestaj je zajednicki, placa i organizira poslodavac prijevoz iz hr do mjesta rada te dnevni prijevoz od stana do mjesta rada organizira i snosi poslodavac poznavanje njemackog jezika pozeljno, ali nije uvjet u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>GRAĐEVINSKI RADNIK/RADNICA</h2>
+      <div class="employer">BV Product društvo s ograničenom odgovornošću za graditeljstvo, proizvodnju metalnih dijelova i usluge</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Građevinski radnik</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 4.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385958750312" aria-label="Pozovi +385 95 875 0312">📞 +385 95 875 0312</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>NAZIV RADNOG MJESTA: GRAĐEVINSKI RADNIK OPIS POSLOVA: POMOĆNI GRAĐEVINSKI POSLOVI MJESTO RADA: AUSTRIJA, NJEMAČKA RADNIKA U MJESTU RADA DOČEKUJE POSLOVOĐA I UVODI U POSAO SMJEŠTAJ JE ZAJEDNIČKI, PLAĆA I ORGANIZIRA POSLODAVAC PRIJEVOZ IZ HR DO MJESTA RADA TE DNEVNI PRIJEVOZ OD STANA DO MJESTA RADA ORGANIZIRA I SNOSI POSLODAVAC POZNAVANJE NJEMAČKOG JEZIKA POŽELJNO, ALI NIJE UVJET</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:product.bv@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167046590" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261130"
+ data-title="pomocni radnik / radnica na montazi dizalica topline" data-place="njemacka"
+ data-search="pomocni radnik / radnica na montazi dizalica topline hrebak d.o.o. za usluge i trgovinu njemacka inozemstvo instalater grijanja/klimatizacije opis posla: montaza dizalica topline. uvjeti: znanje njemackog jezika. prilikom rada u inozemstvu radnici/radnice ce biti izaslani temeljem ugovora o poslovnoj suradnji. troskove odlaska i povratka radnika/radnica iz inozemstva snosi poslodavac. troskove smjestaja radnika/radnica u inozemstvu snosi poslodavac. postoji mogucnost stalnog zaposlenja. u cijelosti zajednicki smjestaj nije vazno ">
+  <div class="card-head">
+    <div>
+      <h2>POMOĆNI RADNIK / RADNICA NA MONTAŽI DIZALICA TOPLINE</h2>
+      <div class="employer">HREBAK d.o.o. za usluge i trgovinu</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Instalater grijanja/klimatizacije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 30.11.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385919817184" aria-label="Pozovi +385 91 981 7184">📞 +385 91 981 7184</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>Nije važno</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: montaža dizalica topline. Uvjeti: znanje njemačkog jezika. Prilikom rada u inozemstvu radnici/radnice će biti izaslani temeljem ugovora o poslovnoj suradnji. Troškove odlaska i povratka radnika/radnica iz inozemstva snosi poslodavac. Troškove smještaja radnika/radnica u inozemstvu snosi poslodavac. Postoji mogućnost stalnog zaposlenja.</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=165154568" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261225"
+ data-title="izolater/izolaterka" data-place="njemacka"
+ data-search="izolater/izolaterka eurolux drustvo s ogranicenom odgovornoscu za proizvodnju, trgovinu i usluge njemacka inozemstvo izolater traze se radnici za rad sa izolacijama,armafleks,vuna,sale..... rad u njemackoj - koln ., osiguran smjestaj,prijevoz. pocetna satnica 11€ pa na vise za majstore sa iskustvom od 14€ pa na vise... minimalno iskustvo 2 godine. bez iskustva nije pozeljno. u cijelosti zajednicki smjestaj 2 godine ">
+  <div class="card-head">
+    <div>
+      <h2>IZOLATER/IZOLATERKA</h2>
+      <div class="employer">EUROLUX društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Izolater</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 25.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385956661234" aria-label="Pozovi +385 95 666 1234">📞 +385 95 666 1234</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Traži se</span><b>3 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Traže se radnici za rad sa izolacijama,armafleks,vuna,sale..... rad u Njemačkoj - Koln ., osiguran smještaj,prijevoz. početna satnica 11€ pa na više za majstore sa iskustvom od 14€ pa na više... Minimalno iskustvo 2 godine. Bez iskustva nije poželjno.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:eurolux1.info@gmail.com">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=164744903" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="0"
+ data-deadline="20261213"
+ data-title="keramicar / polagac keramickih plocica (m/z)" data-place="slovenija"
+ data-search="keramicar / polagac keramickih plocica (m/z) lumont industrieservice drustvo s ogranicenom odgovornoscu za proizvodnju, trgovinu i usluge slovenija inozemstvo keramicar/kamenopolagac zbog povecanog opsega posla trazimo iskusne keramicare za rad na preciznom oblaganju kupaonskih modula. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>KERAMIČAR / POLAGAČ KERAMIČKIH PLOČICA (M/Ž)</h2>
+      <div class="employer">LUMONT INDUSTRIESERVICE društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">SLOVENIJA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Keramičar/kamenopolagač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 13.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955553131" aria-label="Pozovi +385 95 555 3131">📞 +385 95 555 3131</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>1 radnika</b></div></div>
+  <div class="note">ℹ️ Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Zbog povećanog opsega posla tražimo iskusne keramičare za rad na preciznom oblaganju kupaonskih modula.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:damir@lumont.net">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167239161" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261120"
+ data-title="krovopokrivac/krovopokrivacica" data-place="svedska"
+ data-search="krovopokrivac/krovopokrivacica sistemi suhe gradnje j.d.o.o. za gradenje, trgovinu i usluge svedska inozemstvo krovopokrivac opis posla. montaza krovne konstrukcije, montaza krovnih crijepova - poslodavac snosi sve troskove prijevoza do svedske - poslodavac organizira prijevoz od smjestaja do gradilista - poslodavac snosi troskove smjestaja u cijelosti zajednicki smjestaj 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>KROVOPOKRIVAČ/KROVOPOKRIVAČICA</h2>
+      <div class="employer">SISTEMI SUHE GRADNJE j.d.o.o. za građenje, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ŠVEDSKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Krovopokrivač</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline urgent">Istječe sutra</span>
+  </div>
+  <a class="call-primary" href="tel:+385912167071" aria-label="Pozovi +385 91 216 7071">📞 +385 91 216 7071</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe sutra (20.11.2026.); Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla. montaža krovne konstrukcije, montaža krovnih crijepova - poslodavac snosi sve troškove prijevoza do Švedske - poslodavac organizira prijevoz od smještaja do gradilišta - poslodavac snosi troškove smještaja</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167613359" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261204"
+ data-title="monter/monterka metalnih konstrukcija" data-place="njemacka"
+ data-search="monter/monterka metalnih konstrukcija bv product drustvo s ogranicenom odgovornoscu za graditeljstvo, proizvodnju metalnih dijelova i usluge njemacka inozemstvo metalne konstrukcije naziv radnog mjesta: monter metalnih konstrukcija i pripadajucih dijelova opis poslova: pomocni gradevinski poslovi mjesto rada: njemacka radnika u mjestu rada docekuje poslovoda i uvodi u posao; smjestaj je zajednicki, placa i organizira poslodavac prijevoz iz hr do mjesta rada te dnevni prijevoz od stana do mjesta rada organizira i snosi poslodavac poznavanje njemackog jezika pozeljno, ali nije uvjet u cijelosti zajednicki smjestaj 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/MONTERKA METALNIH KONSTRUKCIJA</h2>
+      <div class="employer">BV Product društvo s ograničenom odgovornošću za graditeljstvo, proizvodnju metalnih dijelova i usluge</div>
+    </div>
+    <div class="loc">NJEMAČKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Metalne konstrukcije</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline">Rok: 4.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385958750312" aria-label="Pozovi +385 95 875 0312">📞 +385 95 875 0312</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>10 radnika</b></div></div>
+  <div class="note">ℹ️ Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>NAZIV RADNOG MJESTA: MONTER METALNIH KONSTRUKCIJA I PRIPADAJUĆIH DIJELOVA OPIS POSLOVA: POMOĆNI GRAĐEVINSKI POSLOVI MJESTO RADA: NJEMAČKA RADNIKA U MJESTU RADA DOČEKUJE POSLOVOĐA I UVODI U POSAO; SMJEŠTAJ JE ZAJEDNIČKI, PLAĆA I ORGANIZIRA POSLODAVAC PRIJEVOZ IZ HR DO MJESTA RADA TE DNEVNI PRIJEVOZ OD STANA DO MJESTA RADA ORGANIZIRA I SNOSI POSLODAVAC POZNAVANJE NJEMAČKOG JEZIKA POŽELJNO, ALI NIJE UVJET</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:info@bvproduct.eu">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=166012229" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="1"
+ data-deadline="20261120"
+ data-title="monter/monterka drvenih montaznih kuca" data-place="svedska"
+ data-search="monter/monterka drvenih montaznih kuca sistemi suhe gradnje j.d.o.o. za gradenje, trgovinu i usluge svedska inozemstvo monter drvenih kuca opis posla: montaza drvenih kuca (drvena fasada, krov, zidovi...) - poslodavac snosi sve troskove prijevoza do svedske - poslodavac organizira prijevoz od smjestaja do gradilista - poslodavac snosi troskove smjestaja u cijelosti zajednicki smjestaj 2 godine kategorija b">
+  <div class="card-head">
+    <div>
+      <h2>MONTER/MONTERKA DRVENIH MONTAŽNIH KUĆA</h2>
+      <div class="employer">SISTEMI SUHE GRADNJE j.d.o.o. za građenje, trgovinu i usluge</div>
+    </div>
+    <div class="loc">ŠVEDSKA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Monter drvenih kuća</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge blue">Smještaj: Zajednički smještaj</span>
+    <span class="deadline urgent">Istječe sutra</span>
+  </div>
+  <a class="call-primary" href="tel:+385912167071" aria-label="Pozovi +385 91 216 7071">📞 +385 91 216 7071</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>2 godine</b></div><div><span>Vozačka</span><b>Kategorija B</b></div><div><span>Traži se</span><b>5 radnika</b></div></div>
+  <div class="note">ℹ️ Oglas istječe sutra (20.11.2026.); Smještaj: Zajednički smještaj; Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: montaža drvenih kuća (drvena fasada, krov, zidovi...) - poslodavac snosi sve troškove prijevoza do Švedske - poslodavac organizira prijevoz od smještaja do gradilišta - poslodavac snosi troškove smještaja</p>
+  </details>
+  <div class="actions"><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167611984" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+
+<article class="card" data-loc="Inozemstvo" data-acc="0"
+ data-deadline="20261212"
+ data-title="soboslikar – radnik na zavrsnoj obradi proizvoda (m/z)" data-place="slovenija"
+ data-search="soboslikar – radnik na zavrsnoj obradi proizvoda (m/z) lumont industrieservice drustvo s ogranicenom odgovornoscu za proizvodnju, trgovinu i usluge slovenija inozemstvo soboslikar/licilac opis posla: trazimo pojacanje u odjelu zavrsne obrade. ako imate &quot;oko za detalje&quot; i iskustvo u soboslikarskim radovima, ovo je pravo mjesto za vas. u cijelosti nema smjestaja 1 godinu ">
+  <div class="card-head">
+    <div>
+      <h2>SOBOSLIKAR – RADNIK NA ZAVRŠNOJ OBRADI PROIZVODA (M/Ž)</h2>
+      <div class="employer">LUMONT INDUSTRIESERVICE društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge</div>
+    </div>
+    <div class="loc">SLOVENIJA<br><span>Inozemstvo</span></div>
+  </div>
+  <div class="badges">
+    <span class="badge trade">Soboslikar/ličilac</span>
+    <span class="badge green">Prijevoz: U cijelosti</span>
+    <span class="badge gray">Smještaj: Nema smještaja</span>
+    <span class="deadline">Rok: 12.12.2026.</span>
+  </div>
+  <a class="call-primary" href="tel:+385955553131" aria-label="Pozovi +385 95 555 3131">📞 +385 95 555 3131</a>
+  
+  <div class="meta"><div><span>Iskustvo</span><b>1 godinu</b></div><div><span>Traži se</span><b>2 radnika</b></div></div>
+  <div class="note">ℹ️ Rad u inozemstvu</div>
+  <details>
+    <summary>Opis posla</summary>
+    <p>Opis posla: Tražimo pojačanje u odjelu završne obrade. Ako imate &quot;oko za detalje&quot; i iskustvo u soboslikarskim radovima, ovo je pravo mjesto za vas.</p>
+  </details>
+  <div class="actions"><a class="btn" href="mailto:damir@lumont.net">✉️ E-mail</a><a class="btn hzz" href="https://burzarada.hzz.hr/RadnoMjesto_Ispis.aspx?WebSifra=167238301" target="_blank" rel="noopener">Oglas na HZZ ↗</a></div>
+</article>
+</main>
+
+<div class="empty" id="empty" hidden>Nema oglasa koji odgovaraju filteru.</div>
+
+<footer>
+  Izvor: <a href="https://burzarada.hzz.hr/Posloprimac_RadnaMjesta.aspx" target="_blank" rel="noopener">HZZ Burza rada</a> ·
+  podaci preuzeti 19.11.2026.<br>
+  Brojevi su iz oglasa i normalizirani na +385. Provjeri oglas prije puta.
+</footer>
+
+<script>
+(function () {
+  const cards = Array.from(document.querySelectorAll('.card'));
+  const list = document.getElementById('list');
+  const q = document.getElementById('q');
+  const acc = document.getElementById('accOnly');
+  const sort = document.getElementById('sort');
+  const count = document.getElementById('count');
+  const empty = document.getElementById('empty');
+  let loc = 'all';
+
+  function norm(s) {
+    return (s || '').toLowerCase()
+      .replace(/đ/g, 'd')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function apply() {
+    const needle = norm(q.value.trim());
+    let visible = 0;
+    cards.forEach(c => {
+      const ok = (loc === 'all' || c.dataset.loc === loc)
+        && (!acc.checked || c.dataset.acc === '1')
+        && (!needle || c.dataset.search.includes(needle));
+      c.hidden = !ok;
+      if (ok) visible++;
+    });
+
+    const sorted = cards.slice().sort((a, b) => {
+      if (sort.value === 'title') return a.dataset.title.localeCompare(b.dataset.title, 'hr');
+      if (sort.value === 'place') return a.dataset.place.localeCompare(b.dataset.place, 'hr');
+      return a.dataset.deadline.localeCompare(b.dataset.deadline);
+    });
+    sorted.forEach(c => list.appendChild(c));
+
+    count.textContent = 'Prikazano ' + visible + ' od ' + cards.length + ' oglasa';
+    empty.hidden = visible !== 0;
+    list.hidden = visible === 0;
+  }
+
+  q.addEventListener('input', apply);
+  acc.addEventListener('change', apply);
+  sort.addEventListener('change', apply);
+
+  document.querySelectorAll('.chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      loc = btn.dataset.loc;
+      apply();
+    });
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
