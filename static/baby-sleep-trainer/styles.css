@@ -499,7 +499,7 @@ h1 {
 .split-reverse { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
 .split-copy h2, .guidance-card h2 { margin: 0 0 18px; font-size: clamp(2rem, 3.8vw, 3.2rem); }
 .split-copy p, .guidance-card p { color: var(--muted); }
-.fineprint { color: var(--soft) !important; font-size: .8rem; line-height: 1.55; }
+.fineprint { color: var(--muted) !important; font-size: .8rem; line-height: 1.55; }
 .text-link { display: inline-block; margin-top: 10px; font-weight: 700; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 
@@ -718,7 +718,7 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: .94rem; }
   font-size: .88rem;
 }
 .site-footer a:not(.brand):hover { color: var(--cream); }
-.footer-note { color: rgba(247,243,236,.4); font-size: .78rem !important; }
+.footer-note { color: rgba(247,243,236,.6); font-size: .78rem !important; }
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
@@ -729,7 +729,7 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: .94rem; }
   border-top: 1px solid rgba(255,255,255,.1);
   font-size: .78rem;
 }
-.footer-bottom p { margin: 0; color: rgba(247,243,236,.45); }
+.footer-bottom p { margin: 0; color: rgba(247,243,236,.6); }
 
 /* Reveal */
 
