@@ -16,6 +16,9 @@
   "title_fi": "Maalaus",
   "title_sk": "Maľovanie",
   "title_da": "Maleri",
+  "title_hi": "चित्रकारी",
+  "title_ru": "Рисование",
+  "title_pt": "Pintura",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम पेंटिंग के बारे में सीखने जा रहे हैं। रंगीन पेंट और ब्रश से चित्र बनाना पेंटिंग है। लोग विचार साझा करने, कहानियाँ सुनाने और भावनाएँ व्यक्त करने के लिए पेंटिंग करते हैं।",
+      "script_ru": "Сегодня мы будем учиться рисовать. Живопись – это создание картинок цветными красками и кистью. Люди рисуют, чтобы делиться идеями, рассказывать истории и выражать чувства.",
+      "script_pt": "Hoje vamos aprender sobre pintura. Pintar é fazer quadros com tinta colorida e pincel. As pessoas pintam para partilhar ideias, contar histórias e expressar sentimentos."
     },
     {
       "id": "tools",
@@ -57,7 +63,10 @@
         "tools.webp",
         "tools_2.webp",
         "tools_3.webp"
-      ]
+      ],
+      "script_hi": "चित्रकार विभिन्न आकारों के ब्रश, रंगों को मिलाने के लिए पैलेट और कागज या कैनवास का उपयोग करते हैं। पानी या तेल पेंट को बहने में मदद करता है। उपयोग के बाद ब्रश साफ करने से वे अगली बार के लिए मुलायम रहते हैं।",
+      "script_ru": "Художники используют кисти разных размеров, палитру для смешивания красок, бумагу или холст. Вода или масло помогают краске течь. Очистка кистей после использования сохранит их мягкость до следующего раза.",
+      "script_pt": "Os pintores utilizam pincéis de diferentes tamanhos, uma paleta para misturar cores e papel ou tela. A água ou o óleo ajudam o fluxo da tinta. Limpar os pincéis após a utilização mantém-nos macios para a próxima vez."
     },
     {
       "id": "colours",
@@ -78,7 +87,10 @@
         "colours.webp",
         "colours_2.webp",
         "colours_3.webp"
-      ]
+      ],
+      "script_hi": "प्राथमिक रंग लाल, पीला और नीला हैं। लाल और पीला मिलाने से नारंगी बनता है, पीला और नीला मिलाने से हरा बनता है, और लाल और नीला मिलाने से बैंगनी बनता है। कलाकार इन संयोजनों का उपयोग कई शेड्स बनाने के लिए करते हैं।",
+      "script_ru": "Основные цвета — красный, желтый и синий. Если смешать красный и желтый, получится оранжевый, желтый и синий — зеленый, а красный и синий — фиолетовый. Художники используют эти сочетания для создания множества оттенков.",
+      "script_pt": "As cores primárias são o vermelho, o amarelo e o azul. Misturar vermelho e amarelo resulta em laranja, amarelo e azul resulta em verde e vermelho e azul resulta em roxo. Os artistas utilizam estas combinações para criar muitos tons."
     },
     {
       "id": "process",
@@ -99,7 +111,10 @@
         "process.webp",
         "process_2.webp",
         "process_3.webp"
-      ]
+      ],
+      "script_hi": "एक पेंटिंग अक्सर स्केच या रंग धोने से शुरू होती है। कलाकार परतें जोड़ते हैं, देखने के लिए पीछे हटते हैं और समायोजन करते रहते हैं। कुछ चित्रों को बनाने में कुछ मिनट लगते हैं, जबकि कुछ को कई दिन लग जाते हैं।",
+      "script_ru": "Картина часто начинается с эскиза или размытия цвета. Художники добавляют слои, отступают, чтобы посмотреть, и продолжают корректировать. На некоторые картины уходит несколько минут, а на другие уходит много дней.",
+      "script_pt": "Uma pintura começa geralmente com um esboço ou um toque de cor. Os artistas adicionam camadas, recuam para olhar e continuam a ajustar. Algumas pinturas demoram minutos, enquanto outras demoram muitos dias."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोग जल रंग, ऐक्रेलिक, तेल और यहां तक ​​कि डिजिटल उपकरणों से पेंटिंग करते हैं। कला को दीर्घाओं, स्कूलों या घर पर दिखाया जा सकता है। प्रत्येक पेंटिंग दुनिया को नए तरीके से देखने का मौका है।",
+      "script_ru": "Сегодня люди рисуют акварелью, акрилом, маслом и даже цифровыми инструментами. Искусство можно показывать в галереях, школах или дома. Каждая картина – это шанс увидеть мир по-новому.",
+      "script_pt": "Hoje as pessoas pintam com aguarela, acrílico, óleo e até ferramentas digitais. A arte pode ser exposta em galerias, escolas ou em casa. Cada pintura é uma oportunidade de ver o mundo de uma nova forma."
     }
   ],
   "quiz": [
@@ -150,12 +168,15 @@
           "label_es": "un cepillo",
           "label_hr": "Četka",
           "label_bs": "Kist",
-          "label_sr": "A četkica",
+          "label_sr": "Četkica",
           "label_cs": "Štětec",
           "label_pl": "Pędzel",
           "label_fi": "Harja",
           "label_sk": "Štetec",
-          "label_da": "En børste"
+          "label_da": "En børste",
+          "label_hi": "एक ब्रश",
+          "label_ru": "Кисть",
+          "label_pt": "Uma escova"
         },
         {
           "id": "hammer",
@@ -171,7 +192,10 @@
           "label_pl": "Młotek",
           "label_fi": "vasara",
           "label_sk": "Kladivo",
-          "label_da": "En hammer"
+          "label_da": "En hammer",
+          "label_hi": "एक हथौड़ा",
+          "label_ru": "молоток",
+          "label_pt": "Um martelo"
         },
         {
           "id": "spoon",
@@ -187,9 +211,15 @@
           "label_pl": "Łyżka",
           "label_fi": "Lusikka",
           "label_sk": "Lyžička",
-          "label_da": "En ske"
+          "label_da": "En ske",
+          "label_hi": "चम्मच",
+          "label_ru": "Ложка",
+          "label_pt": "Uma colher"
         }
-      ]
+      ],
+      "question_hi": "चित्रकार पेंट लगाने के लिए किसका प्रयोग करते हैं?",
+      "question_ru": "Чем маляры наносят краску?",
+      "question_pt": "O que usam os pintores para aplicar tinta?"
     },
     {
       "id": "primary",
@@ -222,7 +252,10 @@
           "label_pl": "Czerwony, żółty i niebieski",
           "label_fi": "Punainen, keltainen ja sininen",
           "label_sk": "Červená, žltá a modrá",
-          "label_da": "Rød, gul og blå"
+          "label_da": "Rød, gul og blå",
+          "label_hi": "लाल, पीला और नीला",
+          "label_ru": "Красный, желтый и синий",
+          "label_pt": "Vermelho, amarelo e azul"
         },
         {
           "id": "green",
@@ -238,7 +271,10 @@
           "label_pl": "Zielony, pomarańczowy i fioletowy",
           "label_fi": "Vihreä, oranssi ja violetti",
           "label_sk": "Zelená, oranžová a fialová",
-          "label_da": "Grøn, orange og lilla"
+          "label_da": "Grøn, orange og lilla",
+          "label_hi": "हरा, नारंगी और बैंगनी",
+          "label_ru": "Зеленый, оранжевый и фиолетовый",
+          "label_pt": "Verde, laranja e roxo"
         },
         {
           "id": "black",
@@ -254,9 +290,15 @@
           "label_pl": "Czarno-biały",
           "label_fi": "Mustavalkoinen",
           "label_sk": "Čierna a biela",
-          "label_da": "Sort og hvid"
+          "label_da": "Sort og hvid",
+          "label_hi": "काला और सफ़ेद",
+          "label_ru": "Черное и белое",
+          "label_pt": "Preto e branco"
         }
-      ]
+      ],
+      "question_hi": "कौन से रंग प्राथमिक हैं?",
+      "question_ru": "Какие цвета являются основными?",
+      "question_pt": "Que cores são primárias?"
     },
     {
       "id": "surface",
@@ -289,7 +331,10 @@
           "label_pl": "Płótno lub papier",
           "label_fi": "Kangas tai paperi",
           "label_sk": "Plátno alebo papier",
-          "label_da": "Lærred eller papir"
+          "label_da": "Lærred eller papir",
+          "label_hi": "कैनवास या कागज",
+          "label_ru": "Холст или бумага",
+          "label_pt": "Lona ou papel"
         },
         {
           "id": "water",
@@ -305,7 +350,10 @@
           "label_pl": "Tylko woda",
           "label_fi": "Vain vettä",
           "label_sk": "Iba voda",
-          "label_da": "Kun vand"
+          "label_da": "Kun vand",
+          "label_hi": "केवल पानी",
+          "label_ru": "Только вода",
+          "label_pt": "Apenas água"
         },
         {
           "id": "air",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko powietrze",
           "label_fi": "Vain ilmaa",
           "label_sk": "Iba vzduch",
-          "label_da": "Kun luft"
+          "label_da": "Kun luft",
+          "label_hi": "केवल हवा",
+          "label_ru": "Только воздух",
+          "label_pt": "Apenas ar"
         }
-      ]
+      ],
+      "question_hi": "आप किस पर पेंट कर सकते हैं?",
+      "question_ru": "На чем можно рисовать?",
+      "question_pt": "O que pode pintar?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

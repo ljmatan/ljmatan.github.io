@@ -16,6 +16,9 @@
   "title_fi": "Aakkoset",
   "title_sk": "Abeceda",
   "title_da": "Alfabetet",
+  "title_hi": "वर्णमाला",
+  "title_ru": "Алфавит",
+  "title_pt": "O Alfabeto",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम वर्णमाला के बारे में जानने जा रहे हैं। वर्णमाला अक्षरों का वह समूह है जिसका उपयोग हम शब्दों को लिखने के लिए करते हैं। अंग्रेजी में A से Z तक छब्बीस अक्षर हैं।",
+      "script_ru": "Сегодня мы будем изучать алфавит. Алфавит – это набор букв, которые мы используем для написания слов. В английском языке двадцать шесть букв от А до Я.",
+      "script_pt": "Hoje vamos aprender sobre o alfabeto. O alfabeto é o conjunto de letras que utilizamos para escrever palavras. O inglês tem vinte e seis letras, de A a Z."
     },
     {
       "id": "letters",
@@ -57,7 +63,10 @@
         "letters.webp",
         "letters_2.webp",
         "letters_3.webp"
-      ]
+      ],
+      "script_hi": "कुछ अक्षर स्वर हैं: A, E, I, O, और U. अन्य अक्षर व्यंजन हैं। स्वर हमें प्रत्येक शब्द में ध्वनि उत्पन्न करने में मदद करते हैं।",
+      "script_ru": "Некоторые буквы — гласные: А, Е, И, О и У. Остальные буквы — согласные. Гласные помогают нам произносить звуки в каждом слове.",
+      "script_pt": "Algumas letras são vogais: A, E, I, O e U. As outras letras são consoantes. As vogais ajudam-nos a produzir os sons de cada palavra."
     },
     {
       "id": "order",
@@ -78,7 +87,10 @@
         "order.webp",
         "order_2.webp",
         "order_3.webp"
-      ]
+      ],
+      "script_hi": "हम अक्षरों को एक विशेष क्रम में रखते हैं जिसे एबीसी क्रम कहते हैं। शब्दकोश, अनुक्रमणिका और पुस्तकालय शेल्फ़ इस आदेश का उपयोग करते हैं। इसे जानने से आपको शब्दों को शीघ्रता से ढूंढने में मदद मिलती है।",
+      "script_ru": "Мы располагаем буквы в особом порядке, называемом порядком ABC. Этот порядок используется в словарях, указателях и библиотечных полках. Знание этого поможет вам быстро находить слова.",
+      "script_pt": "Colocamos as letras numa ordem especial chamada ordem ABC. Os dicionários, índices e estantes de bibliotecas usam esta ordem. Saber isto ajuda-o a encontrar palavras rapidamente."
     },
     {
       "id": "learn",
@@ -99,7 +111,10 @@
         "learn.webp",
         "learn_2.webp",
         "learn_3.webp"
-      ]
+      ],
+      "script_hi": "बच्चे देखकर, कहकर और लिखकर अक्षर सीखते हैं। वर्णमाला गीत हमें क्रम याद रखने में मदद करते हैं। प्रतिदिन कुछ अक्षरों का अभ्यास करने से पढ़ना आसान हो जाता है।",
+      "script_ru": "Дети учат буквы, видя, произнося и записывая их. Алфавитные песни помогают нам запомнить порядок. Практика чтения нескольких букв каждый день облегчает чтение.",
+      "script_pt": "As crianças aprendem as letras vendo-as, dizendo-as e escrevendo-as. As canções do alfabeto ajudam-nos a lembrar a ordem. Praticar algumas letras por dia torna a leitura mais fácil."
     },
     {
       "id": "world",
@@ -120,7 +135,10 @@
         "world.webp",
         "world_2.webp",
         "world_3.webp"
-      ]
+      ],
+      "script_hi": "दुनिया भर में लोग अलग-अलग वर्णमाला और लेखन प्रणालियों का उपयोग करते हैं। कुछ लोग ब्रेल लिपि का उपयोग करके अपनी उंगलियों से पढ़ते हैं। हम चाहे जो भी लिखें, पत्र हमें विचार साझा करने में मदद करते हैं।",
+      "script_ru": "Люди во всем мире используют разные алфавиты и системы письма. Некоторые люди читают пальцами, используя шрифт Брайля. Как бы мы ни писали, письма помогают нам делиться идеями.",
+      "script_pt": "As pessoas em todo o mundo usam diferentes alfabetos e sistemas de escrita. Algumas pessoas lêem com os dedos em braille. Independentemente da forma como escrevemos, as cartas ajudam-nos a partilhar ideias."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Zestaw liter",
           "label_fi": "Joukko kirjaimia",
           "label_sk": "Súbor písmen",
-          "label_da": "Et sæt bogstaver"
+          "label_da": "Et sæt bogstaver",
+          "label_hi": "अक्षरों का एक सेट",
+          "label_ru": "Набор букв",
+          "label_pt": "Um conjunto de letras"
         },
         {
           "id": "numbers",
@@ -171,7 +192,10 @@
           "label_pl": "Zestaw liczb",
           "label_fi": "Joukko numeroita",
           "label_sk": "Súbor čísel",
-          "label_da": "Et sæt tal"
+          "label_da": "Et sæt tal",
+          "label_hi": "संख्याओं का एक सेट",
+          "label_ru": "Набор цифр",
+          "label_pt": "Um conjunto de números"
         },
         {
           "id": "colours",
@@ -187,9 +211,15 @@
           "label_pl": "Zestaw kolorów",
           "label_fi": "Joukko värejä",
           "label_sk": "Sada farieb",
-          "label_da": "Et sæt farver"
+          "label_da": "Et sæt farver",
+          "label_hi": "रंगों का एक सेट",
+          "label_ru": "Набор цветов",
+          "label_pt": "Um conjunto de cores"
         }
-      ]
+      ],
+      "question_hi": "वर्णमाला क्या है?",
+      "question_ru": "Что такое алфавит?",
+      "question_pt": "O que é o alfabeto?"
     },
     {
       "id": "vowels",
@@ -222,7 +252,10 @@
           "label_pl": "A, E, Ja, O, U",
           "label_fi": "A, E, I, O, U",
           "label_sk": "A, E, ja, O, U",
-          "label_da": "A, E, I, O, U"
+          "label_da": "A, E, I, O, U",
+          "label_hi": "ए, ई, आई, ओ, यू",
+          "label_ru": "А, Э, Я, О, У",
+          "label_pt": "A, E, eu, o, tu"
         },
         {
           "id": "abcde",
@@ -238,7 +271,10 @@
           "label_pl": "A, B, C, D, E",
           "label_fi": "A, B, C, D, E",
           "label_sk": "A, B, C, D, E",
-          "label_da": "A, B, C, D, E"
+          "label_da": "A, B, C, D, E",
+          "label_hi": "ए, बी, सी, डी, ई",
+          "label_ru": "А, Б, В, Г, Е",
+          "label_pt": "A, B, C, D, E"
         },
         {
           "id": "xyz",
@@ -254,9 +290,15 @@
           "label_pl": "X, Y, Z",
           "label_fi": "X, Y, Z",
           "label_sk": "X, Y, Z",
-          "label_da": "X, Y, Z"
+          "label_da": "X, Y, Z",
+          "label_hi": "एक्स, वाई, जेड",
+          "label_ru": "Х, Ю, Я",
+          "label_pt": "X, Y, Z"
         }
-      ]
+      ],
+      "question_hi": "कौन से अक्षर स्वर हैं?",
+      "question_ru": "Какие буквы являются гласными?",
+      "question_pt": "Que letras são vogais?"
     },
     {
       "id": "order",
@@ -289,7 +331,10 @@
           "label_pl": "Aby je szybko znaleźć",
           "label_fi": "Löytääksesi ne nopeasti",
           "label_sk": "Aby ste ich rýchlo našli",
-          "label_da": "At finde dem hurtigt"
+          "label_da": "At finde dem hurtigt",
+          "label_hi": "ताकि उन्हें जल्दी से ढूंढा जा सके",
+          "label_ru": "Чтобы их быстро найти",
+          "label_pt": "Para os encontrar rapidamente"
         },
         {
           "id": "hide",
@@ -305,7 +350,10 @@
           "label_pl": "Aby je ukryć",
           "label_fi": "Piilottaakseen niitä",
           "label_sk": "Aby som ich skryl",
-          "label_da": "For at skjule dem"
+          "label_da": "For at skjule dem",
+          "label_hi": "उन्हें छुपाने के लिए",
+          "label_ru": "Чтобы скрыть их",
+          "label_pt": "Para escondê-los"
         },
         {
           "id": "count",
@@ -321,9 +369,17 @@
           "label_pl": "Aby je policzyć",
           "label_fi": "Laskemaan niitä",
           "label_sk": "Aby som ich spočítal",
-          "label_da": "At tælle dem"
+          "label_da": "At tælle dem",
+          "label_hi": "उन्हें गिनने के लिए",
+          "label_ru": "Чтобы их посчитать",
+          "label_pt": "Para os contar"
         }
-      ]
+      ],
+      "question_hi": "हम शब्दों को ABC क्रम में क्यों रखते हैं?",
+      "question_ru": "Почему мы располагаем слова в порядке ABC?",
+      "question_pt": "Porque colocamos as palavras na ordem ABC?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

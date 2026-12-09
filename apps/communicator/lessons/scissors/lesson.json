@@ -16,6 +16,9 @@
   "title_fi": "Sakset",
   "title_sk": "Nožnice",
   "title_da": "Sakse",
+  "title_hi": "कैंची",
+  "title_ru": "Ножницы",
+  "title_pt": "Tesouras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम कैंची के बारे में जानने जा रहे हैं। कैंची दो तेज ब्लेड वाला एक उपकरण है जो चीजों को काटता है। लोग इनका उपयोग कागज, डोरी और कपड़ा काटने के लिए करते हैं।",
+      "script_ru": "Сегодня мы познакомимся с ножницами. Ножницы — это инструмент с двумя острыми лезвиями, которым можно резать предметы. Люди используют их для резки бумаги, веревки и ткани.",
+      "script_pt": "Hoje vamos aprender sobre a tesoura. A tesoura é uma ferramenta com duas lâminas afiadas que cortam coisas. As pessoas utilizam-nos para cortar papel, cordel e tecido."
     },
     {
       "id": "parts",
@@ -57,28 +63,34 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "दोनों ब्लेड एक धुरी पेंच पर मिलते हैं। जब आप हैंडल बंद करते हैं, तो ब्लेड आपस में कट जाते हैं। नुकीले ब्लेड सफाई से काटते हैं, जबकि कुंद ब्लेड कागज को फाड़ देते हैं।",
+      "script_ru": "Два лезвия встречаются на поворотном винте. Когда вы закрываете ручки, лезвия срезаются вместе. Острые лезвия режут чисто, а тупые рвут бумагу.",
+      "script_pt": "As duas lâminas encontram-se num parafuso de articulação. Quando fecha as pegas, as lâminas cortam em conjunto. As lâminas afiadas cortam de forma limpa, enquanto as cegas rasgam o papel."
     },
     {
       "id": "safety",
-      "script_en": "Scissors need care. Hold them by the handles with the blades closed when carrying them. Never run with scissors, and cut away from your fingers and body.",
-      "script_de": "Scheren brauchen Vorsicht. Trage sie an den Griffen und mit geschlossenen Klingen. Renne niemals mit einer Schere, und schneide von deinen Fingern und deinem Körper weg.",
-      "script_it": "Le forbici richiedono attenzione. Trasportale tenendole per le impugnature e con le lame chiuse. Non correre mai con le forbici e taglia lontano dalle dita e dal corpo.",
-      "script_fr": "Les ciseaux demandent de l'attention. Porte-les par les poignées, lames fermées. Ne cours jamais avec des ciseaux et coupe en éloignant les lames de tes doigts et de ton corps.",
-      "script_es": "Las tijeras requieren cuidado. Llévalas por los mangos y con las hojas cerradas. Nunca corras con tijeras y corta alejando las hojas de tus dedos y de tu cuerpo.",
-      "script_hr": "Škare zahtijevaju pažnju. Nosite ih za ručke sa zatvorenim oštricama. Nikada ne trčite sa škarama i režite dalje od prstiju i tijela.",
-      "script_bs": "Makaze zahtijevaju pažnju. Nosite ih za ručke sa zatvorenim noževima. Nikada nemojte trčati sa makazama i seći dalje od prstiju i tijela.",
-      "script_sr": "Makaze zahtevaju pažnju. Nosite ih za ručke sa zatvorenim noževima. Nikada nemojte trčati sa makazama i seći dalje od prstiju i tela.",
-      "script_cs": "Nůžky vyžadují opatrnost. Přenášej je za rukojeti a se zavřenými čepelemi. Nikdy s nůžkami neběhej a stříhej směrem od prstů a těla.",
-      "script_pl": "Nożyczki wymagają ostrożności. Noś je za uchwyty, z zamkniętymi ostrzami. Nigdy nie biegaj z nożyczkami i tnij z dala od palców i ciała.",
-      "script_fi": "Sakset vaativat varovaisuutta. Kanna niitä kahvoista ja terät kiinni. Älä koskaan juokse saksien kanssa ja leikkaa poispäin sormistasi ja kehostasi.",
-      "script_sk": "Nožnice vyžadujú opatrnosť. Prenášaj ich za rukoväte a so zavretými čepeľami. Nikdy s nožnicami nebehaj a strihaj smerom od prstov a tela.",
-      "script_da": "Sakse kræver forsigtighed. Bær dem i håndtagene med bladene lukket. Løb aldrig med sakse, og klip væk fra dine fingre og din krop.",
+      "script_en": "Scissors are sharp tools. Never pick up scissors unless an adult says it is okay. Never touch the blades, never run with scissors, and always cut away from your fingers and body.",
+      "script_de": "Scheren sind scharfe Werkzeuge. Nimm eine Schere niemals selbst in die Hand, ohne dass ein Erwachsener es erlaubt. Berühre niemals die Klingen, renne niemals mit einer Schere und schneide immer von deinen Fingern und deinem Körper weg.",
+      "script_it": "Le forbici sono strumenti affilati. Non prendere mai le forbici senza il permesso di un adulto. Non toccare mai le lame, non correre mai con le forbici e taglia sempre lontano dalle dita e dal corpo.",
+      "script_fr": "Les ciseaux sont des outils tranchants. Ne prends jamais de ciseaux sans la permission d'un adulte. Ne touche jamais les lames, ne cours jamais avec des ciseaux et coupe toujours en éloignant les lames de tes doigts et de ton corps.",
+      "script_es": "Las tijeras son herramientas afiladas. Nunca cojas unas tijeras sin el permiso de un adulto. Nunca toques las hojas, nunca corras con tijeras y corta siempre alejando las hojas de tus dedos y de tu cuerpo.",
+      "script_hr": "Škare su oštar alat. Nikada ne uzimaj škare bez dopuštenja odrasle osobe. Nikada ne diraj oštrice, ne trči sa škarama i uvijek reži odvojeno od prstiju i tijela.",
+      "script_bs": "Makaze su oštar alat. Nikada ne uzimaj makaze bez dozvole odrasle osobe. Nikada ne diraj oštrice, ne trči sa makazama i uvijek reži dalje od prstiju i tijela.",
+      "script_sr": "Makaze su oštar alat. Nikada ne uzimaj makaze bez dozvole odrasle osobe. Nikada ne diraj sečiva, ne trči sa makazama i uvek seci dalje od prstiju i tela.",
+      "script_cs": "Nůžky jsou ostré nástroje. Nikdy si nůžky neber bez svolení dospělého. Nikdy se nedotýkej čepelí, neběhej s nůžkami a vždy stříhej směrem od prstů a těla.",
+      "script_pl": "Nożyczki to ostre narzędzie. Nigdy nie bierz nożyczek bez zgody osoby dorosłej. Nigdy nie dotykaj ostrzy, nie biegaj z nożyczkami i zawsze tnij z dala od palców i ciała.",
+      "script_fi": "Sakset ovat teräviä työkaluja. Älä koskaan ota saksia ilman aikuisen lupaa. Älä koskaan koske teriin, älä juokse saksien kanssa ja leikkaa aina poispäin sormistasi ja kehostasi.",
+      "script_sk": "Nožnice sú ostré nástroje. Nikdy si nožnice neber bez dovolenia dospelého. Nikdy sa nedotýkaj čepelí, nebehaj s nožnicami a vždy strihaj smerom od prstov a tela.",
+      "script_da": "Sakse er et skarpt værktøj. Tag aldrig sakse uden en voksens tilladelse. Rør aldrig ved klingerne, løb aldrig med sakse, og klip altid væk fra dine fingre og din krop.",
       "images": [
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "कैंची एक तेज़ उपकरण है। किसी वयस्क की अनुमति के बिना कैंची कभी न उठाएँ। ब्लेड को कभी न छुएँ, कैंची लेकर कभी न दौड़ें और हमेशा अपनी उँगलियों और शरीर से दूर काटें।",
+      "script_ru": "Ножницы — острый инструмент. Никогда не бери ножницы без разрешения взрослого. Никогда не трогай лезвия, не бегай с ножницами и всегда режь в сторону от пальцев и тела.",
+      "script_pt": "A tesoura é uma ferramenta afiada. Nunca pegues numa tesoura sem a permissão de um adulto. Nunca toques nas lâminas, nunca corras com a tesoura e corta sempre para longe dos dedos e do corpo."
     },
     {
       "id": "craft",
@@ -99,7 +111,10 @@
         "craft.webp",
         "craft_2.webp",
         "craft_3.webp"
-      ]
+      ],
+      "script_hi": "कैंची शिल्प परियोजनाओं के लिए उपयोगी हैं। आप सीधी रेखाओं, वक्रों और आकृतियों को काट सकते हैं। यदि आप साफ किनारा चाहते हैं तो पहले एक रेखा खींचें और उसके साथ धीरे-धीरे काटें।",
+      "script_ru": "Ножницы пригодятся для поделок. Вы можете вырезать прямые линии, кривые и фигуры. Если вам нужен аккуратный край, сначала нарисуйте линию и медленно разрежьте вдоль нее.",
+      "script_pt": "As tesouras são úteis para projetos artesanais. Pode cortar linhas retas, curvas e formas. Desenhe primeiro uma linha se quiser uma borda perfeita e corte lentamente ao longo da mesma."
     },
     {
       "id": "care",
@@ -120,7 +135,10 @@
         "care.webp",
         "care_2.webp",
         "care_3.webp"
-      ]
+      ],
+      "script_hi": "जब आपका काम पूरा हो जाए तो कैंची हटा दें। इन्हें दराज या सुरक्षित कंटेनर में रखें। यदि कैंची कुंद या ढीली हो जाती है, तो किसी वयस्क से उन्हें ठीक करने या बदलने के लिए कहें।",
+      "script_ru": "Когда закончите, уберите ножницы. Храните их в ящике или безопасном контейнере. Если ножницы затупились или расшатались, попросите взрослого починить или заменить их.",
+      "script_pt": "Guarde a tesoura quando terminar. Guarde-os numa gaveta ou recipiente seguro. Se a tesoura ficar cega ou solta, peça a um adulto para a reparar ou substituir."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Tną rzeczy",
           "label_fi": "Leikkaavat asioita",
           "label_sk": "Strihajú veci",
-          "label_da": "Klipper ting"
+          "label_da": "Klipper ting",
+          "label_hi": "चीजें काटें",
+          "label_ru": "Вырезать вещи",
+          "label_pt": "Cortar coisas"
         },
         {
           "id": "glue",
@@ -171,7 +192,10 @@
           "label_pl": "Kleją rzeczy",
           "label_fi": "Liimaavat asioita",
           "label_sk": "Lepia veci",
-          "label_da": "Limer ting"
+          "label_da": "Limer ting",
+          "label_hi": "चीजों को गोंद दें",
+          "label_ru": "Клеить вещи",
+          "label_pt": "Cole as coisas"
         },
         {
           "id": "paint",
@@ -187,9 +211,15 @@
           "label_pl": "Malują rzeczy",
           "label_fi": "Maalaavat asioita",
           "label_sk": "Maľujú veci",
-          "label_da": "Maler ting"
+          "label_da": "Maler ting",
+          "label_hi": "चीजों को पेंट करें",
+          "label_ru": "Красить вещи",
+          "label_pt": "Pintar coisas"
         }
-      ]
+      ],
+      "question_hi": "कैंची क्या करती है?",
+      "question_ru": "Что делают ножницы?",
+      "question_pt": "O que faz a tesoura?"
     },
     {
       "id": "safe",
@@ -222,7 +252,10 @@
           "label_pl": "Z zamkniętymi ostrzami",
           "label_fi": "Terät kiinni",
           "label_sk": "So zavretými čepeľami",
-          "label_da": "Med bladene lukket"
+          "label_da": "Med bladene lukket",
+          "label_hi": "ब्लेड बंद होने के साथ",
+          "label_ru": "С закрытыми лопастями",
+          "label_pt": "Com as lâminas fechadas"
         },
         {
           "id": "open",
@@ -238,7 +271,10 @@
           "label_pl": "Z otwartymi ostrzami",
           "label_fi": "Terät auki",
           "label_sk": "S otvorenými čepeľami",
-          "label_da": "Med bladene åbne"
+          "label_da": "Med bladene åbne",
+          "label_hi": "ब्लेड खुले हुए",
+          "label_ru": "С открытыми лезвиями",
+          "label_pt": "Com as lâminas abertas"
         },
         {
           "id": "run",
@@ -254,9 +290,15 @@
           "label_pl": "Podczas biegania",
           "label_fi": "Juosten",
           "label_sk": "Pri behu",
-          "label_da": "Mens man løber"
+          "label_da": "Mens man løber",
+          "label_hi": "दौड़ने के दौरान",
+          "label_ru": "Во время бега",
+          "label_pt": "Enquanto corre"
         }
-      ]
+      ],
+      "question_hi": "आपको कैंची कैसे रखनी चाहिए?",
+      "question_ru": "Как носить ножницы?",
+      "question_pt": "Como deve transportar uma tesoura?"
     },
     {
       "id": "part",
@@ -289,7 +331,10 @@
           "label_pl": "Śruba",
           "label_fi": "Ruuvit",
           "label_sk": "Skrutka",
-          "label_da": "En skrue"
+          "label_da": "En skrue",
+          "label_hi": "एक धुरी पेंच",
+          "label_ru": "Поворотный винт",
+          "label_pt": "Um parafuso de pivot"
         },
         {
           "id": "string",
@@ -305,7 +350,10 @@
           "label_pl": "Sznurek",
           "label_fi": "Naru",
           "label_sk": "Šnúrka",
-          "label_da": "En snor"
+          "label_da": "En snor",
+          "label_hi": "एक स्ट्रिंग",
+          "label_ru": "Строка",
+          "label_pt": "Uma corda"
         },
         {
           "id": "tape",
@@ -321,9 +369,17 @@
           "label_pl": "Taśma",
           "label_fi": "Teippi",
           "label_sk": "Páska",
-          "label_da": "Tape"
+          "label_da": "Tape",
+          "label_hi": "फीता",
+          "label_ru": "Лента",
+          "label_pt": "Cassete"
         }
-      ]
+      ],
+      "question_hi": "दो ब्लेडों को क्या जोड़ता है?",
+      "question_ru": "Что соединяет два лезвия?",
+      "question_pt": "O que une as duas lâminas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

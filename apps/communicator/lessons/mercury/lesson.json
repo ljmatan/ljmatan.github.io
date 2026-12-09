@@ -16,6 +16,9 @@
   "title_fi": "Merkurius",
   "title_sk": "Merkúr",
   "title_da": "Merkur",
+  "title_hi": "बुध",
+  "title_ru": "Меркурий",
+  "title_pt": "Mercúrio",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बुध के बारे में जानने जा रहे हैं। बुध हमारे सौर मंडल का सबसे छोटा ग्रह है और सूर्य के सबसे निकट है। यह एक चट्टानी दुनिया है जो हमारे चंद्रमा की तरह ही गड्ढों से ढकी हुई है।",
+      "script_ru": "Сегодня мы познакомимся с Меркурием. Меркурий — самая маленькая планета в нашей Солнечной системе и самая близкая к Солнцу. Это скалистый мир, покрытый кратерами, очень похожий на нашу Луну.",
+      "script_pt": "Hoje vamos aprender sobre Mercúrio. Mercúrio é o planeta mais pequeno do nosso sistema solar e o mais próximo do Sol. É um mundo rochoso coberto de crateras, muito semelhante à nossa Lua."
     },
     {
       "id": "sun",
@@ -57,7 +63,10 @@
         "sun.webp",
         "sun_2.webp",
         "sun_3.webp"
-      ]
+      ],
+      "script_hi": "बुध किसी भी अन्य ग्रह की तुलना में सूर्य के चारों ओर तेजी से दौड़ता है। बुध पर एक वर्ष केवल लगभग अट्ठासी पृथ्वी दिनों का होता है। फिर भी, वहाँ एक दिन पृथ्वी पर एक दिन से भी अधिक समय तक रहता है।",
+      "script_ru": "Меркурий вращается вокруг Солнца быстрее, чем любая другая планета. Год на Меркурии длится всего около восьмидесяти восьми земных дней. Несмотря на это, один день там длится гораздо дольше, чем день на Земле.",
+      "script_pt": "Mercúrio gira em torno do Sol mais rapidamente do que qualquer outro planeta. Um ano em Mercúrio dura apenas cerca de oitenta e oito dias terrestres. Ainda assim, um único dia ali dura muito mais do que um dia na Terra."
     },
     {
       "id": "temperature",
@@ -78,7 +87,10 @@
         "temperature.webp",
         "temperature_2.webp",
         "temperature_3.webp"
-      ]
+      ],
+      "script_hi": "बुध के पास गर्मी को रोकने के लिए लगभग कोई वातावरण नहीं है। इसका धूप वाला भाग सीसा को पिघलाने के लिए पर्याप्त गर्म हो सकता है, जबकि इसका अंधेरा भाग हिमांक से काफी नीचे चला जाता है। यह इसे अत्यधिक तापमान की दुनिया बनाता है।",
+      "script_ru": "У Меркурия почти нет атмосферы, которая могла бы удерживать тепло. Его солнечная сторона может нагреться настолько, что расплавится свинец, а темная сторона опустится намного ниже нуля. Это делает его миром экстремальных температур.",
+      "script_pt": "Mercúrio quase não tem atmosfera para reter o calor. O seu lado ensolarado pode ficar quente o suficiente para derreter o chumbo, enquanto o seu lado escuro cai muito abaixo de zero. Isto torna-o um mundo de temperaturas extremas."
     },
     {
       "id": "craters",
@@ -99,7 +111,10 @@
         "craters.webp",
         "craters_2.webp",
         "craters_3.webp"
-      ]
+      ],
+      "script_hi": "हवा या बारिश के बिना, बुध पर क्रेटर लाखों वर्षों तक लगभग अपरिवर्तित रहते हैं। अंतरिक्ष की चट्टानें इसकी सतह पर बार-बार छेद करती रहती हैं। कुछ क्रेटर सैकड़ों किलोमीटर चौड़े हैं।",
+      "script_ru": "Без ветра и дождя кратеры на Меркурии остаются почти неизменными в течение миллионов лет. Космические камни снова и снова пробивают дыры в его поверхности. Некоторые кратеры имеют ширину в сотни километров.",
+      "script_pt": "Sem vento ou chuva, as crateras de Mercúrio permanecem quase inalteradas durante milhões de anos. As rochas espaciais abriram buracos na sua superfície vezes sem conta. Algumas crateras têm centenas de quilómetros de largura."
     },
     {
       "id": "explore",
@@ -120,7 +135,10 @@
         "explore.webp",
         "explore_2.webp",
         "explore_3.webp"
-      ]
+      ],
+      "script_hi": "अंतरिक्ष यान केवल कुछ ही बार बुध ग्रह पर गए हैं क्योंकि वहां तक ​​पहुंचना कठिन है। मेरिनर 10, मैसेंजर और बेपीकोलंबो जैसे मिशनों ने विस्तृत तस्वीरें वापस भेजी हैं। वैज्ञानिक अभी भी इस छोटे ग्रह के बारे में सीख रहे हैं।",
+      "script_ru": "Космические корабли посещали Меркурий всего несколько раз, поскольку до него трудно добраться. Такие миссии, как Mariner 10, Messenger и BepiColombo, прислали подробные фотографии. Ученые все еще изучают эту маленькую планету.",
+      "script_pt": "As naves espaciais visitaram Mercúrio apenas algumas vezes porque é de difícil acesso. Missões como Mariner 10, Messenger e BepiColombo enviaram imagens detalhadas. Os cientistas ainda estão a aprender sobre este pequeno planeta."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Rtęć",
           "label_fi": "Merkurius",
           "label_sk": "Merkúr",
-          "label_da": "Merkur"
+          "label_da": "Merkur",
+          "label_hi": "बुध",
+          "label_ru": "Меркурий",
+          "label_pt": "Mercúrio"
         },
         {
           "id": "earth",
@@ -171,7 +192,10 @@
           "label_pl": "Ziemia",
           "label_fi": "Maapallo",
           "label_sk": "Zem",
-          "label_da": "Jord"
+          "label_da": "Jord",
+          "label_hi": "धरती",
+          "label_ru": "Земля",
+          "label_pt": "Terra"
         },
         {
           "id": "jupiter",
@@ -187,9 +211,15 @@
           "label_pl": "Jupiter",
           "label_fi": "Jupiter",
           "label_sk": "Jupiter",
-          "label_da": "Jupiter"
+          "label_da": "Jupiter",
+          "label_hi": "बृहस्पति",
+          "label_ru": "Юпитер",
+          "label_pt": "Júpiter"
         }
-      ]
+      ],
+      "question_hi": "हमारे सौर मंडल में कौन सा ग्रह सबसे छोटा है?",
+      "question_ru": "Какая планета в нашей солнечной системе самая маленькая?",
+      "question_pt": "Qual o planeta mais pequeno do nosso sistema solar?"
     },
     {
       "id": "year",
@@ -222,7 +252,10 @@
           "label_pl": "Około 88 dni ziemskich",
           "label_fi": "Noin 88 Maan päivää",
           "label_sk": "Asi 88 pozemských dní",
-          "label_da": "Omkring 88 jorddage"
+          "label_da": "Omkring 88 jorddage",
+          "label_hi": "लगभग 88 पृथ्वी दिवस",
+          "label_ru": "Около 88 земных дней",
+          "label_pt": "Cerca de 88 dias terrestres"
         },
         {
           "id": "long",
@@ -238,7 +271,10 @@
           "label_pl": "Około 88 lat ziemskich",
           "label_fi": "Noin 88 Maan vuotta",
           "label_sk": "Asi 88 pozemských rokov",
-          "label_da": "Omkring 88 jordår"
+          "label_da": "Omkring 88 jordår",
+          "label_hi": "लगभग 88 पृथ्वी वर्ष",
+          "label_ru": "Около 88 земных лет",
+          "label_pt": "Cerca de 88 anos terrestres"
         },
         {
           "id": "same",
@@ -254,9 +290,15 @@
           "label_pl": "Dokładnie jeden dzień ziemski",
           "label_fi": "Juuri yksi Maan päivä",
           "label_sk": "Presne jeden deň Zeme",
-          "label_da": "Præcis én jorddag"
+          "label_da": "Præcis én jorddag",
+          "label_hi": "ठीक एक पृथ्वी दिवस",
+          "label_ru": "Ровно один земной день",
+          "label_pt": "Exatamente um dia terrestre"
         }
-      ]
+      ],
+      "question_hi": "बुध पर एक वर्ष कितना लंबा होता है?",
+      "question_ru": "Сколько длится год на Меркурии?",
+      "question_pt": "Quanto tempo dura um ano em Mercúrio?"
     },
     {
       "id": "air",
@@ -289,7 +331,10 @@
           "label_pl": "Prawie żaden",
           "label_fi": "Lähes ei yhtään",
           "label_sk": "Takmer žiadne",
-          "label_da": "Næsten ingen"
+          "label_da": "Næsten ingen",
+          "label_hi": "लगभग कोई नहीं",
+          "label_ru": "Почти нет",
+          "label_pt": "Quase nenhum"
         },
         {
           "id": "thick",
@@ -305,7 +350,10 @@
           "label_pl": "Bardzo gruby",
           "label_fi": "Erittäin paksu",
           "label_sk": "Veľmi husté",
-          "label_da": "Meget tyk"
+          "label_da": "Meget tyk",
+          "label_hi": "बहुत मोटा",
+          "label_ru": "Очень толстый",
+          "label_pt": "Muito grosso"
         },
         {
           "id": "wet",
@@ -321,9 +369,17 @@
           "label_pl": "Pełne deszczu",
           "label_fi": "Sadetta täynnä",
           "label_sk": "Plné dažďa",
-          "label_da": "Fuld af regn"
+          "label_da": "Fuld af regn",
+          "label_hi": "बारिश से भरपूर",
+          "label_ru": "Полный дождя",
+          "label_pt": "Cheio de chuva"
         }
-      ]
+      ],
+      "question_hi": "बुध का वातावरण कैसा है?",
+      "question_ru": "Какова атмосфера Меркурия?",
+      "question_pt": "Como é a atmosfera de Mercúrio?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Lyijykynät",
   "title_sk": "Ceruzky",
   "title_da": "Blyanter",
+  "title_hi": "पेंसिल",
+  "title_ru": "Карандаши",
+  "title_pt": "Lápis",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम पेंसिल के बारे में जानने जा रहे हैं। पेंसिल एक लकड़ी के आवरण के अंदर ग्रेफाइट की पतली कोर वाला एक लेखन और ड्राइंग उपकरण है। इसे मिटाया जा सकता है, जो इसे सीखने के लिए उपयोगी बनाता है।",
+      "script_ru": "Сегодня мы будем изучать карандаши. Карандаш — это инструмент для письма и рисования с тонким графитовым сердечником внутри деревянного корпуса. Его можно стереть, что делает его полезным для обучения.",
+      "script_pt": "Hoje vamos aprender sobre o lápis. Um lápis é uma ferramenta de escrita e desenho com um núcleo fino de grafite dentro de uma caixa de madeira. Pode ser apagado, o que o torna útil para a aprendizagem."
     },
     {
       "id": "history",
@@ -57,7 +63,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "बहुत पहले लोगों ने ग्रेफाइट की खोज की थी जो कागज पर निशान लगा सकता था। इसे पकड़ना आसान बनाने के लिए उन्होंने इसे लकड़ी में लपेट दिया। दुनिया भर के स्कूलों और कार्यशालाओं में पेंसिलें आम हो गईं।",
+      "script_ru": "Давным-давно люди открыли графит, которым можно было маркировать бумагу. Они обернули его деревом, чтобы его было легче держать. Карандаши стали обычным явлением в школах и мастерских по всему миру.",
+      "script_pt": "Há muito tempo, as pessoas descobriram o grafite que podia marcar o papel. Embrulharam-no em madeira para facilitar o manuseio. Os lápis tornaram-se comuns em escolas e oficinas de todo o mundo."
     },
     {
       "id": "parts",
@@ -78,28 +87,34 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "एक पेंसिल में एक ग्रेफाइट कोर, एक लकड़ी का शरीर और अक्सर एक धातु बैंड द्वारा आयोजित एक इरेज़र होता है। लकड़ी को तेज़ करने से ताजा ग्रेफाइट निकलता है। ग्रेफाइट की कठोरता से रेखा कितनी गहरी दिखती है, यह बदल जाती है।",
+      "script_ru": "Карандаш имеет графитовый стержень, деревянный корпус и часто ластик, удерживаемый металлической лентой. Заточка древесины обнажает свежий графит. Твердость графита влияет на то, насколько темной будет линия.",
+      "script_pt": "Um lápis tem um núcleo de grafite, um corpo de madeira e, muitas vezes, uma borracha presa por uma faixa de metal. Afiar a madeira expõe grafite fresca. A dureza do grafite altera o aspeto escuro da linha."
     },
     {
       "id": "uses",
-      "script_en": "Pencils are used for homework, drawing, planning, and taking notes. Artists use them for quick sketches and detailed shading. Because pencil marks can be erased, they are forgiving for beginners.",
-      "script_de": "Bleistifte werden für Hausaufgaben, Zeichnen, Planen und Notizen verwendet. Künstler nutzen sie für schnelle Skizzen und detaillierte Schattierungen. Da Bleistiftstriche gelöscht werden können, sind sie auch für Anfänger fehlerverzeihend.",
-      "script_it": "Le matite vengono utilizzate per i compiti, per disegnare, per pianificare e per prendere appunti. Gli artisti li usano per schizzi rapidi e ombreggiature dettagliate. Poiché i segni della matita possono essere cancellati, perdonano i principianti.",
-      "script_fr": "Les crayons sont utilisés pour les devoirs, le dessin, la planification et la prise de notes. Les artistes les utilisent pour des croquis rapides et des ombrages détaillés. Parce que les marques de crayon peuvent être effacées, elles pardonnent aux débutants.",
-      "script_es": "Los lápices se utilizan para hacer tareas, dibujar, planificar y tomar notas. Los artistas los utilizan para realizar bocetos rápidos y sombreados detallados. Como las marcas de lápiz se pueden borrar, son fáciles de usar para los principiantes.",
-      "script_hr": "Olovke se koriste za domaće zadaće, crtanje, planiranje i bilježenje. Umjetnici ih koriste za brze skice i detaljno sjenčanje. Budući da se tragovi olovke mogu obrisati, oni su lakši za početnike.",
-      "script_bs": "Olovke se koriste za domaće zadatke, crtanje, planiranje i bilježenje. Umjetnici ih koriste za brze skice i detaljno sjenčanje. Pošto se tragovi olovkom mogu izbrisati, lakši su za početnike.",
-      "script_sr": "Olovke se koriste za domaće zadatke, crtanje, planiranje i beleženje. Umetnici ih koriste za brze skice i detaljno senčenje. Pošto se tragovi olovkom mogu izbrisati, lakši su za početnike.",
-      "script_cs": "Tužky se používají pro domácí úkoly, kreslení, plánování a psaní poznámek. Umělci je používají pro rychlé skici a detailní stínování. Protože značky tužkou lze vymazat, jsou pro začátečníky shovívavé.",
-      "script_pl": "Ołówek służy do odrabiania zadań domowych, rysowania, planowania i robienia notatek. Artyści używają ich do szybkich szkiców i szczegółowego cieniowania. Ponieważ ślady ołówka można usunąć, są one wyrozumiałe dla początkujących.",
-      "script_fi": "Kyniä käytetään kotitehtäviin, piirtämiseen, suunnitteluun ja muistiinpanojen tekemiseen. Taiteilijat käyttävät niitä nopeisiin luonnoksiin ja yksityiskohtaiseen varjostukseen. Koska kynäjäljet ​​voidaan poistaa, ne ovat anteeksiantavia aloittelijoille.",
-      "script_sk": "Ceruzky sa používajú na domáce úlohy, kreslenie, plánovanie a písanie poznámok. Umelci ich používajú na rýchle skice a detailné tieňovanie. Pretože značky ceruzkou sa dajú vymazať, sú pre začiatočníkov zhovievavé.",
-      "script_da": "Blyanter bruges til lektier, tegning, planlægning og noter. Kunstnere bruger dem til hurtige skitser og detaljerede skygger. Fordi blyantmærker kan slettes, er de tilgivende for begyndere.",
+      "script_en": "Pencils are used for homework, drawing, planning, and taking notes. Artists use them for quick sketches and detailed shading. Because pencil marks can be erased, they are forgiving for beginners. Never point a pencil at your eyes or at another person.",
+      "script_de": "Bleistifte werden für Hausaufgaben, Zeichnen, Planen und Notizen verwendet. Künstler nutzen sie für schnelle Skizzen und detaillierte Schattierungen. Da Bleistiftstriche gelöscht werden können, sind sie auch für Anfänger fehlerverzeihend. Richte einen Bleistift niemals auf deine Augen oder auf eine andere Person.",
+      "script_it": "Le matite vengono utilizzate per i compiti, per disegnare, per pianificare e per prendere appunti. Gli artisti li usano per schizzi rapidi e ombreggiature dettagliate. Poiché i segni della matita possono essere cancellati, perdonano i principianti. Non puntare mai una matita verso i tuoi occhi o verso un'altra persona.",
+      "script_fr": "Les crayons sont utilisés pour les devoirs, le dessin, la planification et la prise de notes. Les artistes les utilisent pour des croquis rapides et des ombrages détaillés. Parce que les marques de crayon peuvent être effacées, elles pardonnent aux débutants. Ne pointe jamais un crayon vers tes yeux ou vers une autre personne.",
+      "script_es": "Los lápices se utilizan para hacer tareas, dibujar, planificar y tomar notas. Los artistas los utilizan para realizar bocetos rápidos y sombreados detallados. Como las marcas de lápiz se pueden borrar, son fáciles de usar para los principiantes. Nunca apuntes un lápiz hacia tus ojos ni hacia otra persona.",
+      "script_hr": "Olovke se koriste za domaće zadaće, crtanje, planiranje i bilježenje. Umjetnici ih koriste za brze skice i detaljno sjenčanje. Budući da se tragovi olovke mogu obrisati, oni su lakši za početnike. Nikada ne uperi olovku u svoje oči ili u drugu osobu.",
+      "script_bs": "Olovke se koriste za domaće zadatke, crtanje, planiranje i bilježenje. Umjetnici ih koriste za brze skice i detaljno sjenčanje. Pošto se tragovi olovkom mogu izbrisati, lakši su za početnike. Nikada ne uperi olovku u svoje oči ili u drugu osobu.",
+      "script_sr": "Olovke se koriste za domaće zadatke, crtanje, planiranje i beleženje. Umetnici ih koriste za brze skice i detaljno senčenje. Pošto se tragovi olovkom mogu izbrisati, lakši su za početnike. Nikada ne uperi olovku u svoje oči ili u drugu osobu.",
+      "script_cs": "Tužky se používají pro domácí úkoly, kreslení, plánování a psaní poznámek. Umělci je používají pro rychlé skici a detailní stínování. Protože značky tužkou lze vymazat, jsou pro začátečníky shovívavé. Nikdy nemiř tužkou do svých očí ani na jiného člověka.",
+      "script_pl": "Ołówek służy do odrabiania zadań domowych, rysowania, planowania i robienia notatek. Artyści używają ich do szybkich szkiców i szczegółowego cieniowania. Ponieważ ślady ołówka można usunąć, są one wyrozumiałe dla początkujących. Nigdy nie celuj ołówkiem w swoje oczy ani w inną osobę.",
+      "script_fi": "Kyniä käytetään kotitehtäviin, piirtämiseen, suunnitteluun ja muistiinpanojen tekemiseen. Taiteilijat käyttävät niitä nopeisiin luonnoksiin ja yksityiskohtaiseen varjostukseen. Koska kynäjäljet ​​voidaan poistaa, ne ovat anteeksiantavia aloittelijoille. Älä koskaan osoita kynällä silmiäsi tai toista ihmistä kohti.",
+      "script_sk": "Ceruzky sa používajú na domáce úlohy, kreslenie, plánovanie a písanie poznámok. Umelci ich používajú na rýchle skice a detailné tieňovanie. Pretože značky ceruzkou sa dajú vymazať, sú pre začiatočníkov zhovievavé. Nikdy nemierni ceruzkou do svojich očí ani na iného človeka.",
+      "script_da": "Blyanter bruges til lektier, tegning, planlægning og noter. Kunstnere bruger dem til hurtige skitser og detaljerede skygger. Fordi blyantmærker kan slettes, er de tilgivende for begyndere. Ret aldrig en blyant mod dine øjne eller en anden person.",
       "images": [
         "uses.webp",
         "uses_2.webp",
         "uses_3.webp"
-      ]
+      ],
+      "script_hi": "पेंसिल का उपयोग होमवर्क, ड्राइंग, योजना बनाने और नोट्स लेने के लिए किया जाता है। कलाकार इनका उपयोग त्वरित रेखाचित्र और विस्तृत छायांकन के लिए करते हैं। क्योंकि पेंसिल के निशान मिटाए जा सकते हैं, वे शुरुआती लोगों के लिए क्षमा योग्य हैं। पेंसिल को कभी अपनी आँखों या किसी दूसरे व्यक्ति की ओर न रखें।",
+      "script_ru": "Карандаши используются для выполнения домашних заданий, рисования, планирования и заметок. Художники используют их для быстрых набросков и детальной штриховки. Поскольку карандашные пометки можно стереть, они просты для новичков. Никогда не направляй карандаш в свои глаза или на другого человека.",
+      "script_pt": "Os lápis são utilizados para trabalhos de casa, desenhos, planeamento e anotações. Os artistas utilizam-nos para esboços rápidos e sombreado detalhado. Como as marcas de lápis podem ser apagadas, perdoam os principiantes. Nunca apontes um lápis para os teus olhos nem para outra pessoa."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लकड़ी की पेंसिलें, यांत्रिक पेंसिलें और रंगीन पेंसिलें हैं। डिजिटल स्टाइलस कलाकारों को टैबलेट पर चित्र बनाने देते हैं। नए उपकरणों के साथ भी, साधारण पेंसिल पसंदीदा बनी हुई है।",
+      "script_ru": "Сегодня существуют деревянные карандаши, механические карандаши и цветные карандаши. Цифровые стилусы позволяют художникам рисовать на планшетах. Даже с новыми инструментами простой карандаш остается любимым.",
+      "script_pt": "Hoje existem lápis de madeira, lapiseiras e lápis de cor. As canetas digitais permitem que os artistas desenhem em tablets. Mesmo com novas ferramentas, o lápis simples continua a ser o favorito."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Grafit",
           "label_fi": "Grafiitti",
           "label_sk": "Grafit",
-          "label_da": "Grafit"
+          "label_da": "Grafit",
+          "label_hi": "सीसा",
+          "label_ru": "Графит",
+          "label_pt": "Grafite"
         },
         {
           "id": "ink",
@@ -171,7 +192,10 @@
           "label_pl": "Atrament",
           "label_fi": "Muste",
           "label_sk": "Atrament",
-          "label_da": "Blæk"
+          "label_da": "Blæk",
+          "label_hi": "आईएनके",
+          "label_ru": "Чернила",
+          "label_pt": "Tinta"
         },
         {
           "id": "water",
@@ -187,9 +211,15 @@
           "label_pl": "Woda",
           "label_fi": "Vesi",
           "label_sk": "Voda",
-          "label_da": "Vand"
+          "label_da": "Vand",
+          "label_hi": "पानी",
+          "label_ru": "Вода",
+          "label_pt": "Água"
         }
-      ]
+      ],
+      "question_hi": "पेंसिल के अंदर क्या है?",
+      "question_ru": "Что находится внутри карандаша?",
+      "question_pt": "O que está dentro de um lápis?"
     },
     {
       "id": "eraser",
@@ -222,7 +252,10 @@
           "label_pl": "Gumka",
           "label_fi": "Pyyhekumi",
           "label_sk": "Guma",
-          "label_da": "Et viskelæder"
+          "label_da": "Et viskelæder",
+          "label_hi": "एक इरेज़र",
+          "label_ru": "Ластик",
+          "label_pt": "Uma borracha"
         },
         {
           "id": "ruler",
@@ -238,7 +271,10 @@
           "label_pl": "Władca",
           "label_fi": "Hallitsija",
           "label_sk": "Vládca",
-          "label_da": "En lineal"
+          "label_da": "En lineal",
+          "label_hi": "एक शासक",
+          "label_ru": "Правитель",
+          "label_pt": "Um governante"
         },
         {
           "id": "brush",
@@ -254,9 +290,15 @@
           "label_pl": "Pędzel",
           "label_fi": "Sivellin",
           "label_sk": "Maliarsky štetec",
-          "label_da": "En malerpensel"
+          "label_da": "En malerpensel",
+          "label_hi": "एक तूलिका",
+          "label_ru": "Кисть",
+          "label_pt": "Um pincel"
         }
-      ]
+      ],
+      "question_hi": "पेंसिल के निशान क्या हटाते हैं?",
+      "question_ru": "Что удаляет следы карандаша?",
+      "question_pt": "O que remove as marcas de lápis?"
     },
     {
       "id": "tool",
@@ -289,7 +331,10 @@
           "label_pl": "Temperówka",
           "label_fi": "Teroitin",
           "label_sk": "Orezávatko",
-          "label_da": "En skærper"
+          "label_da": "En skærper",
+          "label_hi": "तेज़ करनेवाला",
+          "label_ru": "Точилка",
+          "label_pt": "Um apontador"
         },
         {
           "id": "stapler",
@@ -305,7 +350,10 @@
           "label_pl": "Zszywacz",
           "label_fi": "Nitoja",
           "label_sk": "Zošívačka",
-          "label_da": "En hæftemaskine"
+          "label_da": "En hæftemaskine",
+          "label_hi": "एक स्टेपलर",
+          "label_ru": "Степлер",
+          "label_pt": "Um agrafador"
         },
         {
           "id": "scissors",
@@ -321,9 +369,17 @@
           "label_pl": "Nożyczki",
           "label_fi": "Sakset",
           "label_sk": "Nožnice",
-          "label_da": "Saks"
+          "label_da": "Saks",
+          "label_hi": "कैंची",
+          "label_ru": "Ножницы",
+          "label_pt": "Tesouras"
         }
-      ]
+      ],
+      "question_hi": "पेंसिल को कौन तेज़ रखता है?",
+      "question_ru": "Что сохраняет карандаш острым?",
+      "question_pt": "O que mantém um lápis afiado?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

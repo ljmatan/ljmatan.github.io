@@ -7,7 +7,7 @@
   "title_de": "Pfirsiche",
   "title_it": "Pesche",
   "title_fr": "Pêches",
-  "title_es": "melocotones",
+  "title_es": "Melocotones",
   "title_hr": "Breskve",
   "title_bs": "Breskve",
   "title_sr": "Breskve",
@@ -16,6 +16,9 @@
   "title_fi": "Persikat",
   "title_sk": "Broskyne",
   "title_da": "Ferskner",
+  "title_hi": "आड़ू",
+  "title_ru": "Персики",
+  "title_pt": "Pêssegos",
   "scenes": [
     {
       "id": "intro",
@@ -24,19 +27,22 @@
       "script_it": "Oggi parleremo delle pesche. Le pesche sono frutti morbidi e dolci con la buccia pelosa e un grosso nocciolo al centro. La loro polpa succosa li rende uno dei frutti estivi preferiti.",
       "script_fr": "Aujourd'hui, nous allons en apprendre davantage sur les pêches. Les pêches sont des fruits doux et sucrés avec une peau pelucheuse et un gros noyau au milieu. Leur chair juteuse en fait un fruit d’été apprécié.",
       "script_es": "Hoy vamos a aprender sobre los melocotones. Los melocotones son frutas suaves y dulces con piel peluda y un hueso grande en el medio. Su pulpa jugosa los convierte en la fruta favorita del verano.",
-      "script_hr": "Danas ćemo učiti o breskvama. Breskve su mekane, slatke voćke s zamagljenom korom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim ljetnim voćem.",
-      "script_bs": "Danas ćemo učiti o breskvama. Breskve su mekani, slatki plodovi sa mekanom kožom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim ljetnim voćem.",
-      "script_sr": "Danas ćemo naučiti o breskvama. Breskve su meko, slatko voće sa nejasnom kožom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim letnjim voćem.",
-      "script_cs": "Dnes se budeme učit o broskvích. Broskve jsou měkké, sladké plody s rozmazanou slupkou a velkou peckou uprostřed. Jejich šťavnatá dužina z nich dělá oblíbené letní ovoce.",
+      "script_hr": "Danas ćemo učiti o breskvama. Breskve su mekane, slatke voćke s maljavom kožom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim ljetnim voćem.",
+      "script_bs": "Danas ćemo učiti o breskvama. Breskve su mekani, slatki plodovi sa maljavom kožom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim ljetnim voćem.",
+      "script_sr": "Danas ćemo naučiti o breskvama. Breskve su meko, slatko voće sa maljavom kožom i velikom košticom u sredini. Njihovo sočno meso čini ih omiljenim letnjim voćem.",
+      "script_cs": "Dnes se budeme učit o broskvích. Broskve jsou měkké, sladké plody s chlupatou slupkou a velkou peckou uprostřed. Jejich šťavnatá dužina z nich dělá oblíbené letní ovoce.",
       "script_pl": "Dzisiaj będziemy uczyć się o brzoskwiniach. Brzoskwinie to miękkie, słodkie owoce z puszystą skórką i dużym pestką pośrodku. Dzięki soczystemu miąższowi są ulubionym letnim owocem.",
-      "script_fi": "Tänään opimme persikoista. Persikat ovat pehmeitä, makeita hedelmiä, joissa on sumea kuori ja suuri kivi keskellä. Niiden mehukas hedelmäliha tekee niistä kesän suosikkihedelmiä.",
-      "script_sk": "Dnes sa dozvieme niečo o broskyniach. Broskyne sú mäkké, sladké ovocie s rozmazanou šupkou a veľkou kôstkou uprostred. Ich šťavnatá dužina z nich robí obľúbené letné ovocie.",
-      "script_da": "I dag skal vi lære om ferskner. Fersken er bløde, søde frugter med uklar hud og en stor sten i midten. Deres saftige kød gør dem til en favorit sommerfrugt.",
+      "script_fi": "Tänään opimme persikoista. Persikat ovat pehmeitä, makeita hedelmiä, joissa on nukkainen kuori ja suuri kivi keskellä. Niiden mehukas hedelmäliha tekee niistä kesän suosikkihedelmiä.",
+      "script_sk": "Dnes sa dozvieme niečo o broskyniach. Broskyne sú mäkké, sladké ovocie s chlpatou šupkou a veľkou kôstkou uprostred. Ich šťavnatá dužina z nich robí obľúbené letné ovocie.",
+      "script_da": "I dag skal vi lære om ferskner. Fersken er bløde, søde frugter med dunet hud og en stor sten i midten. Deres saftige kød gør dem til en favorit sommerfrugt.",
       "images": [
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम आड़ू के बारे में जानने जा रहे हैं। आड़ू नरम, मीठे फल होते हैं जिनकी त्वचा रोयेंदार होती है और बीच में एक बड़ी गुठली होती है। उनका रसदार गूदा उन्हें गर्मियों का पसंदीदा फल बनाता है।",
+      "script_ru": "Сегодня мы познакомимся с персиками. Персики — мягкие, сладкие плоды с бархатистой кожицей и большой косточкой в середине. Их сочная мякоть делает их любимыми летними фруктами.",
+      "script_pt": "Hoje vamos aprender sobre os pêssegos. Os pêssegos são frutos macios e doces, com uma casca felpuda e um grande caroço no meio. A sua polpa suculenta faz deles uma fruta favorita do verão."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "आड़ू सबसे पहले चीन में उगाए गए, जहां हजारों सालों से लोग इन्हें उगाते रहे हैं। यात्री आड़ू के पेड़ों को व्यापार मार्गों से फारस, यूरोप और अमेरिका तक ले गए। आज आड़ू कई गर्म, धूप वाले क्षेत्रों में उगाए जाते हैं।",
+      "script_ru": "Персики впервые выросли в Китае, где люди выращивали их на протяжении тысячелетий. Путешественники везли персиковые деревья по торговым путям в Персию, Европу и Америку. Сегодня персики выращивают во многих теплых и солнечных регионах.",
+      "script_pt": "Os pêssegos cresceram pela primeira vez na China, onde as pessoas os cultivam há milhares de anos. Os viajantes transportavam pessegueiros ao longo das rotas comerciais para a Pérsia, Europa e Américas. Hoje os pêssegos são cultivados em muitas regiões quentes e soalheiras."
     },
     {
       "id": "growth",
@@ -78,28 +87,34 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "एक आड़ू का पेड़ वसंत ऋतु में गुलाबी फूलों के साथ खिलता है। मधुमक्खियाँ फूलों को परागित करने में मदद करती हैं, और छोटे हरे आड़ू उगने लगते हैं। गर्मियों में वे फूल जाते हैं, नरम हो जाते हैं और पीले, नारंगी या लाल हो जाते हैं।",
+      "script_ru": "Персиковое дерево цветет весной розовыми цветами. Пчелы помогают опылять цветы, и начинают расти маленькие зеленые персики. Летом они набухают, размягчаются и становятся желтыми, оранжевыми или красными.",
+      "script_pt": "Um pessegueiro floresce na primavera com flores cor-de-rosa. As abelhas ajudam a polinizar as flores e começam a crescer pequenos pêssegos verdes. Durante o verão, incham, amolecem e ficam amarelos, laranja ou vermelhos."
     },
     {
       "id": "varieties",
       "script_en": "There are many kinds of peach. Some have white flesh and are very sweet, while others have yellow flesh with a little more tang. Peaches can also be clingstone, where the fruit sticks to the stone, or freestone, where it comes away easily.",
       "script_de": "Es gibt viele Arten von Pfirsichen. Einige haben weißes Fruchtfleisch und sind sehr süß, während andere gelbes Fruchtfleisch mit etwas mehr Geschmack haben. Pfirsiche können auch Clingstone-Pfirsiche sein, bei denen die Frucht am Stein klebt, oder Freestone-Pfirsiche, bei denen sie sich leicht lösen lässt.",
       "script_it": "Esistono molti tipi di pesca. Alcuni hanno la polpa bianca e sono molto dolci, mentre altri hanno la polpa gialla con un sapore leggermente più piccante. Le pesche possono anche essere con nocciolo, dove il frutto si attacca al nocciolo, o con nocciolo, dove si stacca facilmente.",
-      "script_fr": "Il existe de nombreuses sortes de pêches. Certains ont une chair blanche et sont très sucrés, tandis que d’autres ont une chair jaune avec un peu plus de piquant. Les pêches peuvent également être à noyau adhérent, où le fruit adhère au noyau, ou à pierre de taille, où il se détache facilement.",
-      "script_es": "Hay muchos tipos de melocotón. Algunos tienen pulpa blanca y son muy dulces, mientras que otros tienen pulpa amarilla con un poco más de sabor. Los melocotones también pueden ser clingstone, donde la fruta se adhiere al hueso, o piedra caliza, donde se desprende fácilmente.",
-      "script_hr": "Postoji mnogo vrsta breskvi. Neki imaju bijelo meso i vrlo su slatki, dok drugi imaju žuto meso s malo više okusa. Breskve također mogu biti s košticom, gdje se voće lijepi za košticu, ili s košticom, gdje se lako odvaja.",
-      "script_bs": "Postoji mnogo vrsta breskvi. Neki imaju bijelo meso i veoma su slatki, dok drugi imaju žuto meso sa nešto više arome. Breskve se takođe mogu koštiti, gdje se plod lijepi za košticu, ili koštunjavati, gdje se lako odvajaju.",
-      "script_sr": "Postoji mnogo vrsta breskvi. Neki imaju belo meso i veoma su slatki, dok drugi imaju žuto meso sa malo više ukusa. Breskve se mogu i koštiti, gde se plod lepi za košticu, ili koštiće, gde se lako odvajaju.",
+      "script_fr": "Il existe de nombreuses sortes de pêches. Certaines ont une chair blanche et sont très sucrées, tandis que d'autres ont une chair jaune un peu plus acidulée. Les pêches peuvent également être à noyau adhérent, où le fruit adhère au noyau, ou à noyau libre, où il se détache facilement.",
+      "script_es": "Hay muchos tipos de melocotón. Algunos tienen pulpa blanca y son muy dulces, mientras que otros tienen pulpa amarilla con un poco más de sabor. Los melocotones también pueden tener el hueso adherido, cuando la fruta se pega a él, o el hueso libre, cuando se separa fácilmente.",
+      "script_hr": "Postoji mnogo vrsta breskvi. Neke imaju bijelo meso i vrlo su slatke, dok druge imaju žuto meso s malo više okusa. Breskve mogu biti sorte kod kojih se meso čvrsto drži koštice ili sorte kod kojih se koštica lako odvaja.",
+      "script_bs": "Postoji mnogo vrsta breskvi. Neke imaju bijelo meso i veoma su slatke, dok druge imaju žuto meso sa nešto više arome. Breskve mogu biti sorte kod kojih se plod čvrsto drži koštice ili sorte kod kojih se koštica lako odvaja.",
+      "script_sr": "Postoji mnogo vrsta breskvi. Neke imaju belo meso i veoma su slatke, dok druge imaju žuto meso sa malo više ukusa. Breskve mogu biti sorte kod kojih se plod čvrsto drži koštice ili sorte kod kojih se koštica lako odvaja.",
       "script_cs": "Existuje mnoho druhů broskví. Některé mají bílou dužinu a jsou velmi sladké, zatímco jiné mají dužinu žlutou s trochu více řízem. Broskve mohou být také clingstone, kde se ovoce lepí na pecku, nebo freestone, kde se snadno uvolní.",
       "script_pl": "Istnieje wiele rodzajów brzoskwiń. Niektóre mają biały miąższ i są bardzo słodkie, podczas gdy inne mają żółty miąższ z nieco większym posmakiem. Brzoskwinie mogą być również kamieniami przylegającymi, gdzie owoce przyklejają się do pestek, lub wolnostojącymi, skąd łatwo odchodzą.",
       "script_fi": "Persikoita on monenlaisia. Joillakin on valkoinen liha ja ne ovat erittäin makeita, kun taas toisilla on keltainen liha, jossa on hieman kirpeää. Persikat voivat olla myös kiveä, jossa hedelmä tarttuu kiveen, tai vapaakiveä, josta se irtoaa helposti.",
-      "script_sk": "Existuje veľa druhov broskýň. Niektoré majú bielu dužinu a sú veľmi sladké, zatiaľ čo iné majú žlté mäso s trochou štipľavejšej chuti. Broskyne môžu byť aj kôstkové, kde sa ovocie prilepí na kôstku, alebo kôstkové, kde sa ľahko uvoľní.",
+      "script_sk": "Existuje veľa druhov broskýň. Niektoré majú bielu dužinu a sú veľmi sladké, zatiaľ čo iné majú žlté mäso s trochou výraznejšej chuti. Broskyne môžu byť aj kôstkové, keď sa dužina prilepí na kôstku, alebo voľnokôstkové, keď sa kôstka ľahko oddelí.",
       "script_da": "Der er mange slags fersken. Nogle har hvidt kød og er meget søde, mens andre har gult kød med lidt mere tang. Fersken kan også være clingstone, hvor frugten klæber til stenen, eller freestone, hvor den let kommer væk.",
       "images": [
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "आड़ू कई प्रकार के होते हैं। कुछ का गूदा सफ़ेद और बहुत मीठा होता है, जबकि अन्य का गूदा पीला और थोड़ा अधिक स्वादिष्ट होता है। आड़ू की कुछ किस्मों में गुठली फल से चिपकी रहती है, और कुछ में वह आसानी से अलग हो जाती है।",
+      "script_ru": "Существует много сортов персика. У некоторых мякоть белая и очень сладкая, а у других мякоть жёлтая с чуть более ярким вкусом. Персики также могут быть с неотделяющейся косточкой, когда мякоть прилипает к ней, или с отделяющейся косточкой, когда она легко отделяется.",
+      "script_pt": "Existem muitos tipos de pêssego. Alguns têm polpa branca e são muito doces, enquanto outros têm polpa amarela com um pouco mais de sabor. Os pêssegos podem ter o caroço aderente, quando a fruta se cola a ele, ou o caroço solto, quando sai facilmente."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में, आड़ू को ताजा खाया जाता है या फलों के सलाद और दही में मिलाया जाता है। उन्हें पाई और टुकड़ों में पकाया जा सकता है, जैम में पकाया जा सकता है, या स्मूदी में मिश्रित किया जा सकता है। पका हुआ आड़ू मुलायम, सुगंधित और रस से भरपूर होता है।",
+      "script_ru": "На кухне персики едят свежими или добавляют во фруктовые салаты и йогурты. Их можно испечь в пироги и крошки, приготовить варенье или смешать с коктейлями. Спелый персик мягкий, ароматный и полный сока.",
+      "script_pt": "Na cozinha, os pêssegos são consumidos frescos ou adicionados a saladas de fruta e iogurtes. Podem ser assados em tartes e crumbles, cozidos em geleia ou misturados em batidos. Um pêssego maduro é macio, perfumado e cheio de sumo."
     }
   ],
   "quiz": [
@@ -144,52 +162,64 @@
         {
           "id": "fuzzy",
           "label_en": "It is soft and fuzzy",
-          "label_de": "Es ist weich und flauschig",
-          "label_it": "È morbido e sfocato",
-          "label_fr": "C'est doux et flou",
-          "label_es": "es suave y peluda",
-          "label_hr": "Mekana je i nejasna",
-          "label_bs": "Mekana je i nejasna",
-          "label_sr": "Meka je i nejasna",
-          "label_cs": "Je měkký a chlupatý",
-          "label_pl": "Jest miękki i puszysty",
-          "label_fi": "Se on pehmeä ja sumea",
-          "label_sk": "Je mäkký a rozmazaný",
-          "label_da": "Den er blød og uklar"
+          "label_de": "Es ist weich und flaumig",
+          "label_it": "È morbida e pelosa",
+          "label_fr": "Elle est douce et duveteuse",
+          "label_es": "Es suave y peluda",
+          "label_hr": "Mekana je i maljava",
+          "label_bs": "Mekana je i maljava",
+          "label_sr": "Meka je i maljava",
+          "label_cs": "Je měkká a chlupatá",
+          "label_pl": "Jest miękka i puszysta",
+          "label_fi": "Se on pehmeä ja nukkainen",
+          "label_sk": "Je mäkká a chlpatá",
+          "label_da": "Den er blød og dunet",
+          "label_hi": "यह नरम और रोयेंदार है",
+          "label_ru": "Она мягкая и бархатистая",
+          "label_pt": "É macia e felpuda"
         },
         {
           "id": "scaly",
           "label_en": "It is covered in scales",
           "label_de": "Es ist mit Schuppen bedeckt",
-          "label_it": "È ricoperto di scaglie",
-          "label_fr": "Il est couvert d'écailles",
-          "label_es": "Está cubierto de escamas",
-          "label_hr": "Prekriven je ljuskama",
+          "label_it": "È ricoperta di squame",
+          "label_fr": "Elle est couverte d'écailles",
+          "label_es": "Está cubierta de escamas",
+          "label_hr": "Prekrivena je ljuskama",
           "label_bs": "Prekrivena je ljuskama",
           "label_sr": "Prekrivena je ljuskama",
-          "label_cs": "Je pokryta šupinami",
-          "label_pl": "Jest pokryty łuskami",
+          "label_cs": "Je pokrytá šupinami",
+          "label_pl": "Jest pokryta łuskami",
           "label_fi": "Se on suomujen peitossa",
           "label_sk": "Je pokrytá šupinami",
-          "label_da": "Den er dækket af skæl"
+          "label_da": "Den er dækket af skæl",
+          "label_hi": "यह शल्कों से ढका हुआ है",
+          "label_ru": "Она покрыта чешуёй",
+          "label_pt": "Está coberta de escamas"
         },
         {
           "id": "hard",
           "label_en": "It is hard like a shell",
           "label_de": "Es ist hart wie eine Muschel",
-          "label_it": "È duro come una conchiglia",
-          "label_fr": "C'est dur comme une coquille",
-          "label_es": "es duro como una concha",
-          "label_hr": "Tvrd je poput školjke",
-          "label_bs": "Tvrda je kao školjka",
-          "label_sr": "Teško je kao školjka",
-          "label_cs": "Je tvrdý jako ulita",
-          "label_pl": "Jest twardy jak skorupa",
+          "label_it": "È dura come un guscio",
+          "label_fr": "Elle est dure comme une coquille",
+          "label_es": "Es dura como una concha",
+          "label_hr": "Tvrda je poput školjke",
+          "label_bs": "Tvrda je poput školjke",
+          "label_sr": "Tvrda je poput školjke",
+          "label_cs": "Je tvrdá jako ulita",
+          "label_pl": "Jest twarda jak skorupa",
           "label_fi": "Se on kova kuin kuori",
-          "label_sk": "Je tvrdý ako mušľa",
-          "label_da": "Det er hårdt som en skal"
+          "label_sk": "Je tvrdá ako mušľa",
+          "label_da": "Den er hård som en skal",
+          "label_hi": "यह शंख के समान कठोर होता है",
+          "label_ru": "Она твёрдая, как раковина",
+          "label_pt": "É dura como uma concha"
         }
-      ]
+      ],
+      "question_hi": "आड़ू की त्वचा के बारे में क्या खास है?",
+      "question_ru": "Что особенного в кожуре персика?",
+      "question_pt": "O que tem de especial a pele de um pêssego?"
     },
     {
       "id": "stone",
@@ -211,18 +241,21 @@
         {
           "id": "stone",
           "label_en": "A large stone",
-          "label_de": "Ein großer Stein",
-          "label_it": "Una grande pietra",
-          "label_fr": "Une grosse pierre",
-          "label_es": "una piedra grande",
-          "label_hr": "Veliki kamen",
-          "label_bs": "Veliki kamen",
-          "label_sr": "Veliki kamen",
-          "label_cs": "Velký kámen",
-          "label_pl": "Duży kamień",
+          "label_de": "Ein großer Kern",
+          "label_it": "Un grande nocciolo",
+          "label_fr": "Un gros noyau",
+          "label_es": "Un hueso grande",
+          "label_hr": "Velika koštica",
+          "label_bs": "Velika koštica",
+          "label_sr": "Velika koštica",
+          "label_cs": "Velká pecka",
+          "label_pl": "Duża pestka",
           "label_fi": "Iso kivi",
-          "label_sk": "Veľký kameň",
-          "label_da": "En stor sten"
+          "label_sk": "Veľká kôstka",
+          "label_da": "En stor sten",
+          "label_hi": "एक बड़ी गुठली",
+          "label_ru": "Большая косточка",
+          "label_pt": "Um caroço grande"
         },
         {
           "id": "water",
@@ -238,7 +271,10 @@
           "label_pl": "Basen z wodą",
           "label_fi": "Vesiallas",
           "label_sk": "Bazén s vodou",
-          "label_da": "En pøl af vand"
+          "label_da": "En pøl af vand",
+          "label_hi": "पानी का एक तालाब",
+          "label_ru": "Бассейн с водой",
+          "label_pt": "Uma piscina de água"
         },
         {
           "id": "seeds",
@@ -254,9 +290,15 @@
           "label_pl": "Na zewnątrz drobne nasiona",
           "label_fi": "Ulkopuolella pieniä siemeniä",
           "label_sk": "Zvonku drobné semienka",
-          "label_da": "Små frø udenpå"
+          "label_da": "Små frø udenpå",
+          "label_hi": "बाहर छोटे-छोटे बीज",
+          "label_ru": "Крошечные семена снаружи",
+          "label_pt": "Pequenas sementes do lado de fora"
         }
-      ]
+      ],
+      "question_hi": "आड़ू के बीच में क्या है?",
+      "question_ru": "Что находится в середине персика?",
+      "question_pt": "O que está no meio de um pêssego?"
     },
     {
       "id": "origin",
@@ -289,7 +331,10 @@
           "label_pl": "W Chinach",
           "label_fi": "Kiinassa",
           "label_sk": "v Číne",
-          "label_da": "I Kina"
+          "label_da": "I Kina",
+          "label_hi": "चाइना में",
+          "label_ru": "В Китае",
+          "label_pt": "Na China"
         },
         {
           "id": "arctic",
@@ -305,7 +350,10 @@
           "label_pl": "W Arktyce",
           "label_fi": "Arktisella alueella",
           "label_sk": "V Arktíde",
-          "label_da": "I Arktis"
+          "label_da": "I Arktis",
+          "label_hi": "आर्कटिक में",
+          "label_ru": "В Арктике",
+          "label_pt": "No Ártico"
         },
         {
           "id": "australia",
@@ -321,9 +369,17 @@
           "label_pl": "W Australii",
           "label_fi": "Australiassa",
           "label_sk": "V Austrálii",
-          "label_da": "I Australien"
+          "label_da": "I Australien",
+          "label_hi": "ऑस्ट्रेलिया मै",
+          "label_ru": "В Австралии",
+          "label_pt": "Na Austrália"
         }
-      ]
+      ],
+      "question_hi": "आड़ू सबसे पहले कहाँ उगे?",
+      "question_ru": "Где впервые выросли персики?",
+      "question_pt": "Onde cresceram primeiro os pêssegos?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

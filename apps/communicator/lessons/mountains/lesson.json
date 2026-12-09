@@ -16,6 +16,9 @@
   "title_fi": "Vuoret",
   "title_sk": "Hory",
   "title_da": "Bjerge",
+  "title_hi": "पहाड़",
+  "title_ru": "Горы",
+  "title_pt": "Montanhas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम पहाड़ों के बारे में जानने जा रहे हैं। पर्वत भूमि का एक बहुत ऊँचा टुकड़ा है जिसके किनारे खड़ी हैं। पर्वत अपने चारों ओर की भूमि से ऊपर उठे हुए हैं और अक्सर चट्टानी चोटियाँ होती हैं।",
+      "script_ru": "Сегодня мы будем изучать горы. Гора – это очень высокий участок земли с крутыми склонами. Горы возвышаются над окружающей местностью и часто имеют скалистые вершины.",
+      "script_pt": "Hoje vamos aprender sobre as montanhas. Uma montanha é um pedaço de terra muito alto com encostas íngremes. As montanhas elevam-se acima da terra que as rodeia e têm frequentemente picos rochosos."
     },
     {
       "id": "forming",
@@ -57,7 +63,10 @@
         "forming.webp",
         "forming_2.webp",
         "forming_3.webp"
-      ]
+      ],
+      "script_hi": "पर्वतों का निर्माण लाखों वर्षों में होता है। जब पृथ्वी की पपड़ी के टुकड़े टकराते हैं तो कुछ ऊपर की ओर धकेल दिए जाते हैं। अन्य ज्वालामुखी या हवा और बर्फ द्वारा ज़मीन को घिसने से बनते हैं।",
+      "script_ru": "Горы формируются миллионы лет. Некоторые из них выталкиваются вверх при столкновении кусков земной коры. Другие созданы вулканами или ветром и льдом, разрушающим землю.",
+      "script_pt": "As montanhas formam-se ao longo de milhões de anos. Alguns são empurrados para cima quando pedaços da crosta terrestre colidem. Outros são feitos pelos vulcões ou pelo vento e pelo gelo que desgastam a terra."
     },
     {
       "id": "life",
@@ -78,7 +87,10 @@
         "life.webp",
         "life_2.webp",
         "life_3.webp"
-      ]
+      ],
+      "script_hi": "पहाड़ विशेष पौधों और जानवरों का घर हैं। पहाड़ी बकरियाँ खड़ी चट्टानों पर चढ़ती हैं, और चीलें ऊपर उठती हवा में उड़ती हैं। आप जितना ऊपर जाते हैं, यह उतना ही ठंडा और तेज़ होता जाता है।",
+      "script_ru": "Горы являются домом для особых растений и животных. Горные козлы карабкаются по крутым скалам, а орлы парят в восходящем воздухе. Чем выше поднимаешься, тем холоднее и ветренее становится.",
+      "script_pt": "As montanhas são o lar de plantas e animais especiais. As cabras montanhesas escalam rochas íngremes e as águias voam no ar ascendente. Quanto mais alto se sobe, mais frio e vento fica."
     },
     {
       "id": "climb",
@@ -99,7 +111,10 @@
         "climb.webp",
         "climb_2.webp",
         "climb_3.webp"
-      ]
+      ],
+      "script_hi": "लोग व्यायाम और रोमांच के लिए पहाड़ों पर चढ़ते हैं। पर्वतारोहियों को अच्छे जूते, गर्म कपड़े, पानी और एक मानचित्र की आवश्यकता होती है। उन्हें मौसम की जांच करनी चाहिए और कभी भी अकेले नहीं चढ़ना चाहिए।",
+      "script_ru": "Люди поднимаются в горы ради упражнений и приключений. Альпинистам нужны хорошие ботинки, теплая одежда, вода и карта. Им следует следить за погодой и никогда не подниматься в одиночку.",
+      "script_pt": "As pessoas escalam montanhas em busca de exercício e aventuras. Os escaladores precisam de boas botas, roupa quente, água e um mapa. Deveriam verificar o tempo e nunca subir sozinhos."
     },
     {
       "id": "water",
@@ -120,7 +135,10 @@
         "water.webp",
         "water_2.webp",
         "water_3.webp"
-      ]
+      ],
+      "script_hi": "पहाड़ पानी को बर्फ और बर्फ के रूप में संग्रहित करते हैं। जब यह पिघलता है, तो यह नदियों में बह जाता है जो कस्बों और खेतों को पानी देती है। पहाड़ों की देखभाल से हमारी जल आपूर्ति को सुरक्षित रखने में मदद मिलती है।",
+      "script_ru": "Горы хранят воду в виде снега и льда. Когда он тает, он попадает в реки, которые снабжают водой города и фермы. Забота о горах помогает защитить наши запасы воды.",
+      "script_pt": "As montanhas armazenam água sob a forma de neve e gelo. Quando derrete, corre para os rios que abastecem cidades e quintas. Cuidar das montanhas ajuda a proteger o nosso abastecimento de água."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Bardzo wysoki kawałek ziemi",
           "label_fi": "Erittäin korkea maa",
           "label_sk": "Veľmi vysoký pozemok",
-          "label_da": "Et meget højt stykke jord"
+          "label_da": "Et meget højt stykke jord",
+          "label_hi": "भूमि का एक बहुत ऊँचा टुकड़ा",
+          "label_ru": "Очень высокий участок земли",
+          "label_pt": "Um terreno muito alto"
         },
         {
           "id": "deep",
@@ -171,7 +192,10 @@
           "label_pl": "Głęboki ocean",
           "label_fi": "Syvä valtameri",
           "label_sk": "Hlboký oceán",
-          "label_da": "Et dybt hav"
+          "label_da": "Et dybt hav",
+          "label_hi": "एक गहरा सागर",
+          "label_ru": "Глубокий океан",
+          "label_pt": "Um oceano profundo"
         },
         {
           "id": "flat",
@@ -187,9 +211,15 @@
           "label_pl": "Płaskie pole",
           "label_fi": "Tasainen kenttä",
           "label_sk": "Rovné pole",
-          "label_da": "Et fladt felt"
+          "label_da": "Et fladt felt",
+          "label_hi": "एक समतल मैदान",
+          "label_ru": "Ровное поле",
+          "label_pt": "Um campo plano"
         }
-      ]
+      ],
+      "question_hi": "पहाड़ क्या है?",
+      "question_ru": "Что такое гора?",
+      "question_pt": "O que é uma montanha?"
     },
     {
       "id": "form",
@@ -222,7 +252,10 @@
           "label_pl": "Miliony lat",
           "label_fi": "Miljoonia vuosia",
           "label_sk": "Milióny rokov",
-          "label_da": "Millioner af år"
+          "label_da": "Millioner af år",
+          "label_hi": "लाखों वर्ष",
+          "label_ru": "Миллионы лет",
+          "label_pt": "Milhões de anos"
         },
         {
           "id": "days",
@@ -238,7 +271,10 @@
           "label_pl": "Kilka dni",
           "label_fi": "Muutama päivä",
           "label_sk": "Pár dní",
-          "label_da": "Et par dage"
+          "label_da": "Et par dage",
+          "label_hi": "कुछ दिन",
+          "label_ru": "Несколько дней",
+          "label_pt": "Alguns dias"
         },
         {
           "id": "hours",
@@ -254,9 +290,15 @@
           "label_pl": "Kilka godzin",
           "label_fi": "Muutama tunti",
           "label_sk": "Pár hodín",
-          "label_da": "Et par timer"
+          "label_da": "Et par timer",
+          "label_hi": "कुछ घंटे",
+          "label_ru": "Несколько часов",
+          "label_pt": "Algumas horas"
         }
-      ]
+      ],
+      "question_hi": "पर्वत बनने में कितना समय लगता है?",
+      "question_ru": "Сколько времени нужно, чтобы образовались горы?",
+      "question_pt": "Quanto tempo demoram as montanhas a formar-se?"
     },
     {
       "id": "gear",
@@ -289,7 +331,10 @@
           "label_pl": "Mapa, woda i ciepłe ubranie",
           "label_fi": "Kartta, vesi ja lämpimät vaatteet",
           "label_sk": "Mapu, vodu a teplé oblečenie",
-          "label_da": "Et kort, vand og varmt tøj"
+          "label_da": "Et kort, vand og varmt tøj",
+          "label_hi": "एक नक्शा, पानी और गर्म कपड़े",
+          "label_ru": "Карта, вода и теплая одежда.",
+          "label_pt": "Um mapa, água e roupa quente"
         },
         {
           "id": "tv",
@@ -305,7 +350,10 @@
           "label_pl": "Telewizor",
           "label_fi": "Televisio",
           "label_sk": "Televízor",
-          "label_da": "Et fjernsyn"
+          "label_da": "Et fjernsyn",
+          "label_hi": "एक टेलीविजन",
+          "label_ru": "Телевизор",
+          "label_pt": "Uma televisão"
         },
         {
           "id": "boat",
@@ -321,9 +369,17 @@
           "label_pl": "Łódź",
           "label_fi": "Vene",
           "label_sk": "Loďka",
-          "label_da": "En båd"
+          "label_da": "En båd",
+          "label_hi": "एक नाव",
+          "label_ru": "Лодка",
+          "label_pt": "Um barco"
         }
-      ]
+      ],
+      "question_hi": "पर्वतारोहियों को क्या लेना चाहिए?",
+      "question_ru": "Что нужно взять с собой альпинистам?",
+      "question_pt": "O que devem levar os escaladores?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

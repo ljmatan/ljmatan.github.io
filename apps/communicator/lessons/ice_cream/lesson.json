@@ -16,6 +16,9 @@
   "title_fi": "Jäätelö",
   "title_sk": "Zmrzlina",
   "title_da": "Flødeis",
+  "title_hi": "आइसक्रीम",
+  "title_ru": "Мороженое",
+  "title_pt": "Gelado",
   "scenes": [
     {
       "id": "intro",
@@ -29,14 +32,17 @@
       "script_sr": "Danas ćemo naučiti o sladoledu. Sladoled je smrznuti desert napravljen od mleka, pavlake i šećera. Hladan je, kremast i sladak, i dolazi u stotinama ukusa.",
       "script_cs": "Dnes se budeme učit o zmrzlině. Zmrzlina je mražený dezert vyrobený z mléka, smetany a cukru. Je studený, krémový a sladký a přichází ve stovkách příchutí.",
       "script_pl": "Dzisiaj będziemy uczyć się o lodach. Lody to mrożony deser wytwarzany z mleka, śmietanki i cukru. Jest zimny, kremowy i słodki i występuje w setkach smaków.",
-      "script_fi": "Tänään opimme jäätelöstä. Jäätelö on jäätelö, joka on valmistettu maidosta, kermasta ja sokerista. Se on kylmä, kermainen ja makea, ja sitä on satoja makuja.",
+      "script_fi": "Jäätelö on pakastettu jälkiruoka, joka valmistetaan maidosta, kermasta ja sokerista.",
       "script_sk": "Dnes sa dozvieme niečo o zmrzline. Zmrzlina je mrazený dezert vyrobený z mlieka, smotany a cukru. Je studený, krémový a sladký a prichádza v stovkách príchutí.",
       "script_da": "I dag skal vi lære om is. Is er en frossen dessert lavet af mælk, fløde og sukker. Den er kold, cremet og sød, og den findes i hundredvis af smagsvarianter.",
       "images": [
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम आइसक्रीम के बारे में जानने जा रहे हैं। आइसक्रीम दूध, क्रीम और चीनी से बनी एक जमी हुई मिठाई है। यह ठंडा, मलाईदार और मीठा है, और यह सैकड़ों स्वादों में आता है।",
+      "script_ru": "Сегодня мы познакомимся с мороженым. Мороженое — это замороженный десерт, приготовленный из молока, сливок и сахара. Он холодный, сливочный и сладкий, имеет сотни вкусов.",
+      "script_pt": "Hoje vamos aprender sobre o gelado. O gelado é uma sobremesa gelada feita de leite, natas e açúcar. É frio, cremoso e doce, e existe em centenas de sabores."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "हजारों वर्षों से लोग जमे हुए मिठाइयों का आनंद लेते आए हैं। बहुत समय पहले बर्फ या बर्फ को फल और शहद के साथ मिलाकर पकाया जाता था। बाद में, इतालवी और फ्रांसीसी रसोइयों ने मलाईदार जमे हुए व्यंजन बनाए, और आइसक्रीम दुनिया भर के कस्बों और शहरों में लोकप्रिय हो गई।",
+      "script_ru": "Люди наслаждались замороженными десертами на протяжении тысячелетий. Давным-давно повара смешивали снег или лед с фруктами и медом. Позже итальянские и французские повара стали готовить замороженные лакомства со сливками, а мороженое стало популярным в городах и поселках по всему миру.",
+      "script_pt": "As pessoas apreciam sobremesas geladas há milhares de anos. Há muito tempo, os cozinheiros misturavam neve ou gelo com fruta e mel. Mais tarde, os cozinheiros italianos e franceses prepararam guloseimas cremosas e congeladas, e o gelado tornou-se popular em vilas e cidades de todo o mundo."
     },
     {
       "id": "making",
@@ -78,7 +87,10 @@
         "making.webp",
         "making_2.webp",
         "making_3.webp"
-      ]
+      ],
+      "script_hi": "आइसक्रीम बनाने के लिए दूध, क्रीम और चीनी को एक साथ मिलाकर हल्का गर्म किया जाता है। मिश्रण को ठंडा किया जाता है, स्वादिष्ट बनाया जाता है और जमने पर मथ लिया जाता है। मथने से छोटे-छोटे हवा के बुलबुले निकलते हैं, जिससे आइसक्रीम बर्फ के टुकड़े की तरह सख्त होने के बजाय नरम और चिकनी हो जाती है।",
+      "script_ru": "Для приготовления мороженого молоко, сливки и сахар смешивают и осторожно нагревают. Смесь охлаждают, ароматизируют и сбивают во время замораживания. В процессе сбивания появляются крошечные пузырьки воздуха, которые делают мороженое мягким и гладким, а не твердым, как кусок льда.",
+      "script_pt": "Para fazer gelado, o leite, as natas e o açúcar são misturados e aquecidos suavemente. A mistura é arrefecida, aromatizada e batida enquanto congela. A agitação adiciona pequenas bolhas de ar, o que torna o gelado macio e suave, em vez de duro como um bloco de gelo."
     },
     {
       "id": "varieties",
@@ -99,7 +111,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "आइसक्रीम कई प्रकार की होती है. कुछ को कोन या कप में परोसा जाता है, कुछ को संडे की परतों में परोसा जाता है, और कुछ को फलों या मेवों से बनाया जाता है। जेलाटो एक इतालवी शैली है जो सघन और चिकनी होती है, जबकि शर्बत में बिल्कुल भी दूध नहीं होता है।",
+      "script_ru": "Существует много видов мороженого. Некоторые подают в рожках или чашках, некоторые выкладывают слоями в мороженое с фруктами, а некоторые готовят с фруктами или орехами. Джелато — итальянский вариант, более плотный и нежный, а сорбет вообще не содержит молока.",
+      "script_pt": "Existem muitos tipos de gelado. Alguns são servidos em cones ou copos, outros são servidos em sundaes e outros são feitos com fruta ou nozes. O gelato é um estilo italiano mais denso e macio, enquanto o gelado não contém qualquer leite."
     },
     {
       "id": "life_today",
@@ -120,7 +135,10 @@
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज दुनिया के हर हिस्से में आइसक्रीम एक पसंदीदा व्यंजन है। लोग गर्मी के दिनों में, जन्मदिनों पर और परिवार के साथ बाहर घूमने पर इसका आनंद लेते हैं। यह धीरे-धीरे चखने और दोस्तों के साथ साझा करने लायक भोजन है।",
+      "script_ru": "Сегодня мороженое – любимое лакомство во всех уголках мира. Люди наслаждаются им в жаркие летние дни, на днях рождения и на семейных прогулках. Это еда, которую можно медленно насладиться и поделиться с друзьями.",
+      "script_pt": "Hoje o gelado é uma guloseima favorita em todas as partes do mundo. As pessoas gostam nos dias quentes de verão, nos aniversários e nos passeios em família. É um alimento para saborear aos poucos e partilhar com os amigos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Mrożony deser",
           "label_fi": "Pakastettu jälkiruoka",
           "label_sk": "Mrazený dezert",
-          "label_da": "En frossen dessert"
+          "label_da": "En frossen dessert",
+          "label_hi": "एक जमी हुई मिठाई",
+          "label_ru": "Замороженный десерт",
+          "label_pt": "Uma sobremesa gelada"
         },
         {
           "id": "baked",
@@ -171,7 +192,10 @@
           "label_pl": "Upieczony chleb",
           "label_fi": "Paistettu leipä",
           "label_sk": "Upečený chlieb",
-          "label_da": "Et bagt brød"
+          "label_da": "Et bagt brød",
+          "label_hi": "एक पकी हुई रोटी",
+          "label_ru": "Испеченный хлеб",
+          "label_pt": "Um pão cozido"
         },
         {
           "id": "soup",
@@ -187,9 +211,15 @@
           "label_pl": "Gorąca zupa",
           "label_fi": "Kuuma keitto",
           "label_sk": "Horúca polievka",
-          "label_da": "En varm suppe"
+          "label_da": "En varm suppe",
+          "label_hi": "एक गर्म सूप",
+          "label_ru": "Горячий суп",
+          "label_pt": "Uma sopa quente"
         }
-      ]
+      ],
+      "question_hi": "आइसक्रीम किस प्रकार की मिठाई है?",
+      "question_ru": "Что за десерт – мороженое?",
+      "question_pt": "Que tipo de sobremesa é o gelado?"
     },
     {
       "id": "ingredients",
@@ -222,7 +252,10 @@
           "label_pl": "Mleko, śmietana i cukier",
           "label_fi": "Maito, kerma ja sokeri",
           "label_sk": "Mlieko, smotana a cukor",
-          "label_da": "Mælk, fløde og sukker"
+          "label_da": "Mælk, fløde og sukker",
+          "label_hi": "दूध, क्रीम और चीनी",
+          "label_ru": "Молоко, сливки и сахар",
+          "label_pt": "Leite, natas e açúcar"
         },
         {
           "id": "flour",
@@ -238,7 +271,10 @@
           "label_pl": "Mąka i drożdże",
           "label_fi": "Jauhot ja hiiva",
           "label_sk": "Múka a droždie",
-          "label_da": "Mel og gær"
+          "label_da": "Mel og gær",
+          "label_hi": "आटा और ख़मीर",
+          "label_ru": "Мука и дрожжи",
+          "label_pt": "Farinha e fermento"
         },
         {
           "id": "rice",
@@ -254,9 +290,15 @@
           "label_pl": "Ryż i fasola",
           "label_fi": "Riisi ja pavut",
           "label_sk": "Ryža a fazuľa",
-          "label_da": "Ris og bønner"
+          "label_da": "Ris og bønner",
+          "label_hi": "राजमा चावल",
+          "label_ru": "Рис и фасоль",
+          "label_pt": "Arroz e feijão"
         }
-      ]
+      ],
+      "question_hi": "आइसक्रीम बनाने के लिए किन सामग्रियों का उपयोग किया जाता है?",
+      "question_ru": "Какие ингредиенты используются для приготовления мороженого?",
+      "question_pt": "Que ingredientes são usados ​​​​para fazer gelado?"
     },
     {
       "id": "gelato",
@@ -289,7 +331,10 @@
           "label_pl": "Włochy",
           "label_fi": "Italia",
           "label_sk": "Taliansko",
-          "label_da": "Italien"
+          "label_da": "Italien",
+          "label_hi": "इटली",
+          "label_ru": "Италия",
+          "label_pt": "Itália"
         },
         {
           "id": "norway",
@@ -305,7 +350,10 @@
           "label_pl": "Norwegia",
           "label_fi": "Norja",
           "label_sk": "Nórsko",
-          "label_da": "Norge"
+          "label_da": "Norge",
+          "label_hi": "नॉर्वे",
+          "label_ru": "Норвегия",
+          "label_pt": "Noruega"
         },
         {
           "id": "india",
@@ -321,9 +369,17 @@
           "label_pl": "Indie",
           "label_fi": "Intia",
           "label_sk": "India",
-          "label_da": "Indien"
+          "label_da": "Indien",
+          "label_hi": "भारत",
+          "label_ru": "Индия",
+          "label_pt": "Índia"
         }
-      ]
+      ],
+      "question_hi": "जेलाटो का संबंध किस देश से है?",
+      "question_ru": "С какой страной ассоциируется мороженое?",
+      "question_pt": "A que país está associado o gelato?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

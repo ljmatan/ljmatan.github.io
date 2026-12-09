@@ -7,7 +7,7 @@
   "title_de": "Krokodile",
   "title_it": "Coccodrilli",
   "title_fr": "Crocodiles",
-  "title_es": "cocodrilos",
+  "title_es": "Cocodrilos",
   "title_hr": "Krokodili",
   "title_bs": "Krokodili",
   "title_sr": "Krokodili",
@@ -16,6 +16,9 @@
   "title_fi": "Krokotiilit",
   "title_sk": "Krokodíly",
   "title_da": "Krokodiller",
+  "title_hi": "मगरमच्छ",
+  "title_ru": "Крокодилы",
+  "title_pt": "Crocodilos",
   "scenes": [
     {
       "id": "intro",
@@ -24,7 +27,7 @@
       "script_it": "Oggi impareremo a conoscere i coccodrilli. I coccodrilli sono grandi rettili con scaglie robuste, mascelle potenti e lunghe code. Vivono sulla Terra da milioni di anni e sono perfettamente adattati alla vita dentro e intorno all'acqua.",
       "script_fr": "Aujourd'hui, nous allons en apprendre davantage sur les crocodiles. Les crocodiles sont de grands reptiles dotés d'écailles résistantes, de mâchoires puissantes et d'une longue queue. Ils vivent sur Terre depuis des millions d’années et sont parfaitement adaptés à la vie dans et autour de l’eau.",
       "script_es": "Hoy vamos a aprender sobre los cocodrilos. Los cocodrilos son reptiles grandes con escamas duras, mandíbulas poderosas y colas largas. Han vivido en la Tierra durante millones de años y están perfectamente adaptados a la vida dentro y alrededor del agua.",
-      "script_hr": "Danas ćemo učiti o krokodilima. Krokodili su veliki gmazovi s čvrstim krljuštima, snažnim čeljustima i dugim repovima. Oni žive na Zemlji milijunima godina i savršeno su prilagođeni životu ui oko vode.",
+      "script_hr": "Danas ćemo učiti o krokodilima. Krokodili su veliki gmazovi s čvrstim krljuštima, snažnim čeljustima i dugim repovima. Žive na Zemlji milijunima godina i savršeno su prilagođeni životu u i oko vode.",
       "script_bs": "Danas ćemo učiti o krokodilima. Krokodili su veliki gmizavci sa čvrstim krljuštima, snažnim čeljustima i dugim repovima. Oni žive na Zemlji milionima godina i savršeno su prilagođeni životu ui oko vode.",
       "script_sr": "Danas ćemo naučiti o krokodilima. Krokodili su veliki gmizavci sa čvrstim krljuštima, snažnim čeljustima i dugim repovima. Oni žive na Zemlji milionima godina i savršeno su prilagođeni životu u i oko vode.",
       "script_cs": "Dnes se budeme učit o krokodýlech. Krokodýli jsou velcí plazi s pevnými šupinami, silnými čelistmi a dlouhými ocasy. Žijí na Zemi miliony let a jsou dokonale přizpůsobeni životu ve vodě a kolem ní.",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम मगरमच्छ के बारे में जानने जा रहे हैं। मगरमच्छ सख्त तराजू, शक्तिशाली जबड़े और लंबी पूंछ वाले बड़े सरीसृप होते हैं। वे लाखों वर्षों से पृथ्वी पर रह रहे हैं और पानी और उसके आसपास जीवन के लिए पूरी तरह से अनुकूलित हैं।",
+      "script_ru": "Сегодня мы познакомимся с крокодилами. Крокодилы — крупные рептилии с жесткой чешуей, мощными челюстями и длинными хвостами. Они жили на Земле миллионы лет и прекрасно приспособлены к жизни в воде и вокруг нее.",
+      "script_pt": "Hoje vamos aprender sobre os crocodilos. Os crocodilos são répteis grandes com escamas resistentes, mandíbulas poderosas e caudas longas. Vivem na Terra há milhões de anos e estão perfeitamente adaptados à vida dentro e à volta da água."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "मगरमच्छ दुनिया के गर्म हिस्सों, नदियों, झीलों, दलदलों और तटीय जल में रहते हैं। वे दिन का अधिकांश समय धूप में आराम करते हुए या पानी में चुपचाप प्रतीक्षा करते हुए बिताते हैं। मगरमच्छ के घर में आमतौर पर कीचड़ भरे किनारे होते हैं जहां वह घोंसला बना सकता है।",
+      "script_ru": "Крокодилы живут в теплых частях света, в реках, озерах, болотах и ​​прибрежных водах. Большую часть дня они проводят, отдыхая на солнце или спокойно ожидая в воде. У дома крокодила обычно есть илистые берега, где он может построить гнездо.",
+      "script_pt": "Os crocodilos vivem em zonas quentes do mundo, em rios, lagos, pântanos e águas costeiras. Passam grande parte do dia a descansar ao sol ou a esperar tranquilamente na água. A casa de um crocodilo tem geralmente margens lamacentas onde pode construir um ninho."
     },
     {
       "id": "body",
@@ -78,7 +87,10 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "मगरमच्छ का शरीर कठोर तराजू से ढका होता है जो कवच की तरह काम करता है। इसकी आंखें और नाक इसके सिर पर ऊंचे होते हैं, इसलिए यह देख सकता है और सांस ले सकता है जबकि इसका अधिकांश शरीर पानी के नीचे छिपा हुआ है। इसकी मजबूत पूंछ इसे तैरने में मदद करती है, और इसके जबड़े बड़ी ताकत से बंद हो सकते हैं।",
+      "script_ru": "Тело крокодила покрыто твердой чешуей, которая действует как броня. Его глаза и ноздри расположены высоко на голове, поэтому он может смотреть и дышать, в то время как большая часть его тела скрыта под водой. Его сильный хвост помогает ему плавать, а челюсти могут смыкаться с огромной силой.",
+      "script_pt": "O corpo do crocodilo está coberto por escamas duras que funcionam como uma armadura. Os seus olhos e narinas estão no topo da cabeça, para que possa observar e respirar enquanto a maior parte do corpo está escondida debaixo de água. A sua cauda forte ajuda-o a nadar e as suas mandíbulas podem fechar-se com grande força."
     },
     {
       "id": "family",
@@ -99,28 +111,34 @@
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "मगरमच्छ के बच्चे मिट्टी और पौधों के घोंसले में रखे अंडों से निकलते हैं। माँ पास में ही रहती है और बच्चों को पानी तक पहुँचने में मदद कर सकती है। युवा मगरमच्छ छोटे और कमज़ोर होते हैं, इसलिए बड़े होने पर वे उथले पौधों में छिप जाते हैं।",
+      "script_ru": "Детеныши крокодилов вылупляются из яиц, отложенных в гнезде из почвы и растений. Мать остается рядом и может помочь птенцам добраться до воды. Молодые крокодилы маленькие и уязвимые, поэтому пока растут, прячутся в неглубоких растениях.",
+      "script_pt": "Os crocodilos bebés nascem de ovos postos num ninho de solo e plantas. A mãe fica por perto e pode ajudar as crias a chegar à água. Os crocodilos jovens são pequenos e vulneráveis, por isso escondem-se em plantas pouco profundas enquanto crescem."
     },
     {
       "id": "life_today",
-      "script_en": "Today some crocodile species are endangered because of habitat loss and hunting. People work to protect wetlands and to teach visitors how to stay safe near crocodile waters. These ancient reptiles are an important part of healthy rivers and marshes.",
-      "script_de": "Heutzutage sind einige Krokodilarten aufgrund von Lebensraumverlust und Jagd gefährdet. Die Menschen setzen sich für den Schutz von Feuchtgebieten ein und zeigen Besuchern, wie sie sich in der Nähe von Krokodilgewässern sicher aufhalten können. Diese uralten Reptilien sind ein wichtiger Bestandteil gesunder Flüsse und Sümpfe.",
-      "script_it": "Oggi alcune specie di coccodrilli sono in pericolo a causa della perdita di habitat e della caccia. Le persone lavorano per proteggere le zone umide e per insegnare ai visitatori come stare al sicuro vicino alle acque dei coccodrilli. Questi antichi rettili sono una parte importante di fiumi e paludi sani.",
-      "script_fr": "Aujourd'hui, certaines espèces de crocodiles sont menacées en raison de la perte de leur habitat et de la chasse. Les gens travaillent pour protéger les zones humides et enseigner aux visiteurs comment rester en sécurité à proximité des eaux à crocodiles. Ces anciens reptiles jouent un rôle important dans la santé des rivières et des marais.",
-      "script_es": "Hoy en día, algunas especies de cocodrilos están en peligro de extinción debido a la pérdida de hábitat y la caza. La gente trabaja para proteger los humedales y enseñar a los visitantes cómo mantenerse seguros cerca de las aguas de los cocodrilos. Estos antiguos reptiles son una parte importante de la salud de ríos y marismas.",
-      "script_hr": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posjetitelje kako ostati sigurni u blizini krokodilskih voda. Ovi drevni gmazovi važan su dio zdravih rijeka i močvara.",
-      "script_bs": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posjetitelje kako da ostanu sigurni u vodi s krokodilima. Ovi drevni gmizavci su važan dio zdravih rijeka i močvara.",
-      "script_sr": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posetioce kako da ostanu bezbedni u krokodilskim vodama. Ovi drevni gmizavci su važan deo zdravih reka i močvara.",
-      "script_cs": "Dnes jsou některé druhy krokodýlů ohroženy kvůli ztrátě přirozeného prostředí a lovu. Lidé se snaží chránit mokřady a učit návštěvníky, jak zůstat v bezpečí u krokodýlích vod. Tito starověcí plazi jsou důležitou součástí zdravých řek a bažin.",
-      "script_pl": "Obecnie niektóre gatunki krokodyli są zagrożone z powodu utraty siedlisk i polowań. Ludzie pracują nad ochroną terenów podmokłych i uczą gości, jak zachować bezpieczeństwo w pobliżu wód krokodyli. Te starożytne gady są ważną częścią zdrowych rzek i bagien.",
-      "script_fi": "Nykyään jotkin krokotiililajit ovat uhanalaisia ​​elinympäristöjen häviämisen ja metsästyksen vuoksi. Ihmiset työskentelevät suojellakseen kosteikkoja ja opettaakseen vierailijoita pysymään turvassa krokotiilivesien lähellä. Nämä muinaiset matelijat ovat tärkeä osa terveitä jokia ja soita.",
-      "script_sk": "Dnes sú niektoré druhy krokodílov ohrozené z dôvodu straty biotopu a lovu. Ľudia pracujú na ochrane mokradí a učia návštevníkov, ako zostať v bezpečí v blízkosti krokodílích vôd. Tieto prastaré plazy sú dôležitou súčasťou zdravých riek a močiarov.",
-      "script_da": "I dag er nogle krokodillearter truet på grund af tab af levesteder og jagt. Folk arbejder for at beskytte vådområder og for at lære besøgende, hvordan man holder sig sikker i nærheden af ​​krokodillevand. Disse gamle krybdyr er en vigtig del af sunde floder og moser.",
+      "script_en": "Today some crocodile species are endangered because of habitat loss and hunting. People work to protect wetlands and to teach visitors how to stay safe near crocodile waters. These ancient reptiles are an important part of healthy rivers and marshes. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heutzutage sind einige Krokodilarten aufgrund von Lebensraumverlust und Jagd gefährdet. Die Menschen setzen sich für den Schutz von Feuchtgebieten ein und zeigen Besuchern, wie sie sich in der Nähe von Krokodilgewässern sicher aufhalten können. Diese uralten Reptilien sind ein wichtiger Bestandteil gesunder Flüsse und Sümpfe. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi alcune specie di coccodrilli sono in pericolo a causa della perdita di habitat e della caccia. Le persone lavorano per proteggere le zone umide e per insegnare ai visitatori come stare al sicuro vicino alle acque dei coccodrilli. Questi antichi rettili sono una parte importante di fiumi e paludi sani. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd'hui, certaines espèces de crocodiles sont menacées en raison de la perte de leur habitat et de la chasse. Les gens travaillent pour protéger les zones humides et enseigner aux visiteurs comment rester en sécurité à proximité des eaux à crocodiles. Ces anciens reptiles jouent un rôle important dans la santé des rivières et des marais. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, algunas especies de cocodrilos están en peligro de extinción debido a la pérdida de hábitat y la caza. La gente trabaja para proteger los humedales y enseñar a los visitantes cómo mantenerse seguros cerca de las aguas de los cocodrilos. Estos antiguos reptiles son una parte importante de la salud de ríos y marismas. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posjetitelje kako ostati sigurni u blizini krokodilskih voda. Ovi drevni gmazovi važan su dio zdravih rijeka i močvara. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posjetitelje kako da ostanu sigurni u vodi s krokodilima. Ovi drevni gmizavci su važan dio zdravih rijeka i močvara. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas su neke vrste krokodila ugrožene zbog gubitka staništa i lova. Ljudi rade na zaštiti močvara i uče posetioce kako da ostanu bezbedni u krokodilskim vodama. Ovi drevni gmizavci su važan deo zdravih reka i močvara. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes jsou některé druhy krokodýlů ohroženy kvůli ztrátě přirozeného prostředí a lovu. Lidé se snaží chránit mokřady a učit návštěvníky, jak zůstat v bezpečí u krokodýlích vod. Tito starověcí plazi jsou důležitou součástí zdravých řek a bažin. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Obecnie niektóre gatunki krokodyli są zagrożone z powodu utraty siedlisk i polowań. Ludzie pracują nad ochroną terenów podmokłych i uczą gości, jak zachować bezpieczeństwo w pobliżu wód krokodyli. Te starożytne gady są ważną częścią zdrowych rzek i bagien. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään jotkin krokotiililajit ovat uhanalaisia ​​elinympäristöjen häviämisen ja metsästyksen vuoksi. Ihmiset työskentelevät suojellakseen kosteikkoja ja opettaakseen vierailijoita pysymään turvassa krokotiilivesien lähellä. Nämä muinaiset matelijat ovat tärkeä osa terveitä jokia ja soita. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes sú niektoré druhy krokodílov ohrozené z dôvodu straty biotopu a lovu. Ľudia pracujú na ochrane mokradí a učia návštevníkov, ako zostať v bezpečí v blízkosti krokodílích vôd. Tieto prastaré plazy sú dôležitou súčasťou zdravých riek a močiarov. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag er nogle krokodillearter truet på grund af tab af levesteder og jagt. Folk arbejder for at beskytte vådområder og for at lære besøgende, hvordan man holder sig sikker i nærheden af ​​krokodillevand. Disse gamle krybdyr er en vigtig del af sunde floder og moser. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज कुछ मगरमच्छ प्रजातियाँ निवास स्थान के नुकसान और शिकार के कारण लुप्तप्राय हैं। लोग आर्द्रभूमि की रक्षा करने और आगंतुकों को मगरमच्छ के पानी के पास सुरक्षित रहने के तरीके सिखाने के लिए काम करते हैं। ये प्राचीन सरीसृप स्वस्थ नदियों और दलदलों का एक महत्वपूर्ण हिस्सा हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня некоторые виды крокодилов находятся под угрозой исчезновения из-за утраты среды обитания и охоты. Люди работают над защитой водно-болотных угодий и учат посетителей, как оставаться в безопасности возле крокодиловых вод. Эти древние рептилии являются важной частью здоровых рек и болот. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, algumas espécies de crocodilos estão ameaçadas de extinção devido à perda de habitat e à caça. As pessoas trabalham para proteger as zonas húmidas e para ensinar os visitantes a manterem-se seguros perto das águas dos crocodilos. Estes antigos répteis são uma parte importante de rios e zonas húmidas saudáveis. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Gad",
           "label_fi": "Matelija",
           "label_sk": "Plaz",
-          "label_da": "Et krybdyr"
+          "label_da": "Et krybdyr",
+          "label_hi": "एक सरीसृप",
+          "label_ru": "Рептилия",
+          "label_pt": "Um réptil"
         },
         {
           "id": "mammal",
@@ -166,12 +187,15 @@
           "label_es": "un mamífero",
           "label_hr": "Sisavac",
           "label_bs": "Sisar",
-          "label_sr": "A sisar",
+          "label_sr": "Sisar",
           "label_cs": "savec",
           "label_pl": "Ssak",
           "label_fi": "Nisäkäs",
           "label_sk": "Cicavec",
-          "label_da": "Et pattedyr"
+          "label_da": "Et pattedyr",
+          "label_hi": "एक स्तनपायी",
+          "label_ru": "млекопитающее",
+          "label_pt": "Um mamífero"
         },
         {
           "id": "bird",
@@ -187,9 +211,15 @@
           "label_pl": "Ptak",
           "label_fi": "Lintu",
           "label_sk": "Vtáčik",
-          "label_da": "En fugl"
+          "label_da": "En fugl",
+          "label_hi": "एक पक्षी",
+          "label_ru": "Птица",
+          "label_pt": "Um pássaro"
         }
-      ]
+      ],
+      "question_hi": "मगरमच्छ किस प्रकार का जानवर है?",
+      "question_ru": "Что за животное крокодил?",
+      "question_pt": "Que tipo de animal é um crocodilo?"
     },
     {
       "id": "eggs",
@@ -222,7 +252,10 @@
           "label_pl": "Wykluwają się z jaj",
           "label_fi": "Ne kuoriutuvat munista",
           "label_sk": "Vyliahnu sa z vajec",
-          "label_da": "De klækker fra æg"
+          "label_da": "De klækker fra æg",
+          "label_hi": "वे अंडे से निकलते हैं",
+          "label_ru": "Они вылупляются из яиц",
+          "label_pt": "Eles eclodem de ovos"
         },
         {
           "id": "live",
@@ -238,7 +271,10 @@
           "label_pl": "Rodzą się żywe pod wodą",
           "label_fi": "He syntyvät elävänä veden alla",
           "label_sk": "Rodia sa živé pod vodou",
-          "label_da": "De er født levende under vandet"
+          "label_da": "De er født levende under vandet",
+          "label_hi": "वे पानी के भीतर जीवित पैदा होते हैं",
+          "label_ru": "Они рождаются живыми под водой",
+          "label_pt": "Nascem vivos debaixo d’água"
         },
         {
           "id": "fur",
@@ -254,9 +290,15 @@
           "label_pl": "Wyrastają z futra",
           "label_fi": "Ne kasvavat turkista",
           "label_sk": "Rastú zo srsti",
-          "label_da": "De vokser af pels"
+          "label_da": "De vokser af pels",
+          "label_hi": "वे फर से उगते हैं",
+          "label_ru": "Они растут из меха",
+          "label_pt": "Eles crescem de pele"
         }
-      ]
+      ],
+      "question_hi": "मगरमच्छ के बच्चे अपना जीवन कैसे शुरू करते हैं?",
+      "question_ru": "Как крокодильчики начинают свою жизнь?",
+      "question_pt": "Como é que os bebés crocodilos começam as suas vidas?"
     },
     {
       "id": "jaws",
@@ -289,7 +331,10 @@
           "label_pl": "Jego potężne szczęki",
           "label_fi": "Sen voimakkaat leuat",
           "label_sk": "Jeho silné čeľuste",
-          "label_da": "Dens kraftige kæber"
+          "label_da": "Dens kraftige kæber",
+          "label_hi": "इसके शक्तिशाली जबड़े",
+          "label_ru": "Его мощные челюсти",
+          "label_pt": "As suas mandíbulas poderosas"
         },
         {
           "id": "wings",
@@ -305,7 +350,10 @@
           "label_pl": "Jego skrzydła",
           "label_fi": "Sen siivet",
           "label_sk": "Jeho krídla",
-          "label_da": "Dens vinger"
+          "label_da": "Dens vinger",
+          "label_hi": "इसके पंख",
+          "label_ru": "Его крылья",
+          "label_pt": "As suas asas"
         },
         {
           "id": "hump",
@@ -321,9 +369,17 @@
           "label_pl": "To garb",
           "label_fi": "Sen kyhmy",
           "label_sk": "Jeho hrb",
-          "label_da": "Dens pukkel"
+          "label_da": "Dens pukkel",
+          "label_hi": "इसका कूबड़",
+          "label_ru": "Его горб",
+          "label_pt": "A sua corcunda"
         }
-      ]
+      ],
+      "question_hi": "मगरमच्छ की सबसे मजबूत विशेषताओं में से एक क्या है?",
+      "question_ru": "Какова одна из самых сильных черт крокодила?",
+      "question_pt": "Qual é uma das características mais fortes de um crocodilo?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

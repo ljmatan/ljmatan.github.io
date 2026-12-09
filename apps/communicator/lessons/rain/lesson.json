@@ -16,6 +16,9 @@
   "title_fi": "Sade",
   "title_sk": "Dážď",
   "title_da": "Regn",
+  "title_hi": "बारिश",
+  "title_ru": "Дождь",
+  "title_pt": "Chuva",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बारिश के बारे में जानने जा रहे हैं। वर्षा वह पानी है जो बादलों से छोटी-छोटी बूंदों में गिरता है। यह पौधों को पानी देता है और नदियों, झीलों और कुओं को भर देता है।",
+      "script_ru": "Сегодня мы будем изучать дождь. Дождь – это вода, которая падает с облаков крошечными каплями. Он дает растениям питье и наполняет реки, озера и колодцы.",
+      "script_pt": "Hoje vamos aprender sobre a chuva. A chuva é a água que cai das nuvens em pequenas gotas. Dá de beber às plantas e enche rios, lagos e poços."
     },
     {
       "id": "cycle",
@@ -57,7 +63,10 @@
         "cycle.webp",
         "cycle_2.webp",
         "cycle_3.webp"
-      ]
+      ],
+      "script_hi": "वर्षा जल चक्र का हिस्सा है। सूर्य की गर्मी पानी को हवा में वाष्पित कर देती है। वाष्प ठंडी होकर बादल बनाती है और बूँदें अंततः वर्षा के रूप में वापस गिरती हैं।",
+      "script_ru": "Дождь является частью круговорота воды. Тепло от Солнца заставляет воду испаряться в воздух. Пар охлаждается и образует облака, а капли в конечном итоге выпадают обратно в виде дождя.",
+      "script_pt": "A chuva faz parte do ciclo da água. O calor do Sol faz com que a água evapore no ar. O vapor arrefece e forma nuvens, e as gotas acabam por cair novamente como chuva."
     },
     {
       "id": "types",
@@ -78,7 +87,10 @@
         "types.webp",
         "types_2.webp",
         "types_3.webp"
-      ]
+      ],
+      "script_hi": "बारिश हल्की बूंदाबांदी, थोड़ी देर की बौछार या भारी बारिश हो सकती है। कुछ स्थानों पर कई तूफ़ानों के साथ वर्षा ऋतु होती है। वर्षा की मात्रा प्रभावित करती है कि पौधे कैसे बढ़ते हैं और लोगों के पास कितना पानी है।",
+      "script_ru": "Дождь может представлять собой мелкую морось, короткий ливень или сильный ливень. В некоторых местах бывает сезон дождей с множеством штормов. Количество дождя влияет на то, как растут растения и сколько воды есть у людей.",
+      "script_pt": "A chuva pode ser uma chuva miudinha, um aguaceiro curto ou um aguaceiro forte. Alguns locais têm uma estação chuvosa com muitas tempestades. A quantidade de chuva afeta a forma como as plantas crescem e a quantidade de água que as pessoas têm."
     },
     {
       "id": "help",
@@ -99,7 +111,10 @@
         "help.webp",
         "help_2.webp",
         "help_3.webp"
-      ]
+      ],
+      "script_hi": "बारिश जंगलों, खेतों और बगीचों को बढ़ने में मदद करती है। एक साथ बहुत अधिक पानी गिरने से बाढ़ भी आ सकती है। गीले मौसम में चलते समय रेनकोट, जूते और छाते लोगों को सूखा रखते हैं।",
+      "script_ru": "Дождь помогает расти лесам, фермам и садам. Это также может вызвать наводнения, если одновременно выпадет слишком много воды. Плащи, ботинки и зонтики защищают людей от влаги во время прогулок в сырую погоду.",
+      "script_pt": "A chuva ajuda as florestas, as quintas e os jardins a crescer. Também pode causar inundações se cair muita coisa de uma só vez. Capas de chuva, botas e guarda-chuvas mantêm as pessoas secas enquanto caminham em dias chuvosos."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोग वर्षा जल को बैरलों में एकत्र करते हैं और उसका उपयोग बगीचों में करते हैं। समुदायों को खतरनाक मौसम के बारे में चेतावनी देने के लिए वैज्ञानिक बादलों और तूफानों का अध्ययन करते हैं। वर्षा पृथ्वी पर जीवन का एक शक्तिशाली हिस्सा है।",
+      "script_ru": "Сегодня люди собирают дождевую воду в бочки и используют ее для садов. Ученые изучают облака и штормы, чтобы предупреждать население об опасной погоде. Дождь – мощная часть жизни на Земле.",
+      "script_pt": "Hoje as pessoas recolhem a água da chuva em barris e utilizam-na nos jardins. Os cientistas estudam as nuvens e as tempestades para alertar as comunidades sobre condições meteorológicas perigosas. A chuva é uma parte poderosa da vida na Terra."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Chmury",
           "label_fi": "Pilviä",
           "label_sk": "Mraky",
-          "label_da": "Skyer"
+          "label_da": "Skyer",
+          "label_hi": "बादलों",
+          "label_ru": "Облака",
+          "label_pt": "Nuvens"
         },
         {
           "id": "mountains",
@@ -171,7 +192,10 @@
           "label_pl": "Góry",
           "label_fi": "Vuoria",
           "label_sk": "hory",
-          "label_da": "Bjerge"
+          "label_da": "Bjerge",
+          "label_hi": "पहाड़",
+          "label_ru": "Горы",
+          "label_pt": "Montanhas"
         },
         {
           "id": "trees",
@@ -187,9 +211,15 @@
           "label_pl": "Drzewa",
           "label_fi": "puut",
           "label_sk": "Stromy",
-          "label_da": "Træer"
+          "label_da": "Træer",
+          "label_hi": "पेड़",
+          "label_ru": "Деревья",
+          "label_pt": "Árvores"
         }
-      ]
+      ],
+      "question_hi": "वर्षा कहाँ से आती है?",
+      "question_ru": "Откуда берется дождь?",
+      "question_pt": "De onde vem a chuva?"
     },
     {
       "id": "cycle",
@@ -222,7 +252,10 @@
           "label_pl": "Cykl wodny",
           "label_fi": "Veden kiertokulku",
           "label_sk": "Vodný cyklus",
-          "label_da": "Vandets kredsløb"
+          "label_da": "Vandets kredsløb",
+          "label_hi": "जल चक्र",
+          "label_ru": "Водный цикл",
+          "label_pt": "O ciclo da água"
         },
         {
           "id": "wind",
@@ -238,7 +271,10 @@
           "label_pl": "Wiatr",
           "label_fi": "tuuli",
           "label_sk": "Vietor",
-          "label_da": "Vinden"
+          "label_da": "Vinden",
+          "label_hi": "हवा",
+          "label_ru": "Ветер",
+          "label_pt": "O vento"
         },
         {
           "id": "tide",
@@ -254,9 +290,15 @@
           "label_pl": "Przypływ",
           "label_fi": "Vuorovesi",
           "label_sk": "Príliv",
-          "label_da": "Tidevandet"
+          "label_da": "Tidevandet",
+          "label_hi": "ज्वार",
+          "label_ru": "Прилив",
+          "label_pt": "A maré"
         }
-      ]
+      ],
+      "question_hi": "वायु और भूमि के माध्यम से जल की गति को क्या कहते हैं?",
+      "question_ru": "Как называется движение воды по воздуху и суше?",
+      "question_pt": "Como se designa o movimento da água pelo ar e pela terra?"
     },
     {
       "id": "dry",
@@ -289,7 +331,10 @@
           "label_pl": "Parasol",
           "label_fi": "Sateenvarjo",
           "label_sk": "Dáždnik",
-          "label_da": "En paraply"
+          "label_da": "En paraply",
+          "label_hi": "छाता",
+          "label_ru": "Зонтик",
+          "label_pt": "Um guarda-chuva"
         },
         {
           "id": "fan",
@@ -305,7 +350,10 @@
           "label_pl": "Wentylator",
           "label_fi": "fani",
           "label_sk": "Fanúšik",
-          "label_da": "En fan"
+          "label_da": "En fan",
+          "label_hi": "पंखा",
+          "label_ru": "Вентилятор",
+          "label_pt": "Um fã"
         },
         {
           "id": "sunglasses",
@@ -321,9 +369,17 @@
           "label_pl": "Okulary przeciwsłoneczne",
           "label_fi": "Aurinkolasit",
           "label_sk": "Slnečné okuliare",
-          "label_da": "Solbriller"
+          "label_da": "Solbriller",
+          "label_hi": "धूप का चश्मा",
+          "label_ru": "Солнцезащитные очки",
+          "label_pt": "Óculos de sol"
         }
-      ]
+      ],
+      "question_hi": "क्या चीज़ आपको बारिश में सूखा रखती है?",
+      "question_ru": "Что не дает вам промокнуть под дождем?",
+      "question_pt": "O que o mantém seco na chuva?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

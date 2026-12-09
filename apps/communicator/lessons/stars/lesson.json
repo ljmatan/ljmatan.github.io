@@ -7,15 +7,18 @@
   "title_de": "Sterne",
   "title_it": "Stelle",
   "title_fr": "Étoiles",
-  "title_es": "estrellas",
+  "title_es": "Estrellas",
   "title_hr": "Zvijezde",
   "title_bs": "Zvijezde",
   "title_sr": "Zvezde",
-  "title_cs": "hvězdy",
+  "title_cs": "Hvězdy",
   "title_pl": "Gwiazdy",
   "title_fi": "Tähdet",
-  "title_sk": "hviezdy",
+  "title_sk": "Hviezdy",
   "title_da": "Stjerner",
+  "title_hi": "सितारे",
+  "title_ru": "Звезды",
+  "title_pt": "Estrelas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम सितारों के बारे में जानने जा रहे हैं। तारे गर्म गैस के विशाल गोले हैं जो अपनी रोशनी स्वयं बनाते हैं। हमारा सूर्य एक तारा है, और रात में हम कई अन्य को दूर से देखते हैं।",
+      "script_ru": "Сегодня мы будем изучать звезды. Звезды — это огромные шары горячего газа, излучающие собственный свет. Наше Солнце — звезда, и ночью мы видим вдалеке множество других.",
+      "script_pt": "Hoje vamos aprender sobre as estrelas. As estrelas são enormes bolas de gás quente que produzem a sua própria luz. O nosso Sol é uma estrela e à noite vemos muitas outras ao longe."
     },
     {
       "id": "light",
@@ -57,7 +63,10 @@
         "light.webp",
         "light_2.webp",
         "light_3.webp"
-      ]
+      ],
+      "script_hi": "तारे चमकते हैं क्योंकि वे अंदर से बहुत गर्म होते हैं। वे विभिन्न रंगों और आकारों में आते हैं। नीले तारे अधिक गर्म होते हैं, और लाल तारे ठंडे होते हैं।",
+      "script_ru": "Звезды сияют, потому что они очень горячие внутри. Они бывают разных цветов и размеров. Голубые звезды горячее, красные – холоднее.",
+      "script_pt": "As estrelas brilham porque são muito quentes por dentro. Existem em diferentes cores e tamanhos. As estrelas azuis são mais quentes e as vermelhas são mais frias."
     },
     {
       "id": "constellations",
@@ -78,7 +87,10 @@
         "constellations.webp",
         "constellations_2.webp",
         "constellations_3.webp"
-      ]
+      ],
+      "script_hi": "लोगों ने तारों को चित्रों में जोड़ दिया है जिन्हें तारामंडल कहा जाता है। वे हमें आकाश के चारों ओर अपना रास्ता खोजने में मदद करते हैं। बिग डिपर और ओरियन इसके प्रसिद्ध उदाहरण हैं।",
+      "script_ru": "Люди соединили звезды в картинки, называемые созвездиями. Они помогают нам ориентироваться в небе. Большая Медведица и Орион — известные примеры.",
+      "script_pt": "As pessoas juntaram estrelas em imagens chamadas constelações. Ajudam-nos a encontrar o nosso caminho no céu. A Ursa Maior e Orion são exemplos famosos."
     },
     {
       "id": "distance",
@@ -99,7 +111,10 @@
         "distance.webp",
         "distance_2.webp",
         "distance_3.webp"
-      ]
+      ],
+      "script_hi": "तारे बहुत दूर हैं. उनका प्रकाश हम तक पहुँचने में कई वर्ष लग सकते हैं। जब हम रात के आकाश को देखते हैं, तो हमें वह प्रकाश दिखाई देता है जो बहुत पहले निकल चुका था।",
+      "script_ru": "Звезды очень далеки. Их свету может потребоваться много лет, чтобы достичь нас. Когда мы смотрим на ночное небо, мы видим свет, который давно ушел.",
+      "script_pt": "As estrelas estão extremamente distantes. A luz deles pode demorar muitos anos a chegar até nós. Quando olhamos para o céu noturno, vemos uma luz que desapareceu há muito tempo."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज दूरबीनें और उपग्रह हमें तारों का अध्ययन करने में मदद करते हैं। वैज्ञानिक सीखते हैं कि तारे किस चीज से बने होते हैं और उनका जन्म कैसे होता है। एक साफ़ रात में, आप अपने बगीचे से तारों को देख सकते हैं।",
+      "script_ru": "Сегодня телескопы и спутники помогают нам изучать звезды. Ученые узнают, из чего состоят звезды и как они рождаются. В ясную ночь вы можете наблюдать за звездами из собственного сада.",
+      "script_pt": "Hoje, os telescópios e os satélites ajudam-nos a estudar as estrelas. Os cientistas aprendem de que são feitas as estrelas e como nascem. Numa noite clara, pode observar as estrelas no seu próprio jardim."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Ogromna kula gorącego gazu",
           "label_fi": "Valtava pallo kuumaa kaasua",
           "label_sk": "Obrovská guľa horúceho plynu",
-          "label_da": "En kæmpe kugle varm gas"
+          "label_da": "En kæmpe kugle varm gas",
+          "label_hi": "गर्म गैस का एक विशाल गोला",
+          "label_ru": "Огромный шар горячего газа",
+          "label_pt": "Uma enorme bola de gás quente"
         },
         {
           "id": "rock",
@@ -171,7 +192,10 @@
           "label_pl": "Zimna skała",
           "label_fi": "Kylmä kivi",
           "label_sk": "Studený kameň",
-          "label_da": "En kold sten"
+          "label_da": "En kold sten",
+          "label_hi": "एक ठंडी चट्टान",
+          "label_ru": "Холодный камень",
+          "label_pt": "Uma rocha fria"
         },
         {
           "id": "planet",
@@ -187,9 +211,15 @@
           "label_pl": "Planeta",
           "label_fi": "Planeetta",
           "label_sk": "Planéta",
-          "label_da": "En planet"
+          "label_da": "En planet",
+          "label_hi": "एक ग्रह",
+          "label_ru": "Планета",
+          "label_pt": "Um planeta"
         }
-      ]
+      ],
+      "question_hi": "तारा क्या है?",
+      "question_ru": "Что такое звезда?",
+      "question_pt": "O que é uma estrela?"
     },
     {
       "id": "sun",
@@ -222,7 +252,10 @@
           "label_pl": "Słońce",
           "label_fi": "Aurinko",
           "label_sk": "Slnko",
-          "label_da": "Solen"
+          "label_da": "Solen",
+          "label_hi": "सूरज",
+          "label_ru": "Солнце",
+          "label_pt": "O Sol"
         },
         {
           "id": "moon",
@@ -238,7 +271,10 @@
           "label_pl": "Księżyc",
           "label_fi": "Kuu",
           "label_sk": "Mesiac",
-          "label_da": "Månen"
+          "label_da": "Månen",
+          "label_hi": "चांद",
+          "label_ru": "Луна",
+          "label_pt": "A Lua"
         },
         {
           "id": "mars",
@@ -254,9 +290,15 @@
           "label_pl": "Mars",
           "label_fi": "Mars",
           "label_sk": "Mars",
-          "label_da": "Mars"
+          "label_da": "Mars",
+          "label_hi": "मंगल ग्रह",
+          "label_ru": "Марс",
+          "label_pt": "Marte"
         }
-      ]
+      ],
+      "question_hi": "कौन सा तारा पृथ्वी के सबसे निकट है?",
+      "question_ru": "Какая звезда находится ближе всего к Земле?",
+      "question_pt": "Qual a estrela que está mais próxima da Terra?"
     },
     {
       "id": "distance",
@@ -289,7 +331,10 @@
           "label_pl": "Gwiazdy są bardzo daleko",
           "label_fi": "Tähdet ovat erittäin kaukana",
           "label_sk": "Hviezdy sú veľmi ďaleko",
-          "label_da": "Stjerner er ekstremt langt væk"
+          "label_da": "Stjerner er ekstremt langt væk",
+          "label_hi": "तारे बहुत दूर हैं",
+          "label_ru": "Звезды очень далеко",
+          "label_pt": "As estrelas estão extremamente distantes"
         },
         {
           "id": "slow",
@@ -305,7 +350,10 @@
           "label_pl": "Światło jest bardzo powolne",
           "label_fi": "Valo on erittäin hidasta",
           "label_sk": "Svetlo je veľmi pomalé",
-          "label_da": "Lyset er meget langsomt"
+          "label_da": "Lyset er meget langsomt",
+          "label_hi": "प्रकाश बहुत धीमा है",
+          "label_ru": "Свет очень медленный",
+          "label_pt": "A luz é muito lenta"
         },
         {
           "id": "dark",
@@ -321,9 +369,17 @@
           "label_pl": "Gwiazdy są ciemne",
           "label_fi": "Tähdet ovat tummia",
           "label_sk": "Hviezdy sú tmavé",
-          "label_da": "Stjerner er mørke"
+          "label_da": "Stjerner er mørke",
+          "label_hi": "तारे अंधकारमय हैं",
+          "label_ru": "Звезды темные",
+          "label_pt": "As estrelas estão escuras"
         }
-      ]
+      ],
+      "question_hi": "तारों की रोशनी को हम तक पहुँचने में वर्षों क्यों लग जाते हैं?",
+      "question_ru": "Почему звездному свету требуются годы, чтобы достичь нас?",
+      "question_pt": "Porque é que a luz das estrelas demora anos a chegar até nós?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

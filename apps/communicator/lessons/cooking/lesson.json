@@ -16,6 +16,9 @@
   "title_fi": "Ruoanlaitto",
   "title_sk": "Varenie",
   "title_da": "Madlavning",
+  "title_hi": "खाना बनाना",
+  "title_ru": "Кулинария",
+  "title_pt": "Cozinhar",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम खाना पकाने के बारे में सीखने जा रहे हैं। खाना पकाने का अर्थ अक्सर भोजन को गर्म करके तैयार करना है। लोग भोजन को स्वादिष्ट, खाने के लिए सुरक्षित और साझा करने के लिए तैयार बनाने के लिए पकाते हैं।",
+      "script_ru": "Сегодня мы будем учиться готовить. Кулинария – это приготовление пищи, часто путем ее нагревания. Люди готовят, чтобы еда была вкусной, безопасной для употребления и готовой к употреблению.",
+      "script_pt": "Hoje vamos aprender sobre culinária. Cozinhar é preparar alimentos, muitas vezes aquecendo-os. As pessoas cozinham para tornar a comida saborosa, segura para comer e pronta para partilhar."
     },
     {
       "id": "safety",
@@ -57,28 +63,34 @@
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "सुरक्षित रूप से खाना पकाना साफ हाथों और साफ उपकरणों से शुरू होता है। स्टोव, ओवन या तेज़ चाकू का उपयोग करने से पहले हमेशा किसी वयस्क से पूछें। गर्म तवे और उबलता पानी जल सकता है, इसलिए सुरक्षित दूरी बनाए रखें।",
+      "script_ru": "Безопасное приготовление пищи начинается с чистых рук и чистых инструментов. Всегда спрашивайте взрослых, прежде чем пользоваться плитой, духовкой или острым ножом. Горячие кастрюли и кипящая вода могут обжечься, поэтому держитесь на безопасном расстоянии.",
+      "script_pt": "Cozinhar em segurança começa com mãos limpas e ferramentas limpas. Pergunte sempre a um adulto antes de utilizar o fogão, o forno ou a faca afiada. Panelas quentes e água a ferver podem queimar, por isso mantenha uma distância segura."
     },
     {
       "id": "measure",
       "script_en": "Recipes tell us which ingredients to use and how much to add. Measuring cups and spoons help the food turn out right. Mixing, stirring, and tasting carefully are all part of cooking.",
       "script_de": "In den Rezepten erfahren wir, welche Zutaten wir verwenden und wie viel wir hinzufügen müssen. Messbecher und Löffel sorgen dafür, dass das Essen gelingt. Mischen, Rühren und sorgfältiges Abschmecken gehören zum Kochen dazu.",
-      "script_it": "Le ricette ci dicono quali ingredienti usare e quanto aggiungerne. Misurini e cucchiai aiutano a ottenere la giusta riuscita del cibo. Mescolare, mescolare e assaggiare con attenzione fanno tutti parte della cucina.",
+      "script_it": "Le ricette ci dicono quali ingredienti usare e quanto aggiungerne. Misurini e cucchiai aiutano a ottenere la giusta riuscita del cibo. Mescolare, rimescolare e assaggiare con attenzione fanno tutti parte della cucina.",
       "script_fr": "Les recettes nous indiquent quels ingrédients utiliser et quelle quantité ajouter. Les tasses et les cuillères à mesurer aident à préparer les aliments correctement. Mélanger, remuer et goûter soigneusement font partie de la cuisine.",
       "script_es": "Las recetas nos dicen qué ingredientes usar y cuánto agregar. Las tazas y cucharas medidoras ayudan a que la comida quede bien. Mezclar, revolver y probar con cuidado son parte de la cocina.",
-      "script_hr": "Recepti nam govore koje sastojke koristiti i koliko dodati. Mjerice i žlice pomažu da hrana ispadne kako treba. Miješanje, miješanje i pažljivo kušanje dio su kuhanja.",
-      "script_bs": "Recepti nam govore koje sastojke koristiti i koliko dodati. Mere i kašike pomažu da se hrana pravilno ispostavi. Miješanje, miješanje i pažljivo kušanje su dio kuvanja.",
-      "script_sr": "Recepti nam govore koje sastojke treba koristiti i koliko dodati. Mere i kašike pomažu da se hrana pravilno ispostavi. Mešanje, mešanje i pažljivo kušanje su deo kuvanja.",
-      "script_cs": "Recepty nám říkají, jaké ingredience použít a jaké množství přidat. Odměrky a lžíce pomáhají, aby jídlo dopadlo správně. Míchání, míchání a pečlivé ochutnávání jsou součástí vaření.",
-      "script_pl": "Przepisy mówią nam, jakich składników użyć i ile dodać. Miarki i łyżki pomagają w prawidłowym przygotowaniu jedzenia. Dokładne mieszanie, mieszanie i degustacja są częścią gotowania.",
-      "script_fi": "Reseptit kertovat, mitä ainesosia tulee käyttää ja kuinka paljon lisättävää. Mittakupit ja lusikat auttavat ruoasta valmistumaan. Sekoitus, sekoittaminen ja huolellinen maistaminen ovat kaikki osa ruoanlaittoa.",
-      "script_sk": "Recepty nám hovoria, aké ingrediencie použiť a koľko pridať. Odmerky a lyžice pomáhajú, aby sa jedlo ukázalo správne. Miešanie, miešanie a starostlivé ochutnávanie sú súčasťou varenia.",
+      "script_hr": "Recepti nam govore koje sastojke koristiti i koliko dodati. Mjerice i žlice pomažu da hrana ispadne kako treba. Miješanje, promješavanje i pažljivo kušanje dio su kuhanja.",
+      "script_bs": "Recepti nam govore koje sastojke koristiti i koliko dodati. Mere i kašike pomažu da se hrana pravilno ispostavi. Miješanje, promješavanje i pažljivo kušanje su dio kuvanja.",
+      "script_sr": "Recepti nam govore koje sastojke treba koristiti i koliko dodati. Mere i kašike pomažu da se hrana pravilno ispostavi. Mešanje, promešavanje i pažljivo kušanje su deo kuvanja.",
+      "script_cs": "Recepty nám říkají, jaké ingredience použít a jaké množství přidat. Odměrky a lžíce pomáhají, aby jídlo dopadlo správně. Míchání, promíchávání a pečlivé ochutnávání jsou součástí vaření.",
+      "script_pl": "Przepisy mówią nam, jakich składników użyć i ile dodać. Miarki i łyżki pomagają w prawidłowym przygotowaniu jedzenia. Dokładne mieszanie, łączenie i degustacja są częścią gotowania.",
+      "script_fi": "Reseptit kertovat, mitä aineksia käytetään ja kuinka paljon niitä lisätään. Mittakupit ja -lusikat auttavat ruoan onnistumaan. Sekoittaminen, hämmentäminen ja huolellinen maistaminen ovat kaikki osa ruoanlaittoa.",
+      "script_sk": "Recepty nám hovoria, aké ingrediencie použiť a koľko pridať. Odmerky a lyžice pomáhajú, aby sa jedlo ukázalo správne. Miešanie, premiešavanie a starostlivé ochutnávanie sú súčasťou varenia.",
       "script_da": "Opskrifter fortæller os, hvilke ingredienser vi skal bruge, og hvor meget vi skal tilføje. Målekopper og skeer hjælper maden med at blive rigtig. Blanding, omrøring og omhyggelig smagning er alt sammen en del af madlavningen.",
       "images": [
         "measure.webp",
         "measure_2.webp",
         "measure_3.webp"
-      ]
+      ],
+      "script_hi": "व्यंजन हमें बताते हैं कि कौन सी सामग्री का उपयोग करना है और कितना जोड़ना है। मापने वाले कप और चम्मच भोजन को सही बनाने में मदद करते हैं। मिश्रण करना, हिलाना और सावधानी से चखना ये सभी खाना पकाने का हिस्सा हैं।",
+      "script_ru": "Рецепты сообщают нам, какие ингредиенты использовать и сколько их добавлять. Мерные чашки и ложки помогают пище получаться правильно. Тщательное перемешивание, взбивание и дегустация — все это часть приготовления пищи.",
+      "script_pt": "As receitas dizem-nos quais os ingredientes a usar e quanto adicionar. Os copos e as colheres de medida ajudam a comida a ficar bem. Misturar, mexer e provar cuidadosamente fazem parte da cozedura."
     },
     {
       "id": "methods",
@@ -89,7 +101,7 @@
       "script_es": "Hay muchas formas de cocinar los alimentos. Para hervir se utiliza agua caliente, para hornear se utiliza calor seco del horno, para freír se utiliza aceite caliente y para cocinar al vapor se utiliza vapor caliente. Cada método aporta a los alimentos una textura y un sabor diferente.",
       "script_hr": "Postoji mnogo načina kuhanja hrane. Kuhanje koristi vruću vodu, pečenje koristi suhu toplinu pećnice, prženje koristi vruće ulje, a kuhanje na pari koristi vruću paru. Svaka metoda daje hrani drugačiju teksturu i okus.",
       "script_bs": "Postoji mnogo načina kuhanja hrane. Za kuhanje se koristi vruća voda, za pečenje se koristi suha toplina pećnice, za prženje se koristi vruće ulje, a za kuhanje na pari koristi se vruća para. Svaka metoda daje hrani različitu teksturu i ukus.",
-      "script_sr": "Postoji mnogo načina za kuvanje hrane. Za kuvanje se koristi vrela voda, za pečenje se koristi suva toplota rerne, za prženje se koristi vrelo ulje, a za pare se koristi vruća para. Svaka metoda daje hrani različitu teksturu i ukus.",
+      "script_sr": "Postoji mnogo načina za kuvanje hrane. Za kuvanje se koristi vrela voda, za pečenje se koristi suva toplota rerne, za prženje se koristi vrelo ulje, a za kuvanje na pari koristi se vruća para. Svaka metoda daje hrani različitu teksturu i ukus.",
       "script_cs": "Existuje mnoho způsobů, jak vařit jídlo. Vaření používá horkou vodu, pečení využívá teplo v troubě, smažení horký olej a vaření v páře horkou páru. Každá metoda dodává potravinám jinou texturu a chuť.",
       "script_pl": "Istnieje wiele sposobów przyrządzania jedzenia. Gotowanie wykorzystuje gorącą wodę, pieczenie wykorzystuje ciepło suchego piekarnika, smażenie wykorzystuje gorący olej, a gotowanie na parze wykorzystuje gorącą parę. Każda metoda nadaje żywności inną konsystencję i smak.",
       "script_fi": "Ruoan valmistustapoja on monia. Keittäminen käyttää kuumaa vettä, leivonta kuivaa uunilämpöä, paistaminen kuumaa öljyä ja höyrytys kuumaa höyryä. Jokainen menetelmä antaa ruoalle erilaisen rakenteen ja maun.",
@@ -99,7 +111,10 @@
         "methods.webp",
         "methods_2.webp",
         "methods_3.webp"
-      ]
+      ],
+      "script_hi": "खाना पकाने के कई तरीके हैं। उबालने में गर्म पानी का उपयोग होता है, बेकिंग में सूखे ओवन की गर्मी का उपयोग होता है, तलने में गर्म तेल का उपयोग होता है, और भाप में पकाने के लिए गर्म भाप का उपयोग होता है। प्रत्येक विधि भोजन को एक अलग बनावट और स्वाद देती है।",
+      "script_ru": "Есть много способов приготовления еды. Для варки используется горячая вода, для выпечки используется сухой жар, для жарки используется горячее масло, а для приготовления на пару используется горячий пар. Каждый метод придает пище разную текстуру и вкус.",
+      "script_pt": "Existem muitas formas de cozinhar alimentos. A fervura utiliza água quente, a cozedura utiliza calor seco do forno, a fritura utiliza óleo quente e a cozedura a vapor utiliza vapor quente. Cada método confere aos alimentos uma textura e um sabor diferentes."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोग दुनिया भर की रेसिपी बनाते हैं। एक साथ खाना बनाना मज़ेदार हो सकता है, और बचे हुए खाने का उपयोग करने से बर्बादी कम हो जाती है। सावधानी से बनाया गया सादा भोजन एक परिवार को करीब ला सकता है।",
+      "script_ru": "Сегодня люди готовят рецепты со всего мира. Готовить вместе может быть весело, а использование остатков сокращает количество отходов. Простая еда, приготовленная с осторожностью, может сблизить семью.",
+      "script_pt": "Hoje as pessoas cozinham receitas de todo o mundo. Cozinhar juntos pode ser divertido e usar as sobras reduz o desperdício. Uma refeição simples feita com carinho pode aproximar uma família."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Myć dłonie",
           "label_fi": "Pese kätesi",
           "label_sk": "Umývajte si ruky",
-          "label_da": "Vask hænder"
+          "label_da": "Vask hænder",
+          "label_hi": "अपने हाथ धोएं",
+          "label_ru": "Мойте руки",
+          "label_pt": "Lave as mãos"
         },
         {
           "id": "run",
@@ -171,7 +192,10 @@
           "label_pl": "Biegnij na zewnątrz",
           "label_fi": "Juokse ulos",
           "label_sk": "Vybehnite von",
-          "label_da": "Løb udenfor"
+          "label_da": "Løb udenfor",
+          "label_hi": "बाहर भागो",
+          "label_ru": "Выбежать на улицу",
+          "label_pt": "Corra para fora"
         },
         {
           "id": "sleep",
@@ -187,9 +211,15 @@
           "label_pl": "Zdrzemnij się",
           "label_fi": "Ota päiväunet",
           "label_sk": "Zdriemnite si",
-          "label_da": "Tag en lur"
+          "label_da": "Tag en lur",
+          "label_hi": "एक झपकी ले लें",
+          "label_ru": "Вздремнуть",
+          "label_pt": "Tire uma sesta"
         }
-      ]
+      ],
+      "question_hi": "खाना पकाने से पहले आपको क्या करना चाहिए?",
+      "question_ru": "Что нужно сделать перед приготовлением?",
+      "question_pt": "O que deve fazer antes de cozinhar?"
     },
     {
       "id": "method",
@@ -222,7 +252,10 @@
           "label_pl": "Pieczenie",
           "label_fi": "Paistaminen",
           "label_sk": "Pečenie",
-          "label_da": "Bagning"
+          "label_da": "Bagning",
+          "label_hi": "पकाना",
+          "label_ru": "Выпечка",
+          "label_pt": "Cozimento"
         },
         {
           "id": "boil",
@@ -238,7 +271,10 @@
           "label_pl": "Wrzenie",
           "label_fi": "Kiehuva",
           "label_sk": "Varenie",
-          "label_da": "Kogende"
+          "label_da": "Kogende",
+          "label_hi": "उबलना",
+          "label_ru": "Кипение",
+          "label_pt": "Ebulição"
         },
         {
           "id": "steam",
@@ -254,9 +290,15 @@
           "label_pl": "Parzenie",
           "label_fi": "Höyrytys",
           "label_sk": "Naparovanie",
-          "label_da": "Dampende"
+          "label_da": "Dampende",
+          "label_hi": "भाप",
+          "label_ru": "Пропаривание",
+          "label_pt": "Cozinhando"
         }
-      ]
+      ],
+      "question_hi": "ओवन का उपयोग किस विधि में किया जाता है?",
+      "question_ru": "В каком методе используется духовка?",
+      "question_pt": "Qual o método que utiliza um forno?"
     },
     {
       "id": "adult",
@@ -289,7 +331,10 @@
           "label_pl": "Osoba dorosła",
           "label_fi": "Aikuinen",
           "label_sk": "Dospelý",
-          "label_da": "En voksen"
+          "label_da": "En voksen",
+          "label_hi": "एक वयस्क",
+          "label_ru": "взрослый",
+          "label_pt": "Um adulto"
         },
         {
           "id": "nobody",
@@ -305,7 +350,10 @@
           "label_pl": "Nikt",
           "label_fi": "Ei kukaan",
           "label_sk": "Nikto",
-          "label_da": "Ingen"
+          "label_da": "Ingen",
+          "label_hi": "कोई नहीं",
+          "label_ru": "Никто",
+          "label_pt": "Ninguém"
         },
         {
           "id": "pet",
@@ -321,9 +369,17 @@
           "label_pl": "Zwierzę",
           "label_fi": "Lemmikki",
           "label_sk": "Domáce zvieratko",
-          "label_da": "Et kæledyr"
+          "label_da": "Et kæledyr",
+          "label_hi": "एक पालतू जानवर",
+          "label_ru": "Домашнее животное",
+          "label_pt": "Um animal de estimação"
         }
-      ]
+      ],
+      "question_hi": "गर्म स्टोव और चाकू के लिए किसकी मदद करनी चाहिए?",
+      "question_ru": "Кому следует помогать горячими плитами и ножами?",
+      "question_pt": "Quem deve ajudar com fogões e facas quentes?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

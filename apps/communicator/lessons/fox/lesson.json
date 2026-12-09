@@ -7,7 +7,7 @@
   "title_de": "Füchse",
   "title_it": "Volpi",
   "title_fr": "Renards",
-  "title_es": "zorros",
+  "title_es": "Zorros",
   "title_hr": "Lisice",
   "title_bs": "Lisice",
   "title_sr": "Lisice",
@@ -16,6 +16,9 @@
   "title_fi": "Ketut",
   "title_sk": "Líšky",
   "title_da": "Ræve",
+  "title_hi": "लोमड़ी",
+  "title_ru": "Лисы",
+  "title_pt": "Raposas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम लोमड़ियों के बारे में जानने जा रहे हैं। लोमड़ी चमकीले नारंगी फर, नुकीले कान और लंबी झाड़ीदार पूंछ वाले छोटे, चतुर जानवर हैं। वे दुनिया के कई हिस्सों में रहते हैं और त्वरित, जिज्ञासु और समस्याओं को सुलझाने में बहुत अच्छे होने के लिए प्रसिद्ध हैं।",
+      "script_ru": "Сегодня мы познакомимся с лисами. Лисы — маленькие умные животные с ярко-оранжевым мехом, заостренными ушами и длинным пушистым хвостом. Они живут во многих частях света и известны своей быстротой, любопытством и умением решать проблемы.",
+      "script_pt": "Hoje vamos aprender sobre as raposas. As raposas são animais pequenos e inteligentes, com pelo laranja brilhante, orelhas pontiagudas e cauda longa e espessa. Vivem em muitas partes do mundo e são famosos por serem rápidos, curiosos e muito bons a resolver problemas."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "लोमड़ियाँ कई अलग-अलग जगहों पर अपना घर बना सकती हैं। वे जंगलों, घास के मैदानों, खेतों और यहां तक ​​कि कस्बों और शहरों के पास भी रहते हैं। लोमड़ी अक्सर जमीन के नीचे मांद खोदती है, या पेड़ की जड़ों के बीच एक शांत छेद ढूंढती है, जहां वह आराम कर सके और अपने बच्चों को सुरक्षित रख सके।",
+      "script_ru": "Лисы могут строить свои дома в самых разных местах. Они живут в лесах, лугах, сельскохозяйственных угодьях и даже вблизи городов. Лиса часто роет берлогу под землей или находит тихую нору среди корней деревьев, где она может отдохнуть и защитить своих детенышей.",
+      "script_pt": "As raposas podem construir as suas casas em muitos locais diferentes. Vivem em florestas, prados, terras agrícolas e até mesmo perto de vilas e cidades. Uma raposa escava frequentemente uma toca no subsolo ou encontra um buraco tranquilo entre as raízes das árvores, onde pode descansar e manter as suas crias em segurança."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "लोमड़ी का शरीर शिकार और खोजबीन के लिए बना होता है। इसके बड़े नुकीले कान छोटी-छोटी आवाज़ें सुन सकते हैं, और इसकी संकीर्ण थूथन दूर से भोजन की गंध सूंघ सकती है। जब वह दौड़ता है तो उसकी लंबी पूंछ उसे संतुलन बनाने में मदद करती है और जब वह सोने के लिए मुड़ता है तो उसे गर्म रखती है।",
+      "script_ru": "Тело лисы создано для охоты и исследований. Его большие заостренные уши слышат малейшие звуки, а узкая морда издалека чует запах еды. Его длинный хвост помогает ему сохранять равновесие во время бега и согревает его, когда он сворачивается калачиком во время сна.",
+      "script_pt": "A raposa tem um corpo construído para caçar e explorar. As suas grandes orelhas pontiagudas conseguem ouvir os mais pequenos sons e o seu focinho estreito consegue sentir o cheiro de comida de longe. A sua longa cauda ajuda-o a equilibrar-se quando corre e mantém-no quente quando se enrola para dormir."
     },
     {
       "id": "family",
       "script_en": "Baby foxes are called cubs. They are born in spring inside a warm den. Their mother stays close and feeds them milk, while their father brings food to the den. The cubs play and wrestle together, which helps them learn the skills they will need to hunt.",
-      "script_de": "Babyfüchse werden Junge genannt. Sie werden im Frühling in einer warmen Höhle geboren. Ihre Mutter bleibt in der Nähe und füttert sie mit Milch, während ihr Vater Futter in die Höhle bringt. Die Jungen spielen und ringen miteinander, wodurch sie die Fähigkeiten erlernen, die sie zum Jagen benötigen.",
-      "script_it": "Le piccole volpi sono chiamate cuccioli. Nascono in primavera all'interno di una calda tana. La madre sta vicino e dà loro il latte, mentre il padre porta il cibo nella tana. I cuccioli giocano e lottano insieme, il che li aiuta ad apprendere le abilità di cui avranno bisogno per cacciare.",
-      "script_fr": "Les bébés renards sont appelés petits. Ils naissent au printemps dans une tanière chaude. Leur mère reste proche et leur donne du lait, tandis que leur père apporte de la nourriture à la tanière. Les oursons jouent et luttent ensemble, ce qui les aide à acquérir les compétences dont ils auront besoin pour chasser.",
-      "script_es": "Los zorros bebés se llaman cachorros. Nacen en primavera dentro de una cálida guarida. Su madre permanece cerca y les da leche, mientras su padre lleva comida a la guarida. Los cachorros juegan y luchan juntos, lo que les ayuda a aprender las habilidades que necesitarán para cazar.",
-      "script_hr": "Mladunci lisice nazivaju se mladunci. Rađaju se u proljeće u toploj jazbini. Majka im je blizu i hrani ih mlijekom, dok im otac donosi hranu u jazbinu. Mladunci se zajedno igraju i hrvaju, što im pomaže u učenju vještina koje će im trebati u lovu.",
-      "script_bs": "Mladunci lisica se zovu mladunčad. Rađaju se u proleće u toploj jazbini. Majka im je blizu i hrani ih mlijekom, a otac im donosi hranu u jazbinu. Mladunci se zajedno igraju i hrvaju, što im pomaže da nauče vještine koje će im trebati u lovu.",
-      "script_sr": "Mladunci lisice se zovu mladunčad. Rađaju se u proleće u toploj jazbini. Majka im je blizu i hrani ih mlekom, a otac im donosi hranu u jazbinu. Mladunci se zajedno igraju i rvaju, što im pomaže da nauče veštine koje će im trebati u lovu.",
-      "script_cs": "Mláďata lišek se nazývají mláďata. Rodí se na jaře v teplém doupěti. Jejich matka zůstává blízko a krmí je mlékem, zatímco otec nosí jídlo do doupěte. Mláďata si spolu hrají a zápasí, což jim pomáhá naučit se dovednosti, které budou potřebovat k lovu.",
-      "script_pl": "Małe lisy nazywane są młodymi. Przychodzą na świat wiosną w ciepłej jaskini. Matka pozostaje blisko i karmi je mlekiem, a ojciec przynosi jedzenie do jaskini. Młode bawią się i walczą razem, co pomaga im nabyć umiejętności potrzebne do polowania.",
-      "script_fi": "Ketunvauvoja kutsutaan pentuiksi. Ne syntyvät keväällä lämpimässä luolassa. Heidän äitinsä pysyy lähellä ja ruokkii heille maitoa, kun taas heidän isänsä tuo ruokaa luolaan. Pennut leikkivät ja painivat yhdessä, mikä auttaa heitä oppimaan taidot, joita he tarvitsevat metsästykseen.",
-      "script_sk": "Mláďatá líšok sa nazývajú mláďatá. Rodia sa na jar v teplom brlohu. Ich matka zostáva blízko a kŕmi ich mliekom, zatiaľ čo otec nosí jedlo do brlohu. Mláďatá sa spolu hrajú a zápasia, čo im pomáha naučiť sa zručnosti, ktoré budú potrebovať na lov.",
-      "script_da": "Babyræve kaldes unger. De fødes om foråret i en varm hule. Deres mor bliver tæt på og giver dem mælk, mens deres far bringer mad til hulen. Ungerne leger og kæmper sammen, hvilket hjælper dem med at lære de færdigheder, de skal bruge for at jage.",
+      "script_de": "Fuchsbabys heißen Fuchsjunge. Sie werden im Frühling in einer warmen Höhle geboren. Ihre Mutter bleibt in der Nähe und füttert sie mit Milch, während ihr Vater Futter in die Höhle bringt. Die Jungen spielen und ringen miteinander, wodurch sie die Fähigkeiten erlernen, die sie zum Jagen benötigen.",
+      "script_it": "I piccoli di volpe si chiamano volpacchiotti. Nascono in primavera all'interno di una calda tana. La madre sta vicino e dà loro il latte, mentre il padre porta il cibo nella tana. I cuccioli giocano e lottano insieme, il che li aiuta ad apprendere le abilità di cui avranno bisogno per cacciare.",
+      "script_fr": "Les bébés renards s'appellent des renardeaux. Ils naissent au printemps dans une tanière chaude. Leur mère reste proche et leur donne du lait, tandis que leur père apporte de la nourriture à la tanière. Les renardeaux jouent et luttent ensemble, ce qui les aide à acquérir les compétences dont ils auront besoin pour chasser.",
+      "script_es": "Las crías de zorro se llaman zorreznos. Nacen en primavera dentro de una cálida guarida. Su madre permanece cerca y les da leche, mientras su padre lleva comida a la guarida. Los cachorros juegan y luchan juntos, lo que les ayuda a aprender las habilidades que necesitarán para cazar.",
+      "script_hr": "Mladunci lisice zovu se lisičići. Rađaju se u proljeće u toploj jazbini. Majka im je blizu i hrani ih mlijekom, dok im otac donosi hranu u jazbinu. Mladunci se zajedno igraju i hrvaju, što im pomaže u učenju vještina koje će im trebati u lovu.",
+      "script_bs": "Mladunci lisice zovu se lisičići. Rađaju se u proleće u toploj jazbini. Majka im je blizu i hrani ih mlijekom, a otac im donosi hranu u jazbinu. Mladunci se zajedno igraju i hrvaju, što im pomaže da nauče vještine koje će im trebati u lovu.",
+      "script_sr": "Mladunci lisice zovu se lisičići. Rađaju se u proleće u toploj jazbini. Majka im je blizu i hrani ih mlekom, a otac im donosi hranu u jazbinu. Mladunci se zajedno igraju i rvaju, što im pomaže da nauče veštine koje će im trebati u lovu.",
+      "script_cs": "Mláďata lišek se nazývají liščata. Rodí se na jaře v teplém doupěti. Jejich matka zůstává blízko a krmí je mlékem, zatímco otec nosí jídlo do doupěte. Mláďata si spolu hrají a zápasí, což jim pomáhá naučit se dovednosti, které budou potřebovat k lovu.",
+      "script_pl": "Młode lisy nazywane są lisiętami. Przychodzą na świat wiosną w ciepłej jaskini. Matka pozostaje blisko i karmi je mlekiem, a ojciec przynosi jedzenie do jaskini. Młode bawią się i walczą razem, co pomaga im nabyć umiejętności potrzebne do polowania.",
+      "script_fi": "Ketunpoikasia kutsutaan ketunpennuiksi. Ne syntyvät keväällä lämpimässä luolassa. Heidän äitinsä pysyy lähellä ja ruokkii heille maitoa, kun taas heidän isänsä tuo ruokaa luolaan. Pennut leikkivät ja painivat yhdessä, mikä auttaa heitä oppimaan taidot, joita he tarvitsevat metsästykseen.",
+      "script_sk": "Mláďatá líšok sa nazývajú líščatá. Rodia sa na jar v teplom brlohu. Ich matka zostáva blízko a kŕmi ich mliekom, zatiaľ čo otec nosí jedlo do brlohu. Mláďatá sa spolu hrajú a zápasia, čo im pomáha naučiť sa zručnosti, ktoré budú potrebovať na lov.",
+      "script_da": "Babyræve kaldes ræveunger. De fødes om foråret i en varm hule. Deres mor bliver tæt på og giver dem mælk, mens deres far bringer mad til hulen. Ungerne leger og kæmper sammen, hvilket hjælper dem med at lære de færdigheder, de skal bruge for at jage.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "लोमड़ियों के बच्चे को शावक कहा जाता है। वे वसंत ऋतु में एक गर्म मांद के अंदर पैदा होते हैं। उनकी माँ पास ही रहती है और उन्हें दूध पिलाती है, जबकि उनके पिता माँद में खाना लाते हैं। शावक एक साथ खेलते हैं और कुश्ती करते हैं, जिससे उन्हें शिकार करने के लिए आवश्यक कौशल सीखने में मदद मिलती है।",
+      "script_ru": "Детёнышей лисицы называют лисятами. Они рождаются весной в теплом логове. Их мать остается рядом и кормит их молоком, а отец приносит еду в логово. Детеныши вместе играют и борются, что помогает им освоить навыки, необходимые для охоты.",
+      "script_pt": "As crias de raposa chamam-se raposinhos. Nascem na primavera dentro de uma toca quente. A mãe fica por perto e alimenta-os com leite, enquanto o pai leva comida para a toca. As crias brincam e lutam juntas, o que as ajuda a aprender as habilidades necessárias para caçar."
     },
     {
       "id": "life_today",
-      "script_en": "Today foxes live all over the world, from wild forests to busy cities. They are most active at dawn and dusk, when they quietly search for food. People have told stories about clever foxes for thousands of years, and these beautiful animals still surprise us with how well they adapt.",
-      "script_de": "Heute leben Füchse auf der ganzen Welt, von wilden Wäldern bis hin zu geschäftigen Städten. Am aktivsten sind sie in der Morgen- und Abenddämmerung, wenn sie in aller Stille nach Nahrung suchen. Seit Tausenden von Jahren erzählen Menschen Geschichten über kluge Füchse, und diese wunderschönen Tiere überraschen uns immer noch mit ihrer Anpassungsfähigkeit.",
-      "script_it": "Oggi le volpi vivono in tutto il mondo, dalle foreste selvagge alle città trafficate. Sono più attivi all'alba e al tramonto, quando cercano silenziosamente il cibo. Per migliaia di anni le persone hanno raccontato storie di volpi intelligenti e questi bellissimi animali ci sorprendono ancora per la loro capacità di adattamento.",
-      "script_fr": "Aujourd’hui, les renards vivent partout dans le monde, des forêts sauvages aux villes animées. Ils sont plus actifs à l’aube et au crépuscule, lorsqu’ils recherchent tranquillement de la nourriture. Les gens racontent des histoires sur les renards intelligents depuis des milliers d’années, et ces magnifiques animaux nous surprennent encore par leur capacité d’adaptation.",
-      "script_es": "Hoy en día, los zorros viven en todo el mundo, desde bosques salvajes hasta ciudades bulliciosas. Son más activos al amanecer y al anochecer, cuando buscan comida en silencio. La gente ha contado historias sobre zorros inteligentes durante miles de años, y estos hermosos animales todavía nos sorprenden por lo bien que se adaptan.",
-      "script_hr": "Danas lisice žive po cijelom svijetu, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada tiho traže hranu. Ljudi pričaju priče o pametnim lisicama tisućama godina, a ove prekrasne životinje još uvijek nas iznenađuju koliko se dobro prilagođavaju.",
-      "script_bs": "Danas lisice žive širom svijeta, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada u tišini traže hranu. Ljudi pričaju priče o pametnim lisicama hiljadama godina, a ove prelijepe životinje nas još uvijek iznenađuju kako se dobro prilagođavaju.",
-      "script_sr": "Danas lisice žive širom sveta, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada tiho traže hranu. Ljudi pričaju priče o pametnim lisicama hiljadama godina, a ove prelepe životinje nas i dalje iznenađuju koliko se dobro prilagođavaju.",
-      "script_cs": "Dnes žijí lišky po celém světě, od divokých lesů po rušná města. Nejaktivnější jsou za svítání a za soumraku, kdy tiše hledají potravu. Lidé vyprávějí příběhy o chytrých liškách po tisíce let a tato krásná zvířata nás stále překvapují, jak dobře se přizpůsobují.",
-      "script_pl": "Dziś lisy żyją na całym świecie, od dzikich lasów po ruchliwe miasta. Największą aktywność wykazują o świcie i zmierzchu, kiedy spokojnie poszukują pożywienia. Ludzie od tysięcy lat opowiadają historie o sprytnych lisach, a te piękne zwierzęta wciąż zaskakują nas tym, jak dobrze się przystosowują.",
-      "script_fi": "Nykyään kettuja elää kaikkialla maailmassa villimetsistä kiireisiin kaupunkeihin. Ne ovat aktiivisimpia aamunkoitteessa ja hämärässä, kun he etsivät hiljaa ruokaa. Ihmiset ovat kertoneet tarinoita älykkäistä ketuista tuhansia vuosia, ja nämä kauniit eläimet yllättävät meidät edelleen niiden sopeutumiskyvyllä.",
-      "script_sk": "Dnes líšky žijú po celom svete, od divokých lesov až po rušné mestá. Najaktívnejšie sú za úsvitu a súmraku, keď si potichu hľadajú potravu. Ľudia rozprávali príbehy o šikovných líškach už tisíce rokov a tieto krásne zvieratá nás stále prekvapujú, ako dobre sa prispôsobujú.",
-      "script_da": "I dag lever ræve over hele verden, fra vilde skove til travle byer. De er mest aktive ved daggry og skumringstid, når de stille og roligt leder efter føde. Folk har fortalt historier om kloge ræve i tusinder af år, og disse smukke dyr overrasker os stadig med, hvor godt de tilpasser sig.",
+      "script_en": "Today foxes live all over the world, from wild forests to busy cities. They are most active at dawn and dusk, when they quietly search for food. People have told stories about clever foxes for thousands of years, and these beautiful animals still surprise us with how well they adapt. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heute leben Füchse auf der ganzen Welt, von wilden Wäldern bis hin zu geschäftigen Städten. Am aktivsten sind sie in der Morgen- und Abenddämmerung, wenn sie in aller Stille nach Nahrung suchen. Seit Tausenden von Jahren erzählen Menschen Geschichten über kluge Füchse, und diese wunderschönen Tiere überraschen uns immer noch mit ihrer Anpassungsfähigkeit. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi le volpi vivono in tutto il mondo, dalle foreste selvagge alle città trafficate. Sono più attivi all'alba e al tramonto, quando cercano silenziosamente il cibo. Per migliaia di anni le persone hanno raccontato storie di volpi intelligenti e questi bellissimi animali ci sorprendono ancora per la loro capacità di adattamento. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les renards vivent partout dans le monde, des forêts sauvages aux villes animées. Ils sont plus actifs à l’aube et au crépuscule, lorsqu’ils recherchent tranquillement de la nourriture. Les gens racontent des histoires sur les renards intelligents depuis des milliers d’années, et ces magnifiques animaux nous surprennent encore par leur capacité d’adaptation. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, los zorros viven en todo el mundo, desde bosques salvajes hasta ciudades bulliciosas. Son más activos al amanecer y al anochecer, cuando buscan comida en silencio. La gente ha contado historias sobre zorros inteligentes durante miles de años, y estos hermosos animales todavía nos sorprenden por lo bien que se adaptan. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas lisice žive po cijelom svijetu, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada tiho traže hranu. Ljudi pričaju priče o pametnim lisicama tisućama godina, a ove prekrasne životinje još uvijek nas iznenađuju koliko se dobro prilagođavaju. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas lisice žive širom svijeta, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada u tišini traže hranu. Ljudi pričaju priče o pametnim lisicama hiljadama godina, a ove prelijepe životinje nas još uvijek iznenađuju kako se dobro prilagođavaju. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas lisice žive širom sveta, od divljih šuma do užurbanih gradova. Najaktivniji su u zoru i sumrak, kada tiho traže hranu. Ljudi pričaju priče o pametnim lisicama hiljadama godina, a ove prelepe životinje nas i dalje iznenađuju koliko se dobro prilagođavaju. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes žijí lišky po celém světě, od divokých lesů po rušná města. Nejaktivnější jsou za svítání a za soumraku, kdy tiše hledají potravu. Lidé vyprávějí příběhy o chytrých liškách po tisíce let a tato krásná zvířata nás stále překvapují, jak dobře se přizpůsobují. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Dziś lisy żyją na całym świecie, od dzikich lasów po ruchliwe miasta. Największą aktywność wykazują o świcie i zmierzchu, kiedy spokojnie poszukują pożywienia. Ludzie od tysięcy lat opowiadają historie o sprytnych lisach, a te piękne zwierzęta wciąż zaskakują nas tym, jak dobrze się przystosowują. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään kettuja elää kaikkialla maailmassa villimetsistä kiireisiin kaupunkeihin. Ne ovat aktiivisimpia aamunkoitteessa ja hämärässä, kun he etsivät hiljaa ruokaa. Ihmiset ovat kertoneet tarinoita älykkäistä ketuista tuhansia vuosia, ja nämä kauniit eläimet yllättävät meidät edelleen niiden sopeutumiskyvyllä. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes líšky žijú po celom svete, od divokých lesov až po rušné mestá. Najaktívnejšie sú za úsvitu a súmraku, keď si potichu hľadajú potravu. Ľudia rozprávali príbehy o šikovných líškach už tisíce rokov a tieto krásne zvieratá nás stále prekvapujú, ako dobre sa prispôsobujú. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag lever ræve over hele verden, fra vilde skove til travle byer. De er mest aktive ved daggry og skumringstid, når de stille og roligt leder efter føde. Folk har fortalt historier om kloge ræve i tusinder af år, og disse smukke dyr overrasker os stadig med, hvor godt de tilpasser sig. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोमड़ियाँ पूरी दुनिया में रहती हैं, जंगली जंगलों से लेकर व्यस्त शहरों तक। वे सुबह और शाम के समय सबसे अधिक सक्रिय होते हैं, जब वे चुपचाप भोजन की तलाश करते हैं। लोग हजारों वर्षों से चतुर लोमड़ियों के बारे में कहानियाँ सुनाते आए हैं, और ये खूबसूरत जानवर आज भी हमें आश्चर्यचकित करते हैं कि वे कितनी अच्छी तरह अनुकूलन करते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня лисы обитают по всему миру: от диких лесов до оживленных городов. Они наиболее активны на рассвете и в сумерках, когда спокойно ищут пищу. Люди рассказывали истории об умных лисах на протяжении тысячелетий, и эти красивые животные до сих пор удивляют нас тем, насколько хорошо они адаптируются. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje as raposas vivem em todo o mundo, desde florestas selvagens a cidades movimentadas. São mais ativos ao amanhecer e ao anoitecer, quando procuram alimento silenciosamente. As pessoas contam histórias sobre raposas inteligentes há milhares de anos, e estes belos animais ainda nos surpreendem com a forma como se adaptam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "W podziemnej jaskini",
           "label_fi": "Maanalaisessa luolassa",
           "label_sk": "V podzemnom brlohu",
-          "label_da": "I en underjordisk hule"
+          "label_da": "I en underjordisk hule",
+          "label_hi": "एक भूमिगत मांद में",
+          "label_ru": "В подземном логове",
+          "label_pt": "Num covil subterrâneo"
         },
         {
           "id": "tree_nest",
@@ -171,7 +192,10 @@
           "label_pl": "W gnieździe wysoko na drzewie",
           "label_fi": "Korkealla puussa olevassa pesässä",
           "label_sk": "V hniezde vysoko na strome",
-          "label_da": "I en rede højt i et træ"
+          "label_da": "I en rede højt i et træ",
+          "label_hi": "एक पेड़ के ऊंचे घोंसले में",
+          "label_ru": "В гнезде высоко на дереве",
+          "label_pt": "Num ninho no alto de uma árvore"
         },
         {
           "id": "ocean_cave",
@@ -187,9 +211,15 @@
           "label_pl": "W jaskini pod morzem",
           "label_fi": "Meren alla olevassa luolassa",
           "label_sk": "V jaskyni pod morom",
-          "label_da": "I en hule under havet"
+          "label_da": "I en hule under havet",
+          "label_hi": "समुद्र के नीचे एक गुफा में",
+          "label_ru": "В пещере под морем",
+          "label_pt": "Numa caverna no fundo do mar"
         }
-      ]
+      ],
+      "question_hi": "लोमड़ी अक्सर अपना घर कहाँ बनाती है?",
+      "question_ru": "Где часто обитает лиса?",
+      "question_pt": "Onde costuma viver uma raposa?"
     },
     {
       "id": "baby",
@@ -222,7 +252,10 @@
           "label_pl": "Młode",
           "label_fi": "Pentu",
           "label_sk": "Mláďa",
-          "label_da": "En unge"
+          "label_da": "En unge",
+          "label_hi": "एक शावक",
+          "label_ru": "детеныш",
+          "label_pt": "Um filhote"
         },
         {
           "id": "kitten",
@@ -238,7 +271,10 @@
           "label_pl": "Kociak",
           "label_fi": "Kissanpentu",
           "label_sk": "Mačiatko",
-          "label_da": "En killing"
+          "label_da": "En killing",
+          "label_hi": "एक बिल्ली का बच्चा",
+          "label_ru": "Котёнок",
+          "label_pt": "Um gatinho"
         },
         {
           "id": "chick",
@@ -251,12 +287,18 @@
           "label_bs": "pile",
           "label_sr": "pile",
           "label_cs": "Kuřátko",
-          "label_pl": "Laska",
-          "label_fi": "Tyttö",
+          "label_pl": "Pisklę",
+          "label_fi": "Tipu",
           "label_sk": "kuriatko",
-          "label_da": "En kylling"
+          "label_da": "En kylling",
+          "label_hi": "एक चूजा",
+          "label_ru": "Цыпленок",
+          "label_pt": "Um pintinho"
         }
-      ]
+      ],
+      "question_hi": "लोमड़ी के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут лисёнка?",
+      "question_pt": "Como se chama um bebé raposa?"
     },
     {
       "id": "active",
@@ -289,7 +331,10 @@
           "label_pl": "O świcie i zmierzchu",
           "label_fi": "Aamunkoitteessa ja hämärässä",
           "label_sk": "Za úsvitu a súmraku",
-          "label_da": "Ved daggry og skumringstid"
+          "label_da": "Ved daggry og skumringstid",
+          "label_hi": "सुबह और शाम को",
+          "label_ru": "На рассвете и в сумерках",
+          "label_pt": "Ao amanhecer e ao anoitecer"
         },
         {
           "id": "noon",
@@ -305,7 +350,10 @@
           "label_pl": "W samo południe",
           "label_fi": "Keskipäivällä",
           "label_sk": "Na pravé poludnie",
-          "label_da": "Ved høj middag"
+          "label_da": "Ved høj middag",
+          "label_hi": "भरी दोपहरी में",
+          "label_ru": "В полдень",
+          "label_pt": "Ao meio-dia"
         },
         {
           "id": "winter",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko w głęboką zimę",
           "label_fi": "Vain syvällä talvella",
           "label_sk": "Iba v hlbokej zime",
-          "label_da": "Kun i dyb vinter"
+          "label_da": "Kun i dyb vinter",
+          "label_hi": "केवल गहरी सर्दी में",
+          "label_ru": "Только глубокой зимой",
+          "label_pt": "Só no inverno intenso"
         }
-      ]
+      ],
+      "question_hi": "लोमड़ियाँ सबसे अधिक सक्रिय कब होती हैं?",
+      "question_ru": "Когда лисы наиболее активны?",
+      "question_pt": "Quando é que as raposas são mais ativas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

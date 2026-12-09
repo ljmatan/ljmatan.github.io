@@ -16,6 +16,9 @@
   "title_fi": "Opettajat",
   "title_sk": "Učitelia",
   "title_da": "Lærere",
+  "title_hi": "शिक्षकों",
+  "title_ru": "Учителя",
+  "title_pt": "Professores",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम शिक्षकों के बारे में जानने जा रहे हैं। शिक्षक वह व्यक्ति होता है जो दूसरों को सीखने में मदद करता है। शिक्षक पाठों की योजना बनाते हैं, विचारों को समझाते हैं और छात्रों को अपना सर्वश्रेष्ठ प्रदर्शन करने के लिए प्रोत्साहित करते हैं।",
+      "script_ru": "Сегодня мы познакомимся с учителями. Учитель – это человек, который помогает другим учиться. Учителя планируют уроки, объясняют идеи и поощряют учеников стараться изо всех сил.",
+      "script_pt": "Hoje vamos aprender sobre os professores. Um professor é uma pessoa que ajuda os outros a aprender. Os professores planeiam as aulas, explicam as ideias e incentivam os alunos a darem o seu melhor."
     },
     {
       "id": "plan",
@@ -46,8 +52,8 @@
       "script_fr": "Les enseignants préparent les leçons avant la classe. Ils choisissent des activités qui aident les élèves à comprendre de nouvelles idées. Ils vérifient aussi le travail et donnent des retours utiles.",
       "script_es": "Los maestros preparan las lecciones antes de la clase. Eligen actividades que ayudan a los estudiantes a entender ideas nuevas. También revisan el trabajo y dan comentarios útiles.",
       "script_hr": "Učitelji pripremaju nastavu prije sata. Odabiru aktivnosti koje pomažu učenicima razumjeti nove ideje. Također pregledavaju radove i daju korisne povratne informacije.",
-      "script_bs": "Nastavnici pripremaju nastavu prije nastave. Oni biraju aktivnosti koje pomažu učenicima da shvate nove ideje. Oni također pregledaju radove i daju korisne povratne informacije.",
-      "script_sr": "Nastavnici pripremaju nastavu pre nastave. Oni biraju aktivnosti koje pomažu učenicima da razumeju nove ideje. Oni takođe pregledaju radove i daju korisne povratne informacije.",
+      "script_bs": "Nastavnici pripremaju nastavu prije sata. Oni biraju aktivnosti koje pomažu učenicima da shvate nove ideje. Oni također pregledaju radove i daju korisne povratne informacije.",
+      "script_sr": "Nastavnici pripremaju nastavu pre časa. Oni biraju aktivnosti koje pomažu učenicima da razumeju nove ideje. Oni takođe pregledaju radove i daju korisne povratne informacije.",
       "script_cs": "Učitelé připravují hodiny před výukou. Vybírají činnosti, které žákům pomáhají pochopit nové myšlenky. Také kontrolují práci a dávají užitečnou zpětnou vazbu.",
       "script_pl": "Nauczyciele przygotowują lekcje przed zajęciami. Wybierają aktywności, które pomagają uczniom zrozumieć nowe idee. Sprawdzają też prace i udzielają pomocnych wskazówek.",
       "script_fi": "Opettajat valmistelevat tunnit ennen oppituntia. He valitsevat tehtäviä, jotka auttavat oppilaita ymmärtämään uusia asioita. He myös tarkistavat töitä ja antavat hyödyllistä palautetta.",
@@ -57,7 +63,10 @@
         "plan.webp",
         "plan_2.webp",
         "plan_3.webp"
-      ]
+      ],
+      "script_hi": "शिक्षक कक्षा से पहले पाठ तैयार करते हैं। वे ऐसी गतिविधियाँ चुनते हैं जो छात्रों को नए विचारों को समझने में मदद करती हैं। वे काम की जाँच भी करते हैं और उपयोगी प्रतिक्रिया भी देते हैं।",
+      "script_ru": "Учителя готовят уроки перед уроком. Они выбирают виды деятельности, которые помогают учащимся понять новые идеи. Они также проверяют работу и дают полезные отзывы.",
+      "script_pt": "Os professores preparam as aulas antes da aula. Escolhem atividades que ajudam os alunos a compreender novas ideias. Também verificam o trabalho e fornecem feedback útil."
     },
     {
       "id": "subjects",
@@ -78,7 +87,10 @@
         "subjects.webp",
         "subjects_2.webp",
         "subjects_3.webp"
-      ]
+      ],
+      "script_hi": "शिक्षक पढ़ने और गणित से लेकर कला और शारीरिक शिक्षा तक कई विषय पढ़ाते हैं। कुछ शिक्षक छोटे बच्चों के साथ काम करते हैं, और कुछ बड़े छात्रों या वयस्कों को पढ़ाते हैं।",
+      "script_ru": "Учителя преподают множество предметов: от чтения и математики до искусства и физкультуры. Некоторые учителя работают с маленькими детьми, а некоторые обучают учеников старшего возраста или взрослых.",
+      "script_pt": "Os professores ensinam muitas matérias, desde leitura e matemática a arte e educação física. Alguns professores trabalham com crianças pequenas e alguns ensinam alunos mais velhos ou adultos."
     },
     {
       "id": "help",
@@ -99,7 +111,10 @@
         "help.webp",
         "help_2.webp",
         "help_3.webp"
-      ]
+      ],
+      "script_hi": "अच्छे शिक्षक सुनते हैं और प्रश्न पूछते हैं। वे चीजों को अलग-अलग तरीकों से तब तक समझाते हैं जब तक कोई छात्र समझ नहीं जाता। वे छात्रों को साथ आने और शामिल महसूस करने में भी मदद करते हैं।",
+      "script_ru": "Хорошие учителя слушают и задают вопросы. Они объясняют вещи по-разному, пока ученик не поймет. Они также помогают студентам ладить и чувствовать себя включенными.",
+      "script_pt": "Os bons professores ouvem e fazem perguntas. Explicam as coisas de diferentes maneiras até que o aluno entenda. Ajudam também os alunos a darem-se bem e a sentirem-se incluídos."
     },
     {
       "id": "respect",
@@ -120,7 +135,10 @@
         "respect.webp",
         "respect_2.webp",
         "respect_3.webp"
-      ]
+      ],
+      "script_hi": "शिक्षक दूसरों को आगे बढ़ने में मदद करने के लिए कड़ी मेहनत करते हैं। हम सुनकर, निर्देशों का पालन करके और धन्यवाद कहकर सम्मान दिखा सकते हैं। एक दिन आप स्वयं भी शिक्षक बन सकते हैं।",
+      "script_ru": "Учителя усердно работают, чтобы помочь другим расти. Мы можем проявить уважение, слушая, следуя инструкциям и говоря спасибо. Однажды ты, возможно, даже сам станешь учителем.",
+      "script_pt": "Os professores trabalham arduamente para ajudar os outros a crescer. Podemos demonstrar respeito ouvindo, seguindo instruções e agradecendo. Um dia poderá até tornar-se professor."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Pomaga innym się uczyć",
           "label_fi": "Auttaa muita oppimaan",
           "label_sk": "Pomáha iným učiť sa",
-          "label_da": "Hjælper andre med at lære"
+          "label_da": "Hjælper andre med at lære",
+          "label_hi": "दूसरों को सीखने में मदद करता है",
+          "label_ru": "Помогает другим учиться",
+          "label_pt": "Ajuda os outros a aprender"
         },
         {
           "id": "cook",
@@ -171,7 +192,10 @@
           "label_pl": "Gotuje w restauracji",
           "label_fi": "Kokkaa ravintolassa",
           "label_sk": "Varí v reštaurácii",
-          "label_da": "Laver mad på en restaurant"
+          "label_da": "Laver mad på en restaurant",
+          "label_hi": "एक रेस्तरां में खाना बनाती है",
+          "label_ru": "Повара в ресторане",
+          "label_pt": "Cozinheiros num restaurante"
         },
         {
           "id": "drive",
@@ -187,9 +211,15 @@
           "label_pl": "Prowadzi autobus",
           "label_fi": "Ajaa bussia",
           "label_sk": "Šoféruje autobus",
-          "label_da": "Kører bus"
+          "label_da": "Kører bus",
+          "label_hi": "बस चलाता है",
+          "label_ru": "Водит автобус",
+          "label_pt": "Conduz um ônibus"
         }
-      ]
+      ],
+      "question_hi": "एक शिक्षक क्या करता है?",
+      "question_ru": "Что делает учитель?",
+      "question_pt": "O que faz um professor?"
     },
     {
       "id": "plan",
@@ -222,7 +252,10 @@
           "label_pl": "Planują lekcje",
           "label_fi": "Suunnittelevat tunteja",
           "label_sk": "Plánujú hodiny",
-          "label_da": "Planlægger undervisning"
+          "label_da": "Planlægger undervisning",
+          "label_hi": "पाठों की योजना बनाएं",
+          "label_ru": "Планируйте уроки",
+          "label_pt": "Planear aulas"
         },
         {
           "id": "sleep",
@@ -238,7 +271,10 @@
           "label_pl": "Idą spać",
           "label_fi": "Menevät nukkumaan",
           "label_sk": "Idú spať",
-          "label_da": "Går i seng"
+          "label_da": "Går i seng",
+          "label_hi": "सो जाओ",
+          "label_ru": "Идти спать",
+          "label_pt": "Vá dormir"
         },
         {
           "id": "shopping",
@@ -254,9 +290,15 @@
           "label_pl": "Idą na zakupy",
           "label_fi": "Menevät ostoksille",
           "label_sk": "Idú nakupovať",
-          "label_da": "Går på indkøb"
+          "label_da": "Går på indkøb",
+          "label_hi": "खरीदारी के लिए जाओ",
+          "label_ru": "Ходить по магазинам",
+          "label_pt": "Vá às compras"
         }
-      ]
+      ],
+      "question_hi": "कक्षा से पहले शिक्षक क्या करते हैं?",
+      "question_ru": "Что делают учителя перед уроками?",
+      "question_pt": "O que fazem os professores antes da aula?"
     },
     {
       "id": "respect",
@@ -289,7 +331,10 @@
           "label_pl": "Słuchać i dziękować",
           "label_fi": "Kuunnella ja sanoa kiitos",
           "label_sk": "Počúvať a ďakovať",
-          "label_da": "Lytte og sige tak"
+          "label_da": "Lytte og sige tak",
+          "label_hi": "सुनो और धन्यवाद कहो",
+          "label_ru": "Послушай и скажи спасибо",
+          "label_pt": "Ouça e diga obrigado"
         },
         {
           "id": "shout",
@@ -305,7 +350,10 @@
           "label_pl": "Krzyczeć przez niego",
           "label_fi": "Huutaa hänen päälleen",
           "label_sk": "Kričať cez neho",
-          "label_da": "Råbe over dem"
+          "label_da": "Råbe over dem",
+          "label_hi": "उन पर चिल्लाओ",
+          "label_ru": "Кричи над ними",
+          "label_pt": "Grite sobre eles"
         },
         {
           "id": "ignore",
@@ -321,9 +369,17 @@
           "label_pl": "Ignorować go",
           "label_fi": "Jättää hänet huomiotta",
           "label_sk": "Ignorovať ho",
-          "label_da": "Ignorere dem"
+          "label_da": "Ignorere dem",
+          "label_hi": "उन्हें नजरअंदाज करो",
+          "label_ru": "игнорировать их",
+          "label_pt": "Ignore-os"
         }
-      ]
+      ],
+      "question_hi": "आप एक शिक्षक के प्रति सम्मान कैसे दिखा सकते हैं?",
+      "question_ru": "Как проявить уважение к учителю?",
+      "question_pt": "Como pode mostrar respeito a um professor?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

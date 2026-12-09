@@ -16,6 +16,9 @@
   "title_fi": "Maapallo",
   "title_sk": "Zem",
   "title_da": "Jord",
+  "title_hi": "धरती",
+  "title_ru": "Земля",
+  "title_pt": "Terra",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम पृथ्वी के बारे में जानने जा रहे हैं। पृथ्वी सूर्य से तीसरा ग्रह है, और यह ब्रह्मांड में एकमात्र स्थान है जहाँ हम जानते हैं कि जीवन मौजूद है। अंतरिक्ष से देखने पर यह खूबसूरत नीले और हरे संगमरमर जैसा दिखता है।",
+      "script_ru": "Сегодня мы собираемся узнать о Земле. Земля — третья планета от Солнца и единственное место во Вселенной, где, как мы знаем, существует жизнь. Из космоса он выглядит как красивый сине-зеленый мрамор.",
+      "script_pt": "Hoje vamos aprender sobre a Terra. A Terra é o terceiro planeta a contar do Sol e é o único local do universo onde sabemos que existe vida. Do espaço parece um bonito mármore azul e verde."
     },
     {
       "id": "surface",
@@ -57,7 +63,10 @@
         "surface.webp",
         "surface_2.webp",
         "surface_3.webp"
-      ]
+      ],
+      "script_hi": "पृथ्वी की अधिकांश सतह जल से ढकी हुई है। शेष भाग महाद्वीपों, द्वीपों, पहाड़ों और रेगिस्तानों से बना है। हवा का एक आवरण जिसे वायुमंडल कहा जाता है, ग्रह को चारों ओर से घेरे हुए है और जीवित चीजों को सूर्य की हानिकारक किरणों से बचाता है।",
+      "script_ru": "Большая часть поверхности Земли покрыта водой. Остальную часть составляют континенты, острова, горы и пустыни. Воздушная оболочка, называемая атмосферой, окружает планету и защищает живые существа от вредных лучей Солнца.",
+      "script_pt": "A maior parte da superfície da Terra está coberta de água. O restante é composto por continentes, ilhas, montanhas e desertos. Um manto de ar chamado atmosfera envolve o planeta e protege os seres vivos dos raios nocivos do Sol."
     },
     {
       "id": "moon",
@@ -78,7 +87,10 @@
         "moon.webp",
         "moon_2.webp",
         "moon_3.webp"
-      ]
+      ],
+      "script_hi": "पृथ्वी का एक प्राकृतिक चंद्रमा है। चंद्रमा हमारे ग्रह का चक्कर लगाता है और समुद्र में ज्वार-भाटा पैदा करने में मदद करता है। यह पृथ्वी के झुकाव को भी स्थिर रखता है, जिससे हमें वर्ष भर नियमित मौसम मिलता है।",
+      "script_ru": "У Земли есть одна естественная луна. Луна вращается вокруг нашей планеты и помогает создавать океанские приливы. Он также сохраняет наклон Земли постоянным, что дает нам регулярные времена года в течение года.",
+      "script_pt": "A Terra tem uma lua natural. A Lua circunda o nosso planeta e ajuda a criar as marés oceânicas. Também mantém a inclinação da Terra constante, o que nos dá estações regulares ao longo do ano."
     },
     {
       "id": "life",
@@ -99,14 +111,17 @@
         "life.webp",
         "life_2.webp",
         "life_3.webp"
-      ]
+      ],
+      "script_hi": "पृथ्वी जीवन से भरपूर है. पौधे, जानवर और लोग जंगलों, महासागरों, घास के मैदानों और यहां तक ​​कि बर्फीले ध्रुवीय क्षेत्रों में भी रहते हैं। पानी, सूरज की रोशनी और हवा कई अलग-अलग जीवित चीजों के लिए ग्रह को साझा करना संभव बनाते हैं।",
+      "script_ru": "Земля полна жизни. Растения, животные и люди живут в лесах, океанах, лугах и даже в ледяных полярных регионах. Вода, солнечный свет и воздух позволяют стольким различным живым существам населять планету.",
+      "script_pt": "A Terra está cheia de vida. As plantas, os animais e as pessoas vivem em florestas, oceanos, pastagens e até em regiões polares geladas. A água, a luz solar e o ar tornam possível que tantos seres vivos diferentes partilhem o planeta."
     },
     {
       "id": "future",
       "script_en": "Today people study Earth from space to understand its weather, oceans, and changing climate. Looking after our home planet is important, because it is the only Earth we have.",
       "script_de": "Heutzutage erforschen Menschen die Erde vom Weltraum aus, um ihr Wetter, ihre Ozeane und den Klimawandel zu verstehen. Es ist wichtig, sich um unseren Heimatplaneten zu kümmern, denn er ist die einzige Erde, die wir haben.",
       "script_it": "Oggi le persone studiano la Terra dallo spazio per comprenderne il clima, gli oceani e i cambiamenti climatici. Prenderci cura del nostro pianeta natale è importante, perché è l’unica Terra che abbiamo.",
-      "script_fr": "Aujourd’hui, les gens étudient la Terre depuis l’espace pour comprendre son climat, ses océans et l’évolution de son climat. Prendre soin de notre planète est important, car c’est la seule Terre que nous ayons.",
+      "script_fr": "Aujourd'hui, les gens étudient la Terre depuis l'espace pour comprendre sa météo, ses océans et l'évolution de son climat. Prendre soin de notre planète est important, car c'est la seule Terre que nous ayons.",
       "script_es": "Hoy en día la gente estudia la Tierra desde el espacio para comprender su tiempo, sus océanos y su clima cambiante. Cuidar nuestro planeta de origen es importante, porque es la única Tierra que tenemos.",
       "script_hr": "Danas ljudi proučavaju Zemlju iz svemira kako bi razumjeli njezino vrijeme, oceane i promjenu klime. Briga o našem rodnom planetu je važna, jer je to jedina Zemlja koju imamo.",
       "script_bs": "Danas ljudi proučavaju Zemlju iz svemira kako bi razumjeli njeno vrijeme, okeane i klimatske promjene. Briga o našoj planeti je važna, jer je to jedina Zemlja koju imamo.",
@@ -120,7 +135,10 @@
         "future.webp",
         "future_2.webp",
         "future_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोग मौसम, महासागरों और बदलती जलवायु को समझने के लिए अंतरिक्ष से पृथ्वी का अध्ययन करते हैं। अपने गृह ग्रह की देखभाल करना महत्वपूर्ण है, क्योंकि यह हमारे पास एकमात्र पृथ्वी है।",
+      "script_ru": "Сегодня люди изучают Землю из космоса, чтобы понять ее погоду, океаны и меняющийся климат. Забота о нашей родной планете очень важна, потому что это единственная Земля, которая у нас есть.",
+      "script_pt": "Hoje as pessoas estudam a Terra a partir do espaço para compreender o seu clima, os oceanos e as alterações climáticas. Cuidar do nosso planeta natal é importante, porque é a única Terra que temos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Trzecia planeta",
           "label_fi": "Kolmas planeetta",
           "label_sk": "Tretia planéta",
-          "label_da": "Den tredje planet"
+          "label_da": "Den tredje planet",
+          "label_hi": "तीसरा ग्रह",
+          "label_ru": "Третья планета",
+          "label_pt": "O terceiro planeta"
         },
         {
           "id": "first",
@@ -171,7 +192,10 @@
           "label_pl": "Pierwsza planeta",
           "label_fi": "Ensimmäinen planeetta",
           "label_sk": "Prvá planéta",
-          "label_da": "Den første planet"
+          "label_da": "Den første planet",
+          "label_hi": "पहला ग्रह",
+          "label_ru": "Первая планета",
+          "label_pt": "O primeiro planeta"
         },
         {
           "id": "fifth",
@@ -187,9 +211,15 @@
           "label_pl": "Piąta planeta",
           "label_fi": "Viides planeetta",
           "label_sk": "Piata planéta",
-          "label_da": "Den femte planet"
+          "label_da": "Den femte planet",
+          "label_hi": "पाँचवाँ ग्रह",
+          "label_ru": "Пятая планета",
+          "label_pt": "O quinto planeta"
         }
-      ]
+      ],
+      "question_hi": "सूर्य से पृथ्वी कौन सा ग्रह है?",
+      "question_ru": "Какая планета Земля от Солнца?",
+      "question_pt": "Que planeta é a Terra do Sol?"
     },
     {
       "id": "moon",
@@ -222,7 +252,10 @@
           "label_pl": "Jeden",
           "label_fi": "Yksi",
           "label_sk": "Jeden",
-          "label_da": "En"
+          "label_da": "En",
+          "label_hi": "एक",
+          "label_ru": "Один",
+          "label_pt": "Um"
         },
         {
           "id": "two",
@@ -238,7 +271,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "none",
@@ -254,9 +290,15 @@
           "label_pl": "Nic",
           "label_fi": "Ei mitään",
           "label_sk": "žiadne",
-          "label_da": "Ingen"
+          "label_da": "Ingen",
+          "label_hi": "कोई नहीं",
+          "label_ru": "Никто",
+          "label_pt": "Nenhum"
         }
-      ]
+      ],
+      "question_hi": "पृथ्वी के पास कितने प्राकृतिक चंद्रमा हैं?",
+      "question_ru": "Сколько естественных спутников у Земли?",
+      "question_pt": "Quantas luas naturais tem a Terra?"
     },
     {
       "id": "water",
@@ -289,7 +331,10 @@
           "label_pl": "Woda",
           "label_fi": "Vesi",
           "label_sk": "Voda",
-          "label_da": "Vand"
+          "label_da": "Vand",
+          "label_hi": "पानी",
+          "label_ru": "Вода",
+          "label_pt": "Água"
         },
         {
           "id": "sand",
@@ -305,7 +350,10 @@
           "label_pl": "Piasek",
           "label_fi": "Hiekka",
           "label_sk": "Piesok",
-          "label_da": "Sand"
+          "label_da": "Sand",
+          "label_hi": "रेत",
+          "label_ru": "Песок",
+          "label_pt": "Areia"
         },
         {
           "id": "ice",
@@ -321,9 +369,17 @@
           "label_pl": "Lód",
           "label_fi": "Jäätä",
           "label_sk": "Ľad",
-          "label_da": "Is"
+          "label_da": "Is",
+          "label_hi": "बर्फ़",
+          "label_ru": "Лед",
+          "label_pt": "Gelo"
         }
-      ]
+      ],
+      "question_hi": "पृथ्वी की सतह का अधिकांश भाग किससे ढका हुआ है?",
+      "question_ru": "Что покрывает большую часть поверхности Земли?",
+      "question_pt": "O que cobre a maior parte da superfície da Terra?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

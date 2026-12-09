@@ -16,6 +16,9 @@
   "title_fi": "Kissat",
   "title_sk": "Mačky",
   "title_da": "Katte",
+  "title_hi": "बिल्लियाँ",
+  "title_ru": "Кошки",
+  "title_pt": "Gatos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बिल्लियों के बारे में जानने जा रहे हैं। बिल्लियाँ नरम, जिज्ञासु और चतुर जानवर हैं जो हजारों वर्षों से लोगों के साथ रहती हैं। उनके चंचल स्वभाव और इंसानों के साथ उनकी घनिष्ठ मित्रता के कारण उन्हें दुनिया भर में प्यार किया जाता है।",
+      "script_ru": "Сегодня мы будем изучать кошек. Кошки — мягкие, любопытные и умные животные, которые жили рядом с людьми на протяжении тысячелетий. Их любят во всем мире за игривый характер и близкую дружбу, которую они разделяют с людьми.",
+      "script_pt": "Hoje vamos aprender sobre os gatos. Os gatos são animais dóceis, curiosos e inteligentes que vivem ao lado das pessoas há milhares de anos. São amados em todo o mundo pela sua natureza lúdica e pela estreita amizade que partilham com os humanos."
     },
     {
       "id": "wild_origin",
@@ -57,7 +63,10 @@
         "wild_origin.webp",
         "wild_origin_2.webp",
         "wild_origin_3.webp"
-      ]
+      ],
+      "script_hi": "पालतू बिल्लियाँ एक जंगली पूर्वज से आती हैं जिसे अफ़्रीकी वाइल्डकैट कहा जाता है। लगभग दस हजार साल पहले, जब लोगों ने पहली बार अनाज का भंडारण करना शुरू किया, तो अनाज खाने वाले चूहों का शिकार करने के लिए जंगली बिल्लियाँ गाँवों के करीब आ गईं। धीरे-धीरे उन्हें इंसानों की आदत हो गई और इस तरह बिल्लियाँ हमारे साथ रहने लगीं।",
+      "script_ru": "Домашние кошки происходят от дикого предка, называемого африканской дикой кошкой. Около десяти тысяч лет назад, когда люди впервые начали запасать зерно, дикие кошки приближались к деревням, чтобы охотиться на мышей, которые ели зерно. Постепенно они привыкли к людям, и так кошки стали жить с нами.",
+      "script_pt": "Os gatos de estimação vêm de um antepassado selvagem chamado gato selvagem africano. Há cerca de dez mil anos, quando as pessoas começaram a armazenar cereais, os gatos selvagens aproximavam-se das aldeias para caçar os ratos que comiam os cereais. Aos poucos foram-se habituando aos humanos e foi assim que os gatos começaram a conviver connosco."
     },
     {
       "id": "body",
@@ -78,28 +87,34 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "एक बिल्ली का शरीर शांत शिकार के लिए बनाया गया एक अद्भुत शरीर होता है। इसकी गहरी आंखें हैं जो अंधेरे में अच्छी तरह से देखती हैं, लंबी मूंछें हैं जो छोटी सी हलचल को भी महसूस कर लेती हैं, और तेज पंजे हैं जो इसके नरम पंजे से अंदर और बाहर निकल सकते हैं। इसकी रीढ़ इतनी लचीली होती है कि यह लगभग किसी भी आकार में मुड़ और खिंच सकती है।",
+      "script_ru": "У кошки чудесное тело, созданное для спокойной охоты. У него острые глаза, которые хорошо видят в темноте, длинные усы, которые чувствуют даже малейшее движение, и острые когти, которые могут скользить в его мягких лапах и выниматься из них. Его позвоночник настолько гибок, что может скручиваться и растягиваться практически в любую форму.",
+      "script_pt": "Um gato tem um corpo maravilhoso feito para uma caça silenciosa. Tem olhos apurados que vêem bem no escuro, bigodes compridos que sentem até o mais pequeno movimento e garras afiadas que podem deslizar para dentro e para fora das suas patas macias. A sua coluna é tão flexível que pode torcer e esticar em quase qualquer formato."
     },
     {
       "id": "kitten",
       "script_en": "A baby cat is called a kitten. Kittens are born very small and cannot open their eyes at first, so they sleep close to their mother to stay warm and safe. After about a week their eyes open, and soon they begin to play with their brothers and sisters, learning to pounce, climb, and look after themselves.",
-      "script_de": "Ein junges Kätzchen nennt man Kätzchen. Kätzchen sind bei der Geburt sehr klein und können ihre Augen zuerst nicht öffnen, also schlafen sie dicht bei ihrer Mutter, um warm und sicher zu sein. Nach etwa einer Woche öffnen sich ihre Augen, und bald beginnen sie, mit ihren Geschwistern zu spielen und so zu lernen, wie man springt, klettert und auf sich aufpasst.",
+      "script_de": "Ein Katzenbaby heißt Kätzchen. Kätzchen sind bei der Geburt sehr klein und können ihre Augen zuerst nicht öffnen, also schlafen sie dicht bei ihrer Mutter, um warm und sicher zu sein. Nach etwa einer Woche öffnen sich ihre Augen, und bald beginnen sie, mit ihren Geschwistern zu spielen und so zu lernen, wie man springt, klettert und auf sich aufpasst.",
       "script_it": "Un cucciolo di gatto si chiama gattino. I gattini nascono molto piccoli e all’inizio non riescono ad aprire gli occhi, perciò dormono accanto alla mamma per restare al caldo e al sicuro. Dopo circa una settimana i loro occhi si aprono e ben presto cominciano a giocare con i fratellini e le sorelline, imparando a balzare, arrampicarsi e a badare a se stessi.",
       "script_fr": "Un bébé chat s’appelle un chaton. Les chatons naissent tout petits et ne peuvent pas ouvrir les yeux au début, alors ils dorment tout près de leur mère pour rester au chaud et en sécurité. Après environ une semaine, leurs yeux s’ouvrent, et bientôt ils se mettent à jouer avec leurs frères et sœurs, en apprenant à bondir, grimper et prendre soin d’eux-mêmes.",
       "script_es": "Una cría de gato se llama gatito. Los gatitos nacen muy pequeños y al principio no pueden abrir los ojos, por eso duermen junto a su madre para estar calientes y a salvo. Al cabo de una semana sus ojos se abren, y pronto empiezan a jugar con sus hermanos y hermanas, aprendiendo a saltar, trepar y cuidarse a sí mismos.",
       "script_hr": "Mladunče mačke zove se mače. Mačići se rađaju jako maleni i isprva ne mogu otvoriti oči, pa spavaju uz svoju mamu kako bi bili topli i sigurni. Nakon otprilike tjedan dana oči im se otvore, a uskoro počinju se igrati s braćom i sestrama, učeći se skakati, penjati i brinuti se sami za sebe.",
-      "script_bs": "Mlada mačka se zove mače. Mačići se rađaju veoma mali i u početku ne mogu da otvore oči, pa spavaju pored majke kako bi im bilo toplo i sigurno. Nakon otprilike nedelju dana, otvaraju im se oči i ubrzo počinju da se igraju sa svojom braćom i sestrama, uče da skaču, da se penju i brinu o sebi.",
-      "script_sr": "Mlada mačka se zove mače. Mačići se rađaju veoma mali i u početku ne mogu da otvore oči, pa spavaju pored majke kako bi im bilo toplo i bezbedno. Posle otprilike nedelju dana, oči im se otvaraju, a ubrzo počinju da se igraju sa braćom i sestrama, uče da skaču, da se penju i brinu o sebi.",
+      "script_bs": "Mladunče mačke zove se mače. Mačići se rađaju veoma mali i u početku ne mogu da otvore oči, pa spavaju pored majke kako bi im bilo toplo i sigurno. Nakon otprilike nedelju dana, otvaraju im se oči i ubrzo počinju da se igraju sa svojom braćom i sestrama, uče da skaču, da se penju i brinu o sebi.",
+      "script_sr": "Mladunče mačke zove se mače. Mačići se rađaju veoma mali i u početku ne mogu da otvore oči, pa spavaju pored majke kako bi im bilo toplo i bezbedno. Posle otprilike nedelju dana, oči im se otvaraju, a ubrzo počinju da se igraju sa braćom i sestrama, uče da skaču, da se penju i brinu o sebi.",
       "script_cs": "Mládě kočky se nazývá kotě. Koťata se rodí velmi malá a zpočátku nemohou otevřít oči, a tak spí těsně u své maminky, aby byla v teple a bezpečí. Asi po týdnu se jim oči otevřou a brzy si začnou hrát se sourozenci, kde se učí skákat, šplhat a starat se samy o sebe.",
       "script_pl": "Małego kota nazywa się kociakiem. Kociaki rodzą się bardzo małe i z początku nie potrafią otworzyć oczu, dlatego śpią blisko mamy, aby było im ciepło i bezpiecznie. Po około tygodniu otwierają oczy i wkrótce zaczynają się bawić z rodzeństwem, ucząc się skakać, wspinać i dbać o siebie.",
-      "script_fi": "Kissan poikasta sanotaan pennuksi. Kissanpennut syntyvät hyvin pieninä eivätkä saa aluksi silmiään auki, joten ne nukkuvat lähellä emoaan pysyäkseen lämpiminä ja turvassa. Noin viikon kuluttua niiden silmät avautuvat, ja pian ne alkavat leikkiä sisarustensa kanssa oppien hyppäämään, kiipeämään ja huolehtimaan itsestään.",
+      "script_fi": "Kissanpoikasta kutsutaan kissanpennuksi. Kissanpennut syntyvät hyvin pieninä eivätkä saa aluksi silmiään auki, joten ne nukkuvat lähellä emoaan pysyäkseen lämpiminä ja turvassa. Noin viikon kuluttua niiden silmät avautuvat, ja pian ne alkavat leikkiä sisarustensa kanssa oppien hyppäämään, kiipeämään ja huolehtimaan itsestään.",
       "script_sk": "Mláďa mačky sa volá mačiatko. Mačiatka sa rodia veľmi malé a spočiatku nedokážu otvoriť oči, preto spia blízko mamy, aby boli v teple a bezpečí. Asi po týždni sa im oči otvoria a čoskoro sa začnú hrať so súrodencami, pričom sa učia skákať, šplhať a starať sa o seba.",
       "script_da": "En babykat kaldes en killing. Killinger fødes meget små og kan ikke åbne øjnene i starten, så de sover tæt på deres mor for at være varme og trygge. Efter omkring en uge åbner deres øjne, og snart begynder de at lege med deres søskende, hvor de lærer at springe, klatre og passe på sig selv.",
       "images": [
         "kitten.webp",
         "kitten_2.webp",
         "kitten_3.webp"
-      ]
+      ],
+      "script_hi": "बिल्ली के बच्चे को किटेन कहा जाता है। बिल्ली के बच्चे बहुत छोटे पैदा होते हैं और पहली बार में अपनी आँखें नहीं खोल पाते हैं, इसलिए गर्म और सुरक्षित रहने के लिए वे अपनी माँ के करीब सोते हैं। लगभग एक सप्ताह के बाद उनकी आँखें खुलती हैं, और जल्द ही वे अपने भाइयों और बहनों के साथ खेलना शुरू कर देते हैं, झपटना, चढ़ना और अपनी देखभाल करना सीखते हैं।",
+      "script_ru": "Детёныша кошки называют котёнком. Котята рождаются очень маленькими и поначалу не могут открыть глаза, поэтому они спят рядом с матерью, чтобы им было тепло и безопасно. Примерно через неделю их глаза открываются, и вскоре они начинают играть со своими братьями и сестрами, учатся прыгать, лазить и заботиться о себе.",
+      "script_pt": "Uma cria de gato chama-se gatinho. Os gatinhos nascem muito pequenos e não conseguem abrir os olhos no início, por isso dormem perto da mãe para se manterem quentes e seguros. Ao fim de cerca de uma semana, os seus olhos abrem-se e depressa começam a brincar com os seus irmãos e irmãs, aprendendo a atacar, a trepar e a cuidar de si próprios."
     },
     {
       "id": "life_today",
@@ -120,7 +135,10 @@
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज बिल्लियाँ दुनिया भर के घरों में पालतू जानवर और साथी के रूप में रहती हैं। वे हर दिन लगभग सोलह घंटे आराम करना और सोना पसंद करते हैं, अक्सर धूप वाले स्थान पर दुबके रहते हैं। वे हमसे कई तरह से बात करते हैं, धीरे-धीरे म्याऊं-म्याऊं, म्याऊं-म्याऊं और अपनी पूंछ और कान हिलाने के तरीके से।",
+      "script_ru": "Сегодня кошки живут в качестве домашних животных и компаньонов в домах по всему миру. Они любят отдыхать и спать около шестнадцати часов каждый день, часто свернувшись калачиком в солнечном месте. Они разговаривают с нами по-разному: мягким мурлыканьем, нежным мяуканьем и тем, как они двигают хвостом и ушами.",
+      "script_pt": "Falam connosco de várias formas, com um ronronar baixinho, miados suaves e a forma como movem a cauda e as orelhas."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Żbik afrykański",
           "label_fi": "Afrikkalainen villikissa",
           "label_sk": "Mačka divá africká",
-          "label_da": "Afrikansk vildkat"
+          "label_da": "Afrikansk vildkat",
+          "label_hi": "अफ़्रीकी जंगली बिल्ली",
+          "label_ru": "Африканская дикая кошка",
+          "label_pt": "Gato selvagem africano"
         },
         {
           "id": "lion",
@@ -171,7 +192,10 @@
           "label_pl": "Lew",
           "label_fi": "Leijona",
           "label_sk": "Lev",
-          "label_da": "Løve"
+          "label_da": "Løve",
+          "label_hi": "शेर",
+          "label_ru": "Лев",
+          "label_pt": "Leão"
         },
         {
           "id": "wolf",
@@ -187,9 +211,15 @@
           "label_pl": "Wilk",
           "label_fi": "Susi",
           "label_sk": "Vlk",
-          "label_da": "Ulv"
+          "label_da": "Ulv",
+          "label_hi": "भेड़िया",
+          "label_ru": "Волк",
+          "label_pt": "Lobo"
         }
-      ]
+      ],
+      "question_hi": "पालतू बिल्लियाँ किस जंगली जानवर की संतान हैं?",
+      "question_ru": "От какого дикого животного произошли домашние кошки?",
+      "question_pt": "De que animal selvagem descendem os gatos de estimação?"
     },
     {
       "id": "body",
@@ -222,7 +252,10 @@
           "label_pl": "Specjalne oczy, które zbierają światło",
           "label_fi": "Erityiset silmät, jotka keräävät valoa",
           "label_sk": "Zvláštne oči, ktoré zbierajú svetlo",
-          "label_da": "Særlige øjne, der opfanger lys"
+          "label_da": "Særlige øjne, der opfanger lys",
+          "label_hi": "विशेष आँखें जो प्रकाश एकत्रित करती हैं",
+          "label_ru": "Особые глаза, собирающие свет",
+          "label_pt": "Olhos especiais que captam a luz"
         },
         {
           "id": "whiskers",
@@ -238,7 +271,10 @@
           "label_pl": "Ich wąsy",
           "label_fi": "Niiden viikset",
           "label_sk": "Ich fúzy",
-          "label_da": "Deres knurhår"
+          "label_da": "Deres knurhår",
+          "label_hi": "उनकी मूंछें",
+          "label_ru": "Их бакенбарды",
+          "label_pt": "Os seus bigodes"
         },
         {
           "id": "claws",
@@ -254,9 +290,15 @@
           "label_pl": "Ich pazury",
           "label_fi": "Niiden kynnet",
           "label_sk": "Ich pazúry",
-          "label_da": "Deres kløer"
+          "label_da": "Deres kløer",
+          "label_hi": "उनके पंजे",
+          "label_ru": "Их когти",
+          "label_pt": "As suas garras"
         }
-      ]
+      ],
+      "question_hi": "बिल्लियों को अंधेरे में अच्छी तरह देखने में क्या मदद मिलती है?",
+      "question_ru": "Что помогает кошкам хорошо видеть в темноте?",
+      "question_pt": "O que ajuda os gatos a ver bem no escuro?"
     },
     {
       "id": "sleep",
@@ -289,7 +331,10 @@
           "label_pl": "Około 16 godzin",
           "label_fi": "Noin 16 tuntia",
           "label_sk": "Približne 16 hodín",
-          "label_da": "Omkring 16 timer"
+          "label_da": "Omkring 16 timer",
+          "label_hi": "लगभग 16 घंटे",
+          "label_ru": "Около 16 часов",
+          "label_pt": "Cerca de 16 horas"
         },
         {
           "id": "four",
@@ -305,7 +350,10 @@
           "label_pl": "Około 4 godzin",
           "label_fi": "Noin 4 tuntia",
           "label_sk": "Približne 4 hodiny",
-          "label_da": "Omkring 4 timer"
+          "label_da": "Omkring 4 timer",
+          "label_hi": "लगभग 4 घंटे",
+          "label_ru": "Около 4 часов",
+          "label_pt": "Cerca de 4 horas"
         },
         {
           "id": "twenty_four",
@@ -321,9 +369,17 @@
           "label_pl": "Około 24 godzin",
           "label_fi": "Noin 24 tuntia",
           "label_sk": "Približne 24 hodín",
-          "label_da": "Omkring 24 timer"
+          "label_da": "Omkring 24 timer",
+          "label_hi": "लगभग 24 घंटे",
+          "label_ru": "Около 24 часов",
+          "label_pt": "Cerca de 24 horas"
         }
-      ]
+      ],
+      "question_hi": "एक बिल्ली दिन में लगभग कितने घंटे सोती है?",
+      "question_ru": "Сколько часов в сутки спит кошка?",
+      "question_pt": "Cerca de quantas horas por dia dorme um gato?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

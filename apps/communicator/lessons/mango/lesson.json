@@ -7,7 +7,7 @@
   "title_de": "Mangos",
   "title_it": "Manghi",
   "title_fr": "Mangues",
-  "title_es": "mangos",
+  "title_es": "Mangos",
   "title_hr": "Mango",
   "title_bs": "Mango",
   "title_sr": "Mango",
@@ -16,6 +16,9 @@
   "title_fi": "Mangot",
   "title_sk": "Mango",
   "title_da": "Mangoer",
+  "title_hi": "आम",
+  "title_ru": "Манго",
+  "title_pt": "Mangas",
   "scenes": [
     {
       "id": "intro",
@@ -25,8 +28,8 @@
       "script_fr": "Aujourd'hui, nous allons découvrir les mangues. Les mangues sont des fruits tropicaux sucrés et juteux avec une chair orange tendre et un gros noyau au milieu. Ils sont l’un des fruits les plus appréciés au monde.",
       "script_es": "Hoy vamos a aprender sobre los mangos. Los mangos son frutas tropicales dulces y jugosas con pulpa suave de color naranja y un hueso grande en el medio. Son una de las frutas más populares del mundo.",
       "script_hr": "Danas ćemo učiti o mangu. Mango je slatko, sočno tropsko voće s mekim narančastim mesom i velikom košticom u sredini. Jedno su od najpopularnijih voća na svijetu.",
-      "script_bs": "Danas ćemo učiti o mangu. Mango je slatko, sočno tropsko voće sa mekim mesom narandže i velikom košticom u sredini. One su jedno od najpopularnijih voća na svijetu.",
-      "script_sr": "Danas ćemo naučiti o mangu. Mango je slatko, sočno tropsko voće sa mekim mesom narandže i velikom košticom u sredini. One su jedno od najpopularnijih voća na svetu.",
+      "script_bs": "Danas ćemo učiti o mangu. Mango je slatko, sočno tropsko voće sa mekim narančastim mesom i velikom košticom u sredini. Mango je jedno od najpopularnijih voća na svijetu.",
+      "script_sr": "Danas ćemo naučiti o mangu. Mango je slatko, sočno tropsko voće sa mekim narančastim mesom i velikom košticom u sredini. Mango je jedno od najpopularnijih voća na svetu.",
       "script_cs": "Dnes se budeme učit o mangu. Mango je sladké, šťavnaté tropické ovoce s měkkou oranžovou dužinou a velkou peckou uprostřed. Jsou jedním z nejoblíbenějších druhů ovoce na světě.",
       "script_pl": "Dzisiaj będziemy uczyć się o mango. Mango to słodkie, soczyste owoce tropikalne o miękkim pomarańczowym miąższu i dużym pestce pośrodku. Są jednymi z najpopularniejszych owoców na świecie.",
       "script_fi": "Tänään opimme mangoista. Mangot ovat makeita, mehukkaita trooppisia hedelmiä, joissa on pehmeä oranssi hedelmäliha ja suuri kivi keskellä. Ne ovat yksi maailman suosituimmista hedelmistä.",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम आम के बारे में जानने जा रहे हैं। आम मीठे, रसीले उष्णकटिबंधीय फल हैं जिनका गूदा मुलायम नारंगी रंग का होता है और बीच में एक बड़ी गुठली होती है। वे दुनिया के सबसे लोकप्रिय फलों में से एक हैं।",
+      "script_ru": "Сегодня мы познакомимся с манго. Манго — сладкие, сочные тропические фрукты с мягкой оранжевой мякотью и большой косточкой в ​​середине. Это один из самых популярных фруктов в мире.",
+      "script_pt": "Hoje vamos aprender sobre as mangas. As mangas são frutos tropicais doces e suculentos, com uma polpa macia e alaranjada e um grande caroço no meio. São uma das frutas mais populares do mundo."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "आम सबसे पहले दक्षिण एशिया में उगे, जहां हजारों वर्षों से लोग इनका आनंद लेते आ रहे हैं। यात्री और किसान आम के पेड़ों को दुनिया के अन्य गर्म हिस्सों में ले गए। आज वे भारत, मैक्सिको, थाईलैंड, ब्राज़ील और कई अन्य देशों में उगते हैं।",
+      "script_ru": "Манго впервые выросло в Южной Азии, где люди наслаждались ими на протяжении тысячелетий. Путешественники и фермеры перевезли манговые деревья в другие теплые уголки мира. Сегодня они растут в Индии, Мексике, Таиланде, Бразилии и многих других странах.",
+      "script_pt": "As mangas cresceram pela primeira vez no Sul da Ásia, onde as pessoas as apreciam há milhares de anos. Viajantes e agricultores levaram mangueiras para outras partes quentes do mundo. Hoje crescem na Índia, México, Tailândia, Brasil e muitos outros países."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "आम का पेड़ सदाबहार होता है, जिसमें लंबे पत्ते और छोटे सफेद फूल होते हैं। फूलों के परागण के बाद, छोटे हरे आम दिखाई देते हैं और धीरे-धीरे बढ़ते हैं। वे कई महीनों में पकते हैं, हरे से पीले, नारंगी या लाल रंग में बदलते हैं।",
+      "script_ru": "Дерево манго вечнозеленое, с длинными листьями и маленькими белыми цветками. После опыления цветков появляются и медленно растут крошечные зеленые манго. Они созревают в течение нескольких месяцев, меняя цвет с зеленого на желтый, оранжевый или красный.",
+      "script_pt": "A mangueira é perene, com folhas longas e pequenas flores brancas. Depois de as flores serem polinizadas, pequenas mangas verdes aparecem e crescem lentamente. Amadurecem ao longo de vários meses, passando de verde a amarelo, laranja ou vermelho."
     },
     {
       "id": "varieties",
@@ -99,7 +111,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "आम सैकड़ों प्रकार के होते हैं। कुछ छोटे और बहुत मीठे होते हैं, जबकि अन्य बड़े और फाइबर रहित होते हैं। उनकी त्वचा हरी, पीली, नारंगी या लाल हो सकती है और उनका मांस हल्के पीले से लेकर गहरे नारंगी रंग तक होता है।",
+      "script_ru": "Существуют сотни видов манго. Некоторые из них маленькие и очень сладкие, а другие большие и не содержат клетчатки. Их кожа может быть зеленой, желтой, оранжевой или красной, а мякоть варьируется от бледно-желтого до темно-оранжевого цвета.",
+      "script_pt": "Existem centenas de tipos de manga. Alguns são pequenos e muito doces, enquanto outros são grandes e sem fibra. A sua pele pode ser verde, amarela, laranja ou vermelha, e a sua polpa varia do amarelo claro ao laranja profundo."
     },
     {
       "id": "kitchen",
@@ -108,9 +123,9 @@
       "script_it": "In cucina il mango viene consumato fresco o frullato in frullati e succhi. Possono essere trasformati in chutney, aggiunti alle insalate o congelati come dolcetto. Un mango maturo è morbido, fragrante e meravigliosamente dolce.",
       "script_fr": "En cuisine, les mangues se consomment fraîches ou mélangées à des smoothies et des jus. Ils peuvent être transformés en chutney, ajoutés aux salades ou congelés comme friandise. Une mangue mûre est douce, parfumée et merveilleusement sucrée.",
       "script_es": "En la cocina, los mangos se comen frescos o mezclados en batidos y jugos. Se pueden preparar en salsa picante, agregar a ensaladas o congelar como delicia. Un mango maduro es suave, fragante y maravillosamente dulce.",
-      "script_hr": "U kuhinji se mango jede svjež ili umiješan u smoothije i sokove. Od njih se može napraviti ajvar, dodati salatama ili zamrznuti kao poslastica. Zreli mango je mekan, mirisan i prekrasno sladak.",
-      "script_bs": "U kuhinji se mango jede svjež ili pomiješan u smutije i sokove. Od njih možete napraviti ajvar, dodati u salate ili zamrznuti kao poslasticu. Zreli mango je mekan, mirisan i predivno sladak.",
-      "script_sr": "U kuhinji se mango jede svež ili se meša u smutije i sokove. Od njih možete napraviti ajvar, dodati u salate ili zamrznuti kao poslasticu. Zreli mango je mekan, mirisan i divno sladak.",
+      "script_hr": "U kuhinji se mango jede svjež ili umiješan u smoothije i sokove. Od njega se može napraviti čatni, dodati salatama ili zamrznuti kao poslastica. Zreli mango je mekan, mirisan i prekrasno sladak.",
+      "script_bs": "U kuhinji se mango jede svjež ili pomiješan u smutije i sokove. Od njega možete napraviti čatni, dodati u salate ili zamrznuti kao poslasticu. Zreli mango je mekan, mirisan i predivno sladak.",
+      "script_sr": "U kuhinji se mango jede svež ili se meša u smutije i sokove. Od njega možete napraviti čatni, dodati u salate ili zamrznuti kao poslasticu. Zreli mango je mekan, mirisan i divno sladak.",
       "script_cs": "V kuchyni se mango jí čerstvé nebo smíchané do smoothies a šťáv. Lze z nich udělat chutney, přidat do salátů nebo zmrazit jako pamlsek. Zralé mango je měkké, voňavé a nádherně sladké.",
       "script_pl": "W kuchni mango spożywa się na świeżo lub dodaje do koktajli i soków. Można z nich zrobić chutney, dodać do sałatek lub zamrozić jako przekąskę. Dojrzałe mango jest miękkie, pachnące i cudownie słodkie.",
       "script_fi": "Keittiössä mangot syödään tuoreena tai sekoitetaan smoothieihin ja mehuihin. Niistä voidaan tehdä chutney, lisätä salaatteihin tai pakastaa herkkuna. Kypsä mango on pehmeä, tuoksuva ja ihanan makea.",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में, आमों को ताजा खाया जाता है या स्मूदी और जूस में मिलाकर खाया जाता है। उन्हें चटनी में बनाया जा सकता है, सलाद में जोड़ा जा सकता है, या उपचार के रूप में जमाया जा सकता है। पका हुआ आम नरम, सुगंधित और अद्भुत मीठा होता है।",
+      "script_ru": "На кухне манго едят свежими или добавляют в смузи и соки. Из них можно приготовить чатни, добавить в салаты или заморозить в качестве лакомства. Спелое манго мягкое, ароматное и удивительно сладкое.",
+      "script_pt": "Na cozinha, as mangas são consumidas frescas ou misturadas em batidos e sumos. Podem ser transformados em chutney, adicionados a saladas ou congelados como guloseima. Uma manga madura é macia, perfumada e maravilhosamente doce."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Ciepłe klimaty tropikalne",
           "label_fi": "Lämmin trooppinen ilmasto",
           "label_sk": "Teplé tropické podnebie",
-          "label_da": "Varmt tropisk klima"
+          "label_da": "Varmt tropisk klima",
+          "label_hi": "गर्म उष्णकटिबंधीय जलवायु",
+          "label_ru": "Теплый тропический климат",
+          "label_pt": "Climas tropicais quentes"
         },
         {
           "id": "arctic",
@@ -171,7 +192,10 @@
           "label_pl": "Zamrażający klimat arktyczny",
           "label_fi": "Jäätävä arktinen ilmasto",
           "label_sk": "Mrazivé arktické podnebie",
-          "label_da": "Frysende arktiske klimaer"
+          "label_da": "Frysende arktiske klimaer",
+          "label_hi": "बर्फ़ीली आर्कटिक जलवायु",
+          "label_ru": "Холодный арктический климат",
+          "label_pt": "Climas árticos gelados"
         },
         {
           "id": "desert",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko suche pustynie",
           "label_fi": "Vain kuivat aavikot",
           "label_sk": "Iba suché púšte",
-          "label_da": "Kun tørre ørkener"
+          "label_da": "Kun tørre ørkener",
+          "label_hi": "केवल शुष्क रेगिस्तान",
+          "label_ru": "Только сухие пустыни",
+          "label_pt": "Apenas desertos secos"
         }
-      ]
+      ],
+      "question_hi": "आम किस प्रकार की जलवायु में उगते हैं?",
+      "question_ru": "В каком климате растет манго?",
+      "question_pt": "Em que tipo de clima crescem as mangas?"
     },
     {
       "id": "tree",
@@ -222,7 +252,10 @@
           "label_pl": "Wiecznie zielone drzewo",
           "label_fi": "Ikivihreä puu",
           "label_sk": "Vždyzelený strom",
-          "label_da": "Et stedsegrønt træ"
+          "label_da": "Et stedsegrønt træ",
+          "label_hi": "एक सदाबहार वृक्ष",
+          "label_ru": "Вечнозеленое дерево",
+          "label_pt": "Uma árvore de folha persistente"
         },
         {
           "id": "vine",
@@ -238,7 +271,10 @@
           "label_pl": "Wspinająca się winorośl",
           "label_fi": "Kiipeävä viiniköynnös",
           "label_sk": "Popínavý vinič",
-          "label_da": "En klatrende vinstok"
+          "label_da": "En klatrende vinstok",
+          "label_hi": "एक चढ़ने वाली लता",
+          "label_ru": "Восходящая лоза",
+          "label_pt": "Uma trepadeira"
         },
         {
           "id": "bush",
@@ -254,9 +290,15 @@
           "label_pl": "Mały kolczasty krzak",
           "label_fi": "Pieni piikikäs pensas",
           "label_sk": "Malý tŕnitý krík",
-          "label_da": "En lille tornet busk"
+          "label_da": "En lille tornet busk",
+          "label_hi": "एक छोटी कंटीली झाड़ी",
+          "label_ru": "Небольшой колючий куст",
+          "label_pt": "Um pequeno arbusto espinhoso"
         }
-      ]
+      ],
+      "question_hi": "आम किस प्रकार के पौधे पर उगते हैं?",
+      "question_ru": "На каком растении растет манго?",
+      "question_pt": "Em que tipo de planta crescem as mangas?"
     },
     {
       "id": "stone",
@@ -278,18 +320,21 @@
         {
           "id": "stone",
           "label_en": "A large stone",
-          "label_de": "Ein großer Stein",
-          "label_it": "Una grande pietra",
-          "label_fr": "Une grosse pierre",
-          "label_es": "una piedra grande",
-          "label_hr": "Veliki kamen",
-          "label_bs": "Veliki kamen",
-          "label_sr": "Veliki kamen",
-          "label_cs": "Velký kámen",
-          "label_pl": "Duży kamień",
+          "label_de": "Ein großer Kern",
+          "label_it": "Un grande nocciolo",
+          "label_fr": "Un gros noyau",
+          "label_es": "Un hueso grande",
+          "label_hr": "Velika koštica",
+          "label_bs": "Velika koštica",
+          "label_sr": "Velika koštica",
+          "label_cs": "Velká pecka",
+          "label_pl": "Duża pestka",
           "label_fi": "Iso kivi",
-          "label_sk": "Veľký kameň",
-          "label_da": "En stor sten"
+          "label_sk": "Veľká kôstka",
+          "label_da": "En stor sten",
+          "label_hi": "एक बड़ी गुठली",
+          "label_ru": "Большая косточка",
+          "label_pt": "Um caroço grande"
         },
         {
           "id": "shell",
@@ -305,7 +350,10 @@
           "label_pl": "Twarda skorupa",
           "label_fi": "Kova kuori",
           "label_sk": "Tvrdá škrupina",
-          "label_da": "En hård skal"
+          "label_da": "En hård skal",
+          "label_hi": "एक कठोर खोल",
+          "label_ru": "Твердая оболочка",
+          "label_pt": "Uma casca dura"
         },
         {
           "id": "seeds",
@@ -321,9 +369,17 @@
           "label_pl": "Na zewnątrz drobne nasiona",
           "label_fi": "Ulkopuolella pieniä siemeniä",
           "label_sk": "Zvonku drobné semienka",
-          "label_da": "Små frø udenpå"
+          "label_da": "Små frø udenpå",
+          "label_hi": "बाहर छोटे-छोटे बीज",
+          "label_ru": "Крошечные семена снаружи",
+          "label_pt": "Pequenas sementes do lado de fora"
         }
-      ]
+      ],
+      "question_hi": "आम के बीच में क्या होता है?",
+      "question_ru": "Что находится в середине манго?",
+      "question_pt": "O que está no meio de uma manga?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Lumi",
   "title_sk": "Sneh",
   "title_da": "Sne",
+  "title_hi": "बर्फ",
+  "title_ru": "Снег",
+  "title_pt": "Neve",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बर्फ के बारे में जानने जा रहे हैं। बर्फ जमे हुए पानी है जो बादलों से छोटे बर्फ के क्रिस्टल के रूप में गिरता है। यह सर्दी के ठंडे मौसम में जमीन को ढक लेता है।",
+      "script_ru": "Сегодня мы будем изучать снег. Снег – это замерзшая вода, которая падает с облаков в виде крошечных кристаллов льда. Он покрывает землю в холодную зимнюю погоду.",
+      "script_pt": "Hoje vamos aprender sobre a neve. A neve é ​​água gelada que cai das nuvens como pequenos cristais de gelo. Cobre o solo no inverno frio."
     },
     {
       "id": "crystals",
@@ -57,7 +63,10 @@
         "crystals.webp",
         "crystals_2.webp",
         "crystals_3.webp"
-      ]
+      ],
+      "script_hi": "प्रत्येक बर्फ का टुकड़ा बर्फ के क्रिस्टल से बना होता है। अधिकांश की छह भुजाएँ या भुजाएँ होती हैं। हवा कितनी ठंडी और गीली है, इसके आधार पर वे अलग-अलग आकार बनाते हैं। कोई भी दो बर्फ के टुकड़े बिल्कुल एक जैसे नहीं होते।",
+      "script_ru": "Каждая снежинка состоит из кристаллов льда. Большинство из них имеют шесть сторон или рукавов. Они образуют разные формы в зависимости от того, насколько холоден и влажен воздух. Нет двух одинаковых снежинок.",
+      "script_pt": "Todo o floco de neve é ​​feito de cristais de gelo. A maioria tem seis lados ou braços. Têm formas diferentes dependendo de quão frio e húmido está o ar. Não existem dois flocos de neve exatamente iguais."
     },
     {
       "id": "cold",
@@ -78,7 +87,10 @@
         "cold.webp",
         "cold_2.webp",
         "cold_3.webp"
-      ]
+      ],
+      "script_hi": "बर्फ तब बनती है जब ठंडे बादलों में जलवाष्प ऊपर जम जाती है। यह हल्के टुकड़ों या भारी बर्फ़ीले तूफ़ान के रूप में गिर सकता है। गहरी बर्फ़ के कारण जानवरों के लिए भोजन ढूँढना कठिन हो जाता है, इसलिए कुछ लोग सर्दियों के दौरान सोते रहते हैं।",
+      "script_ru": "Снег образуется, когда водяной пар замерзает высоко в холодных облаках. Он может выпадать в виде легких хлопьев или сильной метели. Из-за глубокого снега животным трудно найти пищу, поэтому некоторые из них спят всю зиму.",
+      "script_pt": "A neve forma-se quando o vapor de água congela no alto das nuvens frias. Pode cair como flocos leves ou fortes tempestades de neve. A neve profunda torna difícil para os animais encontrarem alimento, por isso alguns dormem durante o inverno."
     },
     {
       "id": "play",
@@ -99,7 +111,10 @@
         "play.webp",
         "play_2.webp",
         "play_3.webp"
-      ]
+      ],
+      "script_hi": "बर्फ से खेलना मज़ेदार है। आप स्नोमैन बना सकते हैं, स्नो फ़रिश्ते बना सकते हैं, या स्लेजिंग कर सकते हैं। गर्म, वाटरप्रूफ कपड़े पहनें और अगर आपकी उंगलियां या पैर की उंगलियां सुन्न महसूस हों तो अंदर आ जाएं।",
+      "script_ru": "В снегу весело играть. Вы можете лепить снеговиков, снежных ангелов или кататься на санках. Наденьте теплую водонепроницаемую одежду и зайдите внутрь, если у вас онемеют пальцы рук или ног.",
+      "script_pt": "É divertido brincar na neve. Pode construir bonecos de neve, fazer anjos de neve ou andar de trenó. Use roupas quentes e impermeáveis ​​e entre sentir dormência nos dedos das mãos ou dos pés."
     },
     {
       "id": "water",
@@ -120,7 +135,10 @@
         "water.webp",
         "water_2.webp",
         "water_3.webp"
-      ]
+      ],
+      "script_hi": "जब मौसम गर्म होता है तो बर्फ पिघलती है और पानी बन जाती है। यह पानी नदियों को भरता है और वसंत ऋतु में पौधों को बढ़ने में मदद करता है। बर्फ जल चक्र का एक महत्वपूर्ण हिस्सा है।",
+      "script_ru": "Когда погода становится теплой, снег тает и превращается в воду. Эта вода наполняет реки и помогает растениям расти весной. Снег является важной частью круговорота воды.",
+      "script_pt": "Quando o tempo aquece, a neve derrete e transforma-se em água. Esta água enche os rios e ajuda as plantas a crescer na primavera. A neve é ​​​​uma parte importante do ciclo da água."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Z drobnych kryształków lodu",
           "label_fi": "Pienistä jääkiteistä",
           "label_sk": "Z drobných ľadových kryštálikov",
-          "label_da": "Bittesmå iskrystaller"
+          "label_da": "Bittesmå iskrystaller",
+          "label_hi": "छोटे बर्फ के क्रिस्टल",
+          "label_ru": "Крошечные кристаллы льда",
+          "label_pt": "Pequenos cristais de gelo"
         },
         {
           "id": "sand",
@@ -171,7 +192,10 @@
           "label_pl": "Z piasku",
           "label_fi": "Hiekasta",
           "label_sk": "Z piesku",
-          "label_da": "Sand"
+          "label_da": "Sand",
+          "label_hi": "रेत",
+          "label_ru": "Песок",
+          "label_pt": "Areia"
         },
         {
           "id": "wool",
@@ -187,9 +211,15 @@
           "label_pl": "Z wełny",
           "label_fi": "Villasta",
           "label_sk": "Z vlny",
-          "label_da": "Uld"
+          "label_da": "Uld",
+          "label_hi": "ऊन",
+          "label_ru": "Шерсть",
+          "label_pt": "Lã"
         }
-      ]
+      ],
+      "question_hi": "बर्फ किससे बनी होती है?",
+      "question_ru": "Из чего состоит снег?",
+      "question_pt": "De que é feita a neve?"
     },
     {
       "id": "shape",
@@ -222,7 +252,10 @@
           "label_pl": "Sześć",
           "label_fi": "Kuusi",
           "label_sk": "Šesť",
-          "label_da": "Seks"
+          "label_da": "Seks",
+          "label_hi": "छह",
+          "label_ru": "Шесть",
+          "label_pt": "Seis"
         },
         {
           "id": "three",
@@ -238,7 +271,10 @@
           "label_pl": "Trzy",
           "label_fi": "Kolme",
           "label_sk": "Tri",
-          "label_da": "Tre"
+          "label_da": "Tre",
+          "label_hi": "तीन",
+          "label_ru": "Три",
+          "label_pt": "Três"
         },
         {
           "id": "ten",
@@ -254,9 +290,15 @@
           "label_pl": "Dziesięć",
           "label_fi": "Kymmenen",
           "label_sk": "Desať",
-          "label_da": "Ti"
+          "label_da": "Ti",
+          "label_hi": "दस",
+          "label_ru": "Десять",
+          "label_pt": "Dez"
         }
-      ]
+      ],
+      "question_hi": "अधिकांश बर्फ़ के टुकड़ों की कितनी भुजाएँ होती हैं?",
+      "question_ru": "Сколько сторон у большинства снежинок?",
+      "question_pt": "Quantos lados tem a maioria dos flocos de neve?"
     },
     {
       "id": "play",
@@ -289,7 +331,10 @@
           "label_pl": "Ciepłe, nieprzemakalne ubrania",
           "label_fi": "Lämpimiä, vedenpitäviä vaatteita",
           "label_sk": "Teplé a nepremokavé oblečenie",
-          "label_da": "Varmt, vandtæt tøj"
+          "label_da": "Varmt, vandtæt tøj",
+          "label_hi": "गर्म जलरोधक कपड़े",
+          "label_ru": "Теплая непромокаемая одежда.",
+          "label_pt": "Roupas quentes impermeáveis"
         },
         {
           "id": "shorts",
@@ -305,7 +350,10 @@
           "label_pl": "Szorty",
           "label_fi": "Shortsit",
           "label_sk": "Šortky",
-          "label_da": "Shorts"
+          "label_da": "Shorts",
+          "label_hi": "शॉर्ट्स",
+          "label_ru": "Шорты",
+          "label_pt": "Shorts"
         },
         {
           "id": "sandals",
@@ -321,9 +369,17 @@
           "label_pl": "Sandały",
           "label_fi": "Sandaalit",
           "label_sk": "Sandále",
-          "label_da": "Sandaler"
+          "label_da": "Sandaler",
+          "label_hi": "सैंडल",
+          "label_ru": "Сандалии",
+          "label_pt": "Sandálias"
         }
-      ]
+      ],
+      "question_hi": "आपको बर्फ़ में क्या पहनना चाहिए?",
+      "question_ru": "Что надеть на снег?",
+      "question_pt": "O que deve vestir na neve?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

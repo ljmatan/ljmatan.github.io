@@ -7,7 +7,7 @@
   "title_de": "Affen",
   "title_it": "Scimmie",
   "title_fr": "Singes",
-  "title_es": "monos",
+  "title_es": "Monos",
   "title_hr": "Majmuni",
   "title_bs": "Majmuni",
   "title_sr": "Majmuni",
@@ -16,6 +16,9 @@
   "title_fi": "Apinat",
   "title_sk": "Opice",
   "title_da": "Aber",
+  "title_hi": "बंदर",
+  "title_ru": "Обезьяны",
+  "title_pt": "Macacos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बंदरों के बारे में जानने जा रहे हैं। बंदर चतुर हाथ और लंबी पूंछ वाले चतुर, सामाजिक जानवर होते हैं। वे दुनिया के कई गर्म हिस्सों में रहते हैं और अपने चंचल व्यवहार और समस्याओं को हल करने की क्षमता के लिए प्रसिद्ध हैं।",
+      "script_ru": "Сегодня мы узнаем об обезьянах. Обезьяны — умные, социальные животные с ловкими руками и длинными хвостами. Они живут во многих теплых уголках мира и славятся своим игривым поведением и способностью решать проблемы.",
+      "script_pt": "Hoje vamos aprender sobre os macacos. Os macacos são animais inteligentes e sociais, com mãos ágeis e caudas compridas. Vivem em muitas partes quentes do mundo e são famosos pelo seu comportamento lúdico e pela sua capacidade de resolver problemas."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "अधिकांश बंदर उष्णकटिबंधीय जंगलों में रहते हैं, जहाँ वे पेड़ों पर अपना जीवन बिताते हैं। कुछ सवाना और पहाड़ों में भी रहते हैं। वे छत्र पर चढ़कर, छलांग लगाकर और एक शाखा से दूसरी शाखा पर झूलते हुए आगे बढ़ते हैं, हमेशा अपने समूह के करीब रहते हैं।",
+      "script_ru": "Большинство обезьян живут в тропических лесах, где проводят свою жизнь на деревьях. Некоторые также живут в саваннах и горах. Они перемещаются по пологу, взбираясь, прыгая и раскачиваясь с ветки на ветку, всегда оставаясь рядом со своей группой.",
+      "script_pt": "A maioria dos macacos vive em florestas tropicais, onde passam a vida nas árvores. Alguns vivem também em savanas e montanhas. Movem-se pela copa subindo, saltando e balançando de galho em galho, mantendo-se sempre próximos do grupo."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "बंदर के हाथ उसके सबसे महान उपहारों में से एक हैं। लचीली उंगलियाँ और अंगूठे इसे शाखाओं को पकड़ने, फल तोड़ने और यहां तक ​​कि सरल उपकरणों का उपयोग करने देते हैं। इसकी आंखें आगे की ओर हैं, जो इसे दूरियों का आकलन करने में मदद करती है, और इसकी लंबी पूंछ इसे जमीन से ऊपर संतुलन बनाए रखने में मदद करती है।",
+      "script_ru": "Руки обезьяны — один из ее величайших даров. Гибкие пальцы и большие пальцы позволяют ему захватывать ветки, собирать фрукты и даже использовать простые инструменты. Его глаза обращены вперед, что помогает ему оценивать расстояние, а длинный хвост помогает ему балансировать высоко над землей.",
+      "script_pt": "As mãos de um macaco são um dos seus maiores presentes. Os dedos e polegares flexíveis permitem agarrar ramos, colher frutos e até usar ferramentas simples. Os seus olhos estão virados para a frente, o que o ajuda a avaliar as distâncias, e a sua longa cauda ajuda-o a equilibrar-se bem acima do solo."
     },
     {
       "id": "family",
       "script_en": "Baby monkeys are called infants. They cling to their mother's fur from the day they are born and stay close as they grow. Young monkeys learn by watching and playing with others in the group, and they often make lifelong friends.",
-      "script_de": "Babyaffen werden Säuglinge genannt. Sie klammern sich vom Tag ihrer Geburt an an das Fell ihrer Mutter und bleiben ihm auch während des Heranwachsens nahe. Junge Affen lernen, indem sie andere in der Gruppe beobachten und mit ihnen spielen, und schließen oft lebenslange Freundschaften.",
-      "script_it": "Le scimmiette sono chiamate neonati. Si aggrappano al pelo della madre dal giorno in cui nascono e restano vicini mentre crescono. Le giovani scimmie imparano guardando e giocando con gli altri membri del gruppo e spesso diventano amici per tutta la vita.",
-      "script_fr": "Les bébés singes sont appelés des nourrissons. Ils s'accrochent à la fourrure de leur mère dès leur naissance et restent proches à mesure qu'ils grandissent. Les jeunes singes apprennent en regardant et en jouant avec les autres membres du groupe, et ils se font souvent des amis pour la vie.",
-      "script_es": "Los monos bebés se llaman bebés. Se aferran al pelaje de su madre desde el día en que nacen y permanecen cerca a medida que crecen. Los monos jóvenes aprenden observando y jugando con otros miembros del grupo y, a menudo, hacen amigos para toda la vida.",
-      "script_hr": "Mladunci majmuna nazivaju se dojenčad. Drže se za majčino krzno od dana kad se rode i ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se s drugima u skupini, a često sklapaju prijateljstva za cijeli život.",
-      "script_bs": "Mladi majmuni se zovu dojenčad. Od dana rođenja drže se za majčino krzno i ​​ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se sa ostalima u grupi, i često sklapaju doživotna prijateljstva.",
-      "script_sr": "Mladi majmuni se zovu dojenčad. Oni se drže za majčino krzno od dana kada su rođeni i ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se sa drugima u grupi, i često sklapaju doživotna prijateljstva.",
-      "script_cs": "Opičí mláďata se nazývají nemluvňata. Přilnou k matčině srsti ode dne, kdy se narodí, a zůstávají blízko, jak rostou. Mladé opice se učí sledováním a hraním si s ostatními ve skupině a často se spřátelí na celý život.",
-      "script_pl": "Małe małpy nazywane są niemowlętami. Przylegają do sierści matki od chwili urodzenia i pozostają blisko niej, gdy dorosną. Młode małpy uczą się, obserwując i bawiąc się z innymi w grupie, i często nawiązują przyjaźnie na całe życie.",
-      "script_fi": "Apinoiden vauvaa kutsutaan pikkulapsiksi. Ne tarttuvat äitinsä turkkiin syntymästään lähtien ja pysyvät lähellä kasvaessaan. Nuoret apinat oppivat katsomalla ja leikkimällä muiden ryhmän kanssa, ja he saavat usein elinikäisiä ystäviä.",
-      "script_sk": "Mláďatá opíc sa nazývajú dojčatá. Priľnú k srsti svojej matky odo dňa narodenia a zostávajú blízko, keď rastú. Mladé opice sa učia sledovaním a hraním sa s ostatnými v skupine a často si získajú priateľov na celý život.",
-      "script_da": "Babyaber kaldes spædbørn. De klynger sig til deres mors pels fra den dag, de bliver født og holder sig tæt, mens de vokser. Unge aber lærer ved at se og lege med andre i gruppen, og de får ofte livslange venner.",
+      "script_de": "Affenbabys heißen Affenjunge. Sie klammern sich vom Tag ihrer Geburt an an das Fell ihrer Mutter und bleiben ihm auch während des Heranwachsens nahe. Junge Affen lernen, indem sie andere in der Gruppe beobachten und mit ihnen spielen, und schließen oft lebenslange Freundschaften.",
+      "script_it": "I piccoli di scimmia si chiamano scimmiette. Si aggrappano al pelo della madre dal giorno in cui nascono e restano vicini mentre crescono. Le giovani scimmie imparano guardando e giocando con gli altri membri del gruppo e spesso diventano amici per tutta la vita.",
+      "script_fr": "Les bébés singes s'appellent des petits singes. Ils s'accrochent à la fourrure de leur mère dès leur naissance et restent proches à mesure qu'ils grandissent. Les jeunes singes apprennent en regardant et en jouant avec les autres membres du groupe, et ils se font souvent des amis pour la vie.",
+      "script_es": "Las crías de mono se llaman monitos. Se aferran al pelaje de su madre desde el día en que nacen y permanecen cerca a medida que crecen. Los monos jóvenes aprenden observando y jugando con otros miembros del grupo y, a menudo, hacen amigos para toda la vida.",
+      "script_hr": "Mladunci majmuna zovu se majmunčići. Drže se za majčino krzno od dana kad se rode i ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se s drugima u skupini, a često sklapaju prijateljstva za cijeli život.",
+      "script_bs": "Mladunci majmuna zovu se majmunčići. Od dana rođenja drže se za majčino krzno i ​​ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se sa ostalima u grupi, i često sklapaju doživotna prijateljstva.",
+      "script_sr": "Mladunci majmuna zovu se majmunčići. Oni se drže za majčino krzno od dana kada su rođeni i ostaju blizu dok rastu. Mladi majmuni uče gledajući i igrajući se sa drugima u grupi, i često sklapaju doživotna prijateljstva.",
+      "script_cs": "Mláďata opic se nazývají opičky. Přilnou k matčině srsti ode dne, kdy se narodí, a zůstávají blízko, jak rostou. Mladé opice se učí sledováním a hraním si s ostatními ve skupině a často se spřátelí na celý život.",
+      "script_pl": "Młode małpy nazywane są małpkami. Przylegają do sierści matki od chwili urodzenia i pozostają blisko niej, gdy dorosną. Młode małpy uczą się, obserwując i bawiąc się z innymi w grupie, i często nawiązują przyjaźnie na całe życie.",
+      "script_fi": "Apinanpoikasia kutsutaan apinanpennuiksi. Ne tarttuvat äitinsä turkkiin syntymästään lähtien ja pysyvät lähellä kasvaessaan. Nuoret apinat oppivat katsomalla ja leikkimällä muiden ryhmän kanssa, ja he saavat usein elinikäisiä ystäviä.",
+      "script_sk": "Mláďatá opíc sa nazývajú opičiatka. Priľnú k srsti svojej matky odo dňa narodenia a zostávajú blízko, keď rastú. Mladé opice sa učia sledovaním a hraním sa s ostatnými v skupine a často si získajú priateľov na celý život.",
+      "script_da": "En abebaby kaldes en abeunge. De klynger sig til deres mors pels fra den dag, de bliver født og holder sig tæt, mens de vokser. Unge aber lærer ved at se og lege med andre i gruppen, og de får ofte livslange venner.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "बंदर के बच्चों को बंदर का शावक कहा जाता है। वे पैदा होने के दिन से ही अपनी मां के बालों से चिपके रहते हैं और बड़े होने पर भी करीब ही रहते हैं। युवा बंदर समूह में दूसरों को देखकर और उनके साथ खेलकर सीखते हैं, और वे अक्सर आजीवन दोस्त बनाते हैं।",
+      "script_ru": "Детёнышей обезьяны называют обезьянками. Они цепляются за шерсть своей матери с самого рождения и остаются рядом, пока растут. Молодые обезьяны учатся, наблюдая и играя с другими членами группы, и часто заводят друзей на всю жизнь.",
+      "script_pt": "As crias de macaco chamam-se macaquinhos. Agarram-se ao pelo da mãe desde o dia em que nascem e mantêm-se próximos enquanto crescem. Os macacos jovens aprendem observando e brincando com outras pessoas do grupo e, muitas vezes, fazem amigos para a vida."
     },
     {
       "id": "life_today",
-      "script_en": "Today many monkeys are threatened by forest loss and the pet trade. They are intelligent animals that need space, trees, and company to thrive. Protecting forests helps monkeys, and it also protects countless other plants and animals that share their home.",
-      "script_de": "Heutzutage sind viele Affen durch Waldverlust und den Handel mit Haustieren bedroht. Sie sind intelligente Tiere, die Platz, Bäume und Gesellschaft brauchen, um zu gedeihen. Der Schutz der Wälder hilft Affen und schützt auch unzählige andere Pflanzen und Tiere, die ihr Zuhause teilen.",
-      "script_it": "Oggi molte scimmie sono minacciate dalla perdita di foreste e dal commercio di animali domestici. Sono animali intelligenti che hanno bisogno di spazio, alberi e compagnia per prosperare. Proteggere le foreste aiuta le scimmie e protegge anche innumerevoli altre piante e animali che condividono la loro casa.",
-      "script_fr": "Aujourd’hui, de nombreux singes sont menacés par la perte des forêts et le commerce des animaux de compagnie. Ce sont des animaux intelligents qui ont besoin d’espace, d’arbres et de compagnie pour s’épanouir. La protection des forêts aide les singes, mais protège également d’innombrables autres plantes et animaux qui partagent leur habitat.",
-      "script_es": "Hoy en día, muchos monos están amenazados por la pérdida de bosques y el comercio de mascotas. Son animales inteligentes que necesitan espacio, árboles y compañía para prosperar. Proteger los bosques ayuda a los monos y también protege a innumerables otras plantas y animales que comparten su hogar.",
-      "script_hr": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. One su inteligentne životinje koje trebaju prostor, drveće i društvo da bi napredovale. Zaštita šuma pomaže majmunima, a štiti i bezbroj drugih biljaka i životinja koje dijele njihov dom.",
-      "script_bs": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. Oni su inteligentne životinje kojima je potreban prostor, drveće i društvo da bi napredovali. Zaštita šuma pomaže majmunima, a štiti i bezbroj drugih biljaka i životinja koje dijele njihov dom.",
-      "script_sr": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. Oni su inteligentne životinje kojima je potreban prostor, drveće i društvo da bi napredovali. Zaštita šuma pomaže majmunima, a takođe štiti i bezbroj drugih biljaka i životinja koje dele njihov dom.",
-      "script_cs": "Dnes je mnoho opic ohroženo ztrátou lesa a obchodem s domácími zvířaty. Jsou to inteligentní zvířata, která potřebují prostor, stromy a společnost, aby se jim dařilo. Ochrana lesů pomáhá opicím a také chrání nespočet dalších rostlin a zvířat, která sdílejí svůj domov.",
-      "script_pl": "Obecnie wiele małp jest zagrożonych utratą lasów i handlem zwierzętami domowymi. To inteligentne zwierzęta, które do prawidłowego rozwoju potrzebują przestrzeni, drzew i towarzystwa. Ochrona lasów pomaga małpom, ale także chroni niezliczone inne rośliny i zwierzęta, które dzielą ich dom.",
-      "script_fi": "Nykyään monia apinoita uhkaavat metsien häviäminen ja lemmikkikauppa. Ne ovat älykkäitä eläimiä, jotka tarvitsevat tilaa, puita ja seuraa menestyäkseen. Metsien suojelu auttaa apinoita, ja se suojelee myös lukemattomia muita kasveja ja eläimiä, jotka jakavat kotinsa.",
-      "script_sk": "Dnes je veľa opíc ohrozených stratou lesa a obchodom s domácimi zvieratami. Sú to inteligentné zvieratá, ktoré potrebujú priestor, stromy a spoločnosť, aby sa im darilo. Ochrana lesov pomáha opiciam a tiež chráni nespočetné množstvo iných rastlín a zvierat, ktoré zdieľajú svoj domov.",
-      "script_da": "I dag er mange aber truet af skovtab og kæledyrshandel. De er intelligente dyr, der har brug for plads, træer og selskab for at trives. Beskyttelse af skove hjælper aber, og det beskytter også utallige andre planter og dyr, der deler deres hjem.",
+      "script_en": "Today many monkeys are threatened by forest loss and the pet trade. They are intelligent animals that need space, trees, and company to thrive. Protecting forests helps monkeys, and it also protects countless other plants and animals that share their home. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heutzutage sind viele Affen durch Waldverlust und den Handel mit Haustieren bedroht. Sie sind intelligente Tiere, die Platz, Bäume und Gesellschaft brauchen, um zu gedeihen. Der Schutz der Wälder hilft Affen und schützt auch unzählige andere Pflanzen und Tiere, die ihr Zuhause teilen. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi molte scimmie sono minacciate dalla perdita di foreste e dal commercio di animali domestici. Sono animali intelligenti che hanno bisogno di spazio, alberi e compagnia per prosperare. Proteggere le foreste aiuta le scimmie e protegge anche innumerevoli altre piante e animali che condividono la loro casa. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, de nombreux singes sont menacés par la perte des forêts et le commerce des animaux de compagnie. Ce sont des animaux intelligents qui ont besoin d’espace, d’arbres et de compagnie pour s’épanouir. La protection des forêts aide les singes, mais protège également d’innombrables autres plantes et animaux qui partagent leur habitat. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, muchos monos están amenazados por la pérdida de bosques y el comercio de mascotas. Son animales inteligentes que necesitan espacio, árboles y compañía para prosperar. Proteger los bosques ayuda a los monos y también protege a innumerables otras plantas y animales que comparten su hogar. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. One su inteligentne životinje koje trebaju prostor, drveće i društvo da bi napredovale. Zaštita šuma pomaže majmunima, a štiti i bezbroj drugih biljaka i životinja koje dijele njihov dom. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. Oni su inteligentne životinje kojima je potreban prostor, drveće i društvo da bi napredovali. Zaštita šuma pomaže majmunima, a štiti i bezbroj drugih biljaka i životinja koje dijele njihov dom. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas su mnogi majmuni ugroženi gubitkom šuma i trgovinom kućnim ljubimcima. Oni su inteligentne životinje kojima je potreban prostor, drveće i društvo da bi napredovali. Zaštita šuma pomaže majmunima, a takođe štiti i bezbroj drugih biljaka i životinja koje dele njihov dom. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes je mnoho opic ohroženo ztrátou lesa a obchodem s domácími zvířaty. Jsou to inteligentní zvířata, která potřebují prostor, stromy a společnost, aby se jim dařilo. Ochrana lesů pomáhá opicím a také chrání nespočet dalších rostlin a zvířat, která sdílejí svůj domov. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Obecnie wiele małp jest zagrożonych utratą lasów i handlem zwierzętami domowymi. To inteligentne zwierzęta, które do prawidłowego rozwoju potrzebują przestrzeni, drzew i towarzystwa. Ochrona lasów pomaga małpom, ale także chroni niezliczone inne rośliny i zwierzęta, które dzielą ich dom. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään monia apinoita uhkaavat metsien häviäminen ja lemmikkikauppa. Ne ovat älykkäitä eläimiä, jotka tarvitsevat tilaa, puita ja seuraa menestyäkseen. Metsien suojelu auttaa apinoita, ja se suojelee myös lukemattomia muita kasveja ja eläimiä, jotka jakavat kotinsa. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes je veľa opíc ohrozených stratou lesa a obchodom s domácimi zvieratami. Sú to inteligentné zvieratá, ktoré potrebujú priestor, stromy a spoločnosť, aby sa im darilo. Ochrana lesov pomáha opiciam a tiež chráni nespočetné množstvo iných rastlín a zvierat, ktoré zdieľajú svoj domov. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag er mange aber truet af skovtab og kæledyrshandel. De er intelligente dyr, der har brug for plads, træer og selskab for at trives. Beskyttelse af skove hjælper aber, og det beskytter også utallige andre planter og dyr, der deler deres hjem. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज अनेक बंदर वनों के नष्ट होने और पालतू पशुओं के व्यापार के कारण खतरे में हैं। वे बुद्धिमान जानवर हैं जिन्हें पनपने के लिए स्थान, पेड़ों और कंपनी की आवश्यकता होती है। जंगलों की रक्षा करने से बंदरों को मदद मिलती है, और यह अनगिनत अन्य पौधों और जानवरों की भी रक्षा करता है जो उनके घर में रहते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня многим обезьянам угрожает потеря лесов и торговля домашними животными. Это умные животные, которым для процветания нужны пространство, деревья и компания. Защита лесов помогает обезьянам, а также защищает бесчисленное множество других растений и животных, живущих в их доме. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, muitos macacos estão ameaçados pela perda de florestas e pelo comércio de animais de estimação. São animais inteligentes que precisam de espaço, árvores e companhia para prosperar. Proteger as florestas ajuda os macacos e também protege inúmeras outras plantas e animais que partilham a sua casa. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Jego zwinne dłonie i kciuki",
           "label_fi": "Sen ketterät kädet ja peukalot",
           "label_sk": "Jeho šikovné ruky a palce",
-          "label_da": "Dens kvikke hænder og tommelfingre"
+          "label_da": "Dens kvikke hænder og tommelfingre",
+          "label_hi": "इसके फुर्तीले हाथ और अंगूठे",
+          "label_ru": "Его ловкие руки и большие пальцы",
+          "label_pt": "As suas mãos e polegares ágeis"
         },
         {
           "id": "wings",
@@ -171,7 +192,10 @@
           "label_pl": "Jego skrzydła",
           "label_fi": "Sen siivet",
           "label_sk": "Jeho krídla",
-          "label_da": "Dens vinger"
+          "label_da": "Dens vinger",
+          "label_hi": "इसके पंख",
+          "label_ru": "Его крылья",
+          "label_pt": "As suas asas"
         },
         {
           "id": "fins",
@@ -187,9 +211,15 @@
           "label_pl": "Jego płetwy",
           "label_fi": "Sen evät",
           "label_sk": "Jeho plutvy",
-          "label_da": "Dens finner"
+          "label_da": "Dens finner",
+          "label_hi": "इसके फिन",
+          "label_ru": "Его плавники",
+          "label_pt": "As suas barbatanas"
         }
-      ]
+      ],
+      "question_hi": "बंदर को शाखाएँ पकड़ने और फल तोड़ने में क्या मदद करता है?",
+      "question_ru": "Что помогает обезьяне хвататься за ветки и собирать фрукты?",
+      "question_pt": "O que ajuda um macaco a agarrar ramos e a colher frutos?"
     },
     {
       "id": "home",
@@ -222,7 +252,10 @@
           "label_pl": "W lasach tropikalnych",
           "label_fi": "Trooppisissa metsissä",
           "label_sk": "V tropických lesoch",
-          "label_da": "I tropiske skove"
+          "label_da": "I tropiske skove",
+          "label_hi": "उष्णकटिबंधीय जंगलों में",
+          "label_ru": "В тропических лесах",
+          "label_pt": "Nas florestas tropicais"
         },
         {
           "id": "ice",
@@ -238,7 +271,10 @@
           "label_pl": "Na lodzie polarnym",
           "label_fi": "Napajäällä",
           "label_sk": "Na polárnom ľade",
-          "label_da": "På polarisen"
+          "label_da": "På polarisen",
+          "label_hi": "ध्रुवीय बर्फ पर",
+          "label_ru": "На полярных льдах",
+          "label_pt": "No gelo polar"
         },
         {
           "id": "desert",
@@ -254,9 +290,15 @@
           "label_pl": "Tylko na suchych pustyniach",
           "label_fi": "Vain kuivilla aavikoilla",
           "label_sk": "Len v suchých púštiach",
-          "label_da": "Kun i tørre ørkener"
+          "label_da": "Kun i tørre ørkener",
+          "label_hi": "केवल शुष्क रेगिस्तानों में",
+          "label_ru": "Только в сухих пустынях",
+          "label_pt": "Só em desertos secos"
         }
-      ]
+      ],
+      "question_hi": "सबसे अधिक बंदर कहाँ रहते हैं?",
+      "question_ru": "Где живет больше всего обезьян?",
+      "question_pt": "Onde vive a maioria dos macacos?"
     },
     {
       "id": "baby",
@@ -266,9 +308,9 @@
       "question_it": "Come si chiama un cucciolo di scimmia?",
       "question_fr": "Comment s’appelle un bébé singe ?",
       "question_es": "¿Cómo se llama un mono bebé?",
-      "question_hr": "Kako se zove beba majmuna?",
-      "question_bs": "Kako se zove beba majmuna?",
-      "question_sr": "Kako se zove beba majmuna?",
+      "question_hr": "Kako se zove mladunče majmuna?",
+      "question_bs": "Kako se zove mladunče majmuna?",
+      "question_sr": "Kako se zove mladunče majmuna?",
       "question_cs": "Jak se jmenuje opičí mládě?",
       "question_pl": "Jak nazywa się mała małpa?",
       "question_fi": "Mikä on apinanvauvan nimi?",
@@ -278,18 +320,21 @@
         {
           "id": "infant",
           "label_en": "An infant",
-          "label_de": "Ein Kleinkind",
-          "label_it": "Un neonato",
-          "label_fr": "Un bébé",
-          "label_es": "un bebe",
-          "label_hr": "Dojenče",
-          "label_bs": "Novorođenče",
-          "label_sr": "Novorođenče",
-          "label_cs": "Nemluvně",
-          "label_pl": "Niemowlę",
-          "label_fi": "Vauva",
-          "label_sk": "Nemluvňa",
-          "label_da": "Et spædbarn"
+          "label_de": "Ein Affenbaby",
+          "label_it": "Un piccolo di scimmia",
+          "label_fr": "Un bébé singe",
+          "label_es": "Una cría de mono",
+          "label_hr": "Mladunče majmuna",
+          "label_bs": "Mladunče majmuna",
+          "label_sr": "Mladunče majmuna",
+          "label_cs": "Opičí mládě",
+          "label_pl": "Małpka",
+          "label_fi": "Apinanpoikanen",
+          "label_sk": "Opičie mláďa",
+          "label_da": "En abeunge",
+          "label_hi": "बंदर का बच्चा",
+          "label_ru": "Детёныш обезьяны",
+          "label_pt": "Uma cria de macaco"
         },
         {
           "id": "calf",
@@ -305,7 +350,10 @@
           "label_pl": "Cielę",
           "label_fi": "Vasikka",
           "label_sk": "Telíčko",
-          "label_da": "En kalv"
+          "label_da": "En kalv",
+          "label_hi": "बछड़ा",
+          "label_ru": "теленок",
+          "label_pt": "Um bezerro"
         },
         {
           "id": "foal",
@@ -321,9 +369,17 @@
           "label_pl": "Źrebię",
           "label_fi": "Varsa",
           "label_sk": "Žriebätko",
-          "label_da": "Et føl"
+          "label_da": "Et føl",
+          "label_hi": "एक बछेड़ा",
+          "label_ru": "жеребенок",
+          "label_pt": "Um potro"
         }
-      ]
+      ],
+      "question_hi": "बंदर के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут детеныша обезьяны?",
+      "question_pt": "Como se chama um bebé macaco?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

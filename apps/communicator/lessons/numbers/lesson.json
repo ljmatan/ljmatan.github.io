@@ -14,8 +14,11 @@
   "title_cs": "Čísla",
   "title_pl": "Takty muzyczne",
   "title_fi": "Numerot",
-  "title_sk": "čísla",
+  "title_sk": "Čísla",
   "title_da": "Tal",
+  "title_hi": "नंबर",
+  "title_ru": "Числа",
+  "title_pt": "Números",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम संख्याओं के बारे में जानने जा रहे हैं। संख्याएँ हमें बताती हैं कि वहाँ कितनी चीज़ें हैं, वे किस क्रम में आती हैं और किसी चीज़ का माप कितना है।",
+      "script_ru": "Сегодня мы будем изучать цифры. Числа говорят нам, сколько существует вещей, в каком порядке они расположены и сколько что-то измеряет.",
+      "script_pt": "Hoje vamos aprender sobre os números. Os números dizem-nos quantas coisas existem, qual a ordem pela qual aparecem e quanto algo mede."
     },
     {
       "id": "digits",
@@ -57,7 +63,10 @@
         "digits.webp",
         "digits_2.webp",
         "digits_3.webp"
-      ]
+      ],
+      "script_hi": "दस अंक हैं: 0, 1, 2, 3, 4, 5, 6, 7, 8, और 9। हम उन्हें जोड़कर बड़ी संख्याएँ बनाते हैं। किसी अंक का स्थान उसके मान को बदल देता है।",
+      "script_ru": "Всего десять цифр: 0, 1, 2, 3, 4, 5, 6, 7, 8 и 9. Объединяем их, чтобы получить большее число. Место цифры меняет свое значение.",
+      "script_pt": "Existem dez dígitos: 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9. Combinamo-los para formar números maiores. A posição de um dígito altera o seu valor."
     },
     {
       "id": "uses",
@@ -78,7 +87,10 @@
         "uses.webp",
         "uses_2.webp",
         "uses_3.webp"
-      ]
+      ],
+      "script_hi": "हम पूरे दिन संख्याओं का उपयोग करते हैं। हम खिलौने गिनते हैं, समय बताते हैं, भोजन के लिए भुगतान करते हैं और व्यंजनों का पालन करते हैं। संख्याएँ हमें आकार और मात्रा की तुलना करने में मदद करती हैं।",
+      "script_ru": "Мы используем цифры весь день. Мы считаем игрушки, определяем время, платим за еду и следуем рецептам. Числа помогают нам сравнивать размеры и суммы.",
+      "script_pt": "Usamos números o dia todo. Contamos brinquedos, contamos as horas, pagamos a comida e seguimos receitas. Os números ajudam-nos a comparar tamanhos e quantidades."
     },
     {
       "id": "learn",
@@ -99,7 +111,10 @@
         "learn.webp",
         "learn_2.webp",
         "learn_3.webp"
-      ]
+      ],
+      "script_hi": "वस्तुओं को गिनना संख्याएँ सीखने का एक अच्छा तरीका है। संख्या रेखा दर्शाती है कि कौन सी संख्याएँ बड़ी या छोटी हैं। खेल अभ्यास को मज़ेदार बनाते हैं।",
+      "script_ru": "Счет предметов — хороший способ выучить числа. Числовая линия показывает, какие числа больше или меньше. Игры делают практику веселой.",
+      "script_pt": "Contar objetos é uma boa forma de aprender os números. Uma reta numérica mostra quais os números que são maiores ou menores. Os jogos tornam a prática divertida."
     },
     {
       "id": "compare",
@@ -120,7 +135,10 @@
         "compare.webp",
         "compare_2.webp",
         "compare_3.webp"
-      ]
+      ],
+      "script_hi": "हम संख्याओं को एक साथ जोड़ सकते हैं या उन्हें हटा सकते हैं। तुलना करने से पता चलता है कि किस समूह में अधिक या कम है। संख्याएँ सीखने से हमें रोजमर्रा की समस्याओं को हल करने में मदद मिलती है।",
+      "script_ru": "Мы можем складывать числа или отнимать их. Сравнение показывает, в какой группе их больше или меньше. Изучение чисел помогает нам решать повседневные проблемы.",
+      "script_pt": "Podemos somar números ou subtraí-los. A comparação mostra qual o grupo que tem mais ou menos. Aprender os números ajuda-nos a resolver problemas do dia a dia."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dziesięć (0–9)",
           "label_fi": "Kymmenen (0-9)",
           "label_sk": "Desať (0 – 9)",
-          "label_da": "Ti (0-9)"
+          "label_da": "Ti (0-9)",
+          "label_hi": "दस (0–9)",
+          "label_ru": "Десять (0–9)",
+          "label_pt": "Dez (0–9)"
         },
         {
           "id": "five",
@@ -171,7 +192,10 @@
           "label_pl": "Pięć",
           "label_fi": "Viisi",
           "label_sk": "Päť",
-          "label_da": "Fem"
+          "label_da": "Fem",
+          "label_hi": "पाँच",
+          "label_ru": "Пять",
+          "label_pt": "Cinco"
         },
         {
           "id": "twenty",
@@ -187,9 +211,15 @@
           "label_pl": "Dwadzieścia",
           "label_fi": "Kaksikymmentä",
           "label_sk": "dvadsať",
-          "label_da": "Tyve"
+          "label_da": "Tyve",
+          "label_hi": "बीस",
+          "label_ru": "Двадцать",
+          "label_pt": "Vinte"
         }
-      ]
+      ],
+      "question_hi": "कितने अंक हैं?",
+      "question_ru": "Сколько там цифр?",
+      "question_pt": "Quantos dígitos existem?"
     },
     {
       "id": "count",
@@ -222,7 +252,10 @@
           "label_pl": "Licz i mierz",
           "label_fi": "Laske ja mittaa",
           "label_sk": "Počítajte a merajte",
-          "label_da": "Tæl og mål"
+          "label_da": "Tæl og mål",
+          "label_hi": "गिनें और मापें",
+          "label_ru": "Посчитай и измерь",
+          "label_pt": "Contar e medir"
         },
         {
           "id": "sing",
@@ -238,7 +271,10 @@
           "label_pl": "Tylko śpiewaj",
           "label_fi": "Laula vain",
           "label_sk": "Len spievaj",
-          "label_da": "Syng kun"
+          "label_da": "Syng kun",
+          "label_hi": "केवल गाओ",
+          "label_ru": "Только петь",
+          "label_pt": "Cante apenas"
         },
         {
           "id": "sleep",
@@ -254,9 +290,15 @@
           "label_pl": "Spać",
           "label_fi": "Nukkua",
           "label_sk": "Spánok",
-          "label_da": "Sove"
+          "label_da": "Sove",
+          "label_hi": "नींद",
+          "label_ru": "Спать",
+          "label_pt": "Dormir"
         }
-      ]
+      ],
+      "question_hi": "संख्याएँ हमें क्या करने में मदद करती हैं?",
+      "question_ru": "Что нам помогают цифры?",
+      "question_pt": "O que é que os números nos ajudam a fazer?"
     },
     {
       "id": "place",
@@ -289,7 +331,10 @@
           "label_pl": "Jego wartość",
           "label_fi": "Sen arvo",
           "label_sk": "Jeho hodnota",
-          "label_da": "Dens værdi"
+          "label_da": "Dens værdi",
+          "label_hi": "इसका मूल्य",
+          "label_ru": "Его ценность",
+          "label_pt": "O seu valor"
         },
         {
           "id": "colour",
@@ -305,7 +350,10 @@
           "label_pl": "Jego kolor",
           "label_fi": "Sen väri",
           "label_sk": "Jeho farba",
-          "label_da": "Dens farve"
+          "label_da": "Dens farve",
+          "label_hi": "इसका रंग",
+          "label_ru": "Его цвет",
+          "label_pt": "A sua cor"
         },
         {
           "id": "name",
@@ -321,9 +369,17 @@
           "label_pl": "Jego nazwa",
           "label_fi": "Sen nimi",
           "label_sk": "Jeho názov",
-          "label_da": "Dens navn"
+          "label_da": "Dens navn",
+          "label_hi": "इसके नाम",
+          "label_ru": "Его название",
+          "label_pt": "O seu nome"
         }
-      ]
+      ],
+      "question_hi": "जब कोई अंक स्थान बदलता है तो क्या परिवर्तन होता है?",
+      "question_ru": "Что меняется, когда цифра перемещается на место?",
+      "question_pt": "O que muda quando um dígito muda de lugar?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Autot",
   "title_sk": "Autá",
   "title_da": "Biler",
+  "title_hi": "कारें",
+  "title_ru": "Автомобили",
+  "title_pt": "Carros",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम कारों के बारे में जानने जा रहे हैं। कार एक सड़क वाहन है जिसमें चार पहिये और अपना इंजन होता है। लोग काम, स्कूल, दुकानों और दूर-दराज के स्थानों पर जाने के लिए कारों का उपयोग करते हैं।",
+      "script_ru": "Сегодня мы будем изучать автомобили. Автомобиль – это дорожное транспортное средство с четырьмя колесами и собственным двигателем. Люди используют автомобили для поездок на работу, в школу, в магазины и в далекие места.",
+      "script_pt": "Hoje vamos aprender sobre automóveis. Um automóvel é um veículo rodoviário com quatro rodas e motor próprio. As pessoas utilizam os carros para se deslocarem para o trabalho, escola, lojas e locais distantes."
     },
     {
       "id": "history",
@@ -57,7 +63,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "पहली कारें सौ साल से भी पहले बनाई गई थीं। वे धीमे, शोरगुल वाले और महंगे थे। बाद में, फ़ैक्टरियों ने तेज़ी से कार बनाना सीख लिया, और जल्द ही दुनिया भर के परिवारों के पास एक कार हो गई।",
+      "script_ru": "Первые автомобили были построены более ста лет назад. Они были медленными, шумными и дорогими. Позже заводы научились быстро производить автомобили, и вскоре ими могли владеть семьи во всем мире.",
+      "script_pt": "Os primeiros automóveis foram construídos há mais de cem anos. Eram lentos, barulhentos e caros. Mais tarde, as fábricas aprenderam a construir automóveis rapidamente e, em breve, as famílias de todo o mundo puderam possuir um."
     },
     {
       "id": "parts",
@@ -73,12 +82,15 @@
       "script_pl": "Samochód ma silnik, który wprawia go w ruch, kierownicę, która obraca kołami i hamulce, które go spowalniają. Pasy bezpieczeństwa zapewniają bezpieczeństwo pasażerów, a światła pomagają kierowcy widzieć i być widzianym.",
       "script_fi": "Autossa on moottori, joka saa sen liikkumaan, ohjauspyörä, joka kääntää pyöriä, ja jarrut, jotka hidastavat sitä. Turvavyöt pitävät ihmiset turvassa, ja valot auttavat kuljettajaa näkemään ja tulla nähdyksi.",
       "script_sk": "Auto má motor, vďaka ktorému sa pohybuje, volant, ktorý otáča kolesá, a brzdy, ktoré ho spomaľujú. Bezpečnostné pásy udržujú ľudí v bezpečí a svetlá pomáhajú vodičovi vidieť a byť videný.",
-      "script_da": "En bil har en motor, der får den til at bevæge sig, et rat, der drejer hjulene, og bremser, der bremser den. Sikkerhedsseler holder folk sikkert, og lys hjælper føreren med at se og blive set.",
+      "script_da": "En bil har en motor, der får den til at bevæge sig, et rat, der drejer hjulene, og bremser, der standser den.",
       "images": [
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "एक कार में एक इंजन होता है जो उसे चलाता है, एक स्टीयरिंग व्हील होता है जो पहियों को घुमाता है, और ब्रेक होता है जो इसे धीमा करता है। सीट बेल्ट लोगों को सुरक्षित रखती है, और रोशनी ड्राइवर को देखने और दिखने में मदद करती है।",
+      "script_ru": "У автомобиля есть двигатель, который заставляет его двигаться, руль, который вращает колеса, и тормоза, которые его замедляют. Ремни безопасности обеспечивают безопасность людей, а освещение помогает водителю видеть и быть видимым.",
+      "script_pt": "Um automóvel tem um motor que o faz andar, um volante que faz rodar as rodas e travões que o abrandam. Os cintos de segurança mantêm as pessoas seguras e as luzes ajudam o condutor a ver e a ser visto."
     },
     {
       "id": "rules",
@@ -99,7 +111,10 @@
         "rules.webp",
         "rules_2.webp",
         "rules_3.webp"
-      ]
+      ],
+      "script_hi": "कारें, बसों, साइकिलों और पैदल चलने वाले लोगों के साथ सड़क साझा करती हैं। ट्रैफ़िक लाइटें, सड़क संकेत और गति सीमाएँ सभी को सुरक्षित रहने में मदद करती हैं। ड्राइवरों को ध्यान से देखना चाहिए और क्रॉसिंग पर पैदल चलने वालों के लिए रुकना चाहिए।",
+      "script_ru": "Автомобили делят дорогу с автобусами, велосипедами и пешеходами. Светофоры, дорожные знаки и ограничения скорости помогают всем оставаться в безопасности. Водители должны внимательно следить и останавливаться перед пешеходами на переходах.",
+      "script_pt": "Os carros partilham a estrada com autocarros, bicicletas e pessoas a caminhar. Os semáforos, os sinais de trânsito e os limites de velocidade ajudam todos a manterem-se em segurança. Os condutores devem observar atentamente e parar para os peões nos cruzamentos."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज कई कारें पेट्रोल या डीजल के बजाय बिजली से चल सकती हैं। इलेक्ट्रिक कारें शांत होती हैं और हवा के लिए स्वच्छ हो सकती हैं। इंजीनियर ऐसी कारों का भी परीक्षण कर रहे हैं जो ड्राइवर को पार्क करने या खतरे से बचने में मदद कर सकती हैं।",
+      "script_ru": "Сегодня многие автомобили могут работать на электричестве, а не на бензине или дизельном топливе. Электромобили тише и чище для воздуха. Инженеры также тестируют автомобили, которые могут помочь водителю припарковаться или избежать опасности.",
+      "script_pt": "Hoje, muitos carros podem funcionar com eletricidade em vez de gasolina ou gasóleo. Os carros elétricos são mais silenciosos e podem ter um ar mais limpo. Os engenheiros também estão a testar carros que podem ajudar o condutor a estacionar ou a evitar o perigo."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Cztery",
           "label_fi": "Neljä",
           "label_sk": "Štyri",
-          "label_da": "Fire"
+          "label_da": "Fire",
+          "label_hi": "चार",
+          "label_ru": "Четыре",
+          "label_pt": "Quatro"
         },
         {
           "id": "two",
@@ -171,7 +192,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "six",
@@ -187,9 +211,15 @@
           "label_pl": "Sześć",
           "label_fi": "Kuusi",
           "label_sk": "Šesť",
-          "label_da": "Seks"
+          "label_da": "Seks",
+          "label_hi": "छह",
+          "label_ru": "Шесть",
+          "label_pt": "Seis"
         }
-      ]
+      ],
+      "question_hi": "एक कार में आमतौर पर कितने पहिये होते हैं?",
+      "question_ru": "Сколько колес обычно имеет автомобиль?",
+      "question_pt": "Quantas rodas tem normalmente um automóvel?"
     },
     {
       "id": "safety",
@@ -222,7 +252,10 @@
           "label_pl": "Pasy bezpieczeństwa",
           "label_fi": "Turvavyöt",
           "label_sk": "Bezpečnostné pásy",
-          "label_da": "Sikkerhedsseler"
+          "label_da": "Sikkerhedsseler",
+          "label_hi": "सीट बेल्ट",
+          "label_ru": "Ремни безопасности",
+          "label_pt": "Cintos de segurança"
         },
         {
           "id": "horn",
@@ -238,7 +271,10 @@
           "label_pl": "Róg",
           "label_fi": "Torvi",
           "label_sk": "Roh",
-          "label_da": "Hornet"
+          "label_da": "Hornet",
+          "label_hi": "सींग",
+          "label_ru": "Рог",
+          "label_pt": "A buzina"
         },
         {
           "id": "radio",
@@ -254,9 +290,15 @@
           "label_pl": "Radio",
           "label_fi": "Radio",
           "label_sk": "Rádio",
-          "label_da": "Radioen"
+          "label_da": "Radioen",
+          "label_hi": "रेडियो",
+          "label_ru": "Радио",
+          "label_pt": "O rádio"
         }
-      ]
+      ],
+      "question_hi": "कार में लोगों को क्या सुरक्षित रखता है?",
+      "question_ru": "Что обеспечивает безопасность людей в автомобиле?",
+      "question_pt": "O que mantém as pessoas seguras num automóvel?"
     },
     {
       "id": "power",
@@ -289,7 +331,10 @@
           "label_pl": "Elektryczność",
           "label_fi": "Sähkö",
           "label_sk": "Elektrina",
-          "label_da": "Elektricitet"
+          "label_da": "Elektricitet",
+          "label_hi": "बिजली",
+          "label_ru": "Электричество",
+          "label_pt": "Eletricidade"
         },
         {
           "id": "wind",
@@ -305,7 +350,10 @@
           "label_pl": "Tylko wiatr",
           "label_fi": "Vain tuuli",
           "label_sk": "Iba vietor",
-          "label_da": "Kun vind"
+          "label_da": "Kun vind",
+          "label_hi": "केवल हवा",
+          "label_ru": "Только ветер",
+          "label_pt": "Somente vento"
         },
         {
           "id": "food",
@@ -321,9 +369,17 @@
           "label_pl": "Żywność",
           "label_fi": "Ruokaa",
           "label_sk": "Jedlo",
-          "label_da": "Mad"
+          "label_da": "Mad",
+          "label_hi": "खाना",
+          "label_ru": "Еда",
+          "label_pt": "Comida"
         }
-      ]
+      ],
+      "question_hi": "एक आधुनिक कार को क्या शक्ति मिल सकती है?",
+      "question_ru": "Что может привести в движение современный автомобиль?",
+      "question_pt": "O que pode alimentar um automóvel moderno?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

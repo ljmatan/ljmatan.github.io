@@ -16,6 +16,9 @@
   "title_fi": "Leijonat",
   "title_sk": "Levy",
   "title_da": "Løver",
+  "title_hi": "शेर",
+  "title_ru": "Львы",
+  "title_pt": "Leões",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम शेरों के बारे में जानने जा रहे हैं। शेर मजबूत शरीर और शक्तिशाली पंजे वाली बड़ी, सुनहरी बड़ी बिल्लियाँ हैं। उन्हें अक्सर सवाना का राजा कहा जाता है क्योंकि वे बहादुर, शक्तिशाली और गर्व से भरे हुए हैं।",
+      "script_ru": "Сегодня мы узнаем о львах. Львы — большие золотистые кошки с сильным телом и мощными лапами. Их часто называют королями саванны, потому что они храбры, могущественны и полны гордости.",
+      "script_pt": "Hoje vamos aprender sobre os leões. Os leões são grandes felinos dourados com corpos fortes e patas poderosas. São frequentemente chamados de reis da savana porque são corajosos, poderosos e cheios de orgulho."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "शेर मुख्यतः अफ़्रीका के विस्तृत घास के मैदानों में रहते हैं, भारत में इनकी आबादी कम है। वे लंबी घास और कुछ बिखरे हुए पेड़ों वाले खुले स्थान पसंद करते हैं। वहां से वे ज़मीन पर नज़र रख सकते हैं और उन जानवरों के झुंडों को देख सकते हैं जो उनके घर में रहते हैं।",
+      "script_ru": "Львы живут в основном на обширных лугах Африки, с меньшей популяцией в Индии. Они предпочитают открытые пространства с высокой травой и несколькими разбросанными деревьями. Оттуда они могут наблюдать за землей и видеть стада животных, живущих в их доме.",
+      "script_pt": "Os leões vivem principalmente nas vastas pastagens de África, com uma população mais reduzida na Índia. Preferem espaços abertos com erva alta e algumas árvores dispersas. Dali podem vigiar a terra e ver os rebanhos de animais que partilham a sua casa."
     },
     {
       "id": "pride",
@@ -78,49 +87,58 @@
         "pride.webp",
         "pride_2.webp",
         "pride_3.webp"
-      ]
+      ],
+      "script_hi": "शेर परिवार समूहों में रहते हैं जिन्हें प्राइड्स कहा जाता है। एक गौरव आम तौर पर कई माताओं, उनके शावकों और कुछ वयस्क पुरुषों से बना होता है। गर्व में शेर एक साथ काम करते हैं, एक-दूसरे का ख्याल रखते हैं और जो भोजन पकड़ते हैं उसे साझा करते हैं।",
+      "script_ru": "Львы живут семейными группами, называемыми прайдами. Прайд обычно состоит из нескольких матерей, их детенышей и нескольких взрослых самцов. Львы в прайде работают вместе, заботятся друг о друге и делятся добытой пищей.",
+      "script_pt": "Os Leões vivem em grupos familiares chamados bandos. Um bando é geralmente composto por várias mães, as suas crias e alguns machos adultos. Os leões da alcateia trabalham juntos, cuidam uns dos outros e partilham a comida que pescam."
     },
     {
       "id": "cub",
       "script_en": "A baby lion is called a cub. Cubs are born with soft spots on their fur and drink their mother’s milk for the first months of life. They learn to hunt by playing and tumbling with their brothers and sisters.",
-      "script_de": "Ein junger Löwe heißt Welpe oder Jungtier. Welpen kommen mit weichen Flecken im Fell zur Welt und trinken in den ersten Monaten die Milch ihrer Mutter. Sie lernen das Jagen, indem sie mit ihren Geschwistern spielen und herumtollen.",
-      "script_it": "Un piccolo di leone si chiama cucciolo. I cuccioli nascono con macchie morbide sul pelo e nei primi mesi bevono il latte della madre. Imparano a cacciare giocando e ruzzolando con i loro fratelli e sorelle.",
+      "script_de": "Ein Löwenbaby heißt Löwenjunges. Welpen kommen mit weichen Flecken im Fell zur Welt und trinken in den ersten Monaten die Milch ihrer Mutter. Sie lernen das Jagen, indem sie mit ihren Geschwistern spielen und herumtollen.",
+      "script_it": "I piccoli di leone si chiamano leoncini. I cuccioli nascono con macchie morbide sul pelo e nei primi mesi bevono il latte della madre. Imparano a cacciare giocando e ruzzolando con i loro fratelli e sorelle.",
       "script_fr": "Un bébé lion s’appelle un lionceau. Les lionceaux naissent avec de petites taches douces sur le pelage et boivent le lait de leur mère pendant les premiers mois. Ils apprennent à chasser en jouant et en se chamaillant avec leurs frères et sœurs.",
-      "script_es": "Una cría de león se llama cachorro. Los cachorros nacen con suaves manchas en el pelaje y beben la leche de su madre durante los primeros meses. Aprenden a cazar jugando y revolcándose con sus hermanos y hermanas.",
-      "script_hr": "Mladunče lava zove se mladunče ili lavić. Mladunci se rađaju s mekanim pjegama u krznu i prvih mjeseci piju majčino mlijeko. Lov uče kroz igru i hrvanje sa svojom braćom i sestrama.",
-      "script_bs": "Mladunče lava se zove mladunče ili lavica. Mladunci se rađaju sa mekim mrljama na krznu i prvih mjeseci piju majčino mlijeko. Oni uče lov kroz igru ​​i hrvanje sa svojom braćom i sestrama.",
-      "script_sr": "Mladunče lava se zove mladunče ili lavica. Mladunci se rađaju sa mekim tačkama na krznu i prvih meseci piju majčino mleko. Oni uče lov kroz igru i rvanje sa svojom braćom i sestrama.",
+      "script_es": "Las crías de león se llaman leoncitos. Los cachorros nacen con suaves manchas en el pelaje y beben la leche de su madre durante los primeros meses. Aprenden a cazar jugando y revolcándose con sus hermanos y hermanas.",
+      "script_hr": "Mladunci lava zovu se lavići. Mladunci se rađaju s mekanim pjegama u krznu i prvih mjeseci piju majčino mlijeko. Lov uče kroz igru i hrvanje sa svojom braćom i sestrama.",
+      "script_bs": "Mladunci lava zovu se lavići. Mladunci se rađaju sa mekim mrljama na krznu i prvih mjeseci piju majčino mlijeko. Oni uče lov kroz igru ​​i hrvanje sa svojom braćom i sestrama.",
+      "script_sr": "Mladunci lava zovu se lavići. Mladunci se rađaju sa mekim tačkama na krznu i prvih meseci piju majčino mleko. Oni uče lov kroz igru i rvanje sa svojom braćom i sestrama.",
       "script_cs": "Mládě lva se nazývá lvíče. Lvíčata se rodí s měkkými skvrnami na srsti a první měsíce pijí mateřské mléko. Lovit se učí tím, že si hrají a peskují se se svými sourozenci.",
       "script_pl": "Małego lwa nazywa się lwiątkiem. Lwiątka rodzą się z miękkimi plamkami na futrze i przez pierwsze miesiące piją mleko matki. Polowania uczą się przez zabawę i mocowanie się ze swoim rodzeństwem.",
-      "script_fi": "Leijonan poikasta sanotaan pennuksi. Pennut syntyvät pehmeästi täplikkäinä ja juovat ensimmäisten kuukausien ajan emonsa maitoa. Ne oppivat metsästämään leikkimällä ja telmimällä sisarustensa kanssa.",
+      "script_fi": "Leijonanpoikasia kutsutaan leijonanpennuiksi. Pennut syntyvät pehmeästi täplikkäinä ja juovat ensimmäisten kuukausien ajan emonsa maitoa. Ne oppivat metsästämään leikkimällä ja telmimällä sisarustensa kanssa.",
       "script_sk": "Mláďa leva sa volá levíča. Levíčatá sa rodia s mäkkými škvrnami v srsti a prvé mesiace pijú materské mlieko. Loviť sa učia tým, že sa hrajú a doháňajú so súrodencami.",
-      "script_da": "En babyløve kaldes en unge. Ungerne fødes med bløde pletter i pelsen og drikker deres mors mælk i de første måneder. De lærer at jage ved at lege og brydes med deres søskende.",
+      "script_da": "En babyløve kaldes en løveunge. Ungerne fødes med bløde pletter i pelsen og drikker deres mors mælk i de første måneder. De lærer at jage ved at lege og brydes med deres søskende.",
       "images": [
         "cub.webp",
         "cub_2.webp",
         "cub_3.webp"
-      ]
+      ],
+      "script_hi": "शेर के बच्चे को शावक कहा जाता है। शावक अपने बालों पर मुलायम धब्बों के साथ पैदा होते हैं और जीवन के पहले महीनों तक अपनी माँ का दूध पीते हैं। वे अपने भाई-बहनों के साथ खेलते-कूदते हुए शिकार करना सीखते हैं।",
+      "script_ru": "Детёнышей льва называют львятами. Детеныши рождаются с мягкими пятнами на шерсти и первые месяцы жизни пьют молоко матери. Они учатся охотиться, играя и кувыркаясь со своими братьями и сестрами.",
+      "script_pt": "As crias de leão chamam-se leõezinhos. As crias nascem com manchas moles no pelo e bebem o leite materno durante os primeiros meses de vida. Aprendem a caçar brincando e rolando com os seus irmãos e irmãs."
     },
     {
       "id": "roar_and_hunt",
-      "script_en": "A male lion’s thick mane shows other lions just how strong and grown-up he is. Their mighty roar can be heard from many kilometers away across the savanna. The lionesses do most of the hunting, working together quietly at dusk and dawn.",
-      "script_de": "Die dichte Mähne eines männlichen Löwen zeigt den anderen Löwen, wie stark und erwachsen er ist. Ihr gewaltiges Brüllen ist über viele Kilometer hinweg in der Savanne zu hören. Die Löwinnen erledigen den größten Teil der Jagd und arbeiten dabei in der Dämmerung leise zusammen.",
-      "script_it": "La folta criniera del leone maschio mostra agli altri leoni quanto sia forte e adulto. Il loro potente ruggito si sente a chilometri di distanza nella savana. Le leonesse si occupano della maggior parte della caccia, lavorando insieme in silenzio all’alba e al tramonto.",
-      "script_fr": "L’épaisse crinière du lion mâle montre aux autres lions à quel point il est fort et adulte. Leur puissant rugissement s’entend à plusieurs kilomètres dans la savane. Ce sont les lionnes qui chassent le plus, en travaillant ensemble en silence à l’aube et au crépuscule.",
-      "script_es": "La espesa melena del león macho muestra a los demás leones lo fuerte y adulto que es. Su poderoso rugido puede oírse a muchos kilómetros de distancia en la sabana. Las leonas se encargan de la mayor parte de la caza, trabajando juntas en silencio al amanecer y al atardecer.",
-      "script_hr": "Gusta griva mužjaka lava drugim lavovima pokazuje koliko je snažan i odrastao. Njihova snažna rika čuje se na kilometre daleko u savani. Većinu lova obavljaju lavice, koje zajedno tiho rade u sumrak i u zoru.",
-      "script_bs": "Gusta griva mužjaka lava pokazuje drugim lavovima koliko je jak i zreo. Njihova snažna rika se može čuti miljama daleko u savani. Većinu lova obavljaju lavice, koje tiho rade zajedno u sumrak i zoru.",
-      "script_sr": "Gusta griva muškog lava pokazuje drugim lavovima koliko je jak i zreo. Njihova moćna rika se čuje miljama daleko u savani. Većinu lova obavljaju lavice, koje tiho rade zajedno u sumrak i zoru.",
-      "script_cs": "Hustá hříva samce lva ostatním lvům ukazuje, jak je silný a dospělý. Jejich mocný řev je v savaně slyšet na mnoho kilometrů daleko. Většinu lovu obstarávají lvice, které pracují společně potichu za soumraku a za úsvitu.",
-      "script_pl": "Gęsta grzywa samca lwa pokazuje innym lwom, jaki jest silny i dorosły. Ich potężny ryk słychać w sawannie z odległości wielu kilometrów. Większość polowań prowadzą lwice, które cicho współpracują o świcie i o zmierzchu.",
-      "script_fi": "Urosleijonan tuuhea harja kertoo muille leijonille, kuinka vahva ja aikuinen se on. Niiden mahtava karjunta kuuluu monen kilometrin päähän savannilla. Suurimman osan saalistuksesta hoitavat naarasleijonat, jotka tekevät yhdessä hiljaa työtä iltahämärässä ja aamunkoitossa.",
-      "script_sk": "Hustá hriva samca leva ukazuje ostatným levom, aký je silný a dospelý. Ich mohutný rev je v savane počuť na mnoho kilometrov ďaleko. Väčšinu lovu zvládajú levice, ktoré spolu potichu pracujú za súmraku a za úsvitu.",
-      "script_da": "Hannløvens tykke manke viser de andre løver, hvor stærk og voksen den er. Deres mægtige brøl kan høres mange kilometer væk ude på savannen. Det er løvinderne, der står for det meste af jagten, og de arbejder stille sammen i skumringen og ved daggry.",
+      "script_en": "A male lion’s thick mane shows other lions just how strong and grown-up he is. Their mighty roar can be heard from many kilometers away across the savanna. The lionesses do most of the hunting, working together quietly at dusk and dawn. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Die dichte Mähne eines männlichen Löwen zeigt den anderen Löwen, wie stark und erwachsen er ist. Ihr gewaltiges Brüllen ist über viele Kilometer hinweg in der Savanne zu hören. Die Löwinnen erledigen den größten Teil der Jagd und arbeiten dabei in der Dämmerung leise zusammen. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "La folta criniera del leone maschio mostra agli altri leoni quanto sia forte e adulto. Il loro potente ruggito si sente a chilometri di distanza nella savana. Le leonesse si occupano della maggior parte della caccia, lavorando insieme in silenzio all’alba e al tramonto. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "L’épaisse crinière du lion mâle montre aux autres lions à quel point il est fort et adulte. Leur puissant rugissement s’entend à plusieurs kilomètres dans la savane. Ce sont les lionnes qui chassent le plus, en travaillant ensemble en silence à l’aube et au crépuscule. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "La espesa melena del león macho muestra a los demás leones lo fuerte y adulto que es. Su poderoso rugido puede oírse a muchos kilómetros de distancia en la sabana. Las leonas se encargan de la mayor parte de la caza, trabajando juntas en silencio al amanecer y al atardecer. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Gusta griva mužjaka lava drugim lavovima pokazuje koliko je snažan i odrastao. Njihova snažna rika čuje se na kilometre daleko u savani. Većinu lova obavljaju lavice, koje zajedno tiho rade u sumrak i u zoru. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Gusta griva mužjaka lava pokazuje drugim lavovima koliko je jak i zreo. Njihova snažna rika se može čuti miljama daleko u savani. Većinu lova obavljaju lavice, koje tiho rade zajedno u sumrak i zoru. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Gusta griva muškog lava pokazuje drugim lavovima koliko je jak i zreo. Njihova moćna rika se čuje miljama daleko u savani. Većinu lova obavljaju lavice, koje tiho rade zajedno u sumrak i zoru. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Hustá hříva samce lva ostatním lvům ukazuje, jak je silný a dospělý. Jejich mocný řev je v savaně slyšet na mnoho kilometrů daleko. Většinu lovu obstarávají lvice, které pracují společně potichu za soumraku a za úsvitu. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Gęsta grzywa samca lwa pokazuje innym lwom, jaki jest silny i dorosły. Ich potężny ryk słychać w sawannie z odległości wielu kilometrów. Większość polowań prowadzą lwice, które cicho współpracują o świcie i o zmierzchu. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Urosleijonan tuuhea harja kertoo muille leijonille, kuinka vahva ja aikuinen se on. Niiden mahtava karjunta kuuluu monen kilometrin päähän savannilla. Suurimman osan saalistuksesta hoitavat naarasleijonat, jotka tekevät yhdessä hiljaa työtä iltahämärässä ja aamunkoitossa. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Hustá hriva samca leva ukazuje ostatným levom, aký je silný a dospelý. Ich mohutný rev je v savane počuť na mnoho kilometrov ďaleko. Väčšinu lovu zvládajú levice, ktoré spolu potichu pracujú za súmraku a za úsvitu. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "Hannløvens tykke manke viser de andre løver, hvor stærk og voksen den er. Deres mægtige brøl kan høres mange kilometer væk ude på savannen. Det er løvinderne, der står for det meste af jagten, og de arbejder stille sammen i skumringen og ved daggry. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "roar_and_hunt.webp",
         "roar_and_hunt_2.webp",
         "roar_and_hunt_3.webp"
-      ]
+      ],
+      "script_hi": "एक नर शेर का मोटा अयाल अन्य शेरों को दिखाता है कि वह कितना मजबूत और वयस्क है। उनकी शक्तिशाली दहाड़ पूरे सवाना में कई किलोमीटर दूर से सुनी जा सकती है। शेरनियाँ अधिकांश शिकार करती हैं, शाम और भोर में चुपचाप एक साथ काम करती हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Густая грива льва-самца показывает другим львам, насколько он силен и взрослый. Их могучий рев слышен за многие километры по саванне. Львицы выполняют большую часть охоты, тихо работая вместе в сумерках и на рассвете. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "A juba espessa de um leão macho mostra aos outros leões o quão forte e adulto ele é. O seu poderoso rugido pode ser ouvido a muitos quilómetros de distância, através da savana. As leoas fazem a maior parte da caça, trabalhando juntas silenciosamente ao anoitecer e ao amanhecer. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -149,13 +167,16 @@
           "label_fr": "Une troupe",
           "label_es": "Una manada",
           "label_hr": "Čopor",
-          "label_bs": "Ponos",
-          "label_sr": "Ponos",
+          "label_bs": "Čopor",
+          "label_sr": "Čopor",
           "label_cs": "Smečka",
-          "label_pl": "Stado",
+          "label_pl": "Duma",
           "label_fi": "Lauma",
           "label_sk": "Svorka",
-          "label_da": "En flok"
+          "label_da": "En flok",
+          "label_hi": "शेरों का समूह",
+          "label_ru": "Прайд",
+          "label_pt": "Um bando de leões"
         },
         {
           "id": "pack",
@@ -165,13 +186,16 @@
           "label_fr": "Une meute",
           "label_es": "Una jauría",
           "label_hr": "Čopor (vukova)",
-          "label_bs": "Pakovanje",
-          "label_sr": "Čopor",
+          "label_bs": "Čopor (vukova)",
+          "label_sr": "Čopor (vukova)",
           "label_cs": "Smečka (vlčí)",
           "label_pl": "Wataha",
           "label_fi": "Susilauma",
           "label_sk": "Vlčia svorka",
-          "label_da": "En ulveflok"
+          "label_da": "En ulveflok",
+          "label_hi": "एक झुंड",
+          "label_ru": "Стая",
+          "label_pt": "Uma matilha"
         },
         {
           "id": "herd",
@@ -187,9 +211,15 @@
           "label_pl": "Stado (zwierząt kopytnych)",
           "label_fi": "Karja",
           "label_sk": "Stádo",
-          "label_da": "En hjord"
+          "label_da": "En hjord",
+          "label_hi": "एक झुण्ड",
+          "label_ru": "Стадо",
+          "label_pt": "Um rebanho"
         }
-      ]
+      ],
+      "question_hi": "सिंह परिवार समूह को क्या कहते हैं?",
+      "question_ru": "Как называется семейная группа львов?",
+      "question_pt": "Como se designa um grupo familiar de leões?"
     },
     {
       "id": "cub",
@@ -212,9 +242,9 @@
           "id": "cub",
           "label_en": "Cub",
           "label_de": "Löwenjunges",
-          "label_it": "Cucciolo",
+          "label_it": "Cucciolo di leone",
           "label_fr": "Lionceau",
-          "label_es": "Cachorro",
+          "label_es": "Leoncito",
           "label_hr": "Mladunče",
           "label_bs": "Mladunče",
           "label_sr": "Mladunče",
@@ -222,7 +252,10 @@
           "label_pl": "Lwiątko",
           "label_fi": "Pentu",
           "label_sk": "Levíča",
-          "label_da": "Løveunge"
+          "label_da": "Løveunge",
+          "label_hi": "शावक",
+          "label_ru": "Львёнок",
+          "label_pt": "Leãozinho"
         },
         {
           "id": "pup",
@@ -233,12 +266,15 @@
           "label_es": "Cachorro (de perro)",
           "label_hr": "Štene",
           "label_bs": "Štene",
-          "label_sr": "Puppi",
+          "label_sr": "Štene",
           "label_cs": "Štěně",
           "label_pl": "Szczeniak",
           "label_fi": "Pentu (koira)",
           "label_sk": "Šteňa",
-          "label_da": "Hvalp"
+          "label_da": "Hvalp",
+          "label_hi": "पिल्ला",
+          "label_ru": "Щенок",
+          "label_pt": "Cachorro (de cão)"
         },
         {
           "id": "kit",
@@ -248,15 +284,21 @@
           "label_fr": "Renardeau",
           "label_es": "Zorrito",
           "label_hr": "Mladunče lisice",
-          "label_bs": "Lisica mladunče",
-          "label_sr": "Lisica mladunče",
+          "label_bs": "Mladunče lisice",
+          "label_sr": "Mladunče lisice",
           "label_cs": "Mládě lišky",
           "label_pl": "Lisiątko",
           "label_fi": "Ketunpentu",
           "label_sk": "Mláďa líšky",
-          "label_da": "Ræveunge"
+          "label_da": "Ræveunge",
+          "label_hi": "लोमड़ी का बच्चा",
+          "label_ru": "Лисёнок",
+          "label_pt": "Cria de raposa"
         }
-      ]
+      ],
+      "question_hi": "शेर के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут львенка?",
+      "question_pt": "Como se chama um leão bebé?"
     },
     {
       "id": "hunters",
@@ -289,7 +331,10 @@
           "label_pl": "Lwice (samice)",
           "label_fi": "Naarasleijonat",
           "label_sk": "Levice (samice)",
-          "label_da": "Løvinderne (hunnerne)"
+          "label_da": "Løvinderne (hunnerne)",
+          "label_hi": "शेरनी (मादा)",
+          "label_ru": "Львицы (самки)",
+          "label_pt": "As leoas (fêmeas)"
         },
         {
           "id": "males",
@@ -300,12 +345,15 @@
           "label_es": "Los machos adultos",
           "label_hr": "Odrasli mužjaci",
           "label_bs": "Odrasli mužjaci",
-          "label_sr": "Odrasli muškarci",
+          "label_sr": "Odrasli mužjaci",
           "label_cs": "Dospělí samci",
           "label_pl": "Dorosłe samce",
           "label_fi": "Aikuiset urokset",
           "label_sk": "Dospelí samci",
-          "label_da": "De voksne hanner"
+          "label_da": "De voksne hanner",
+          "label_hi": "वयस्क नर",
+          "label_ru": "Взрослые самцы",
+          "label_pt": "Os machos adultos"
         },
         {
           "id": "cubs",
@@ -314,16 +362,24 @@
           "label_it": "I cuccioli più piccoli",
           "label_fr": "Les jeunes lionceaux",
           "label_es": "Los cachorros pequeños",
-          "label_hr": "Mladi mladunci",
+          "label_hr": "Mladi lavovi",
           "label_bs": "Mladunci",
           "label_sr": "Mladunci",
           "label_cs": "Mladá lvíčata",
           "label_pl": "Małe lwiątka",
           "label_fi": "Nuoret pennut",
           "label_sk": "Mladé levíčatá",
-          "label_da": "De små unger"
+          "label_da": "De små unger",
+          "label_hi": "युवा शावक",
+          "label_ru": "Молодые детёныши",
+          "label_pt": "Os filhotes"
         }
-      ]
+      ],
+      "question_hi": "शेर की शान में सबसे ज्यादा शिकार कौन करता है?",
+      "question_ru": "Кто занимается большей частью охоты в львином прайде?",
+      "question_pt": "Quem faz a maior parte da caça numa alcateia de leões?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

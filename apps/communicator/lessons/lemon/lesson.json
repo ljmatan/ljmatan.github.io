@@ -7,7 +7,7 @@
   "title_de": "Zitronen",
   "title_it": "Limoni",
   "title_fr": "Citrons",
-  "title_es": "limones",
+  "title_es": "Limones",
   "title_hr": "Limuni",
   "title_bs": "Limuni",
   "title_sr": "Limuni",
@@ -16,6 +16,9 @@
   "title_fi": "Sitruunat",
   "title_sk": "Citróny",
   "title_da": "Citroner",
+  "title_hi": "नींबू",
+  "title_ru": "Лимоны",
+  "title_pt": "Limões",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम नींबू के बारे में जानने जा रहे हैं। नींबू चमकीले पीले खट्टे फल हैं जिनका स्वाद तीखा, खट्टा होता है। इनका उपयोग पूरी दुनिया में पेय पदार्थों, खाना पकाने और बेकिंग में किया जाता है।",
+      "script_ru": "Сегодня мы познакомимся с лимонами. Лимоны – ярко-желтые цитрусовые с острым кисловатым вкусом. Их используют в напитках, кулинарии и выпечке по всему миру.",
+      "script_pt": "Hoje vamos aprender sobre os limões. Os limões são citrinos amarelos brilhantes com um sabor ácido e acentuado. São utilizados em bebidas, culinária e panificação em todo o mundo."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "नींबू सबसे पहले एशिया में उगाए गए और व्यापार मार्गों से यूरोप और उससे आगे ले जाए गए। वे इटली, स्पेन, कैलिफ़ोर्निया और दक्षिण अमेरिका के कुछ हिस्सों जैसे गर्म, धूप वाले स्थानों में सबसे अच्छे से उगते हैं। नींबू का पेड़ कई वर्षों तक फल दे सकता है।",
+      "script_ru": "Лимоны впервые выросли в Азии и были доставлены по торговым путям в Европу и за ее пределы. Лучше всего они растут в теплых и солнечных местах, таких как Италия, Испания, Калифорния и некоторые районы Южной Америки. Лимонное дерево может плодоносить долгие годы.",
+      "script_pt": "Os limões cresceram pela primeira vez na Ásia e foram transportados através das rotas comerciais para a Europa e para além dela. Crescem melhor em locais quentes e ensolarados, como Itália, Espanha, Califórnia e partes da América do Sul. Um limoeiro pode produzir frutos durante muitos anos."
     },
     {
       "id": "growth",
@@ -78,20 +87,23 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "नींबू के पेड़ में चमकदार हरी पत्तियाँ और छोटे सफेद फूल होते हैं जिनकी सुगंध अच्छी होती है। फूल हरे फल बन जाते हैं, जो पकने पर धीरे-धीरे पीले हो जाते हैं। नींबू को विकसित होने और तोड़ने के लिए तैयार होने में कई महीने लग सकते हैं।",
+      "script_ru": "У лимонных деревьев блестящие зеленые листья и маленькие белые цветы со сладким запахом. Цветки превращаются в зеленые плоды, которые по мере созревания постепенно желтеют. Лимонам может потребоваться несколько месяцев, чтобы вырасти и быть готовыми к сбору.",
+      "script_pt": "Os limoeiros têm folhas verdes brilhantes e pequenas flores brancas com um cheiro doce. As flores transformam-se em frutos verdes, que lentamente se tornam amarelos à medida que amadurecem. Os limões podem demorar vários meses a crescer e a ficar prontos para serem colhidos."
     },
     {
       "id": "nutrition",
       "script_en": "Lemons are rich in vitamin C and contain citric acid, which gives them their sour taste. People use lemon juice to add flavour to food and drinks. The yellow peel, called zest, is also used in cooking and baking.",
-      "script_de": "Zitronen sind reich an Vitamin C und enthalten Zitronensäure, die ihnen ihren säuerlichen Geschmack verleiht. Menschen verwenden Zitronensaft, um Speisen und Getränken Geschmack zu verleihen. Die gelbe Schale, Schale genannt, wird auch zum Kochen und Backen verwendet.",
+      "script_de": "Zitronen sind reich an Vitamin C und enthalten Zitronensäure, die ihnen ihren säuerlichen Geschmack verleiht. Menschen verwenden Zitronensaft, um Speisen und Getränken Geschmack zu verleihen. Die gelbe Schale, Zeste genannt, wird auch zum Kochen und Backen verwendet.",
       "script_it": "I limoni sono ricchi di vitamina C e contengono acido citrico, che conferisce loro il sapore aspro. Le persone usano il succo di limone per aggiungere sapore a cibi e bevande. La buccia gialla, chiamata scorza, viene utilizzata anche in cucina e al forno.",
       "script_fr": "Les citrons sont riches en vitamine C et contiennent de l'acide citrique, ce qui leur donne leur goût aigre. Les gens utilisent le jus de citron pour ajouter de la saveur aux aliments et aux boissons. La peau jaune, appelée zeste, est également utilisée en cuisine et en pâtisserie.",
       "script_es": "Los limones son ricos en vitamina C y contienen ácido cítrico, lo que les da su sabor amargo. La gente usa jugo de limón para agregar sabor a alimentos y bebidas. La cáscara amarilla, llamada ralladura, también se utiliza para cocinar y hornear.",
-      "script_hr": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkasti okus. Ljudi koriste sok od limuna kako bi dodali okus hrani i piću. Žuta kora, koja se naziva zest, također se koristi u kuhanju i pečenju.",
-      "script_bs": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkast ukus. Ljudi koriste limunov sok da dodaju ukus hrani i piću. Žuta kora, nazvana kora, takođe se koristi u kuvanju i pečenju.",
-      "script_sr": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkast ukus. Ljudi koriste limunov sok da dodaju ukus hrani i piću. Žuta kora, nazvana kora, takođe se koristi u kuvanju i pečenju.",
+      "script_hr": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkasti okus. Ljudi koriste sok od limuna kako bi dodali okus hrani i piću. Žuta korica također se koristi u kuhanju i pečenju.",
+      "script_bs": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkast ukus. Ljudi koriste limunov sok da dodaju ukus hrani i piću. Žuta kora takođe se koristi u kuvanju i pečenju.",
+      "script_sr": "Limun je bogat vitaminom C i sadrži limunsku kiselinu koja mu daje kiselkast ukus. Ljudi koriste limunov sok da dodaju ukus hrani i piću. Žuta kora takođe se koristi u kuvanju i pečenju.",
       "script_cs": "Citrony jsou bohaté na vitamín C a obsahují kyselinu citronovou, která jim dodává kyselou chuť. Lidé používají citronovou šťávu k dochucení jídla a nápojů. Žlutá slupka, zvaná kůra, se také používá při vaření a pečení.",
-      "script_pl": "Cytryny są bogate w witaminę C i zawierają kwas cytrynowy, który nadaje im kwaśny smak. Ludzie używają soku z cytryny, aby dodać smaku potrawom i napojom. Żółta skórka, zwana skórką, jest również używana do gotowania i pieczenia.",
+      "script_pl": "Cytryny są bogate w witaminę C i zawierają kwas cytrynowy, który nadaje im kwaśny smak. Ludzie używają soku z cytryny, aby dodać smaku potrawom i napojom. Żółtą skórkę można zetrzeć i wykorzystać do gotowania i pieczenia.",
       "script_fi": "Sitruunat ovat runsaasti C-vitamiinia ja sisältävät sitruunahappoa, joka antaa niille hapan maun. Ihmiset käyttävät sitruunamehua lisätäkseen makua ruokaan ja juomiin. Keltaista kuorta, jota kutsutaan kuoreksi, käytetään myös ruoanlaitossa ja leivonnassa.",
       "script_sk": "Citróny sú bohaté na vitamín C a obsahujú kyselinu citrónovú, ktorá im dodáva kyslú chuť. Ľudia používajú citrónovú šťavu na dochutenie jedla a nápojov. Žltá kôra, nazývaná kôra, sa používa aj pri varení a pečení.",
       "script_da": "Citroner er rige på C-vitamin og indeholder citronsyre, som giver dem deres syrlige smag. Folk bruger citronsaft til at tilføje smag til mad og drikkevarer. Den gule skræl, kaldet zest, bruges også i madlavning og bagning.",
@@ -99,7 +111,10 @@
         "nutrition.webp",
         "nutrition_2.webp",
         "nutrition_3.webp"
-      ]
+      ],
+      "script_hi": "नींबू विटामिन सी से भरपूर होता है और इसमें साइट्रिक एसिड होता है, जो उन्हें खट्टा स्वाद देता है। नींबू के रस का उपयोग लोग भोजन और पेय पदार्थों में स्वाद बढ़ाने के लिए करते हैं। पीले छिलके, जिसे ज़ेस्ट कहा जाता है, का उपयोग खाना पकाने और बेकिंग में भी किया जाता है।",
+      "script_ru": "Лимоны богаты витамином С и содержат лимонную кислоту, которая придает им кислый вкус. Люди используют лимонный сок для придания вкуса еде и напиткам. Желтая кожура, называемая цедрой, также используется в кулинарии и выпечке.",
+      "script_pt": "Os limões são ricos em vitamina C e contêm ácido cítrico, o que lhes confere um sabor amargo. As pessoas usam sumo de limão para dar sabor a alimentos e bebidas. A casca amarela, chamada raspa, é também utilizada na culinária e na panificação."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में, नींबू नींबू पानी, सलाद ड्रेसिंग, सॉस और मिठाइयाँ बन जाते हैं। नींबू का एक निचोड़ मछली, सब्जियों और चाय का स्वाद बढ़ा सकता है। इसका ताज़ा, तीखा स्वाद इसे घर में रखने के लिए एक उपयोगी फल बनाता है।",
+      "script_ru": "На кухне лимоны превращаются в лимонад, заправки для салатов, соусы и десерты. Выжатый лимон может улучшить вкус рыбы, овощей и чая. Его свежий, кислый вкус делает его полезным фруктом, который можно хранить дома.",
+      "script_pt": "Na cozinha, os limões transformam-se em limonada, molho para salada, molhos e sobremesas. Um sumo de limão pode realçar o sabor do peixe, dos legumes e do chá. O seu sabor fresco e acentuado torna-a uma fruta útil para salvar em casa."
     }
   ],
   "quiz": [
@@ -148,14 +166,17 @@
           "label_it": "Acido",
           "label_fr": "Aigre",
           "label_es": "Agrio",
-          "label_hr": "kiselo",
-          "label_bs": "kiselo",
-          "label_sr": "kiselo",
+          "label_hr": "Kiselo",
+          "label_bs": "Kiselo",
+          "label_sr": "Kiselo",
           "label_cs": "Kyselý",
           "label_pl": "Kwaśny",
           "label_fi": "Hapan",
-          "label_sk": "Kyslé",
-          "label_da": "Sur"
+          "label_sk": "Kyslý",
+          "label_da": "Sur",
+          "label_hi": "खट्टा",
+          "label_ru": "Кислый",
+          "label_pt": "Azedo"
         },
         {
           "id": "sweet",
@@ -171,7 +192,10 @@
           "label_pl": "Bardzo słodkie",
           "label_fi": "Erittäin makea",
           "label_sk": "Veľmi sladké",
-          "label_da": "Meget sød"
+          "label_da": "Meget sød",
+          "label_hi": "बहुत अच्छे",
+          "label_ru": "Очень мило",
+          "label_pt": "Muito doce"
         },
         {
           "id": "salty",
@@ -187,9 +211,15 @@
           "label_pl": "Słony",
           "label_fi": "Suolainen",
           "label_sk": "Slaný",
-          "label_da": "Saltet"
+          "label_da": "Saltet",
+          "label_hi": "नमकीन",
+          "label_ru": "Соленый",
+          "label_pt": "Salgado"
         }
-      ]
+      ],
+      "question_hi": "नींबू का स्वाद कैसा होता है?",
+      "question_ru": "Какой вкус у лимона?",
+      "question_pt": "Qual é o sabor de um limão?"
     },
     {
       "id": "vitamin",
@@ -222,7 +252,10 @@
           "label_pl": "Witamina C",
           "label_fi": "C-vitamiini",
           "label_sk": "vitamín C",
-          "label_da": "C-vitamin"
+          "label_da": "C-vitamin",
+          "label_hi": "विटामिन सी",
+          "label_ru": "Витамин С",
+          "label_pt": "Vitamina C"
         },
         {
           "id": "d",
@@ -238,7 +271,10 @@
           "label_pl": "Witamina D",
           "label_fi": "D-vitamiini",
           "label_sk": "Vitamín D",
-          "label_da": "D-vitamin"
+          "label_da": "D-vitamin",
+          "label_hi": "विटामिन डी",
+          "label_ru": "Витамин Д",
+          "label_pt": "Vitamina D"
         },
         {
           "id": "b12",
@@ -254,9 +290,15 @@
           "label_pl": "Witamina B12",
           "label_fi": "B12-vitamiini",
           "label_sk": "Vitamín B12",
-          "label_da": "Vitamin B12"
+          "label_da": "Vitamin B12",
+          "label_hi": "विटामिन बी 12",
+          "label_ru": "Витамин В12",
+          "label_pt": "Vitamina B12"
         }
-      ]
+      ],
+      "question_hi": "नींबू किस विटामिन से भरपूर होता है?",
+      "question_ru": "Какими витаминами богаты лимоны?",
+      "question_pt": "Em que vitamina são ricos os limões?"
     },
     {
       "id": "tree",
@@ -289,7 +331,10 @@
           "label_pl": "Drzewo",
           "label_fi": "Puu",
           "label_sk": "Strom",
-          "label_da": "Et træ"
+          "label_da": "Et træ",
+          "label_hi": "एक वृक्ष",
+          "label_ru": "Дерево",
+          "label_pt": "Uma árvore"
         },
         {
           "id": "vine",
@@ -305,7 +350,10 @@
           "label_pl": "Winorośl",
           "label_fi": "Viiniköynnös",
           "label_sk": "Vinič",
-          "label_da": "En vinstok"
+          "label_da": "En vinstok",
+          "label_hi": "एक लता",
+          "label_ru": "виноградная лоза",
+          "label_pt": "Uma videira"
         },
         {
           "id": "bush",
@@ -321,9 +369,17 @@
           "label_pl": "Mały kaktus",
           "label_fi": "Pieni kaktus",
           "label_sk": "Malý kaktus",
-          "label_da": "En lille kaktus"
+          "label_da": "En lille kaktus",
+          "label_hi": "एक छोटा सा कैक्टस",
+          "label_ru": "Маленький кактус",
+          "label_pt": "Um pequeno cato"
         }
-      ]
+      ],
+      "question_hi": "नींबू किस प्रकार के पौधे पर उगते हैं?",
+      "question_ru": "На каком растении растут лимоны?",
+      "question_pt": "Em que tipo de planta crescem os limões?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -13,9 +13,12 @@
   "title_sr": "Ovce",
   "title_cs": "Ovce",
   "title_pl": "Owce",
-  "title_fi": "lampaat",
+  "title_fi": "Lampaat",
   "title_sk": "Ovce",
   "title_da": "Får",
+  "title_hi": "भेड़",
+  "title_ru": "Овца",
+  "title_pt": "Ovelha",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम भेड़ के बारे में जानने जा रहे हैं। भेड़ मोटे ऊन से ढके कोमल खेत के जानवर हैं। वे झुंडों में रहते हैं, एक-दूसरे का बारीकी से अनुसरण करते हैं, और ऊन, दूध और मांस के लिए हजारों वर्षों से लोगों द्वारा पाले गए हैं।",
+      "script_ru": "Сегодня мы познакомимся с овцами. Овцы – нежные сельскохозяйственные животные, покрытые густой шерстью. Они живут стаями, тесно следуют друг за другом и тысячелетиями содержатся людьми ради шерсти, молока и мяса.",
+      "script_pt": "Hoje vamos aprender sobre as ovelhas. As ovelhas são animais de quinta gentis, cobertos por uma lã grossa. Vivem em rebanhos, seguem-se uns aos outros de perto e são criados por pessoas há milhares de anos para obter lã, leite e carne."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "भेड़ें मौफ्लॉन जैसे जंगली पहाड़ी जानवरों से आती हैं। ये जंगली भेड़ें चट्टानी पहाड़ियों में रहती थीं और बड़ी कुशलता से चढ़ना और कूदना सीखती थीं। लोगों ने उन्हें बहुत पहले ही पालतू बना लिया था, और आज कई नस्लें हैं जो अलग-अलग जलवायु के लिए अनुकूलित हैं।",
+      "script_ru": "Овцы происходят от диких горных животных, таких как муфлоны. Эти дикие овцы жили на скалистых холмах и научились с большим мастерством лазать и прыгать. Люди приручили их давно, и сегодня существует множество пород, приспособленных к разному климату.",
+      "script_pt": "As ovelhas descendem de animais selvagens da montanha, como o muflão. Estas ovelhas selvagens viviam em colinas rochosas e aprenderam a trepar e a saltar com grande habilidade. As pessoas domesticaram-nos há muito tempo e hoje existem muitas raças adaptadas a diferentes climas."
     },
     {
       "id": "body",
@@ -78,28 +87,34 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "भेड़ की ऊन ऊन से बनी होती है, जो इसे सर्दियों में गर्म और गर्मियों में ठंडा रखती है। इसके खुर सख्त होते हैं और दो भागों में बंटे होते हैं, जिससे इसे उबड़-खाबड़ जमीन पर चलने में मदद मिलती है। भेड़ों के सिर के किनारों पर चौड़ी आंखें होती हैं, इसलिए वे चरते समय खतरे पर नजर रख सकती हैं।",
+      "script_ru": "Овечья шерсть — это густой волосяной покров, который сохраняет тепло зимой и прохладу летом. Копыта у овцы твёрдые и разделены на две части, что помогает ей ходить по неровной земле. У овец большие глаза по бокам головы, поэтому они могут замечать опасность во время пастьбы.",
+      "script_pt": "O velo de ovelha é feito de lã, o que o mantém quente no inverno e fresco no verão. Os seus cascos são duros e divididos em duas partes, ajudando-o a caminhar em terreno acidentado. As ovelhas têm os olhos arregalados nos lados da cabeça, para que possam observar o perigo enquanto pastam."
     },
     {
       "id": "family",
       "script_en": "Baby sheep are called lambs. A mother sheep, called a ewe, keeps her lambs close and calls to them with a special voice. Lambs are playful and love to run and jump together, but they always stay near the safety of the flock.",
       "script_de": "Junge Schafe werden Lämmer genannt. Eine Schafmutter, Mutterschaf genannt, hält ihre Lämmer nah bei sich und ruft sie mit einer besonderen Stimme an. Lämmer sind verspielt und lieben es, gemeinsam zu rennen und zu springen, bleiben aber immer in der Nähe der Sicherheit der Herde.",
-      "script_it": "Le pecorelle sono chiamate agnelli. Una mamma pecora, chiamata pecora, tiene vicini i suoi agnelli e li chiama con una voce speciale. Gli agnelli sono giocosi e amano correre e saltare insieme, ma stanno sempre vicino alla sicurezza del gregge.",
-      "script_fr": "Les bébés moutons sont appelés agneaux. Une mère brebis, appelée brebis, garde ses agneaux près de lui et les appelle d'une voix particulière. Les agneaux sont joueurs et adorent courir et sauter ensemble, mais ils restent toujours à proximité du troupeau.",
-      "script_es": "Las ovejas crías se llaman corderos. Una madre oveja, llamada oveja, mantiene cerca a sus corderos y los llama con una voz especial. Los corderos son juguetones y les encanta correr y saltar juntos, pero siempre permanecen cerca de la seguridad del rebaño.",
-      "script_hr": "Ovčice se zovu janjad. Mama ovca, zvana ovca, drži svoje janjce blizu i doziva ih posebnim glasom. Janjci su razigrani i vole trčati i skakati zajedno, ali uvijek ostaju u blizini sigurnosti jata.",
-      "script_bs": "Ovce se zovu jagnjad. Ovca majka, zvana ovca, drži svoja jaganjca i doziva ih posebnim glasom. Jaganjci su razigrani i vole zajedno trčati i skakati, ali uvijek ostaju blizu sigurnosti stada.",
-      "script_sr": "Ovce se zovu jagnjad. Ovca majka, zvana ovca, drži jagnjad uz sebe i doziva ih posebnim glasom. Jagnjad su razigrana i vole da trče i skaču zajedno, ali uvek ostaju blizu bezbednosti stada.",
-      "script_cs": "Mláďata ovcí se nazývají jehňata. Ovčí matka, zvaná ovečka, drží svá jehňata blízko a volá na ně zvláštním hlasem. Jehňata jsou hravá a milují společné běhání a skákání, ale vždy zůstávají v bezpečí hejna.",
-      "script_pl": "Młode owce nazywane są owcami. Matka owieczka, zwana owcą, trzyma swoje jagnięta blisko siebie i woła je szczególnym głosem. Jagnięta są zabawne i uwielbiają razem biegać i skakać, ale zawsze pozostają w pobliżu bezpiecznego stada.",
+      "script_it": "I piccoli delle pecore si chiamano agnelli. La madre pecora tiene vicini i suoi agnelli e li chiama con una voce speciale. Gli agnelli sono giocosi e amano correre e saltare insieme, ma stanno sempre vicino alla sicurezza del gregge.",
+      "script_fr": "Les bébés moutons sont appelés agneaux. La mère brebis garde ses agneaux près d'elle et les appelle d'une voix particulière. Les agneaux sont joueurs et adorent courir et sauter ensemble, mais ils restent toujours à proximité du troupeau.",
+      "script_es": "Las crías de oveja se llaman corderos. La madre oveja mantiene cerca a sus corderos y los llama con una voz especial. Los corderos son juguetones y les encanta correr y saltar juntos, pero siempre permanecen cerca de la seguridad del rebaño.",
+      "script_hr": "Mladunci ovce zovu se janjad. Majka ovca drži svoje janjce blizu i doziva ih posebnim glasom. Janjci su razigrani i vole trčati i skakati zajedno, ali uvijek ostaju u blizini sigurnosti stada.",
+      "script_bs": "Mladunci ovce zovu se jagnjad. Majka ovca drži svoje jagnje blizu i doziva ga posebnim glasom. Jagnjad su razigrana i vole trčati i skakati zajedno, ali uvijek ostaju u blizini sigurnosti stada.",
+      "script_sr": "Mladunci ovce zovu se jagnjad. Majka ovca drži svoje jagnje blizu i doziva ga posebnim glasom. Jagnjad su razigrana i vole trčati i skakati zajedno, ali uvek ostaju u blizini sigurnosti stada.",
+      "script_cs": "Mláďata ovcí se nazývají jehňata. Ovčí matka, zvaná bahnice, drží svá jehňata blízko a volá na ně zvláštním hlasem. Jehňata jsou hravá a milují společné běhání a skákání, ale vždy zůstávají v bezpečí stáda.",
+      "script_pl": "Młode owce nazywane są jagniętami. Matka owca trzyma swoje jagnięta blisko siebie i woła je szczególnym głosem. Jagnięta są zabawne i uwielbiają razem biegać i skakać, ale zawsze pozostają w pobliżu bezpiecznego stada.",
       "script_fi": "Lammasvauvoja kutsutaan karitsoiksi. Lammasemo, jota kutsutaan uuhiksi, pitää karitsansa lähellä ja kutsuu niitä erityisellä äänellä. Karitsat ovat leikkisä ja rakastavat juosta ja hyppiä yhdessä, mutta ne pysyvät aina lähellä lauman turvaa.",
-      "script_sk": "Mláďatá oviec sa nazývajú jahňatá. Ovčia matka, nazývaná ovečka, drží svoje jahňatá blízko a volá na ne zvláštnym hlasom. Jahňatá sú hravé a milujú spolu behať a skákať, no vždy sa zdržiavajú v blízkosti bezpečia kŕdľa.",
-      "script_da": "Babyfår kaldes lam. Et moderfår, kaldet et moderfår, holder sine lam tæt og kalder på dem med en særlig stemme. Lam er legesyge og elsker at løbe og hoppe sammen, men de holder sig altid i nærheden af ​​flokkens sikkerhed.",
+      "script_sk": "Mláďatá oviec sa nazývajú jahňatá. Ovčia matka drží svoje jahňatá blízko a volá na ne zvláštnym hlasom. Jahňatá sú hravé a milujú spolu behať a skákať, no vždy sa zdržiavajú v blízkosti bezpečia stáda.",
+      "script_da": "Babyfår kaldes lam. Moderfåret holder sine lam tæt og kalder på dem med en særlig stemme. Lam er legesyge og elsker at løbe og hoppe sammen, men de holder sig altid i nærheden af ​​flokkens sikkerhed.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "भेड़ के बच्चे को मेमना कहा जाता है। माँ भेड़ अपने मेमनों को पास रखती है और एक विशेष आवाज़ से उन्हें बुलाती है। मेमने चंचल होते हैं और एक साथ दौड़ना और कूदना पसंद करते हैं, लेकिन वे हमेशा झुंड की सुरक्षा के करीब रहते हैं।",
+      "script_ru": "Детёнышей овцы называют ягнятами. Мать-овца держит своих ягнят рядом и зовет их особым голосом. Ягнята игривы и любят бегать и прыгать вместе, но они всегда остаются в безопасности стада.",
+      "script_pt": "As crias de ovelha chamam-se cordeiros. A mãe ovelha mantém os seus cordeiros por perto e chama-os com uma voz especial. Os borregos são brincalhões e adoram correr e saltar juntos, mas mantêm-se sempre perto da segurança do rebanho."
     },
     {
       "id": "life_today",
@@ -111,16 +126,19 @@
       "script_hr": "Danas se ovce drže u mnogim zemljama. Jednom godišnje njihova se vuna šiša u procesu koji se zove šišanje, što im omogućava udobnost, a nama daje vunu za odjeću i pokrivače. Ovce također daju mlijeko od kojeg se mogu napraviti sir i jogurt.",
       "script_bs": "Danas se ovce drže u mnogim zemljama. Jednom godišnje njihova vuna se šiša u procesu koji se zove šišanje, što im čini udobnim, a nama daje vunu za odjeću i ćebad. Ovce takođe obezbeđuju mlijeko koje se može koristiti za pravljenje sira i jogurta.",
       "script_sr": "Danas se ovce drže u mnogim zemljama. Jednom godišnje njihova vuna se šiša u procesu koji se zove šišanje, što im čini udobnim, a nama daje vunu za odeću i ćebad. Ovce takođe obezbeđuju mleko koje se može koristiti za pravljenje sira i jogurta.",
-      "script_cs": "Dnes se ovce chovají v mnoha zemích. Jednou za rok je jejich vlna stříhána procesem zvaným stříhání, který je udržuje v pohodlí a dává nám vlnu na oblečení a přikrývky. Ovce také dávají mléko, ze kterého lze vyrobit sýr a jogurt.",
+      "script_cs": "Dnes se ovce chovají v mnoha zemích. Jednou za rok se jejich vlna stříhá, aby se cítily pohodlně, a získáváme tak vlnu na oblečení a přikrývky. Ovce také dávají mléko, ze kterého lze vyrobit sýr a jogurt.",
       "script_pl": "Obecnie owce hoduje się w wielu krajach. Raz w roku ich wełna jest cięta w procesie zwanym strzyżeniem, który zapewnia im wygodę i daje nam wełnę na ubrania i koce. Owce dają także mleko, z którego można zrobić ser i jogurt.",
       "script_fi": "Nykyään lampaita pidetään monissa maissa. Kerran vuodessa heidän villansa leikataan leikkaamalla, mikä pitää ne mukavana ja antaa meille villaa vaatteisiin ja peitteisiin. Lampaat antavat myös maitoa, josta voidaan valmistaa juustoa ja jogurttia.",
-      "script_sk": "Dnes sa ovce chovajú v mnohých krajinách. Raz za rok sa ich vlna strihá procesom nazývaným strihanie, vďaka čomu sa cítia pohodlne a získavame vlnu na oblečenie a prikrývky. Ovce dávajú aj mlieko, z ktorého sa dá vyrobiť syr a jogurt.",
+      "script_sk": "Dnes sa ovce chovajú v mnohých krajinách. Raz za rok sa ich vlna strihá, aby sa cítili pohodlne, a získavame tak vlnu na oblečenie a prikrývky. Ovce dávajú aj mlieko, z ktorého sa dá vyrobiť syr a jogurt.",
       "script_da": "I dag holdes får i mange lande. En gang om året bliver deres uld skåret i en proces kaldet klipning, som holder dem behagelige og giver os uld til tøj og tæpper. Får giver også mælk, der kan laves til ost og yoghurt.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज कई देशों में भेड़ें पाली जाती हैं। साल में एक बार कतरनी नामक प्रक्रिया में उनका ऊन काटा जाता है, जिससे उन्हें आराम मिलता है और हमें कपड़े और कंबल के लिए ऊन मिलती है। भेड़ें दूध भी देती हैं जिससे पनीर और दही बनाया जा सकता है।",
+      "script_ru": "Сегодня овец держат во многих странах. Раз в год их шерсть стригут в процессе, называемом стрижкой, что обеспечивает им комфорт и дает нам шерсть для одежды и одеял. Овцы также дают молоко, из которого можно делать сыр и йогурт.",
+      "script_pt": "Hoje as ovelhas são criadas em muitos países. Uma vez por ano, a sua lã é cortada num processo chamado tosquia, que os mantém confortáveis ​​e nos dá lã para roupas e cobertores. As ovelhas também fornecem leite que pode ser transformado em queijo e iogurte."
     }
   ],
   "quiz": [
@@ -132,9 +150,9 @@
       "question_it": "Come si chiama una pecorella?",
       "question_fr": "Comment s’appelle un bébé mouton ?",
       "question_es": "¿Cómo se llama una cría de oveja?",
-      "question_hr": "Kako se zove ovčica?",
-      "question_bs": "Kako se zove ovca?",
-      "question_sr": "Kako se zove beba ovca?",
+      "question_hr": "Kako se zove mladunče ovce?",
+      "question_bs": "Kako se zove mladunče ovce?",
+      "question_sr": "Kako se zove mladunče ovce?",
       "question_cs": "Jak se nazývá mládě ovečky?",
       "question_pl": "Jak nazywa się młoda owca?",
       "question_fi": "Mikä on lampaanvauvan nimi?",
@@ -147,15 +165,18 @@
           "label_de": "Ein Lamm",
           "label_it": "Un agnello",
           "label_fr": "Un agneau",
-          "label_es": "un cordero",
-          "label_hr": "Janjetina",
+          "label_es": "Un cordero",
+          "label_hr": "Janje",
           "label_bs": "Jagnje",
           "label_sr": "Jagnje",
           "label_cs": "Jehně",
           "label_pl": "Baranek",
           "label_fi": "Karitsa",
           "label_sk": "Baránok",
-          "label_da": "Et lam"
+          "label_da": "Et lam",
+          "label_hi": "एक भेड़ का बच्चा",
+          "label_ru": "Ягнёнок",
+          "label_pt": "Um cordeiro"
         },
         {
           "id": "piglet",
@@ -171,7 +192,10 @@
           "label_pl": "Prosiaczek",
           "label_fi": "Porsas",
           "label_sk": "Prasiatko",
-          "label_da": "En pattegrise"
+          "label_da": "En pattegrise",
+          "label_hi": "एक सूअर का बच्चा",
+          "label_ru": "Поросенок",
+          "label_pt": "Um leitão"
         },
         {
           "id": "foal",
@@ -187,9 +211,15 @@
           "label_pl": "Źrebię",
           "label_fi": "Varsa",
           "label_sk": "Žriebätko",
-          "label_da": "Et føl"
+          "label_da": "Et føl",
+          "label_hi": "एक बछेड़ा",
+          "label_ru": "жеребенок",
+          "label_pt": "Um potro"
         }
-      ]
+      ],
+      "question_hi": "भेड़ के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как называют овечку?",
+      "question_pt": "Como se chama um filhote de ovelha?"
     },
     {
       "id": "wool",
@@ -222,7 +252,10 @@
           "label_pl": "Wełna",
           "label_fi": "Villa",
           "label_sk": "Vlna",
-          "label_da": "Uld"
+          "label_da": "Uld",
+          "label_hi": "ऊन",
+          "label_ru": "Шерсть",
+          "label_pt": "Lã"
         },
         {
           "id": "silk",
@@ -238,7 +271,10 @@
           "label_pl": "Jedwab",
           "label_fi": "Silkki",
           "label_sk": "Hodváb",
-          "label_da": "Silke"
+          "label_da": "Silke",
+          "label_hi": "रेशम",
+          "label_ru": "Шелк",
+          "label_pt": "Seda"
         },
         {
           "id": "cotton",
@@ -254,9 +290,15 @@
           "label_pl": "Bawełna",
           "label_fi": "Puuvilla",
           "label_sk": "Bavlna",
-          "label_da": "Bomuld"
+          "label_da": "Bomuld",
+          "label_hi": "कपास",
+          "label_ru": "Хлопок",
+          "label_pt": "Algodão"
         }
-      ]
+      ],
+      "question_hi": "भेड़ के ऊन से हमें क्या मिलता है?",
+      "question_ru": "Что мы получаем из овечьей шерсти?",
+      "question_pt": "O que ganhamos com o velo de uma ovelha?"
     },
     {
       "id": "group",
@@ -279,51 +321,65 @@
           "id": "flock",
           "label_en": "A flock",
           "label_de": "Eine Herde",
-          "label_it": "Uno stormo",
+          "label_it": "Un gregge",
           "label_fr": "Un troupeau",
-          "label_es": "un rebaño",
-          "label_hr": "Jato",
-          "label_bs": "Jato",
+          "label_es": "Un rebaño",
+          "label_hr": "Stado",
+          "label_bs": "Stado",
           "label_sr": "Stado",
-          "label_cs": "Hejno",
+          "label_cs": "Stádo",
           "label_pl": "Stado",
           "label_fi": "Lauma",
-          "label_sk": "Kŕdeľ",
-          "label_da": "En flok"
+          "label_sk": "Stádo",
+          "label_da": "En flok",
+          "label_hi": "भेड़ों का झुंड",
+          "label_ru": "Отара",
+          "label_pt": "Um rebanho"
         },
         {
           "id": "pack",
           "label_en": "A pack",
-          "label_de": "Eine Packung",
-          "label_it": "Un pacco",
-          "label_fr": "Un paquet",
-          "label_es": "un paquete",
-          "label_hr": "Čopor",
-          "label_bs": "Pakovanje",
-          "label_sr": "Čopor",
-          "label_cs": "Smečka",
-          "label_pl": "Paczka",
-          "label_fi": "Paketti",
-          "label_sk": "Balíček",
-          "label_da": "En pakke"
+          "label_de": "Ein Wolfsrudel",
+          "label_it": "Un branco (di lupi)",
+          "label_fr": "Une meute",
+          "label_es": "Una jauría",
+          "label_hr": "Čopor (vukova)",
+          "label_bs": "Čopor (vukova)",
+          "label_sr": "Čopor (vukova)",
+          "label_cs": "Smečka (vlčí)",
+          "label_pl": "Wataha",
+          "label_fi": "Susilauma",
+          "label_sk": "Vlčia svorka",
+          "label_da": "En ulveflok",
+          "label_hi": "भेड़ियों का झुंड",
+          "label_ru": "Стая",
+          "label_pt": "Uma matilha"
         },
         {
           "id": "school",
           "label_en": "A school",
-          "label_de": "Eine Schule",
-          "label_it": "Una scuola",
-          "label_fr": "Une école",
-          "label_es": "una escuela",
-          "label_hr": "škola",
-          "label_bs": "škola",
-          "label_sr": "škola",
-          "label_cs": "Škola",
-          "label_pl": "Szkoła",
-          "label_fi": "Koulu",
-          "label_sk": "Škola",
-          "label_da": "En skole"
+          "label_de": "Ein Schwarm Fische",
+          "label_it": "Un branco di pesci",
+          "label_fr": "Un banc de poissons",
+          "label_es": "Un banco de peces",
+          "label_hr": "Jato riba",
+          "label_bs": "Jato riba",
+          "label_sr": "Jato riba",
+          "label_cs": "Hejno ryb",
+          "label_pl": "Ławica ryb",
+          "label_fi": "Kalaparvi",
+          "label_sk": "Kŕdeľ rýb",
+          "label_da": "En fiskestime",
+          "label_hi": "मछलियों का झुंड",
+          "label_ru": "Стая рыб",
+          "label_pt": "Um cardume"
         }
-      ]
+      ],
+      "question_hi": "भेड़ों के समूह को क्या कहते हैं?",
+      "question_ru": "Как называется группа овец?",
+      "question_pt": "Como se designa um grupo de ovelhas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

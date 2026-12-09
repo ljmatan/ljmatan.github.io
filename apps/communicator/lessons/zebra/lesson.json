@@ -7,7 +7,7 @@
   "title_de": "Zebras",
   "title_it": "Zebre",
   "title_fr": "Zèbres",
-  "title_es": "cebras",
+  "title_es": "Cebras",
   "title_hr": "Zebre",
   "title_bs": "Zebre",
   "title_sr": "Zebre",
@@ -16,6 +16,9 @@
   "title_fi": "Seeprat",
   "title_sk": "Zebry",
   "title_da": "Zebraer",
+  "title_hi": "ज़ेब्रा",
+  "title_ru": "Зебры",
+  "title_pt": "Zebras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम जेब्रा के बारे में जानने जा रहे हैं। ज़ेबरा घोड़ा परिवार के जंगली सदस्य हैं, जो अपनी काली और सफेद धारियों के लिए प्रसिद्ध हैं। वे अफ्रीका में रहते हैं और घास के मैदानों और सवाना में झुंड में यात्रा करते हैं।",
+      "script_ru": "Сегодня мы будем изучать зебр. Зебры — дикие представители семейства лошадей, известные своими черно-белыми полосами. Они живут в Африке и путешествуют стадами по лугам и саваннам.",
+      "script_pt": "Hoje vamos aprender sobre as zebras. As zebras são membros selvagens da família dos cavalos, famosas pelas suas riscas pretas e brancas. Vivem em África e viajam em rebanhos por pastagens e savanas."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "ज़ेबरा पूर्वी और दक्षिणी अफ़्रीका के घास के मैदानों और सवाना में रहते हैं। वे अपना घर जंगली जानवर, जिराफ और कई अन्य जानवरों के साथ साझा करते हैं। शुष्क मौसम के दौरान, ज़ेबरा झुंड घास और पानी खोजने के लिए लंबी दूरी तय करते हैं।",
+      "script_ru": "Зебры обитают на лугах и в саваннах восточной и южной Африки. Они делят свой дом с антилопами гну, жирафами и многими другими животными. В засушливый сезон стада зебр преодолевают большие расстояния в поисках травы и воды.",
+      "script_pt": "As zebras vivem nas pastagens e savanas do leste e sul de África. Partilham o seu habitat com gnus, girafas e muitos outros animais. Durante a estação seca, os rebanhos de zebras percorrem longas distâncias à procura de erva e água."
     },
     {
       "id": "body",
@@ -78,7 +87,10 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "फिंगरप्रिंट की तरह, प्रत्येक ज़ेबरा का अपना धारी पैटर्न होता है। धारियाँ काटने वाली मक्खियों को भ्रमित करने में मदद कर सकती हैं या शिकारियों के लिए चलते झुंड में से एक जानवर को चुनना कठिन बना सकती हैं। ज़ेब्रा के खुर मजबूत, गहरी आंखें और छोटे सीधे अयाल भी होते हैं।",
+      "script_ru": "У каждой зебры есть свой рисунок полос, как отпечаток пальца. Полосы могут сбить с толку кусающих мух или затруднить хищникам различение одного животного в движущемся стаде. У зебр также сильные копыта, зоркие глаза и короткая вертикальная грива.",
+      "script_pt": "Cada zebra tem o seu próprio padrão de riscas, como uma impressão digital. As riscas podem ajudar a confundir as moscas que picam ou dificultar a identificação de um animal numa manada em movimento. As zebras têm também cascos fortes, olhos apurados e uma juba curta e ereta."
     },
     {
       "id": "family",
@@ -87,11 +99,11 @@
       "script_it": "I cuccioli di zebra sono chiamati puledri. Un puledro appena nato può alzarsi e correre entro un'ora, il che lo aiuta a tenere il passo con la mandria. Resta vicino alla madre e beve il suo latte, imparando quali erbe mangiare e come seguire il gruppo.",
       "script_fr": "Les bébés zèbres sont appelés poulains. Un poulain nouveau-né peut se lever et courir en une heure, ce qui lui permet de suivre le troupeau. Il reste proche de sa mère et boit son lait, apprenant quelles herbes manger et comment suivre le groupe.",
       "script_es": "Las crías de cebra se llaman potros. Un potro recién nacido puede pararse y correr en una hora, lo que le ayuda a seguir el ritmo de la manada. Permanece cerca de su madre y bebe su leche, aprendiendo qué hierbas comer y cómo seguir al grupo.",
-      "script_hr": "Bebe zebre nazivaju se ždrijebe. Novorođeno ždrijebe može stajati i trčati unutar sat vremena, što mu pomaže da drži korak sa stadom. Drži se uz majku i pije njezino mlijeko, uči koje trave treba jesti i kako slijediti skupinu.",
-      "script_bs": "Bebe zebre se zovu ždrebad. Novorođeno ždrijebe može stajati i trčati u roku od sat vremena, što mu pomaže da drži korak sa stadom. Drži se uz majku i pije njeno mlijeko, uči koje bilje da jede i kako slijedi grupu.",
-      "script_sr": "Bebe zebre se zovu ždrebe. Novorođeno ždrebe može stajati i trčati u roku od sat vremena, što mu pomaže da drži korak sa stadom. On se drži majke i pije njeno mleko, uči koje bilje da jede i kako da prati grupu.",
+      "script_hr": "Mladunci zebre zovu se ždrebad. Novorođeno ždrijebe može stajati i trčati u roku od sat vremena, što mu pomaže da drži korak sa stadom. Drži se uz majku i pije njezino mlijeko, uči koje trave treba jesti i kako slijediti skupinu.",
+      "script_bs": "Mladunci zebre zovu se ždrebad. Novorođeno ždrijebe može stajati i trčati u roku od sat vremena, što mu pomaže da drži korak sa stadom. Drži se uz majku i pije njeno mlijeko, uči koje trave treba jesti i kako slijediti skupinu.",
+      "script_sr": "Mladunci zebre zovu se ždrebad. Novorođeno ždrebe može stajati i trčati u roku od sat vremena, što mu pomaže da drži korak sa stadom. Drži se uz majku i pije njeno mleko, uči koje trave treba jesti i kako slediti grupu.",
       "script_cs": "Mláďata zeber se nazývají hříbata. Novorozené hříbě může stát a běhat do hodiny, což mu pomáhá držet krok se stádem. Zůstává blízko své matky a pije její mléko, učí se, které trávy jíst a jak následovat skupinu.",
-      "script_pl": "Małe zebry nazywane są źrebiętami. Nowo narodzony źrebię potrafi już w ciągu godziny wstać i biegać, co pomaga mu dotrzymać kroku stadzie. Pozostaje blisko matki i pije jej mleko, ucząc się, jakie trawy jeść i jak podążać za grupą.",
+      "script_pl": "Małe zebry nazywane są źrebiętami. Nowo narodzone źrebię potrafi już w ciągu godziny wstać i biegać, co pomaga mu dotrzymać kroku stadzie. Pozostaje blisko matki i pije jej mleko, ucząc się, jakie trawy jeść i jak podążać za grupą.",
       "script_fi": "Seepravauvoja kutsutaan varsoiksi. Vastasyntynyt varsa pystyy seisomaan ja juoksemaan tunnissa, mikä auttaa sitä pysymään lauman perässä. Se pysyy lähellä äitiään ja juo sen maitoa, oppien mitä ruohoa syödä ja miten seurata ryhmää.",
       "script_sk": "Mláďatá zebry sa nazývajú žriebätá. Novonarodené žriebä sa dokáže postaviť a utiecť do hodiny, čo mu pomáha držať krok so stádom. Zostáva blízko svojej matky a pije jej mlieko, učí sa, ktoré trávy má jesť a ako nasledovať skupinu.",
       "script_da": "Babyzebraer kaldes føl. Et nyfødt føl kan stå og løbe inden for en time, hvilket hjælper det med at følge med i flokken. Den forbliver tæt på sin mor og drikker sin mælk og lærer, hvilke græsser den skal spise, og hvordan den skal følge gruppen.",
@@ -99,28 +111,34 @@
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "ज़ेबरा के बच्चों को बछेड़ा कहा जाता है। एक नवजात बछेड़ा एक घंटे के भीतर खड़ा हो सकता है और दौड़ सकता है, जिससे उसे झुंड के साथ बने रहने में मदद मिलती है। यह अपनी माँ के करीब रहता है और उसका दूध पीता है, सीखता है कि कौन सी घास खानी है और समूह का पालन कैसे करना है।",
+      "script_ru": "Детенышей зебры называют жеребятами. Новорожденный жеребенок уже через час может стоять и бегать, что помогает ему не отставать от стада. Он остается рядом со своей матерью и пьет ее молоко, изучая, какие травы есть и как следовать за группой.",
+      "script_pt": "As zebras bebés são chamadas de potros. Um poldro recém-nascido pode ficar de pé e correr numa hora, o que o ajuda a acompanhar a manada. Mantém-se perto da mãe e bebe o seu leite, aprendendo que ervas comer e como acompanhar o grupo."
     },
     {
       "id": "life_today",
-      "script_en": "Today zebras face losing their grassland homes to farms and roads. National parks and wildlife reserves help protect them, and careful tourism supports that work. A herd of zebras moving together across the savanna is one of Africa's most beautiful sights.",
-      "script_de": "Heute stehen Zebras vor dem Verlust ihrer Graslandbehausung durch Bauernhöfe und Straßen. Nationalparks und Wildreservate helfen, sie zu schützen, und sorgfältiger Tourismus unterstützt diese Arbeit. Eine Zebraherde, die gemeinsam durch die Savanne zieht, ist einer der schönsten Anblicke Afrikas.",
-      "script_it": "Oggi le zebre rischiano di perdere le loro praterie a favore di fattorie e strade. I parchi nazionali e le riserve naturali aiutano a proteggerli e un turismo attento sostiene questo lavoro. Un branco di zebre che si muove insieme nella savana è uno degli spettacoli più belli dell'Africa.",
-      "script_fr": "Aujourd’hui, les zèbres risquent de perdre leurs habitats dans les prairies au profit des fermes et des routes. Les parcs nationaux et les réserves fauniques contribuent à leur protection, et un tourisme attentif soutient ce travail. Un troupeau de zèbres se déplaçant ensemble à travers la savane est l'un des plus beaux spectacles d'Afrique.",
-      "script_es": "Hoy en día, las cebras se enfrentan a la pérdida de sus pastizales debido a granjas y carreteras. Los parques nacionales y las reservas de vida silvestre ayudan a protegerlos, y el turismo cuidadoso respalda ese trabajo. Una manada de cebras moviéndose juntas por la sabana es una de las vistas más hermosas de África.",
-      "script_hr": "Danas se zebre suočavaju s gubitkom svojih domova na travnjacima zbog farmi i cesta. Nacionalni parkovi i rezervati divljih životinja pomažu im u zaštiti, a oprezni turizam podupire taj rad. Krdo zebri koje se zajedno kreću savanom jedan je od najljepših afričkih prizora.",
-      "script_bs": "Danas se zebre suočavaju s gubitkom svojih pašnjaka zbog farmi i puteva. Nacionalni parkovi i rezervati za divlje životinje pomažu u njihovoj zaštiti, a oprezni turizam podržava taj rad. Krdo zebri koje se zajedno kreću po savani jedan je od najljepših afričkih prizora.",
-      "script_sr": "Danas se zebre suočavaju sa gubitkom svojih pašnjaka zbog farmi i puteva. Nacionalni parkovi i rezervati za divlje životinje pomažu u njihovoj zaštiti, a oprezni turizam podržava taj rad. Krdo zebri koje se zajedno kreću preko savane jedan je od najlepših afričkih prizora.",
-      "script_cs": "Dnes se zebry potýkají s tím, že přijdou o své travnaté domovy kvůli farmám a silnicím. Národní parky a rezervace divoké zvěře je pomáhají chránit a pečlivý turismus to podporuje. Stádo zeber pohybující se společně po savaně je jednou z nejkrásnějších památek Afriky.",
-      "script_pl": "Obecnie zebry stoją w obliczu utraty swoich domów na użytkach zielonych na rzecz gospodarstw i dróg. Parki narodowe i rezerwaty dzikiej przyrody pomagają je chronić, a uważna turystyka wspiera to działanie. Stado zebr poruszające się razem po sawannie to jeden z najpiękniejszych widoków Afryki.",
-      "script_fi": "Nykyään seeprat joutuvat menettämään niittyjen kotinsa maatiloille ja teille. Kansallispuistot ja luonnonsuojelualueet auttavat suojelemaan niitä, ja huolellinen matkailu tukee sitä. Savannilla yhdessä liikkuva seepralauma on yksi Afrikan kauneimmista nähtävyyksistä.",
-      "script_sk": "Dnes zebry čelia tomu, že o svoje trávne porasty prídu farmy a cesty. Národné parky a prírodné rezervácie ich pomáhajú chrániť a starostlivý turizmus to podporuje. Stádo zebier, ktoré sa spoločne pohybuje po savane, je jednou z najkrajších pamiatok Afriky.",
-      "script_da": "I dag står zebraer over for at miste deres græsarealer til gårde og veje. Nationalparker og dyrereservater hjælper med at beskytte dem, og omhyggelig turisme understøtter dette arbejde. En flok zebraer, der bevæger sig sammen over savannen, er en af ​​Afrikas smukkeste seværdigheder.",
+      "script_en": "Today zebras face losing their grassland homes to farms and roads. National parks and wildlife reserves help protect them, and careful tourism supports that work. A herd of zebras moving together across the savanna is one of Africa's most beautiful sights. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heute stehen Zebras vor dem Verlust ihrer Graslandbehausung durch Bauernhöfe und Straßen. Nationalparks und Wildreservate helfen, sie zu schützen, und sorgfältiger Tourismus unterstützt diese Arbeit. Eine Zebraherde, die gemeinsam durch die Savanne zieht, ist einer der schönsten Anblicke Afrikas. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi le zebre rischiano di perdere le loro praterie a favore di fattorie e strade. I parchi nazionali e le riserve naturali aiutano a proteggerli e un turismo attento sostiene questo lavoro. Un branco di zebre che si muove insieme nella savana è uno degli spettacoli più belli dell'Africa. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les zèbres risquent de perdre leurs habitats dans les prairies au profit des fermes et des routes. Les parcs nationaux et les réserves fauniques contribuent à leur protection, et un tourisme attentif soutient ce travail. Un troupeau de zèbres se déplaçant ensemble à travers la savane est l'un des plus beaux spectacles d'Afrique. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, las cebras se enfrentan a la pérdida de sus pastizales debido a granjas y carreteras. Los parques nacionales y las reservas de vida silvestre ayudan a protegerlos, y el turismo cuidadoso respalda ese trabajo. Una manada de cebras moviéndose juntas por la sabana es una de las vistas más hermosas de África. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas se zebre suočavaju s gubitkom svojih domova na travnjacima zbog farmi i cesta. Nacionalni parkovi i rezervati divljih životinja pomažu im u zaštiti, a oprezni turizam podupire taj rad. Krdo zebri koje se zajedno kreću savanom jedan je od najljepših afričkih prizora. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas se zebre suočavaju s gubitkom svojih pašnjaka zbog farmi i puteva. Nacionalni parkovi i rezervati za divlje životinje pomažu u njihovoj zaštiti, a oprezni turizam podržava taj rad. Krdo zebri koje se zajedno kreću po savani jedan je od najljepših afričkih prizora. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas se zebre suočavaju sa gubitkom svojih pašnjaka zbog farmi i puteva. Nacionalni parkovi i rezervati za divlje životinje pomažu u njihovoj zaštiti, a oprezni turizam podržava taj rad. Krdo zebri koje se zajedno kreću preko savane jedan je od najlepših afričkih prizora. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes se zebry potýkají s tím, že přijdou o své travnaté domovy kvůli farmám a silnicím. Národní parky a rezervace divoké zvěře je pomáhají chránit a pečlivý turismus to podporuje. Stádo zeber pohybující se společně po savaně je jednou z nejkrásnějších památek Afriky. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Obecnie zebry stoją w obliczu utraty swoich domów na użytkach zielonych na rzecz gospodarstw i dróg. Parki narodowe i rezerwaty dzikiej przyrody pomagają je chronić, a uważna turystyka wspiera to działanie. Stado zebr poruszające się razem po sawannie to jeden z najpiękniejszych widoków Afryki. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään seeprat joutuvat menettämään niittyjen kotinsa maatiloille ja teille. Kansallispuistot ja luonnonsuojelualueet auttavat suojelemaan niitä, ja huolellinen matkailu tukee sitä. Savannilla yhdessä liikkuva seepralauma on yksi Afrikan kauneimmista nähtävyyksistä. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes zebry čelia tomu, že o svoje trávne porasty prídu farmy a cesty. Národné parky a prírodné rezervácie ich pomáhajú chrániť a starostlivý turizmus to podporuje. Stádo zebier, ktoré sa spoločne pohybuje po savane, je jednou z najkrajších pamiatok Afriky. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag står zebraer over for at miste deres græsarealer til gårde og veje. Nationalparker og dyrereservater hjælper med at beskytte dem, og omhyggelig turisme understøtter dette arbejde. En flok zebraer, der bevæger sig sammen over savannen, er en af ​​Afrikas smukkeste seværdigheder. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज जेब्रा को अपने घास के मैदान वाले घरों को खेतों और सड़कों के कारण खोने का सामना करना पड़ रहा है। राष्ट्रीय उद्यान और वन्यजीव अभ्यारण्य उनकी सुरक्षा में मदद करते हैं, और सावधानीपूर्वक पर्यटन उस काम का समर्थन करता है। ज़ेब्रा का झुंड सवाना में एक साथ घूमता हुआ अफ्रीका के सबसे खूबसूरत दृश्यों में से एक है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня зебрам грозит потеря своих домов на лугах из-за ферм и дорог. Национальные парки и заповедники помогают защитить их, а заботливый туризм поддерживает эту работу. Стадо зебр, движущихся вместе по саванне, — одно из самых красивых зрелищ Африки. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, as zebras enfrentam a perda das suas casas nas pastagens para as quintas e estradas. Os parques nacionais e as reservas de vida selvagem ajudam a protegê-los, e o turismo cuidadoso apoia este trabalho. Uma manada de zebras que se movem juntas pela savana é uma das mais belas paisagens de África. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Wzór każdej zebry jest inny",
           "label_fi": "Jokaisen seepran kuvio on erilainen",
           "label_sk": "Vzor každej zebry je iný",
-          "label_da": "Hver zebras mønster er forskelligt"
+          "label_da": "Hver zebras mønster er forskelligt",
+          "label_hi": "हर ज़ेबरा का पैटर्न अलग होता है",
+          "label_ru": "Узор у каждой зебры разный",
+          "label_pt": "O padrão de cada zebra é diferente"
         },
         {
           "id": "same",
@@ -171,7 +192,10 @@
           "label_pl": "Wszystkie zebry mają jeden wzór",
           "label_fi": "Kaikilla seeproilla on yksi kuvio",
           "label_sk": "Všetky zebry zdieľajú jeden vzor",
-          "label_da": "Alle zebraer deler ét mønster"
+          "label_da": "Alle zebraer deler ét mønster",
+          "label_hi": "सभी ज़ेबरा एक पैटर्न साझा करते हैं",
+          "label_ru": "Все зебры имеют один рисунок",
+          "label_pt": "Todas as zebras partilham um padrão"
         },
         {
           "id": "glow",
@@ -187,9 +211,15 @@
           "label_pl": "Świecą w nocy",
           "label_fi": "Ne hehkuvat yöllä",
           "label_sk": "V noci svietia",
-          "label_da": "De lyser om natten"
+          "label_da": "De lyser om natten",
+          "label_hi": "वे रात में चमकते हैं",
+          "label_ru": "Они светятся ночью",
+          "label_pt": "Eles brilham à noite"
         }
-      ]
+      ],
+      "question_hi": "ज़ेबरा की धारियों में क्या खास है?",
+      "question_ru": "Что особенного в полосках зебры?",
+      "question_pt": "O que há de especial nas riscas de uma zebra?"
     },
     {
       "id": "baby",
@@ -199,9 +229,9 @@
       "question_it": "Come si chiama un cucciolo di zebra?",
       "question_fr": "Comment s’appelle un bébé zèbre ?",
       "question_es": "¿Cómo se llama una cría de cebra?",
-      "question_hr": "Kako se zove beba zebra?",
-      "question_bs": "Kako se zove beba zebre?",
-      "question_sr": "Kako se zove beba zebre?",
+      "question_hr": "Kako se zove mladunče zebre?",
+      "question_bs": "Kako se zove mladunče zebre?",
+      "question_sr": "Kako se zove mladunče zebre?",
       "question_cs": "Jak se nazývá mládě zebry?",
       "question_pl": "Jak nazywa się mała zebra?",
       "question_fi": "Mikä on seepravauvan nimi?",
@@ -214,7 +244,7 @@
           "label_de": "Ein Fohlen",
           "label_it": "Un puledro",
           "label_fr": "Un poulain",
-          "label_es": "un potro",
+          "label_es": "Un potro",
           "label_hr": "Ždrijebe",
           "label_bs": "Ždrijebe",
           "label_sr": "Ždrebe",
@@ -222,7 +252,10 @@
           "label_pl": "Źrebię",
           "label_fi": "Varsa",
           "label_sk": "Žriebätko",
-          "label_da": "Et føl"
+          "label_da": "Et føl",
+          "label_hi": "एक बछेड़ा",
+          "label_ru": "Жеребёнок",
+          "label_pt": "Um potro"
         },
         {
           "id": "cub",
@@ -238,7 +271,10 @@
           "label_pl": "Młode",
           "label_fi": "Pentu",
           "label_sk": "Mláďa",
-          "label_da": "En unge"
+          "label_da": "En unge",
+          "label_hi": "एक शावक",
+          "label_ru": "детеныш",
+          "label_pt": "Um filhote"
         },
         {
           "id": "lamb",
@@ -246,17 +282,23 @@
           "label_de": "Ein Lamm",
           "label_it": "Un agnello",
           "label_fr": "Un agneau",
-          "label_es": "un cordero",
-          "label_hr": "Janjetina",
+          "label_es": "Un cordero",
+          "label_hr": "Janje",
           "label_bs": "Jagnje",
           "label_sr": "Jagnje",
           "label_cs": "Jehně",
           "label_pl": "Baranek",
           "label_fi": "Karitsa",
           "label_sk": "Baránok",
-          "label_da": "Et lam"
+          "label_da": "Et lam",
+          "label_hi": "एक भेड़ का बच्चा",
+          "label_ru": "Ягнёнок",
+          "label_pt": "Um cordeiro"
         }
-      ]
+      ],
+      "question_hi": "ज़ेबरा के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут детеныша зебры?",
+      "question_pt": "Como se chama uma zebra bebé?"
     },
     {
       "id": "home",
@@ -289,7 +331,10 @@
           "label_pl": "Afryka",
           "label_fi": "Afrikka",
           "label_sk": "Afriky",
-          "label_da": "Afrika"
+          "label_da": "Afrika",
+          "label_hi": "अफ़्रीका",
+          "label_ru": "Африка",
+          "label_pt": "África"
         },
         {
           "id": "asia",
@@ -305,7 +350,10 @@
           "label_pl": "Azja",
           "label_fi": "Aasia",
           "label_sk": "Ázie",
-          "label_da": "Asien"
+          "label_da": "Asien",
+          "label_hi": "एशिया",
+          "label_ru": "Азия",
+          "label_pt": "Ásia"
         },
         {
           "id": "australia",
@@ -321,9 +369,17 @@
           "label_pl": "Australia",
           "label_fi": "Australia",
           "label_sk": "Austrália",
-          "label_da": "Australien"
+          "label_da": "Australien",
+          "label_hi": "ऑस्ट्रेलिया",
+          "label_ru": "Австралия",
+          "label_pt": "Austrália"
         }
-      ]
+      ],
+      "question_hi": "ज़ेबरा किस महाद्वीप के जंगल में रहते हैं?",
+      "question_ru": "На каком континенте живут зебры в дикой природе?",
+      "question_pt": "Em que continente vivem as zebras em estado selvagem?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

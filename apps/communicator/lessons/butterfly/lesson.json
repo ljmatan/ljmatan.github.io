@@ -16,6 +16,9 @@
   "title_fi": "Perhoset",
   "title_sk": "Motýle",
   "title_da": "Sommerfugle",
+  "title_hi": "तितलियाँ",
+  "title_ru": "Бабочки",
+  "title_pt": "Borboletas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम तितलियों के बारे में जानने जा रहे हैं। तितलियाँ रंगीन कीड़े हैं जो वर्ष के गर्म महीनों के दौरान बगीचों और घास के मैदानों में उड़ती हैं। अपने चमकीले पंखों और कोमल उड़ान के साथ, वे वसंत और गर्मियों के सबसे खूबसूरत दृश्यों में से एक हैं।",
+      "script_ru": "Сегодня мы будем изучать бабочек. Бабочки – это разноцветные насекомые, которые порхают по садам и лугам в теплые месяцы года. Благодаря ярким крыльям и нежному полету они являются одним из самых красивых зрелищ весны и лета.",
+      "script_pt": "Hoje vamos aprender sobre borboletas. As borboletas são insetos coloridos que voam pelos jardins e prados durante os meses quentes do ano. Com as suas asas brilhantes e voo suave, são uma das mais belas paisagens da primavera e do verão."
     },
     {
       "id": "lifecycle",
@@ -57,7 +63,10 @@
         "lifecycle.webp",
         "lifecycle_2.webp",
         "lifecycle_3.webp"
-      ]
+      ],
+      "script_hi": "एक तितली का जीवन चार अलग-अलग चरणों से होकर गुजरता है। इसकी शुरुआत एक पत्ते पर रखे एक छोटे अंडे से होती है, फिर वह एक भूखा कैटरपिलर बन जाता है जो खाता है और बढ़ता है। उसके बाद यह एक शांत क्रिसलिस बनाता है, और अंत में एक पंख वाली तितली बाहर आती है और उड़ जाती है।",
+      "script_ru": "Жизнь бабочки проходит четыре совершенно разных этапа. Оно начинается с крошечного яйца, отложенного на листе, а затем превращается в голодную гусеницу, которая ест и растет. После этого она образует тихую куколку, и, наконец, выходит крылатая бабочка и улетает.",
+      "script_pt": "A vida de uma borboleta passa por quatro fases muito diferentes. Começa como um pequeno ovo colocado numa folha, depois torna-se uma lagarta faminta que come e cresce. Depois disso, forma uma crisálida silenciosa e, por fim, uma borboleta alada sai e voa para longe."
     },
     {
       "id": "wings",
@@ -78,7 +87,10 @@
         "wings.webp",
         "wings_2.webp",
         "wings_3.webp"
-      ]
+      ],
+      "script_hi": "तितली के बड़े पंख छत पर लगी टाइलों की तरह व्यवस्थित छोटे-छोटे शल्कों से ढके होते हैं। ये तराजू पंखों को उनके रंग और सुंदर पैटर्न देते हैं। पैटर्न तितली को भूखे पक्षियों से छिपने या साथी को आकर्षित करने में मदद कर सकते हैं।",
+      "script_ru": "Большие крылья бабочки покрыты крошечными чешуйками, расположенными как черепица на крыше. Эти чешуйки придают крыльям цвет и красивый узор. Узоры могут помочь бабочке спрятаться от голодных птиц или привлечь партнера.",
+      "script_pt": "As grandes asas de uma borboleta estão cobertas de pequenas escamas dispostas como as telhas de um telhado. Estas escamas dão às asas as suas cores e belos padrões. Os padrões podem ajudar a borboleta a esconder-se dos pássaros famintos ou a atrair um parceiro."
     },
     {
       "id": "nectar",
@@ -88,8 +100,8 @@
       "script_fr": "Les papillons aspirent le doux nectar des fleurs grâce à une longue trompe enroulée appelée proboscis. Quand ils ne boivent pas, la trompe reste bien enroulée sous leur tête. En passant de fleur en fleur, ils aident aussi à polliniser les plantes du jardin.",
       "script_es": "Las mariposas beben el dulce néctar de las flores con una lengua larga y enrollada llamada espiritrompa. Cuando no están bebiendo, la espiritrompa se enrolla bien apretada bajo su cabeza. Al pasar de flor en flor, también ayudan a polinizar las plantas del jardín.",
       "script_hr": "Leptiri srču slatki nektar iz cvjetova kroz dugačak, smotani jezik koji se zove rilce. Kad ne piju, rilce im je čvrsto smotano ispod glave. Dok prelijeću s cvijeta na cvijet, pomažu i oprašiti biljke u vrtu.",
-      "script_bs": "Leptiri pijuckaju slatki nektar iz cvijeća kroz dug, uvijen jezik koji se zove jezik. Kada ne piju, slamke su im čvrsto smotane ispod glave. Dok lete od cvijeta do cvijeta, također pomažu oprašiti biljke u vrtu.",
-      "script_sr": "Leptiri pijuckaju slatki nektar iz cveća kroz dug, uvijen jezik koji se zove jezik. Kada ne piju, slamke su im čvrsto smotane ispod glave. Dok lete sa cveta na cvet, takođe pomažu u oprašivanju biljaka u bašti.",
+      "script_bs": "Leptiri pijuckaju slatki nektar iz cvijeća kroz dug, uvijen jezik koji se zove rila. Kada ne piju, rila im je čvrsto smotana ispod glave. Dok lete od cvijeta do cvijeta, također pomažu oprašiti biljke u vrtu.",
+      "script_sr": "Leptiri pijuckaju slatki nektar iz cveća kroz dug, uvijen jezik koji se zove rila. Kada ne piju, rila su im čvrsto smotana ispod glave. Dok lete sa cveta na cvet, takođe pomažu u oprašivanju biljaka u bašti.",
       "script_cs": "Motýli sají sladký nektar z květů dlouhým, stočeným sosákem, kterému se říká proboscis. Když nepijí, mají sosák pevně stočený pod hlavou. Jak přelétají z květu na květ, pomáhají také opylovat rostliny v zahradě.",
       "script_pl": "Motyle popijają słodki nektar z kwiatów za pomocą długiego, zwiniętego języka zwanego ssawką. Kiedy nie piją, ssawka jest ciasno zwinięta pod ich głową. Przelatując z kwiatka na kwiatek, pomagają też zapylać rośliny w ogrodzie.",
       "script_fi": "Perhoset siemailevat kukista makeaa mettä pitkällä, kierteelle käpertyneellä imukärsällä, jota kutsutaan proboskikseksi. Kun ne eivät juo, imukärsä on tiukasti kiepillä pään alla. Lentäessään kukasta kukkaan ne myös pölyttävät puutarhan kasveja.",
@@ -99,28 +111,34 @@
         "nectar.webp",
         "nectar_2.webp",
         "nectar_3.webp"
-      ]
+      ],
+      "script_hi": "तितलियाँ एक लंबी, मुड़ी हुई जीभ के माध्यम से फूलों से मीठा रस पीती हैं जिसे सूंड कहा जाता है। जब वे शराब नहीं पी रहे होते हैं, तो सूंड को उनके सिर के नीचे कसकर लपेट दिया जाता है। जैसे-जैसे वे फूल से फूल की ओर बढ़ते हैं, वे बगीचे में पौधों को परागित करने में भी मदद करते हैं।",
+      "script_ru": "Бабочки пьют сладкий нектар из цветов через длинный свернутый язык, называемый хоботок. Когда они не пьют, хоботок плотно свернут под головой. Перемещаясь с цветка на цветок, они также помогают опылять растения в саду.",
+      "script_pt": "As borboletas sorvem o doce néctar das flores através de uma língua comprida e enrolada chamada tromba. Quando não estão a beber, a tromba fica bem enrolada debaixo da cabeça. À medida que passam de flor em flor, ajudam também a polinizar as plantas do jardim."
     },
     {
       "id": "migration",
-      "script_en": "Some butterflies, like the monarch, travel thousands of kilometers to spend the winter in a warmer place. They follow the same paths every year, even though no single butterfly knows the way alone. Often many generations together share one long journey from start to finish.",
-      "script_de": "Manche Schmetterlinge, wie der Monarchfalter, reisen Tausende von Kilometern, um den Winter an einem wärmeren Ort zu verbringen. Jedes Jahr folgen sie denselben Wegen, obwohl kein einzelner Schmetterling den Weg allein kennt. Oft teilen sich mehrere Generationen gemeinsam eine einzige lange Reise vom Anfang bis zum Ende.",
-      "script_it": "Alcune farfalle, come la monarca, percorrono migliaia di chilometri per passare l’inverno in un luogo più caldo. Seguono ogni anno gli stessi percorsi, anche se nessuna singola farfalla conosce la strada da sola. Spesso più generazioni si dividono insieme un unico lungo viaggio dall’inizio alla fine.",
-      "script_fr": "Certains papillons, comme le monarque, parcourent des milliers de kilomètres pour passer l’hiver dans un endroit plus chaud. Ils suivent chaque année les mêmes chemins, alors qu’aucun papillon ne connaît la route à lui tout seul. Souvent, plusieurs générations se partagent un même long voyage, du début à la fin.",
-      "script_es": "Algunas mariposas, como la monarca, viajan miles de kilómetros para pasar el invierno en un lugar más cálido. Siguen cada año los mismos caminos, aunque ninguna mariposa conoce la ruta por sí sola. A menudo varias generaciones comparten juntas un único viaje largo, de principio a fin.",
-      "script_hr": "Neki leptiri, poput monarha, putuju tisuće kilometara da bi zimu proveli na toplijem mjestu. Svake godine slijede iste putove, iako nijedan leptir sam ne poznaje cijeli put. Često više naraštaja zajedno dijeli jedno dugo putovanje od početka do kraja.",
-      "script_bs": "Neki leptiri, poput monarha, putuju hiljadama kilometara da bi prezimili na toplijem mjestu. Svake godine idu istim putevima, iako nijedan leptir ne zna sam za cijeli put. Često nekoliko generacija dijeli jedno dugo zajedničko putovanje od početka do kraja.",
-      "script_sr": "Neki leptiri, poput monarha, putuju hiljadama kilometara da bi prezimili na toplijem mestu. Svake godine idu istim putevima, iako nijedan leptir ne poznaje ceo put sam. Često nekoliko generacija zajedno dele jedno dugo putovanje od početka do kraja.",
-      "script_cs": "Někteří motýli, jako třeba monarcha stěhovavý, urazí tisíce kilometrů, aby strávili zimu na teplejším místě. Každý rok letí stejnými cestami, i když celou trasu nezná žádný jednotlivý motýl. Často se na jedné dlouhé cestě od začátku do konce podílí hned několik generací.",
-      "script_pl": "Niektóre motyle, jak monarcha, pokonują tysiące kilometrów, by spędzić zimę w cieplejszym miejscu. Co roku podążają tymi samymi szlakami, choć żaden motyl nie zna całej trasy sam. Często kilka pokoleń razem przebywa jedną długą wędrówkę od początku do końca.",
-      "script_fi": "Jotkin perhoset, kuten monarkki, lentävät tuhansia kilometrejä viettääkseen talven lämpimämmässä paikassa. Ne seuraavat joka vuosi samoja reittejä, vaikka yksikään yksittäinen perhonen ei tunne koko matkaa. Usein useat sukupolvet jakavat yhdessä yhden pitkän matkan alusta loppuun.",
-      "script_sk": "Niektoré motýle, ako napríklad monarcha, prekonajú tisíce kilometrov, aby zimu strávili na teplejšom mieste. Každý rok letia tými istými cestami, aj keď nijaký motýľ sám celú trasu nepozná. Často si jednu dlhú cestu od začiatku do konca delí spoločne niekoľko generácií.",
-      "script_da": "Nogle sommerfugle, som monarken, rejser tusindvis af kilometer for at tilbringe vinteren et varmere sted. De følger de samme ruter hvert år, selvom ingen enkelt sommerfugl kender vejen alene. Ofte deler flere generationer tilsammen én lang rejse fra start til slut.",
+      "script_en": "Some butterflies, like the monarch, travel thousands of kilometers to spend the winter in a warmer place. They follow the same paths every year, even though no single butterfly knows the way alone. Often many generations together share one long journey from start to finish. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Manche Schmetterlinge, wie der Monarchfalter, reisen Tausende von Kilometern, um den Winter an einem wärmeren Ort zu verbringen. Jedes Jahr folgen sie denselben Wegen, obwohl kein einzelner Schmetterling den Weg allein kennt. Oft teilen sich mehrere Generationen gemeinsam eine einzige lange Reise vom Anfang bis zum Ende. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Alcune farfalle, come la monarca, percorrono migliaia di chilometri per passare l’inverno in un luogo più caldo. Seguono ogni anno gli stessi percorsi, anche se nessuna singola farfalla conosce la strada da sola. Spesso più generazioni si dividono insieme un unico lungo viaggio dall’inizio alla fine. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Certains papillons, comme le monarque, parcourent des milliers de kilomètres pour passer l’hiver dans un endroit plus chaud. Ils suivent chaque année les mêmes chemins, alors qu’aucun papillon ne connaît la route à lui tout seul. Souvent, plusieurs générations se partagent un même long voyage, du début à la fin. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Algunas mariposas, como la monarca, viajan miles de kilómetros para pasar el invierno en un lugar más cálido. Siguen cada año los mismos caminos, aunque ninguna mariposa conoce la ruta por sí sola. A menudo varias generaciones comparten juntas un único viaje largo, de principio a fin. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Neki leptiri, poput monarha, putuju tisuće kilometara da bi zimu proveli na toplijem mjestu. Svake godine slijede iste putove, iako nijedan leptir sam ne poznaje cijeli put. Često više naraštaja zajedno dijeli jedno dugo putovanje od početka do kraja. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Neki leptiri, poput monarha, putuju hiljadama kilometara da bi prezimili na toplijem mjestu. Svake godine idu istim putevima, iako nijedan leptir ne zna sam za cijeli put. Često nekoliko generacija dijeli jedno dugo zajedničko putovanje od početka do kraja. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Neki leptiri, poput monarha, putuju hiljadama kilometara da bi prezimili na toplijem mestu. Svake godine idu istim putevima, iako nijedan leptir ne poznaje ceo put sam. Često nekoliko generacija zajedno dele jedno dugo putovanje od početka do kraja. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Někteří motýli, jako třeba monarcha stěhovavý, urazí tisíce kilometrů, aby strávili zimu na teplejším místě. Každý rok letí stejnými cestami, i když celou trasu nezná žádný jednotlivý motýl. Často se na jedné dlouhé cestě od začátku do konce podílí hned několik generací. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Niektóre motyle, jak monarcha, pokonują tysiące kilometrów, by spędzić zimę w cieplejszym miejscu. Co roku podążają tymi samymi szlakami, choć żaden motyl nie zna całej trasy sam. Często kilka pokoleń razem przebywa jedną długą wędrówkę od początku do końca. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Jotkin perhoset, kuten monarkki, lentävät tuhansia kilometrejä viettääkseen talven lämpimämmässä paikassa. Ne seuraavat joka vuosi samoja reittejä, vaikka yksikään yksittäinen perhonen ei tunne koko matkaa. Usein useat sukupolvet jakavat yhdessä yhden pitkän matkan alusta loppuun. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Niektoré motýle, ako napríklad monarcha, prekonajú tisíce kilometrov, aby zimu strávili na teplejšom mieste. Každý rok letia tými istými cestami, aj keď nijaký motýľ sám celú trasu nepozná. Často si jednu dlhú cestu od začiatku do konca delí spoločne niekoľko generácií. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "Nogle sommerfugle, som monarken, rejser tusindvis af kilometer for at tilbringe vinteren et varmere sted. De følger de samme ruter hvert år, selvom ingen enkelt sommerfugl kender vejen alene. Ofte deler flere generationer tilsammen én lang rejse fra start til slut. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "migration.webp",
         "migration_2.webp",
         "migration_3.webp"
-      ]
+      ],
+      "script_hi": "कुछ तितलियाँ, मोनार्क की तरह, गर्म स्थान पर सर्दियाँ बिताने के लिए हजारों किलोमीटर की यात्रा करती हैं। वे हर साल एक ही रास्ते पर चलते हैं, भले ही कोई भी तितली अकेले रास्ता नहीं जानती। अक्सर कई पीढ़ियाँ एक साथ शुरू से अंत तक एक लंबी यात्रा साझा करती हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Некоторые бабочки, как монарх, преодолевают тысячи километров, чтобы перезимовать в более теплом месте. Они каждый год следуют одними и теми же путями, хотя ни одна бабочка не знает пути в одиночку. Часто многие поколения вместе делят один долгий путь от начала до конца. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Algumas borboletas, como a monarca, viajam milhares de quilómetros para passar o inverno num local mais quente. Seguem os mesmos caminhos todos os anos, embora nenhuma borboleta conheça o caminho sozinha. Muitas vezes, muitas gerações juntas partilham uma longa jornada do início ao fim. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Cztery — jajo, gąsienica, poczwarka, motyl",
           "label_fi": "Neljä — muna, toukka, kotelo, perhonen",
           "label_sk": "Štyri — vajíčko, húsenica, kukla, motýľ",
-          "label_da": "Fire — æg, larve, puppe, sommerfugl"
+          "label_da": "Fire — æg, larve, puppe, sommerfugl",
+          "label_hi": "चार - अंडा, कैटरपिलर, क्रिसलिस, तितली",
+          "label_ru": "Четыре — яйцо, гусеница, куколка, бабочка.",
+          "label_pt": "Quatro – ovo, lagarta, crisálida, borboleta"
         },
         {
           "id": "two",
@@ -171,7 +192,10 @@
           "label_pl": "Dwa — jajo i motyl",
           "label_fi": "Kaksi — muna ja perhonen",
           "label_sk": "Dve — vajíčko a motýľ",
-          "label_da": "To — æg og sommerfugl"
+          "label_da": "To — æg og sommerfugl",
+          "label_hi": "दो - अंडा और तितली",
+          "label_ru": "Двое — яйцо и бабочка",
+          "label_pt": "Dois – ovo e borboleta"
         },
         {
           "id": "three",
@@ -187,9 +211,15 @@
           "label_pl": "Trzy — jajo, gąsienica, motyl",
           "label_fi": "Kolme — muna, toukka, perhonen",
           "label_sk": "Tri — vajíčko, húsenica, motýľ",
-          "label_da": "Tre — æg, larve, sommerfugl"
+          "label_da": "Tre — æg, larve, sommerfugl",
+          "label_hi": "तीन - अंडा, कैटरपिलर, तितली",
+          "label_ru": "Три — яйцо, гусеница, бабочка.",
+          "label_pt": "Três – ovo, lagarta, borboleta"
         }
-      ]
+      ],
+      "question_hi": "तितली के जीवन में कितनी अवस्थाएँ होती हैं?",
+      "question_ru": "Сколько этапов в жизни бабочки?",
+      "question_pt": "Quantas fases existem na vida de uma borboleta?"
     },
     {
       "id": "tongue",
@@ -222,7 +252,10 @@
           "label_pl": "Ssawka",
           "label_fi": "Imukärsä (proboskis)",
           "label_sk": "Cuciak (proboscis)",
-          "label_da": "En snabel"
+          "label_da": "En snabel",
+          "label_hi": "एक सूंड",
+          "label_ru": "Хоботок",
+          "label_pt": "Uma tromba"
         },
         {
           "id": "beak",
@@ -238,7 +271,10 @@
           "label_pl": "Dziób",
           "label_fi": "Nokka",
           "label_sk": "Zobák",
-          "label_da": "Et næb"
+          "label_da": "Et næb",
+          "label_hi": "एक चोंच",
+          "label_ru": "клюв",
+          "label_pt": "Um bico"
         },
         {
           "id": "whisker",
@@ -254,9 +290,15 @@
           "label_pl": "Wąs",
           "label_fi": "Viiksikarva",
           "label_sk": "Fúz",
-          "label_da": "En knurhår"
+          "label_da": "En knurhår",
+          "label_hi": "एक मूंछ",
+          "label_ru": "ус",
+          "label_pt": "Um bigode"
         }
-      ]
+      ],
+      "question_hi": "तितली की लम्बी मुड़ी हुई जीभ को क्या कहते हैं?",
+      "question_ru": "Как называется длинный скрученный язык бабочки?",
+      "question_pt": "Como se chama a longa língua enrolada de uma borboleta?"
     },
     {
       "id": "food",
@@ -289,7 +331,10 @@
           "label_pl": "Nektar",
           "label_fi": "Mettä",
           "label_sk": "Nektár",
-          "label_da": "Nektar"
+          "label_da": "Nektar",
+          "label_hi": "अमृत",
+          "label_ru": "Нектар",
+          "label_pt": "Néctar"
         },
         {
           "id": "water",
@@ -305,7 +350,10 @@
           "label_pl": "Zwykłą wodę",
           "label_fi": "Pelkkää vettä",
           "label_sk": "Čistú vodu",
-          "label_da": "Almindeligt vand"
+          "label_da": "Almindeligt vand",
+          "label_hi": "सादा पानी",
+          "label_ru": "Простая вода",
+          "label_pt": "Água pura"
         },
         {
           "id": "milk",
@@ -321,9 +369,17 @@
           "label_pl": "Mleko",
           "label_fi": "Maitoa",
           "label_sk": "Mlieko",
-          "label_da": "Mælk"
+          "label_da": "Mælk",
+          "label_hi": "दूध",
+          "label_ru": "Молоко",
+          "label_pt": "Leite"
         }
-      ]
+      ],
+      "question_hi": "अधिकांश तितलियाँ फूलों से क्या पीती हैं?",
+      "question_ru": "Что большинство бабочек пьют из цветов?",
+      "question_pt": "O que é que a maioria das borboletas bebe das flores?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

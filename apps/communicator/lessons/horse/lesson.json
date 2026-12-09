@@ -16,6 +16,9 @@
   "title_fi": "Hevoset",
   "title_sk": "Kone",
   "title_da": "Heste",
+  "title_hi": "घोड़े",
+  "title_ru": "Лошади",
+  "title_pt": "Cavalos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम घोड़ों के बारे में जानने जा रहे हैं। घोड़े बड़े, मजबूत और सुंदर जानवर हैं जो हजारों वर्षों से लोगों के साथ रहते हैं। वे अपनी गति, अपनी बुद्धिमत्ता और मनुष्यों के साथ घनिष्ठ संबंध के लिए प्रसिद्ध हैं।",
+      "script_ru": "Сегодня мы будем изучать лошадей. Лошади — большие, сильные и грациозные животные, которые тысячелетиями жили рядом с людьми. Они известны своей скоростью, интеллектом и тесной связью, которую они образуют с людьми.",
+      "script_pt": "Hoje vamos aprender sobre os cavalos. Os cavalos são animais grandes, fortes e graciosos que vivem ao lado das pessoas há milhares de anos. São famosos pela sua velocidade, inteligência e pelo vínculo estreito que formam com os humanos."
     },
     {
       "id": "wild_origin",
@@ -57,7 +63,10 @@
         "wild_origin.webp",
         "wild_origin_2.webp",
         "wild_origin_3.webp"
-      ]
+      ],
+      "script_hi": "घोड़े पहली बार लाखों साल पहले उत्तरी अमेरिका के जंगलों में दिखाई दिए थे। बहुत समय पहले वे छोटे जानवर थे, कुत्ते से बड़े नहीं, जो पेड़ों के बीच छिपे रहते थे। समय के साथ वे लंबे और तेजी से बढ़ते गए और दुनिया के विस्तृत घास के मैदानों में फैल गए।",
+      "script_ru": "Лошади впервые появились миллионы лет назад в лесах Северной Америки. Давным-давно это были маленькие животные, не крупнее собаки, которые прятались среди деревьев. Со временем они стали выше и быстрее и распространились по обширным лугам мира.",
+      "script_pt": "Os cavalos apareceram pela primeira vez há milhões de anos nas florestas da América do Norte. Há muito tempo eram pequenos animais, do tamanho de um cão, que se escondiam entre as árvores. Com o tempo, cresceram mais altos e mais rápidos e espalharam-se pelas vastas pastagens do mundo."
     },
     {
       "id": "domestication",
@@ -78,7 +87,10 @@
         "domestication.webp",
         "domestication_2.webp",
         "domestication_3.webp"
-      ]
+      ],
+      "script_hi": "लगभग छह हजार साल पहले, मध्य एशिया के विस्तृत मैदानों में रहने वाले लोगों ने जंगली घोड़ों को वश में करना शुरू किया। उन्होंने उन्हें खाना खिलाना, उनकी सवारी करना और उन्हें गाड़ियों में जोतना सीखा। यह एक बहुत बड़ा बदलाव था, क्योंकि घोड़ों ने इंसानों को पहले से कहीं अधिक दूर और तेजी से यात्रा करने में मदद की।",
+      "script_ru": "Около шести тысяч лет назад люди, жившие на широких равнинах Средней Азии, начали приручать диких лошадей. Их научили кормить, ездить на них и запрягать в повозки. Это было огромное изменение, потому что лошади помогли людям путешествовать дальше и быстрее, чем когда-либо прежде.",
+      "script_pt": "Há cerca de seis mil anos, as pessoas que viviam nas vastas planícies da Ásia Central começaram a domesticar cavalos selvagens. Aprenderam a alimentá-los, a montá-los e a atrelá-los a carroças. Esta foi uma grande mudança, porque os cavalos ajudaram os humanos a viajar mais longe e mais rápido do que nunca."
     },
     {
       "id": "body",
@@ -99,20 +111,23 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "घोड़े का शरीर शक्तिशाली होता है। इसके लंबे पैर और कठोर खुर इसे खुले मैदान में बहुत तेजी से दौड़ने देते हैं। इसकी बड़ी आंखें अपने सिर के चारों ओर लगभग हर तरफ देख सकती हैं, और इसके कान हर दिशा से आवाज़ पकड़ने के लिए मुड़ सकते हैं।",
+      "script_ru": "У лошади мощное тело. Длинные ноги и твердые копыта позволяют ему очень быстро бегать по открытой местности. Его большие глаза могут видеть почти все вокруг головы, а уши могут поворачиваться, чтобы улавливать звуки со всех сторон.",
+      "script_pt": "Um cavalo tem um corpo poderoso. As suas pernas longas e cascos duros permitem-lhe correr muito rápido em terreno aberto. Os seus grandes olhos conseguem ver quase todo o contorno da sua cabeça e as suas orelhas conseguem virar-se para captar sons de todas as direções."
     },
     {
       "id": "foal",
       "script_en": "A baby horse is called a foal. A newborn foal can stand and walk just a few hours after it is born, which is very rare in the animal world. The foal stays close to its mother and learns from the older horses in the herd.",
       "script_de": "Ein junges Pferd nennt man Fohlen. Ein neugeborenes Fohlen kann schon wenige Stunden nach der Geburt stehen und laufen, was im Tierreich sehr selten ist. Das Fohlen bleibt nah bei seiner Mutter und lernt von den älteren Pferden in der Herde.",
-      "script_it": "Un cavallo appena nato si chiama puledro. Un puledro è già in piedi e cammina poche ore dopo essere nato, cosa molto rara nel mondo animale. Il puledro resta vicino alla madre e impara dai cavalli più grandi del branco.",
+      "script_it": "I piccoli di cavallo si chiamano puledri. Un puledro è già in piedi e cammina poche ore dopo essere nato, cosa molto rara nel mondo animale. Il puledro resta vicino alla madre e impara dai cavalli più grandi del branco.",
       "script_fr": "Un bébé cheval s’appelle un poulain. Un poulain qui vient de naître peut se tenir debout et marcher quelques heures seulement après sa naissance, ce qui est très rare chez les animaux. Le poulain reste près de sa mère et apprend des chevaux plus âgés du troupeau.",
       "script_es": "Un caballo bebé se llama potro. Un potro recién nacido puede ponerse de pie y caminar pocas horas después de nacer, lo cual es muy raro en el mundo animal. El potro se queda cerca de su madre y aprende de los caballos mayores de la manada.",
       "script_hr": "Mladunče konja zove se ždrijebe. Novorođeno ždrijebe može stajati i hodati već nekoliko sati nakon rođenja, što je vrlo rijetko u životinjskom svijetu. Ždrijebe ostaje uz majku i uči od starijih konja u krdu.",
-      "script_bs": "Mladi konj se zove ždrijebe. Novorođeno ždrijebe može stajati i hodati već nekoliko sati nakon rođenja, što je vrlo rijetko u životinjskom svijetu. Ždrijebe ostaje s majkom i uči od starijih konja u stadu.",
-      "script_sr": "Mlad konj se zove ždrebe. Novorođeno ždrebe može da stoji i hoda već nekoliko sati nakon rođenja, što je veoma retko u životinjskom svetu. Ždrebe ostaje sa svojom majkom i uči od starijih konja u stadu.",
+      "script_bs": "Mladunče konja zove se ždrijebe. Novorođeno ždrijebe može stajati i hodati već nekoliko sati nakon rođenja, što je vrlo rijetko u životinjskom svijetu. Ždrijebe ostaje s majkom i uči od starijih konja u stadu.",
+      "script_sr": "Mladunče konja zove se ždrebe. Novorođeno ždrebe može da stoji i hoda već nekoliko sati nakon rođenja, što je veoma retko u životinjskom svetu. Ždrebe ostaje sa svojom majkom i uči od starijih konja u stadu.",
       "script_cs": "Mládě koně se jmenuje hříbě. Novorozené hříbě dokáže stát a chodit už několik hodin po narození, což je v živočišné říši velmi vzácné. Hříbě zůstává blízko své matky a učí se od starších koní ve stádě.",
-      "script_pl": "Małe konia nazywa się źrebakiem. Nowo narodzony źrebak potrafi stać i chodzić już kilka godzin po przyjściu na świat, co w świecie zwierząt jest bardzo rzadkie. Źrebak trzyma się blisko matki i uczy się od starszych koni w stadzie.",
+      "script_pl": "Młode konia nazywa się źrebięciem. Nowo narodzony źrebak potrafi stać i chodzić już kilka godzin po przyjściu na świat, co w świecie zwierząt jest bardzo rzadkie. Źrebak trzyma się blisko matki i uczy się od starszych koni w stadzie.",
       "script_fi": "Hevosen poikasta sanotaan varsaksi. Vastasyntynyt varsa pystyy seisomaan ja kävelemään jo muutaman tunnin ikäisenä, mikä on eläinmaailmassa hyvin harvinaista. Varsa pysyy emonsa lähellä ja oppii laumansa vanhemmilta hevosilta.",
       "script_sk": "Mláďa koňa sa volá žriebä. Novonarodené žriebä dokáže stáť a chodiť už pár hodín po narodení, čo je v živočíšnej ríši veľmi zriedkavé. Žriebä zostáva blízko matky a učí sa od starších koní v stáde.",
       "script_da": "En babyhest kaldes et føl. Et nyfødt føl kan stå op og gå allerede få timer efter, det er født, hvilket er meget sjældent i dyreverdenen. Føllet bliver tæt på sin mor og lærer af de ældre heste i flokken.",
@@ -120,7 +135,10 @@
         "foal.webp",
         "foal_2.webp",
         "foal_3.webp"
-      ]
+      ],
+      "script_hi": "घोड़े के बच्चे को बछेड़ा कहते हैं। एक नवजात शिशु पैदा होने के कुछ ही घंटों बाद खड़ा हो सकता है और चल सकता है, जो कि पशु जगत में बहुत दुर्लभ है। बछेड़ा अपनी माँ के करीब रहता है और झुंड के बड़े घोड़ों से सीखता है।",
+      "script_ru": "Детёныша лошади называют жеребёнком. Новорожденный жеребенок уже через несколько часов после рождения может стоять и ходить, что является большой редкостью в животном мире. Жеребенок остается рядом со своей матерью и учится у старших лошадей в табуне.",
+      "script_pt": "Um cavalo bebé é chamado de potro. Um poldro recém-nascido consegue manter-se de pé e andar poucas horas depois de nascer, o que é muito raro no mundo animal. O poldro fica perto da mãe e aprende com os cavalos mais velhos da manada."
     },
     {
       "id": "lifespan",
@@ -141,7 +159,10 @@
         "lifespan.webp",
         "lifespan_2.webp",
         "lifespan_3.webp"
-      ]
+      ],
+      "script_hi": "अधिकांश घोड़े लगभग पच्चीस से तीस साल तक जीवित रहते हैं। वे जल्दी बड़े हो जाते हैं, मध्य आयु में मजबूत और सक्रिय होते हैं, और जैसे-जैसे बड़े होते हैं वे सौम्य और शांत हो जाते हैं। अच्छी तरह से देखभाल किया जाने वाला घोड़ा बहुत लंबे समय तक स्वस्थ और खुश रह सकता है।",
+      "script_ru": "Большинство лошадей живут от двадцати пяти до тридцати лет. Они быстро взрослеют, в среднем возрасте становятся сильными и активными, а с возрастом становятся мягче и спокойнее. Лошадь, за которой хорошо ухаживают, может оставаться здоровой и счастливой очень долгое время.",
+      "script_pt": "A maioria dos cavalos vive cerca de vinte e cinco a trinta anos. Crescem rapidamente, são fortes e ativos na meia-idade e tornam-se mais gentis e calmos à medida que envelhecem. Um cavalo bem cuidado pode manter-se saudável e feliz durante muito tempo."
     },
     {
       "id": "modern_life",
@@ -162,7 +183,10 @@
         "modern_life.webp",
         "modern_life_2.webp",
         "modern_life_3.webp"
-      ]
+      ],
+      "script_hi": "अधिकांश इतिहास में, घोड़ों ने लोगों को खेती करने, यात्रा करने और यहाँ तक कि युद्ध में जाने में भी मदद की है। आज कई घोड़े साथी, खेल भागीदार और सहायक हैं। वे दौड़ते हैं, कूदते हैं और नृत्य करते हैं, और वे उन लोगों के लिए खुशी लाते हैं जो उनकी देखभाल करते हैं।",
+      "script_ru": "На протяжении большей части истории лошади помогали людям заниматься сельским хозяйством, путешествовать и даже идти на войну. Сегодня многие лошади являются компаньонами, партнерами по спорту и помощниками. Они бегают, прыгают и танцуют и приносят радость людям, которые о них заботятся.",
+      "script_pt": "Durante a maior parte da história, os cavalos ajudaram as pessoas a cultivar, a viajar e até a ir para a guerra. Hoje muitos cavalos são companheiros, parceiros desportivos e ajudantes. Correm, saltam e dançam e trazem alegria às pessoas que cuidam deles."
     }
   ],
   "quiz": [
@@ -197,7 +221,10 @@
           "label_pl": "Ameryka Północna",
           "label_fi": "Pohjois-Amerikka",
           "label_sk": "Severná Amerika",
-          "label_da": "Nordamerika"
+          "label_da": "Nordamerika",
+          "label_hi": "उत्तरी अमेरिका",
+          "label_ru": "Северная Америка",
+          "label_pt": "América do Norte"
         },
         {
           "id": "africa",
@@ -213,7 +240,10 @@
           "label_pl": "Afryka",
           "label_fi": "Afrikka",
           "label_sk": "Afrika",
-          "label_da": "Afrika"
+          "label_da": "Afrika",
+          "label_hi": "अफ़्रीका",
+          "label_ru": "Африка",
+          "label_pt": "África"
         },
         {
           "id": "australia",
@@ -229,9 +259,15 @@
           "label_pl": "Australia",
           "label_fi": "Australia",
           "label_sk": "Austrália",
-          "label_da": "Australien"
+          "label_da": "Australien",
+          "label_hi": "ऑस्ट्रेलिया",
+          "label_ru": "Австралия",
+          "label_pt": "Austrália"
         }
-      ]
+      ],
+      "question_hi": "घोड़े सबसे पहले कहाँ दिखाई दिए?",
+      "question_ru": "Где впервые появились лошади?",
+      "question_pt": "Onde é que os cavalos apareceram pela primeira vez?"
     },
     {
       "id": "domestication",
@@ -264,7 +300,10 @@
           "label_pl": "Około 6 000 lat temu",
           "label_fi": "Noin 6 000 vuotta sitten",
           "label_sk": "Asi pred 6 000 rokmi",
-          "label_da": "For omkring 6.000 år siden"
+          "label_da": "For omkring 6.000 år siden",
+          "label_hi": "लगभग 6,000 वर्ष पूर्व",
+          "label_ru": "Около 6000 лет назад",
+          "label_pt": "Há cerca de 6.000 anos"
         },
         {
           "id": "one_hundred",
@@ -280,7 +319,10 @@
           "label_pl": "Około 100 lat temu",
           "label_fi": "Noin 100 vuotta sitten",
           "label_sk": "Asi pred 100 rokmi",
-          "label_da": "For omkring 100 år siden"
+          "label_da": "For omkring 100 år siden",
+          "label_hi": "लगभग 100 साल पहले",
+          "label_ru": "Около 100 лет назад",
+          "label_pt": "Há cerca de 100 anos"
         },
         {
           "id": "five_hundred_thousand",
@@ -296,9 +338,15 @@
           "label_pl": "Około 500 000 lat temu",
           "label_fi": "Noin 500 000 vuotta sitten",
           "label_sk": "Asi pred 500 000 rokmi",
-          "label_da": "For omkring 500.000 år siden"
+          "label_da": "For omkring 500.000 år siden",
+          "label_hi": "लगभग 500,000 वर्ष पूर्व",
+          "label_ru": "Около 500 000 лет назад",
+          "label_pt": "Há cerca de 500.000 anos"
         }
-      ]
+      ],
+      "question_hi": "लगभग कितने समय पहले लोगों ने जंगली घोड़ों को वश में करना शुरू किया था?",
+      "question_ru": "Как давно люди начали приручать диких лошадей?",
+      "question_pt": "Há quanto tempo as pessoas começaram a domesticar cavalos selvagens?"
     },
     {
       "id": "foal",
@@ -308,8 +356,8 @@
       "question_fr": "Comment appelle-t-on un bébé cheval ?",
       "question_es": "¿Cómo se llama una cría de caballo?",
       "question_hr": "Kako se zove mladunče konja?",
-      "question_bs": "Kako se zove mladi konj?",
-      "question_sr": "Kako se zove mladi konj?",
+      "question_bs": "Kako se zove mladunče konja?",
+      "question_sr": "Kako se zove mladunče konja?",
       "question_cs": "Jak se říká mláděti koně?",
       "question_pl": "Jak nazywa się małe konia?",
       "question_fi": "Mikä on hevosen poikasen nimi?",
@@ -331,7 +379,10 @@
           "label_pl": "Źrebak",
           "label_fi": "Varsa",
           "label_sk": "Žriebä",
-          "label_da": "Føl"
+          "label_da": "Føl",
+          "label_hi": "घोड़े का बच्चा",
+          "label_ru": "жеребенок",
+          "label_pt": "Potro"
         },
         {
           "id": "calf",
@@ -347,7 +398,10 @@
           "label_pl": "Cielę",
           "label_fi": "Vasikka",
           "label_sk": "Teľa",
-          "label_da": "Kalv"
+          "label_da": "Kalv",
+          "label_hi": "बछड़ा",
+          "label_ru": "Теленок",
+          "label_pt": "Vitelo"
         },
         {
           "id": "cub",
@@ -363,9 +417,15 @@
           "label_pl": "Młode (drapieżnika)",
           "label_fi": "Pentu (peto)",
           "label_sk": "Mláďa (šelmy)",
-          "label_da": "Unge (rovdyr)"
+          "label_da": "Unge (rovdyr)",
+          "label_hi": "शावक",
+          "label_ru": "Детёныш",
+          "label_pt": "Filhote"
         }
-      ]
+      ],
+      "question_hi": "घोड़े के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как называется маленькая лошадка?",
+      "question_pt": "Como se chama um cavalo bebé?"
     },
     {
       "id": "lifespan",
@@ -398,7 +458,10 @@
           "label_pl": "Około 25–30 lat",
           "label_fi": "Noin 25–30 vuotta",
           "label_sk": "Približne 25–30 rokov",
-          "label_da": "Omkring 25–30 år"
+          "label_da": "Omkring 25–30 år",
+          "label_hi": "लगभग 25-30 वर्ष",
+          "label_ru": "Около 25–30 лет",
+          "label_pt": "Cerca dos 25-30 anos"
         },
         {
           "id": "five",
@@ -414,7 +477,10 @@
           "label_pl": "Około 5 lat",
           "label_fi": "Noin 5 vuotta",
           "label_sk": "Približne 5 rokov",
-          "label_da": "Omkring 5 år"
+          "label_da": "Omkring 5 år",
+          "label_hi": "लगभग 5 साल",
+          "label_ru": "Около 5 лет",
+          "label_pt": "Cerca de 5 anos"
         },
         {
           "id": "one_hundred",
@@ -430,9 +496,17 @@
           "label_pl": "Około 100 lat",
           "label_fi": "Noin 100 vuotta",
           "label_sk": "Približne 100 rokov",
-          "label_da": "Omkring 100 år"
+          "label_da": "Omkring 100 år",
+          "label_hi": "लगभग 100 वर्ष",
+          "label_ru": "Около 100 лет",
+          "label_pt": "Cerca de 100 anos"
         }
-      ]
+      ],
+      "question_hi": "अधिकांश घोड़े कितने समय तक जीवित रहते हैं?",
+      "question_ru": "Сколько живут большинство лошадей?",
+      "question_pt": "Quanto tempo vive a maioria dos cavalos?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

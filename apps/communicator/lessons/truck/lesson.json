@@ -16,6 +16,9 @@
   "title_fi": "Kuorma-autot",
   "title_sk": "Nákladné autá",
   "title_da": "Lastbiler",
+  "title_hi": "ट्रक",
+  "title_ru": "Грузовики",
+  "title_pt": "Camiões",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम ट्रकों के बारे में जानने जा रहे हैं। ट्रक एक बड़ा वाहन है जो सामान को एक स्थान से दूसरे स्थान तक ले जाता है। ट्रक दुकानों और घरों में भोजन, फर्नीचर और कई अन्य चीजें लाते हैं।",
+      "script_ru": "Сегодня мы будем изучать грузовики. Грузовик – это большое транспортное средство, которое перевозит грузы с места на место. Грузовики доставляют еду, мебель и многое другое в магазины и дома.",
+      "script_pt": "Hoje vamos aprender sobre os camiões. Um camião é um veículo de grandes dimensões que transporta mercadorias de um lugar para outro. Os camiões trazem alimentos, móveis e muitas outras coisas para as lojas e para as casas."
     },
     {
       "id": "parts",
@@ -57,7 +63,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "ट्रक में आमतौर पर एक कैब होती है जहां ड्राइवर बैठता है और उसके पीछे एक ट्रेलर या कार्गो बॉक्स होता है। बड़े पहिये इसे भारी भार उठाने में मदद करते हैं। कुछ ट्रकों में बॉक्स की जगह क्रेन या टैंक होता है।",
+      "script_ru": "Грузовик обычно имеет кабину, в которой сидит водитель, и прицеп или грузовой ящик позади нее. Большие колеса помогают ему переносить тяжелые грузы. У некоторых грузовиков вместо кузова имеется кран или цистерна.",
+      "script_pt": "Um camião tem normalmente uma cabine onde o condutor se senta e um reboque ou caixa de carga atrás dela. As rodas grandes ajudam a transportar cargas pesadas. Alguns camiões possuem uma grua ou tanque em vez de uma caixa."
     },
     {
       "id": "delivery",
@@ -78,7 +87,10 @@
         "delivery.webp",
         "delivery_2.webp",
         "delivery_3.webp"
-      ]
+      ],
+      "script_hi": "ट्रक गोदामों और दुकानों पर सामान चढ़ाते और उतारते हैं। भारी बक्सों को ले जाने के लिए श्रमिक रैंप, ट्रॉली और फोर्कलिफ्ट का उपयोग करते हैं। मार्गों की योजना बनाने से ट्रकों को समय पर सामान पहुंचाने और कम ईंधन का उपयोग करने में मदद मिलती है।",
+      "script_ru": "Грузовики загружаются и разгружаются на складах и в магазинах. Для перемещения тяжелых коробок рабочие используют пандусы, тележки и вилочные погрузчики. Планирование маршрутов помогает грузовым автомобилям доставлять товары вовремя и расходовать меньше топлива.",
+      "script_pt": "Os camiões carregam e descarregam em armazéns e lojas. Os trabalhadores utilizam rampas, carrinhos e empilhadores para movimentar caixas pesadas. O planeamento de rotas ajuda os camiões a entregar as mercadorias a tempo e a utilizar menos combustível."
     },
     {
       "id": "safety",
@@ -99,7 +111,10 @@
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "ट्रक कारों की तुलना में बहुत बड़े होते हैं, इसलिए ड्राइवरों को मुड़ने और रुकने के लिए अतिरिक्त जगह की आवश्यकता होती है। अन्य सड़क उपयोगकर्ताओं को ट्रक के ब्लाइंड स्पॉट से दूर रहना चाहिए। सुरक्षित ड्राइविंग और नियमित जांच सड़क पर चलने वाले सभी लोगों को सुरक्षित रखती है।",
+      "script_ru": "Грузовики намного больше легковых автомобилей, поэтому водителям нужно больше места, чтобы развернуться и остановиться. Другим участникам дорожного движения следует держаться подальше от «слепых зон» грузовика. Безопасное вождение и регулярные проверки повышают безопасность всех участников дорожного движения.",
+      "script_pt": "Os camiões são muito maiores do que os carros, por isso os condutores precisam de espaço extra para virar e parar. Os outros utentes da estrada devem manter-se afastados dos ângulos mortos dos camiões. A condução segura e as verificações regulares mantêm todos os que se encontram na estrada mais seguros."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज इंजीनियर स्वच्छ इलेक्ट्रिक ट्रक बना रहे हैं। वे शांत होते हैं और कम प्रदूषण पैदा करते हैं। नई तकनीक के साथ भी, दुनिया भर में माल की आवाजाही में ट्रक एक महत्वपूर्ण हिस्सा बने हुए हैं।",
+      "script_ru": "Сегодня инженеры создают более чистые электрические грузовики. Они тише и производят меньше загрязнения. Даже несмотря на появление новых технологий, грузовики остаются важной частью мирового перемещения товаров.",
+      "script_pt": "Hoje, os engenheiros estão a construir camiões elétricos mais limpos. São mais silenciosos e produzem menos poluição. Mesmo com as novas tecnologias, os camiões continuam a ser uma parte importante da forma como o mundo transporta mercadorias."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Towary i ładunki",
           "label_fi": "Tavaroita ja lastia",
           "label_sk": "Tovar a náklad",
-          "label_da": "Varer og gods"
+          "label_da": "Varer og gods",
+          "label_hi": "माल और कार्गो",
+          "label_ru": "Товары и грузы",
+          "label_pt": "Bens e carga"
         },
         {
           "id": "only people",
@@ -171,7 +192,10 @@
           "label_pl": "Tylko ludzi",
           "label_fi": "Vain ihmisiä",
           "label_sk": "Len ľudí",
-          "label_da": "Kun mennesker"
+          "label_da": "Kun mennesker",
+          "label_hi": "केवल लोग",
+          "label_ru": "Только люди",
+          "label_pt": "Somente pessoas"
         },
         {
           "id": "water",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko wodę",
           "label_fi": "Vain vettä",
           "label_sk": "Len vodu",
-          "label_da": "Kun vand"
+          "label_da": "Kun vand",
+          "label_hi": "केवल पानी",
+          "label_ru": "Только вода",
+          "label_pt": "Apenas água"
         }
-      ]
+      ],
+      "question_hi": "ट्रक मुख्य रूप से क्या ले जाते हैं?",
+      "question_ru": "Что в основном перевозят грузовики?",
+      "question_pt": "O que carregam principalmente os camiões?"
     },
     {
       "id": "cab",
@@ -222,7 +252,10 @@
           "label_pl": "W kabinie",
           "label_fi": "Ohjaamossa",
           "label_sk": "V kabíne",
-          "label_da": "I førerhuset"
+          "label_da": "I førerhuset",
+          "label_hi": "कैब में",
+          "label_ru": "В кабине",
+          "label_pt": "Na cabine"
         },
         {
           "id": "trailer",
@@ -238,7 +271,10 @@
           "label_pl": "W przyczepie",
           "label_fi": "Perävaunussa",
           "label_sk": "V prívese",
-          "label_da": "I traileren"
+          "label_da": "I traileren",
+          "label_hi": "ट्रेलर में",
+          "label_ru": "В трейлере",
+          "label_pt": "No trailer"
         },
         {
           "id": "wheel",
@@ -254,9 +290,15 @@
           "label_pl": "Na kole",
           "label_fi": "Pyörän päällä",
           "label_sk": "Na kolese",
-          "label_da": "På hjulet"
+          "label_da": "På hjulet",
+          "label_hi": "पहिये पर",
+          "label_ru": "На колесе",
+          "label_pt": "Na roda"
         }
-      ]
+      ],
+      "question_hi": "ट्रक ड्राइवर कहाँ बैठता है?",
+      "question_ru": "Где сидит водитель грузовика?",
+      "question_pt": "Onde fica o camionista?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Ciężarówki są duże i potrzebują miejsca do zatrzymania",
           "label_fi": "Kuorma-autot ovat suuria ja tarvitsevat tilaa pysähtyä",
           "label_sk": "Nákladné autá sú veľké a potrebujú priestor na zastavenie",
-          "label_da": "Lastbiler er store og har brug for plads til at stoppe"
+          "label_da": "Lastbiler er store og har brug for plads til at stoppe",
+          "label_hi": "ट्रक बड़े होते हैं और उन्हें रुकने के लिए जगह की आवश्यकता होती है",
+          "label_ru": "Грузовики большие, и им нужно место, чтобы остановиться",
+          "label_pt": "Os camiões são grandes e precisam de espaço para parar"
         },
         {
           "id": "fast",
@@ -305,7 +350,10 @@
           "label_pl": "Ciężarówki są zawsze szybsze",
           "label_fi": "Kuorma-autot ovat aina nopeampia",
           "label_sk": "Nákladné autá sú vždy rýchlejšie",
-          "label_da": "Lastbiler er altid hurtigere"
+          "label_da": "Lastbiler er altid hurtigere",
+          "label_hi": "ट्रक हमेशा तेज़ होते हैं",
+          "label_ru": "Грузовики всегда быстрее",
+          "label_pt": "Os camiões são sempre mais rápidos"
         },
         {
           "id": "small",
@@ -321,9 +369,17 @@
           "label_pl": "Ciężarówki są bardzo małe",
           "label_fi": "Kuorma-autot ovat hyvin pieniä",
           "label_sk": "Nákladné autá sú veľmi malé",
-          "label_da": "Lastbiler er meget små"
+          "label_da": "Lastbiler er meget små",
+          "label_hi": "ट्रक बहुत छोटे हैं",
+          "label_ru": "Грузовики очень маленькие",
+          "label_pt": "Os camiões são muito pequenos"
         }
-      ]
+      ],
+      "question_hi": "कारों को ट्रकों को अतिरिक्त जगह क्यों देनी चाहिए?",
+      "question_ru": "Почему автомобили должны давать грузовикам дополнительное пространство?",
+      "question_pt": "Porque é que os carros deveriam dar espaço extra aos camiões?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

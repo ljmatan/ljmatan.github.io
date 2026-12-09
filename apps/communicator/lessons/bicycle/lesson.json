@@ -16,6 +16,9 @@
   "title_fi": "Polkupyörät",
   "title_sk": "Bicykle",
   "title_da": "Cykler",
+  "title_hi": "साइकिलें",
+  "title_ru": "Велосипеды",
+  "title_pt": "Bicicletas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम साइकिल के बारे में जानने जा रहे हैं। साइकिल में दो पहिये, एक फ्रेम और पैडल होते हैं। लोग यात्रा करने, व्यायाम करने और मौज-मस्ती करने के लिए साइकिल चलाते हैं।",
+      "script_ru": "Сегодня мы будем изучать велосипеды. Велосипед имеет два колеса, раму и педали. Люди ездят на велосипедах, чтобы путешествовать, заниматься спортом и развлекаться.",
+      "script_pt": "Hoje vamos aprender sobre as bicicletas. Uma bicicleta tem duas rodas, um quadro e pedais. As pessoas andam de bicicleta para viajar, fazer exercício e divertir-se."
     },
     {
       "id": "history",
@@ -57,28 +63,34 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "शुरुआती साइकिलें आज की बाइकों से बहुत अलग दिखती थीं। कुछ में एक बड़ा अगला पहिया और एक छोटा पिछला पहिया था। बाद में, दो बराबर पहियों और एक चेन वाली सुरक्षा साइकिल लोकप्रिय हो गई।",
+      "script_ru": "Ранние велосипеды сильно отличались от сегодняшних. У некоторых было одно огромное переднее колесо и крошечное заднее. Позже стал популярен безопасный велосипед с двумя равными колесами и цепью.",
+      "script_pt": "As primeiras bicicletas pareciam muito diferentes das bicicletas de hoje. Alguns tinham uma roda dianteira enorme e uma roda traseira minúscula. Mais tarde, popularizou-se a bicicleta de segurança com duas rodas iguais e corrente."
     },
     {
       "id": "parts",
-      "script_en": "When you push the pedals, a chain turns the back wheel. Hand brakes squeeze the wheel rims to slow the bicycle down. A helmet protects the rider's head, and lights help others see the bike at night.",
-      "script_de": "Wenn Sie in die Pedale treten, dreht eine Kette das Hinterrad. Handbremsen drücken die Felgen zusammen, um das Fahrrad abzubremsen. Ein Helm schützt den Kopf des Fahrers und Lichter helfen anderen, das Fahrrad nachts zu sehen.",
-      "script_it": "Quando si spingono i pedali, una catena fa girare la ruota posteriore. I freni a mano stringono i cerchioni per rallentare la bicicletta. Un casco protegge la testa del ciclista e le luci aiutano gli altri a vedere la bici di notte.",
-      "script_fr": "Lorsque vous appuyez sur les pédales, une chaîne fait tourner la roue arrière. Les freins à main serrent les jantes pour ralentir le vélo. Un casque protège la tête du cycliste et des lumières aident les autres à voir le vélo la nuit.",
-      "script_es": "Cuando pisas los pedales, una cadena hace girar la rueda trasera. Los frenos de mano aprietan las llantas de las ruedas para reducir la velocidad de la bicicleta. Un casco protege la cabeza del ciclista y las luces ayudan a otros a ver la bicicleta por la noche.",
-      "script_hr": "Kada pritisnete pedale, lanac okreće stražnji kotač. Ručne kočnice stišću naplatke kako bi usporile bicikl. Kaciga štiti glavu vozača, a svjetla pomažu drugima da vide motocikl noću.",
-      "script_bs": "Kada pritisnete pedale, lanac okreće zadnji točak. Ručne kočnice stišću felge kako bi usporile bicikl. Kaciga štiti glavu vozača, a svjetla pomažu drugima da vide motocikl noću.",
-      "script_sr": "Kada pritisnete pedale, lanac okreće zadnji točak. Ručne kočnice stišću felge kako bi usporile bicikl. Kaciga štiti glavu vozača, a svetla pomažu drugima da vide motocikl noću.",
-      "script_cs": "Když sešlápnete pedály, řetěz otočí zadní kolo. Ruční brzdy stlačují ráfky kol a zpomalují kolo. Přilba chrání hlavu jezdce a světla pomáhají ostatním vidět kolo v noci.",
-      "script_pl": "Po naciśnięciu pedałów łańcuch obraca tylne koło. Hamulce ręczne ściskają obręcze kół, aby spowolnić rower. Kask chroni głowę rowerzysty, a światła pomagają innym widzieć rower w nocy.",
-      "script_fi": "Kun painat polkimia, ketju kääntää takapyörää. Käsijarrut puristavat pyörän vanteita hidastaen polkupyörää. Kypärä suojaa ajajan päätä ja valot auttavat muita näkemään pyörän yöllä.",
-      "script_sk": "Keď stlačíte pedále, reťaz otáča zadné koleso. Ručné brzdy stláčajú ráfiky kolies, aby spomalili bicykel. Prilba chráni hlavu jazdca a svetlá pomáhajú ostatným vidieť bicykel v noci.",
-      "script_da": "Når du trykker på pedalerne, drejer en kæde baghjulet. Håndbremser klemmer hjulfælgene for at bremse cyklen. En hjelm beskytter rytterens hoved, og lys hjælper andre med at se cyklen om natten.",
+      "script_en": "When you push the pedals, a chain turns the back wheel. Hand brakes squeeze the wheel rims to slow the bicycle down. A helmet protects the rider's head, and lights help others see the bike at night. Always wear a helmet when you ride.",
+      "script_de": "Wenn Sie in die Pedale treten, dreht eine Kette das Hinterrad. Handbremsen drücken die Felgen zusammen, um das Fahrrad abzubremsen. Ein Helm schützt den Kopf des Fahrers und Lichter helfen anderen, das Fahrrad nachts zu sehen. Trage beim Fahren immer einen Helm.",
+      "script_it": "Quando si spingono i pedali, una catena fa girare la ruota posteriore. I freni a mano stringono i cerchioni per rallentare la bicicletta. Un casco protegge la testa del ciclista e le luci aiutano gli altri a vedere la bici di notte. Indossa sempre un casco quando vai in bicicletta.",
+      "script_fr": "Lorsque vous appuyez sur les pédales, une chaîne fait tourner la roue arrière. Les freins à main serrent les jantes pour ralentir le vélo. Un casque protège la tête du cycliste et des lumières aident les autres à voir le vélo la nuit. Porte toujours un casque quand tu fais du vélo.",
+      "script_es": "Cuando pisas los pedales, una cadena hace girar la rueda trasera. Los frenos de mano aprietan las llantas de las ruedas para reducir la velocidad de la bicicleta. Un casco protege la cabeza del ciclista y las luces ayudan a otros a ver la bicicleta por la noche. Lleva siempre un casco cuando montes.",
+      "script_hr": "Kada pritisnete pedale, lanac okreće stražnji kotač. Ručne kočnice stišću naplatke kako bi usporile bicikl. Kaciga štiti glavu vozača, a svjetla pomažu drugima da vide bicikl noću. Uvijek nosi kacigu kad voziš.",
+      "script_bs": "Kada pritisnete pedale, lanac okreće zadnji točak. Ručne kočnice stišću naplatke kako bi usporile bicikl. Kaciga štiti glavu vozača, a svjetla pomažu drugima da vide bicikl noću. Uvijek nosi kacigu kada voziš.",
+      "script_sr": "Kada pritisnete pedale, lanac okreće zadnji točak. Ručne kočnice stišću naplatke kako bi usporile bicikl. Kaciga štiti glavu vozača, a svetla pomažu drugima da vide bicikl noću. Uvek nosi kacigu kada voziš.",
+      "script_cs": "Když sešlápnete pedály, řetěz otočí zadní kolo. Ruční brzdy stlačují ráfky kol a zpomalují kolo. Přilba chrání hlavu jezdce a světla pomáhají ostatním vidět kolo v noci. Při jízdě vždy noste helmu.",
+      "script_pl": "Po naciśnięciu pedałów łańcuch obraca tylne koło. Hamulce ręczne ściskają obręcze kół, aby spowolnić rower. Kask chroni głowę rowerzysty, a światła pomagają innym widzieć rower w nocy. Zawsze noś kask, gdy jedziesz.",
+      "script_fi": "Kun painat polkimia, ketju kääntää takapyörää. Käsijarrut puristavat pyörän vanteita hidastaen polkupyörää. Kypärä suojaa ajajan päätä ja valot auttavat muita näkemään pyörän yöllä. Käytä aina kypärää ajaessasi.",
+      "script_sk": "Keď stlačíte pedále, reťaz otáča zadné koleso. Ručné brzdy stláčajú ráfiky kolies, aby spomalili bicykel. Prilba chráni hlavu jazdca a svetlá pomáhajú ostatným vidieť bicykel v noci. Pri jazde vždy noste prilbu.",
+      "script_da": "Når du trykker på pedalerne, drejer en kæde baghjulet. Håndbremser klemmer hjulfælgene for at bremse cyklen. En hjelm beskytter rytterens hoved, og lys hjælper andre med at se cyklen om natten. Bær altid hjelm, når du cykler.",
       "images": [
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "जब आप पैडल दबाते हैं, तो एक चेन पिछले पहिये को घुमाती है। साइकिल की गति धीमी करने के लिए हैंड ब्रेक पहिए के रिम को दबाते हैं। हेलमेट सवार के सिर की रक्षा करता है, और रोशनी रात में दूसरों को बाइक देखने में मदद करती है। जब भी सवारी करें, हमेशा हेलमेट पहनें।",
+      "script_ru": "Когда вы нажимаете на педали, цепь поворачивает заднее колесо. Ручные тормоза сжимают обода колес, замедляя велосипед. Шлем защищает голову гонщика, а фонари помогают другим видеть мотоцикл ночью. Всегда надевай шлем, когда едешь.",
+      "script_pt": "Quando pressiona os pedais, uma corrente faz girar a roda traseira. Os travões de mão apertam os aros das rodas para abrandar a bicicleta. Um capacete protege a cabeça do condutor e as luzes ajudam outras pessoas a ver a bicicleta à noite. Usa sempre um capacete quando andares."
     },
     {
       "id": "learn",
@@ -99,7 +111,10 @@
         "learn.webp",
         "learn_2.webp",
         "learn_3.webp"
-      ]
+      ],
+      "script_hi": "साइकिल चलाना सीखने के लिए अभ्यास की आवश्यकता होती है। सबसे पहले, सवार प्रशिक्षण पहियों या बैलेंस बाइक का उपयोग करते हैं। धैर्य और एक सुरक्षित शांत जगह के साथ, अधिकांश लोग संतुलन बनाना और चलाना सीखते हैं।",
+      "script_ru": "Обучение езде на велосипеде требует практики. Сначала гонщики используют тренировочные колеса или беговел. При наличии терпения и безопасного тихого места большинство людей учатся балансировать и управлять автомобилем.",
+      "script_pt": "Aprender a andar de bicicleta requer prática. No início, os ciclistas utilizam rodinhas ou uma bicicleta de equilíbrio. Com paciência e um lugar seguro e tranquilo, a maioria das pessoas aprende a equilibrar-se e a conduzir."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज साइकिलें घूमने-फिरने का एक स्वस्थ, कम लागत वाला तरीका है। वे कम जगह लेते हैं और उन्हें ईंधन की आवश्यकता नहीं होती है। कई शहर सुरक्षित बाइक लेन जोड़ रहे हैं ताकि अधिक लोग सवारी कर सकें।",
+      "script_ru": "Сегодня велосипеды — это здоровый и недорогой способ передвижения. Они занимают мало места и не нуждаются в топливе. Во многих городах добавляют безопасные велосипедные дорожки, чтобы больше людей могли ездить.",
+      "script_pt": "Hoje as bicicletas são uma forma saudável e de baixo custo de se deslocar. Ocupam pouco espaço e não necessitam de combustível. Muitas cidades estão a adicionar ciclovias seguras para que mais pessoas possam pedalar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "three",
@@ -171,7 +192,10 @@
           "label_pl": "Trzy",
           "label_fi": "Kolme",
           "label_sk": "Tri",
-          "label_da": "Tre"
+          "label_da": "Tre",
+          "label_hi": "तीन",
+          "label_ru": "Три",
+          "label_pt": "Três"
         },
         {
           "id": "four",
@@ -179,17 +203,23 @@
           "label_de": "Vier",
           "label_it": "Quattro",
           "label_fr": "Quatre",
-          "label_es": "cuatro",
-          "label_hr": "četiri",
-          "label_bs": "četiri",
-          "label_sr": "četiri",
+          "label_es": "Cuatro",
+          "label_hr": "Četiri",
+          "label_bs": "Četiri",
+          "label_sr": "Četiri",
           "label_cs": "Čtyři",
           "label_pl": "Cztery",
           "label_fi": "Neljä",
           "label_sk": "Štyri",
-          "label_da": "Fire"
+          "label_da": "Fire",
+          "label_hi": "चार",
+          "label_ru": "Четыре",
+          "label_pt": "Quatro"
         }
-      ]
+      ],
+      "question_hi": "साइकिल में कितने पहिये होते हैं?",
+      "question_ru": "Сколько колес у велосипеда?",
+      "question_pt": "Quantas rodas tem uma bicicleta?"
     },
     {
       "id": "power",
@@ -222,7 +252,10 @@
           "label_pl": "Pedały",
           "label_fi": "Polkimet",
           "label_sk": "Pedále",
-          "label_da": "Pedalerne"
+          "label_da": "Pedalerne",
+          "label_hi": "पैडल",
+          "label_ru": "Педали",
+          "label_pt": "Os pedais"
         },
         {
           "id": "horn",
@@ -238,7 +271,10 @@
           "label_pl": "Róg",
           "label_fi": "Torvi",
           "label_sk": "Roh",
-          "label_da": "Hornet"
+          "label_da": "Hornet",
+          "label_hi": "सींग",
+          "label_ru": "Рог",
+          "label_pt": "A buzina"
         },
         {
           "id": "seat",
@@ -254,9 +290,15 @@
           "label_pl": "Siedzisko",
           "label_fi": "Istuin",
           "label_sk": "Sedadlo",
-          "label_da": "Sædet"
+          "label_da": "Sædet",
+          "label_hi": "सीट",
+          "label_ru": "Сиденье",
+          "label_pt": "O assento"
         }
-      ]
+      ],
+      "question_hi": "साइकिल चलाने के लिए आप किस चीज़ पर जोर देते हैं?",
+      "question_ru": "Что вы подталкиваете, чтобы заставить велосипед двигаться?",
+      "question_pt": "O que pressiona para fazer mover uma bicicleta?"
     },
     {
       "id": "safety",
@@ -266,9 +308,9 @@
       "question_it": "Cosa protegge la testa di un ciclista?",
       "question_fr": "Qu'est-ce qui protège la tête d'un cavalier ?",
       "question_es": "¿Qué protege la cabeza de un jinete?",
-      "question_hr": "Što štiti glavu jahača?",
-      "question_bs": "Šta štiti glavu jahača?",
-      "question_sr": "Šta štiti glavu jahača?",
+      "question_hr": "Što štiti glavu biciklista?",
+      "question_bs": "Šta štiti glavu biciklista?",
+      "question_sr": "Šta štiti glavu biciklista?",
       "question_cs": "Co chrání hlavu jezdce?",
       "question_pl": "Co chroni głowę jeźdźca?",
       "question_fi": "Mikä suojaa ratsastajan päätä?",
@@ -289,7 +331,10 @@
           "label_pl": "Hełm",
           "label_fi": "Kypärä",
           "label_sk": "Prilba",
-          "label_da": "En hjelm"
+          "label_da": "En hjelm",
+          "label_hi": "हेलमेट",
+          "label_ru": "Шлем",
+          "label_pt": "Um capacete"
         },
         {
           "id": "gloves",
@@ -305,25 +350,36 @@
           "label_pl": "Rękawice",
           "label_fi": "Käsineet",
           "label_sk": "Rukavice",
-          "label_da": "Handsker"
+          "label_da": "Handsker",
+          "label_hi": "दस्ताने",
+          "label_ru": "Перчатки",
+          "label_pt": "Luvas"
         },
         {
           "id": "bell",
           "label_en": "A bell",
           "label_de": "Eine Glocke",
-          "label_it": "Una campana",
-          "label_fr": "Une cloche",
-          "label_es": "una campana",
-          "label_hr": "zvono",
-          "label_bs": "zvono",
-          "label_sr": "zvono",
+          "label_it": "Un campanello",
+          "label_fr": "Une sonnette",
+          "label_es": "Una campana",
+          "label_hr": "Zvono",
+          "label_bs": "Zvono",
+          "label_sr": "Zvono",
           "label_cs": "Zvonek",
           "label_pl": "Dzwonek",
           "label_fi": "Kello",
           "label_sk": "Zvonček",
-          "label_da": "En klokke"
+          "label_da": "En klokke",
+          "label_hi": "एक घंटी",
+          "label_ru": "Звонок",
+          "label_pt": "Uma campainha"
         }
-      ]
+      ],
+      "question_hi": "सवार के सिर की सुरक्षा किससे होती है?",
+      "question_ru": "Что защищает голову гонщика?",
+      "question_pt": "O que protege a cabeça de um piloto?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

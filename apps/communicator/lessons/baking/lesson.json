@@ -16,6 +16,9 @@
   "title_fi": "Paistaminen",
   "title_sk": "Pečenie",
   "title_da": "Bagning",
+  "title_hi": "पकाना",
+  "title_ru": "Выпечка",
+  "title_pt": "Cozimento",
   "scenes": [
     {
       "id": "intro",
@@ -27,23 +30,26 @@
       "script_hr": "Danas ćemo učiti o pečenju. Pečenje je kuhanje hrane suhom toplinom u pećnici. Ljudi peku kruh, kolače, kekse i pite.",
       "script_bs": "Danas ćemo naučiti o pečenju. Pečenje je kuvanje hrane na suvoj toploti u rerni. Ljudi peku kruh, kolače, kekse i pite.",
       "script_sr": "Danas ćemo naučiti o pečenju. Pečenje je kuvanje hrane na suvoj toploti u rerni. Ljudi peku hleb, kolače, kekse i pite.",
-      "script_cs": "Dnes se naučíme něco o pečení. Pečení je vaření jídla suchým teplem v troubě. Lidé pečou chléb, koláče, sušenky a koláče.",
-      "script_pl": "Dziś będziemy uczyć się o pieczeniu. Pieczenie to gotowanie żywności w piekarniku przy użyciu suchego ciepła. Ludzie pieczą chleb, ciasta, ciastka i ciasta.",
+      "script_cs": "Dnes se naučíme něco o pečení. Pečení je vaření jídla suchým teplem v troubě. Lidé pečou chléb, dorty, sušenky a koláče.",
+      "script_pl": "Dziś będziemy uczyć się o pieczeniu. Pieczenie to gotowanie żywności w piekarniku przy użyciu suchego ciepła. Ludzie pieczą chleb, ciasta, ciasteczka i tarty.",
       "script_fi": "Tänään opimme leipomisesta. Leivonta on ruoan valmistamista kuivalla lämmöllä uunissa. Ihmiset leipovat leipää, kakkuja, keksejä ja piirakoita.",
-      "script_sk": "Dnes sa naučíme niečo o pečení. Pečenie je varenie jedla suchým teplom v rúre. Ľudia pečú chlieb, koláče, sušienky a koláče.",
+      "script_sk": "Dnes sa naučíme niečo o pečení. Pečenie je varenie jedla suchým teplom v rúre. Ľudia pečú chlieb, koláče, sušienky a pirohy.",
       "script_da": "I dag skal vi lære om bagning. Bagning er at lave mad med tør varme i en ovn. Folk bager brød, kager, kiks og tærter.",
       "images": [
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बेकिंग के बारे में सीखने जा रहे हैं। बेकिंग एक ओवन में सूखी गर्मी के साथ खाना पकाना है। लोग ब्रेड, केक, बिस्कुट और पाई बनाते हैं।",
+      "script_ru": "Сегодня мы будем учиться выпечке. Выпечка – это приготовление пищи на сухом огне в духовке. Люди пекут хлеб, торты, печенье и пироги.",
+      "script_pt": "Hoje vamos aprender sobre a panificação. Assar é cozinhar alimentos com calor seco no forno. As pessoas fazem pão, bolos, bolachas e tartes."
     },
     {
       "id": "ingredients",
       "script_en": "Baking uses ingredients such as flour, sugar, eggs, and butter. Measuring carefully helps the recipe turn out well. Baking powder or yeast makes dough rise.",
       "script_de": "Beim Backen werden Zutaten wie Mehl, Zucker, Eier und Butter verwendet. Sorgfältiges Abmessen trägt dazu bei, dass das Rezept gut gelingt. Backpulver oder Hefe lassen den Teig aufgehen.",
-      "script_it": "La cottura utilizza ingredienti come farina, zucchero, uova e burro. Misurare con attenzione aiuta la ricetta a venire bene. Il lievito o il lievito fanno lievitare l'impasto.",
-      "script_fr": "La pâtisserie utilise des ingrédients tels que la farine, le sucre, les œufs et le beurre. En mesurant soigneusement, la recette se déroule bien. La levure chimique ou la levure font lever la pâte.",
+      "script_it": "La cottura utilizza ingredienti come farina, zucchero, uova e burro. Misurare con attenzione aiuta la ricetta a venire bene. Il lievito chimico o il lievito fanno lievitare l'impasto.",
+      "script_fr": "La pâtisserie utilise des ingrédients tels que la farine, le sucre, les œufs et le beurre. En mesurant soigneusement, la recette se déroule bien. La poudre à lever ou la levure font lever la pâte.",
       "script_es": "Para hornear se utilizan ingredientes como harina, azúcar, huevos y mantequilla. Medir con cuidado ayuda a que la receta salga bien. El polvo para hornear o la levadura hacen que la masa suba.",
       "script_hr": "Za pečenje se koriste sastojci kao što su brašno, šećer, jaja i maslac. Pažljivo mjerenje pomaže da recept ispadne dobro. Prašak za pecivo ili kvasac dižu tijesto.",
       "script_bs": "Za pečenje se koriste sastojci kao što su brašno, šećer, jaja i puter. Pažljivo mjerenje pomaže da recept ispadne dobro. Prašak za pecivo ili kvasac podići tijesto.",
@@ -57,7 +63,10 @@
         "ingredients.webp",
         "ingredients_2.webp",
         "ingredients_3.webp"
-      ]
+      ],
+      "script_hi": "बेकिंग में आटा, चीनी, अंडे और मक्खन जैसी सामग्री का उपयोग किया जाता है। सावधानीपूर्वक मापने से नुस्खा अच्छा बनने में मदद मिलती है। बेकिंग पाउडर या यीस्ट आटे को फूला देता है।",
+      "script_ru": "Для выпечки используются такие ингредиенты, как мука, сахар, яйца и масло. Тщательное измерение поможет рецепту получиться удачным. Разрыхлитель или дрожжи заставляют тесто подниматься.",
+      "script_pt": "A cozedura utiliza ingredientes como farinha, açúcar, ovos e manteiga. Medir com cuidado ajuda a receita a ficar bem. O fermento em pó ou o fermento fazem a massa levedar."
     },
     {
       "id": "safety",
@@ -78,7 +87,10 @@
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "ओवन और ट्रे बहुत गर्म हो जाते हैं। ओवन का उपयोग करने से पहले हमेशा किसी वयस्क से पूछें। ओवन के दस्तानों का उपयोग करें, हैंडल को अंदर की ओर रखें और पके हुए भोजन को छूने से पहले ठंडा होने दें।",
+      "script_ru": "Духовки и противни сильно нагреваются. Всегда спрашивайте взрослых, прежде чем использовать духовку. Используйте кухонные рукавицы, держите ручки повернутыми внутрь и дайте выпечке остыть, прежде чем прикасаться к ней.",
+      "script_pt": "Os fornos e bandejas ficam muito quentes. Pergunte sempre a um adulto antes de utilizar o forno. Use luvas de forno, mantenha os cabos virados para dentro e deixe os alimentos assados ​​arrefecerem antes de lhes tocar."
     },
     {
       "id": "process",
@@ -99,7 +111,10 @@
         "process.webp",
         "process_2.webp",
         "process_3.webp"
-      ]
+      ],
+      "script_hi": "एक नुस्खा आपको चरण दर चरण बताता है कि क्या करना है। सामग्री को मिलाएं, आटे को आकार दें और इसे सही समय पर बेक करें। रैक पर ठंडा करने से तली कुरकुरी रहती है।",
+      "script_ru": "Рецепт расскажет вам, что делать шаг за шагом. Смешайте ингредиенты, сформируйте тесто и выпекайте его нужное время. Охлаждение на решетке сохраняет нижнюю часть хрустящей.",
+      "script_pt": "Uma receita diz o que fazer passo a passo. Misture os ingredientes, molde a massa e leve ao forno na altura certa. O arrefecimento numa gradinha mantém o fundo crocante."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज लोग मनोरंजन के लिए और साझा करने के लिए घर पर ही बेक करते हैं। एक साथ पकाना माप और धैर्य सिखाता है। बचे हुए खाने को अच्छे से लपेटने से भोजन की बर्बादी कम हो जाती है।",
+      "script_ru": "Сегодня люди пекут дома для развлечения и для того, чтобы поделиться. Совместная выпечка учит размеренности и терпению. Хорошая упаковка остатков сокращает пищевые отходы.",
+      "script_pt": "Hoje as pessoas cozinham em casa para se divertirem e partilharem. Cozinhar em conjunto ensina medição e paciência. Embrulhar bem as sobras reduz o desperdício alimentar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Piekarnik",
           "label_fi": "Uuni",
           "label_sk": "Rúra",
-          "label_da": "En ovn"
+          "label_da": "En ovn",
+          "label_hi": "एक ओवन",
+          "label_ru": "Духовка",
+          "label_pt": "Um forno"
         },
         {
           "id": "fridge",
@@ -171,7 +192,10 @@
           "label_pl": "Lodówka",
           "label_fi": "Jääkaappi",
           "label_sk": "Chladnička",
-          "label_da": "Et køleskab"
+          "label_da": "Et køleskab",
+          "label_hi": "एक फ्रिज",
+          "label_ru": "Холодильник",
+          "label_pt": "Uma geladeira"
         },
         {
           "id": "sink",
@@ -187,9 +211,15 @@
           "label_pl": "Zlew",
           "label_fi": "Pesuallas",
           "label_sk": "Umývadlo",
-          "label_da": "En vask"
+          "label_da": "En vask",
+          "label_hi": "एक डूबन",
+          "label_ru": "Раковина",
+          "label_pt": "Uma pia"
         }
-      ]
+      ],
+      "question_hi": "कौन सा उपकरण सूखी गर्मी से खाना पकाता है?",
+      "question_ru": "Какой инструмент запекает еду сухим жаром?",
+      "question_pt": "Qual a ferramenta que assa alimentos com calor seco?"
     },
     {
       "id": "measure",
@@ -222,7 +252,10 @@
           "label_pl": "Więc przepis się sprawdza",
           "label_fi": "Reseptistä tulee siis hyvää",
           "label_sk": "Recept teda dopadne dobre",
-          "label_da": "Så opskriften bliver godt"
+          "label_da": "Så opskriften bliver godt",
+          "label_hi": "तो रेसिपी अच्छी बनती है",
+          "label_ru": "Так что рецепт получается удачный",
+          "label_pt": "Assim a receita ficou boa"
         },
         {
           "id": "noise",
@@ -238,7 +271,10 @@
           "label_pl": "Żeby hałasować",
           "label_fi": "tehdä melua",
           "label_sk": "Robiť hluk",
-          "label_da": "At lave larm"
+          "label_da": "At lave larm",
+          "label_hi": "शोर मचाने के लिए",
+          "label_ru": "Чтобы шуметь",
+          "label_pt": "Para fazer barulho"
         },
         {
           "id": "cold",
@@ -254,9 +290,15 @@
           "label_pl": "Aby żywność była zimna",
           "label_fi": "Ruoan pitämiseksi kylmänä",
           "label_sk": "Aby jedlo zostalo studené",
-          "label_da": "For at holde maden kold"
+          "label_da": "For at holde maden kold",
+          "label_hi": "भोजन को ठंडा रखने के लिए",
+          "label_ru": "Чтобы еда оставалась холодной",
+          "label_pt": "Para manter a comida fria"
         }
-      ]
+      ],
+      "question_hi": "बेकर्स सामग्री क्यों मापते हैं?",
+      "question_ru": "Почему пекари измеряют ингредиенты?",
+      "question_pt": "Porque é que os padeiros medem os ingredientes?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Osoba dorosła",
           "label_fi": "Aikuinen",
           "label_sk": "Dospelý",
-          "label_da": "En voksen"
+          "label_da": "En voksen",
+          "label_hi": "एक वयस्क",
+          "label_ru": "взрослый",
+          "label_pt": "Um adulto"
         },
         {
           "id": "nobody",
@@ -305,7 +350,10 @@
           "label_pl": "Nikt",
           "label_fi": "Ei kukaan",
           "label_sk": "Nikto",
-          "label_da": "Ingen"
+          "label_da": "Ingen",
+          "label_hi": "कोई नहीं",
+          "label_ru": "Никто",
+          "label_pt": "Ninguém"
         },
         {
           "id": "pet",
@@ -321,9 +369,17 @@
           "label_pl": "Zwierzę",
           "label_fi": "Lemmikki",
           "label_sk": "Domáce zvieratko",
-          "label_da": "Et kæledyr"
+          "label_da": "Et kæledyr",
+          "label_hi": "एक पालतू जानवर",
+          "label_ru": "Домашнее животное",
+          "label_pt": "Um animal de estimação"
         }
-      ]
+      ],
+      "question_hi": "गर्म ओवन में किसकी मदद करनी चाहिए?",
+      "question_ru": "Кто должен помочь с горячей духовкой?",
+      "question_pt": "Quem deve ajudar com um forno quente?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

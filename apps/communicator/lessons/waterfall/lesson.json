@@ -16,6 +16,9 @@
   "title_fi": "Vesiputouksia",
   "title_sk": "Vodopády",
   "title_da": "Vandfald",
+  "title_hi": "झरने",
+  "title_ru": "Водопады",
+  "title_pt": "Cachoeiras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम झरनों के बारे में जानने जा रहे हैं। झरना एक नदी है जो चट्टान या खड़ी चट्टान से गिरती है। गिरता पानी धुंध, फुहार और कभी-कभी इंद्रधनुष बनाता है।",
+      "script_ru": "Сегодня мы познакомимся с водопадами. Водопад – это река, сбегающая со скалы или крутой скалы. Падающая вода образует туман, брызги, а иногда и радугу.",
+      "script_pt": "Hoje vamos aprender sobre as cascatas. Uma cascata é um rio que desce sobre um penhasco ou rocha íngreme. A queda da água produz névoa, salpicos e, por vezes, um arco-íris."
     },
     {
       "id": "how",
@@ -57,7 +63,10 @@
         "how.webp",
         "how_2.webp",
         "how_3.webp"
-      ]
+      ],
+      "script_hi": "झरने तब बनते हैं जब नदी चट्टान के ऊपर से बहती है जो अलग-अलग गति से नष्ट हो जाती है। मुलायम चट्टान सबसे पहले एक कदम छोड़कर बह जाती है। फिर पानी कठोर चट्टान के किनारे पर गिरता है।",
+      "script_ru": "Водопады образуются, когда река течет по скалам, которые изнашиваются с разной скоростью. Мягкая порода смывается первой, оставляя ступеньку. Затем вода падает через край твердой скалы.",
+      "script_pt": "As cascatas formam-se quando um rio corre sobre rochas que se desgastam a velocidades diferentes. A rocha macia sai primeiro, deixando um degrau. A água cai então sobre a borda da rocha dura."
     },
     {
       "id": "types",
@@ -78,7 +87,10 @@
         "types.webp",
         "types_2.webp",
         "types_3.webp"
-      ]
+      ],
+      "script_hi": "झरने कई आकार में आते हैं। कुछ चौड़े पर्दे में गिरते हैं, कुछ सीधे नीचे गिरते हैं, और कुछ झरने की तरह चट्टानों पर गिरते हैं। हर एक अलग लगता है.",
+      "script_ru": "Водопады бывают разных форм. Некоторые падают широкой завесой, некоторые падают прямо вниз, а некоторые каскадом падают со скал. Каждый звучит по-разному.",
+      "script_pt": "As cascatas têm vários formatos. Alguns caem numa cortina larga, outros mergulham diretamente e outros caem sobre as rochas em cascata. Cada um soa diferente."
     },
     {
       "id": "power",
@@ -99,7 +111,10 @@
         "power.webp",
         "power_2.webp",
         "power_3.webp"
-      ]
+      ],
+      "script_hi": "गिरते पानी में बहुत अधिक ऊर्जा होती है। लोग इसका उपयोग पहिए घुमाने और बिजली बनाने के लिए करते हैं। धुंध काई, फ़र्न और दुर्लभ पौधों को भी सहारा देती है।",
+      "script_ru": "Падающая вода содержит много энергии. Люди используют его, чтобы вращать колеса и производить электричество. Туман также поддерживает мхи, папоротники и редкие растения.",
+      "script_pt": "A queda de água contém muita energia. As pessoas utilizam-no para fazer girar rodas e produzir eletricidade. A névoa também suporta musgos, fetos e plantas raras."
     },
     {
       "id": "safety",
@@ -120,7 +135,10 @@
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "झरने की चट्टानें गीली और फिसलन भरी होती हैं। राह पर बने रहें और कभी भी गिरने से ऊपर न तैरें। ठंडा, तेज़ पानी शांत दिखने पर भी खतरनाक होता है।",
+      "script_ru": "Камни водопада мокрые и скользкие. Оставайтесь на тропе и никогда не плывите выше водопада. Холодная, быстрая вода опасна, даже если она выглядит спокойной.",
+      "script_pt": "As rochas da cascata estão molhadas e escorregadias. Permaneça no trilho e nunca nade acima de uma queda. A água fria e rápida é perigosa mesmo quando parece calma."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Rzeka spadająca z klifu",
           "label_fi": "Joki putoaa kallion yli",
           "label_sk": "Rieka padajúca cez útes",
-          "label_da": "En flod, der falder over en klippe"
+          "label_da": "En flod, der falder over en klippe",
+          "label_hi": "एक नदी चट्टान से गिरती हुई",
+          "label_ru": "Река, сбегающая со скалы",
+          "label_pt": "Um rio a cair sobre um penhasco"
         },
         {
           "id": "lake",
@@ -171,7 +192,10 @@
           "label_pl": "Ciche jezioro",
           "label_fi": "Hiljainen järvi",
           "label_sk": "Tiché jazero",
-          "label_da": "En stille sø"
+          "label_da": "En stille sø",
+          "label_hi": "एक शांत झील",
+          "label_ru": "Тихое озеро",
+          "label_pt": "Um lago tranquilo"
         },
         {
           "id": "cloud",
@@ -187,9 +211,15 @@
           "label_pl": "Chmura",
           "label_fi": "Pilvi",
           "label_sk": "Oblak",
-          "label_da": "En sky"
+          "label_da": "En sky",
+          "label_hi": "बादल",
+          "label_ru": "Облако",
+          "label_pt": "Uma nuvem"
         }
-      ]
+      ],
+      "question_hi": "झरना क्या है?",
+      "question_ru": "Что такое водопад?",
+      "question_pt": "O que é uma cascata?"
     },
     {
       "id": "form",
@@ -215,14 +245,17 @@
           "label_it": "Roccia",
           "label_fr": "Rocher",
           "label_es": "Roca",
-          "label_hr": "Rock",
-          "label_bs": "Rock",
-          "label_sr": "Rock",
-          "label_cs": "Rock",
+          "label_hr": "Stijena",
+          "label_bs": "Stijena",
+          "label_sr": "Stena",
+          "label_cs": "Skála",
           "label_pl": "Głaz",
-          "label_fi": "Rock",
-          "label_sk": "Rock",
-          "label_da": "Klippe"
+          "label_fi": "Kallio",
+          "label_sk": "Skala",
+          "label_da": "Klippe",
+          "label_hi": "चट्टान",
+          "label_ru": "Камень",
+          "label_pt": "Pedra"
         },
         {
           "id": "sand",
@@ -238,7 +271,10 @@
           "label_pl": "Tylko piasek",
           "label_fi": "Vain hiekkaa",
           "label_sk": "Iba piesok",
-          "label_da": "Kun sand"
+          "label_da": "Kun sand",
+          "label_hi": "केवल रेत",
+          "label_ru": "Только песок",
+          "label_pt": "Somente areia"
         },
         {
           "id": "wood",
@@ -254,9 +290,15 @@
           "label_pl": "Drewno",
           "label_fi": "Puu",
           "label_sk": "Drevo",
-          "label_da": "Træ"
+          "label_da": "Træ",
+          "label_hi": "लकड़ी",
+          "label_ru": "Древесина",
+          "label_pt": "Madeira"
         }
-      ]
+      ],
+      "question_hi": "झरना बनाने में मदद करने के लिए क्या घिस जाता है?",
+      "question_ru": "Что изнашивается, помогая сформировать водопад?",
+      "question_pt": "O que se desgasta para ajudar a formar uma queda de água?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Z oznakowanego szlaku",
           "label_fi": "merkityltä polulta",
           "label_sk": "Zo značeného chodníka",
-          "label_da": "Fra en afmærket sti"
+          "label_da": "Fra en afmærket sti",
+          "label_hi": "एक चिन्हित पथ से",
+          "label_ru": "С отмеченной тропы",
+          "label_pt": "De um trilho marcado"
         },
         {
           "id": "edge",
@@ -305,7 +350,10 @@
           "label_pl": "Od śliskiej krawędzi",
           "label_fi": "Liukaselta reunalta",
           "label_sk": "Z klzkej hrany",
-          "label_da": "Fra den glatte kant"
+          "label_da": "Fra den glatte kant",
+          "label_hi": "फिसलन भरी धार से",
+          "label_ru": "Со скользкого края",
+          "label_pt": "Da borda escorregadia"
         },
         {
           "id": "pool",
@@ -321,9 +369,17 @@
           "label_pl": "Z wnętrza basenu",
           "label_fi": "Altaan sisältä",
           "label_sk": "Z vnútra bazéna",
-          "label_da": "Inde fra poolen"
+          "label_da": "Inde fra poolen",
+          "label_hi": "पूल के अंदर से",
+          "label_ru": "Изнутри бассейна",
+          "label_pt": "De dentro da piscina"
         }
-      ]
+      ],
+      "question_hi": "आपको झरना कहाँ देखना चाहिए?",
+      "question_ru": "Где посмотреть водопад?",
+      "question_pt": "Onde deve observar uma cascata?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

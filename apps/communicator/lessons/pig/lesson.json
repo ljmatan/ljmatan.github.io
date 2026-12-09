@@ -7,7 +7,7 @@
   "title_de": "Schweine",
   "title_it": "Maiali",
   "title_fr": "Porcs",
-  "title_es": "cerdos",
+  "title_es": "Cerdos",
   "title_hr": "Svinje",
   "title_bs": "Svinje",
   "title_sr": "Svinje",
@@ -16,6 +16,9 @@
   "title_fi": "Siat",
   "title_sk": "Ošípané",
   "title_da": "Svin",
+  "title_hi": "सुअर",
+  "title_ru": "Свиньи",
+  "title_pt": "Porcos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम सूअरों के बारे में जानने जा रहे हैं। सूअर बुद्धिमान, घुंघराले पूंछ वाले और गंध की बहुत अच्छी समझ वाले सामाजिक जानवर हैं। बहुत से लोग उन्हें खेत का जानवर मानते हैं, लेकिन जंगली सूअर दुनिया भर के जंगलों और घास के मैदानों में भी रहते हैं।",
+      "script_ru": "Сегодня мы будем изучать свиней. Свиньи — умные, социальные животные с вьющимися хвостами и очень хорошим обонянием. Многие люди думают о них как о сельскохозяйственных животных, но дикие свиньи также живут в лесах и лугах по всему миру.",
+      "script_pt": "Hoje vamos aprender sobre os porcos. Os porcos são animais inteligentes e sociais, com uma cauda encaracolada e um olfato muito apurado. Muitas pessoas pensam neles como animais de quinta, mas os porcos selvagens também vivem em florestas e pastagens de todo o mundo."
     },
     {
       "id": "origin",
@@ -45,7 +51,7 @@
       "script_it": "I maiali dell'allevamento provengono dal cinghiale, un animale forte con pelo e zanne ruvidi. Le persone iniziarono ad allevare maiali migliaia di anni fa perché potevano mangiare molti tipi di cibo e stabilirsi facilmente vicino ai villaggi. Col passare del tempo i cinghiali divennero le tante razze di suini che conosciamo oggi.",
       "script_fr": "Les porcs de ferme sont issus du sanglier, un animal fort aux poils rêches et aux défenses. Les gens ont commencé à élever des porcs il y a des milliers d’années parce qu’ils pouvaient manger de nombreuses sortes d’aliments et s’installer facilement à proximité des villages. Au fil du temps, les sangliers sont devenus les nombreuses races de porcs que nous connaissons aujourd’hui.",
       "script_es": "Los cerdos de granja proceden del jabalí, un animal fuerte, de pelo áspero y colmillos. La gente empezó a criar cerdos hace miles de años porque podían comer muchos tipos de alimentos y establecerse fácilmente cerca de las aldeas. Con el tiempo, los jabalíes se convirtieron en las muchas razas de cerdos que conocemos hoy.",
-      "script_hr": "Farmske svinje potječu od divlje svinje, snažne životinje s grubom dlakom i kljovama. Ljudi su počeli držati svinje prije više tisuća godina jer su mogle jesti mnogo vrsta hrane i lako su se smjestile u blizini sela. S vremenom su divlje svinje postale mnoge rase svinja kakve danas poznajemo.",
+      "script_hr": "Domaće svinje potječu od divlje svinje, snažne životinje s grubom dlakom i kljovama. Ljudi su počeli držati svinje prije više tisuća godina jer su mogle jesti mnogo vrsta hrane i lako su se smjestile u blizini sela. S vremenom su divlje svinje postale mnoge rase svinja kakve danas poznajemo.",
       "script_bs": "Svinje sa farme potječu od divlje svinje, snažne životinje s grubom dlakom i kljovama. Ljudi su počeli da drže svinje prije više hiljada godina jer su mogle da jedu razne vrste hrane i lako su se naseljavale u blizini sela. Vremenom su divlje svinje postale mnoge od rasa svinja koje danas poznajemo.",
       "script_sr": "Svinje na farmi vode poreklo od divlje svinje, jake životinje sa grubom dlakom i kljovama. Ljudi su počeli da drže svinje pre više hiljada godina jer su mogle da jedu razne vrste hrane i lako su se naseljavale u blizini sela. Vremenom su divlje svinje postale mnoge od rasa svinja koje danas poznajemo.",
       "script_cs": "Hospodářská prasata pocházejí z divočáka, silného zvířete s hrubou srstí a kly. Lidé začali chovat prasata před tisíci lety, protože mohli jíst mnoho druhů jídla a snadno se usadili v blízkosti vesnic. Postupem času se z divočáků stala mnohá plemena prasat, která známe dnes.",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "फार्म सूअर जंगली सूअर से आते हैं, जो मोटे बालों और दांतों वाला एक मजबूत जानवर है। लोगों ने हजारों साल पहले सूअर पालना शुरू कर दिया था क्योंकि वे कई प्रकार का भोजन खा सकते थे और गांवों के पास आसानी से बस सकते थे। समय के साथ, जंगली सूअर सुअर की कई नस्लें बन गए जिन्हें हम आज जानते हैं।",
+      "script_ru": "Фермерские свиньи происходят от дикого кабана, сильного животного с жесткой шерстью и клыками. Люди начали держать свиней тысячи лет назад, потому что они могли есть множество видов пищи и легко селились вблизи деревень. Со временем дикие кабаны превратились во многие породы свиней, которые мы знаем сегодня.",
+      "script_pt": "Os porcos de quinta provêm do javali, um animal forte com pêlo e presas ásperas. As pessoas começaram a criar porcos há milhares de anos porque podiam comer muitos tipos de alimentos e estabelecer-se facilmente perto das aldeias. Com o tempo, os javalis tornaram-se as muitas raças de porcos que conhecemos hoje."
     },
     {
       "id": "body",
@@ -78,28 +87,34 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "सुअर का थूथन एक शक्तिशाली उपकरण है। यह मिट्टी और जड़ों में घुस सकता है, और यह गंध रिसेप्टर्स से भरा होता है, इसलिए एक सुअर भूमिगत छिपा हुआ भोजन ढूंढ सकता है। जंगली प्रजातियों में सूअरों के मजबूत जबड़े, नुकीले दांत और वसा की एक मोटी परत होती है जो उन्हें गर्म रखती है।",
+      "script_ru": "Свиная морда — мощный инструмент. Он может проникать сквозь почву и корни и оснащен обонятельными рецепторами, поэтому свинья может найти пищу, спрятанную под землей. У свиней сильные челюсти, острые клыки у диких видов и толстый слой жира, который сохраняет тепло.",
+      "script_pt": "O focinho de um porco é uma ferramenta poderosa. Pode penetrar no solo e nas raízes e está repleto de recetores de cheiro, para que um porco possa encontrar comida escondida no subsolo. Os porcos têm mandíbulas fortes, presas afiadas nas espécies selvagens e uma espessa camada de gordura que os mantém quentes."
     },
     {
       "id": "family",
       "script_en": "Baby pigs are called piglets. A mother pig, called a sow, can have a large litter of piglets at once. The piglets drink milk and stay close to her for warmth, while older pigs in the group help keep watch and teach the young ones where to find food.",
       "script_de": "Babyschweine werden Ferkel genannt. Ein Mutterschwein, Sau genannt, kann einen großen Wurf Ferkel auf einmal haben. Die Ferkel trinken Milch und bleiben in ihrer Nähe, um sich zu wärmen, während die älteren Schweine in der Gruppe dabei helfen, Wache zu halten und den Jungen beizubringen, wo sie Futter finden.",
-      "script_it": "I maialini sono chiamati maialini. Una mamma scrofa, chiamata scrofa, può avere una grande cucciolata di maialini contemporaneamente. I maialini bevono il latte e stanno vicino a lei per riscaldarsi, mentre i maiali più anziani del gruppo aiutano a vegliare e insegnano ai piccoli dove trovare il cibo.",
+      "script_it": "I piccoli di maiale si chiamano maialini. La scrofa madre può avere una grande cucciolata di maialini contemporaneamente. I maialini bevono il latte e stanno vicino a lei per riscaldarsi, mentre i maiali più anziani del gruppo aiutano a vegliare e insegnano ai piccoli dove trovare il cibo.",
       "script_fr": "Les bébés cochons sont appelés porcelets. Une mère cochonne, appelée truie, peut avoir une grande portée de porcelets à la fois. Les porcelets boivent du lait et restent près d'elle pour se réchauffer, tandis que les porcs plus âgés du groupe aident à surveiller et apprennent aux plus jeunes où trouver de la nourriture.",
-      "script_es": "Los lechones se llaman lechones. Una cerda, llamada cerda, puede tener una gran camada de lechones a la vez. Los lechones beben leche y permanecen cerca de ella para calentarse, mientras que los cerdos mayores del grupo ayudan a vigilar y enseñar a los jóvenes dónde encontrar comida.",
-      "script_hr": "Mlade svinje zovu se praščići. Majka svinja, zvana krmača, može odjednom imati veliko leglo prasadi. Praščići piju mlijeko i drže se blizu nje radi topline, dok starije svinje u grupi pomažu čuvati stražu i uče mlade gdje pronaći hranu.",
-      "script_bs": "Mlade svinje se zovu prasad. Majka svinja, koja se zove krmača, može iznenada imati veliko leglo prasadi. Praščići piju mlijeko i drže se blizu njega radi topline, dok starije svinje u grupi pomažu u čuvanju straže i uče mlade gdje da nađu hranu.",
-      "script_sr": "Mlade svinje se zovu prasići. Majka svinja, koja se zove krmača, može iznenada imati veliko leglo prasadi. Prasad piju mleko i drže se uz njega radi toplote, dok starije svinje u grupi pomažu da čuvaju stražu i uče mlade gde da nađu hranu.",
-      "script_cs": "Mláďata prasátek se nazývají prasátka. Prasečí matka, zvaná prasnice, může mít najednou velký vrh selat. Selata pijí mléko a zůstávají blízko ní, aby se zahřáli, zatímco starší prasata ve skupině pomáhají hlídat a učí mláďata, kde najít potravu.",
+      "script_es": "Las crías de cerdo se llaman lechones. La cerda madre puede tener una gran camada de lechones a la vez. Los lechones beben leche y permanecen cerca de ella para calentarse, mientras que los cerdos mayores del grupo ayudan a vigilar y enseñar a los jóvenes dónde encontrar comida.",
+      "script_hr": "Mladunci svinje zovu se praščići. Majka svinja, zvana krmača, može odjednom imati veliko leglo prasadi. Praščići piju mlijeko i drže se blizu nje radi topline, dok starije svinje u grupi pomažu čuvati stražu i uče mlade gdje pronaći hranu.",
+      "script_bs": "Mladunci svinje zovu se prasići. Majka svinja, koja se zove krmača, može iznenada imati veliko leglo prasadi. Praščići piju mlijeko i drže se blizu njega radi topline, dok starije svinje u grupi pomažu u čuvanju straže i uče mlade gdje da nađu hranu.",
+      "script_sr": "Mladunci svinje zovu se prasići. Majka svinja, koja se zove krmača, može iznenada imati veliko leglo prasadi. Prasad piju mleko i drže se uz njega radi toplote, dok starije svinje u grupi pomažu da čuvaju stražu i uče mlade gde da nađu hranu.",
+      "script_cs": "Mláďata prasat se nazývají selata. Prasečí matka, zvaná prasnice, může mít najednou velký vrh selat. Selata pijí mléko a zůstávají blízko ní, aby se zahřála, zatímco starší prasata ve skupině pomáhají hlídat a učí mláďata, kde najít potravu.",
       "script_pl": "Młode świnki nazywane są prosiętami. Świnia-matka, zwana lochą, może mieć na raz duży miot prosiąt. Prosięta piją mleko i pozostają blisko niej, aby się ogrzać, podczas gdy starsze świnie w grupie pomagają czuwać i uczą młode, gdzie znaleźć pożywienie.",
-      "script_fi": "Possuja kutsutaan porsaiksi. Emakkosikalla, jota kutsutaan emakoksi, voi olla kerralla suuri pentue porsasta. Porsaat juovat maitoa ja pysyvät hänen lähellään lämmittääkseen, kun taas ryhmän vanhemmat porsaat valvovat ja opettavat nuorille, mistä löytää ruokaa.",
-      "script_sk": "Mláďatá prasiatok sa nazývajú prasiatka. Matka prasiatka, nazývaná prasnica, môže mať naraz veľký vrh prasiatok. Prasiatka pijú mlieko a zostávajú blízko nej, aby sa zahriali, zatiaľ čo staršie ošípané v skupine pomáhajú strážiť a učia mláďatá, kde nájsť potravu.",
-      "script_da": "Babygrise kaldes smågrise. En morgris, kaldet en so, kan få et stort kuld smågrise på én gang. Smågrise drikker mælk og holder sig tæt på hende for at få varmen, mens ældre grise i gruppen hjælper med at holde vagt og lære de unge, hvor de kan finde mad.",
+      "script_fi": "Sianpoikasia kutsutaan porsaiksi. Emakolla voi olla kerralla suuri pentue porsaita. Porsaat juovat maitoa ja pysyvät hänen lähellään lämmittääkseen, kun taas ryhmän vanhemmat porsaat valvovat ja opettavat nuorille, mistä löytää ruokaa.",
+      "script_sk": "Mláďatá prasiat sa nazývajú prasiatka. Prasnica môže mať naraz veľký vrh prasiatok. Prasiatka pijú mlieko a zostávajú blízko nej, aby sa zahriali, zatiaľ čo staršie ošípané v skupine pomáhajú strážiť a učia mláďatá, kde nájsť potravu.",
+      "script_da": "Babygrise kaldes pattegrise. En morgris, kaldet en so, kan få et stort kuld smågrise på én gang. Smågrise drikker mælk og holder sig tæt på hende for at få varmen, mens ældre grise i gruppen hjælper med at holde vagt og lære de unge, hvor de kan finde mad.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "सूअर के बच्चों को पिगलेट कहा जाता है। माँ सुअर के पास एक बार में बहुत सारे सुअर के बच्चे हो सकते हैं। सूअर के बच्चे दूध पीते हैं और गर्माहट के लिए उसके करीब रहते हैं, जबकि समूह में बड़े सूअर निगरानी रखने में मदद करते हैं और बच्चों को सिखाते हैं कि भोजन कहाँ से ढूँढना है।",
+      "script_ru": "Детёнышей свиньи называют поросятами. Свинья-мать, называемая свиноматкой, может родить сразу большой помет поросят. Поросята пьют молоко и держатся рядом с ней, чтобы согреться, а старшие свиньи в группе помогают следить и учат молодняк, где найти еду.",
+      "script_pt": "As crias de porco chamam-se leitões. A porca-mãe pode ter uma grande ninhada de leitões de uma só vez. Os leitões bebem leite e ficam perto dela para se aquecerem, enquanto os porcos mais velhos do grupo ajudam a vigiar e ensinam aos mais novos onde encontrar comida."
     },
     {
       "id": "life_today",
@@ -120,7 +135,10 @@
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज सूअर खेतों और जंगलों में रहते हैं। गर्म दिनों में वे ठंडक पाने और अपनी त्वचा को धूप से बचाने के लिए कीचड़ में लोटते हैं। सूअर नाम जानने, सरल पहेलियां सुलझाने और उनकी देखभाल करने वाले लोगों को पहचानने में काफी चतुर होते हैं।",
+      "script_ru": "Сегодня свиньи живут на фермах и в дикой природе. В жаркие дни они валяются в грязи, чтобы охладиться и защитить кожу от солнца. Свиньи достаточно умны, чтобы запоминать имена, решать простые головоломки и узнавать людей, которые о них заботятся.",
+      "script_pt": "Hoje os porcos vivem em quintas e na natureza. Nos dias quentes rebolam na lama para se refrescarem e protegerem a pele do sol. Os porcos são suficientemente inteligentes para aprender nomes, resolver puzzles simples e reconhecer as pessoas que cuidam deles."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Prosiaczek",
           "label_fi": "Porsas",
           "label_sk": "Prasiatko",
-          "label_da": "En pattegrise"
+          "label_da": "En pattegrise",
+          "label_hi": "एक सूअर का बच्चा",
+          "label_ru": "Поросенок",
+          "label_pt": "Um leitão"
         },
         {
           "id": "lamb",
@@ -164,14 +185,17 @@
           "label_it": "Un agnello",
           "label_fr": "Un agneau",
           "label_es": "un cordero",
-          "label_hr": "Janjetina",
+          "label_hr": "Janje",
           "label_bs": "Jagnje",
           "label_sr": "Jagnje",
           "label_cs": "Jehně",
           "label_pl": "Baranek",
           "label_fi": "Karitsa",
           "label_sk": "Baránok",
-          "label_da": "Et lam"
+          "label_da": "Et lam",
+          "label_hi": "एक भेड़ का बच्चा",
+          "label_ru": "Ягненок",
+          "label_pt": "Um cordeiro"
         },
         {
           "id": "calf",
@@ -187,9 +211,15 @@
           "label_pl": "Cielę",
           "label_fi": "Vasikka",
           "label_sk": "Telíčko",
-          "label_da": "En kalv"
+          "label_da": "En kalv",
+          "label_hi": "बछड़ा",
+          "label_ru": "теленок",
+          "label_pt": "Um bezerro"
         }
-      ]
+      ],
+      "question_hi": "सुअर के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут поросенка?",
+      "question_pt": "Como se chama um porquinho?"
     },
     {
       "id": "ancestor",
@@ -222,7 +252,10 @@
           "label_pl": "Dzik",
           "label_fi": "Villisika",
           "label_sk": "Diviak",
-          "label_da": "Vildsvinet"
+          "label_da": "Vildsvinet",
+          "label_hi": "जंगली सूअर",
+          "label_ru": "Дикий кабан",
+          "label_pt": "O javali"
         },
         {
           "id": "wolf",
@@ -238,7 +271,10 @@
           "label_pl": "Wilk",
           "label_fi": "Susi",
           "label_sk": "Vlk",
-          "label_da": "Ulven"
+          "label_da": "Ulven",
+          "label_hi": "भेड़िया",
+          "label_ru": "Волк",
+          "label_pt": "O lobo"
         },
         {
           "id": "bear",
@@ -254,9 +290,15 @@
           "label_pl": "Niedźwiedź",
           "label_fi": "karhu",
           "label_sk": "Medveď",
-          "label_da": "Bjørnen"
+          "label_da": "Bjørnen",
+          "label_hi": "भालू",
+          "label_ru": "Медведь",
+          "label_pt": "O urso"
         }
-      ]
+      ],
+      "question_hi": "फार्म सूअर किस जंगली जानवर के वंशज हैं?",
+      "question_ru": "От какого дикого животного произошли сельскохозяйственные свиньи?",
+      "question_pt": "De que animal selvagem descendem os porcos da quinta?"
     },
     {
       "id": "mud",
@@ -289,7 +331,10 @@
           "label_pl": "Aby ochłodzić i chronić skórę",
           "label_fi": "Viilentämään ja suojaamaan ihoaan",
           "label_sk": "Na schladenie a ochranu ich pokožky",
-          "label_da": "For at køle ned og beskytte deres hud"
+          "label_da": "For at køle ned og beskytte deres hud",
+          "label_hi": "उनकी त्वचा को ठंडा करने और सुरक्षित रखने के लिए",
+          "label_ru": "Чтобы охладить и защитить кожу",
+          "label_pt": "Para refrescar e proteger a pele"
         },
         {
           "id": "sleep",
@@ -305,7 +350,10 @@
           "label_pl": "Aby szybciej zasnąć",
           "label_fi": "Nukahtaa nopeammin",
           "label_sk": "Aby ste rýchlejšie zaspali",
-          "label_da": "At falde i søvn hurtigere"
+          "label_da": "At falde i søvn hurtigere",
+          "label_hi": "जल्दी सो जाना",
+          "label_ru": "Чтобы быстрее заснуть",
+          "label_pt": "Para adormecer mais rapidamente"
         },
         {
           "id": "fly",
@@ -321,9 +369,17 @@
           "label_pl": "Aby pomóc im latać",
           "label_fi": "Auttaakseen heitä lentämään",
           "label_sk": "Aby im pomohol lietať",
-          "label_da": "For at hjælpe dem med at flyve"
+          "label_da": "For at hjælpe dem med at flyve",
+          "label_hi": "उन्हें उड़ने में मदद करने के लिए",
+          "label_ru": "Чтобы помочь им летать",
+          "label_pt": "Para os ajudar a voar"
         }
-      ]
+      ],
+      "question_hi": "सूअर कीचड़ में क्यों लोटते हैं?",
+      "question_ru": "Почему свиньи валяются в грязи?",
+      "question_pt": "Porque é que os porcos rolam na lama?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

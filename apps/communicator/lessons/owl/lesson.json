@@ -16,6 +16,9 @@
   "title_fi": "Pöllöt",
   "title_sk": "Sovy",
   "title_da": "Ugler",
+  "title_hi": "उल्लू",
+  "title_ru": "Совы",
+  "title_pt": "Corujas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम उल्लुओं के बारे में जानने जा रहे हैं। उल्लू शिकारी पक्षी हैं जो रात में शिकार करते हैं। अपनी बड़ी आँखों, शांत पंखों और गंभीर चेहरों से, उन्होंने हज़ारों वर्षों से लोगों को मोहित किया है।",
+      "script_ru": "Сегодня мы будем изучать сов. Совы – хищные птицы, охотящиеся по ночам. Своими большими глазами, гладкими перьями и серьезными лицами они очаровывали людей на протяжении тысячелетий.",
+      "script_pt": "Hoje vamos aprender sobre as corujas. As corujas são aves de rapina que caçam à noite. Com os seus olhos grandes, penas tranquilas e rostos sérios, fascinam as pessoas há milhares de anos."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "उल्लू अंटार्कटिका को छोड़कर हर महाद्वीप पर रहते हैं। कुछ गहरे जंगलों में अपना घर बनाते हैं, कुछ रेगिस्तान में, और कुछ खेतों के पास खलिहानों और पुरानी इमारतों में। जब तक आराम करने के लिए शांत स्थान और खाने के लिए पर्याप्त छोटे जानवर हैं, उल्लू वहां बस सकता है।",
+      "script_ru": "Совы живут на всех континентах, кроме Антарктиды. Некоторые строят свои дома в густых лесах, некоторые – в пустынях, а некоторые – в сараях и старых зданиях возле ферм. Пока есть тихие места для отдыха и достаточно мелких животных, чтобы поесть, сова может поселиться.",
+      "script_pt": "As corujas vivem em todos os continentes, exceto na Antártida. Alguns vivem em florestas densas, outros em desertos e outros em celeiros e edifícios antigos perto de quintas. Desde que haja lugares tranquilos para descansar e pequenos animais suficientes para comer, uma coruja pode instalar-se."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "उल्लू की आंखें उसके सिर में टिकी होती हैं, इसलिए वह चारों ओर देखने के लिए अपना पूरा सिर घुमा लेता है। इसका चेहरा एक डिश के आकार का है जो ध्वनि एकत्र करता है, और शोर को इंगित करने में मदद करने के लिए इसके कान असमान रूप से रखे गए हैं। इसके पंखों पर मुलायम झालरें इसे लगभग चुपचाप उड़ने देती हैं।",
+      "script_ru": "Глаза совы сосредоточены на голове, поэтому она поворачивает всю голову, чтобы осмотреться. Его лицо имеет форму тарелки, которая собирает звук, а уши расположены неравномерно, чтобы помочь ему точно определить шум. Мягкая бахрома на его перьях позволяет ему летать почти бесшумно.",
+      "script_pt": "Os olhos de uma coruja estão fixos na sua cabeça, por isso vira toda a cabeça para olhar em redor. O seu rosto tem a forma de um prato que capta o som e os seus ouvidos estão posicionados de forma irregular para o ajudar a identificar o ruído. Franjas macias nas suas penas permitem-lhe voar quase silenciosamente."
     },
     {
       "id": "family",
       "script_en": "Baby owls are called owlets. They hatch from eggs in a nest or a hollow tree and are covered in soft down. Their parents bring them food through the night, and before long the young owls begin to practise stretching their wings.",
-      "script_de": "Baby-Eulen werden Eulen genannt. Sie schlüpfen aus Eiern in einem Nest oder einem hohlen Baum und sind mit weichen Daunen bedeckt. Ihre Eltern bringen ihnen nachts Futter, und schon bald beginnen die jungen Eulen, das Ausstrecken ihrer Flügel zu üben.",
-      "script_it": "I piccoli gufi sono chiamati civette. Si schiudono dalle uova in un nido o in un albero cavo e sono ricoperti di morbida peluria. I genitori portano loro il cibo durante la notte e in breve tempo i giovani gufi iniziano ad esercitarsi ad allungare le ali.",
-      "script_fr": "Les bébés hiboux sont appelés chouettes. Ils éclosent d'œufs dans un nid ou un arbre creux et sont recouverts de duvet doux. Leurs parents leur apportent de la nourriture toute la nuit et, peu de temps après, les jeunes hiboux commencent à s'entraîner à étendre leurs ailes.",
-      "script_es": "Los búhos bebés se llaman mochuelos. Nacen de huevos en un nido o en un árbol hueco y están cubiertos de suave plumón. Sus padres les llevan comida durante la noche y, en poco tiempo, los jóvenes búhos comienzan a practicar el estiramiento de sus alas.",
+      "script_de": "Eulenbabys heißen Eulenküken. Sie schlüpfen aus Eiern in einem Nest oder einem hohlen Baum und sind mit weichen Daunen bedeckt. Ihre Eltern bringen ihnen nachts Futter, und schon bald beginnen die jungen Eulen, das Ausstrecken ihrer Flügel zu üben.",
+      "script_it": "I piccoli di gufo si chiamano gufetti. Si schiudono dalle uova in un nido o in un albero cavo e sono ricoperti di morbida peluria. I genitori portano loro il cibo durante la notte e in breve tempo i giovani gufi iniziano ad esercitarsi ad allungare le ali.",
+      "script_fr": "Les bébés hiboux s'appellent des petits hiboux. Ils éclosent d'œufs dans un nid ou un arbre creux et sont recouverts de duvet doux. Leurs parents leur apportent de la nourriture toute la nuit et, peu de temps après, les jeunes hiboux commencent à s'entraîner à étendre leurs ailes.",
+      "script_es": "Las crías de búho se llaman polluelos de búho. Nacen de huevos en un nido o en un árbol hueco y están cubiertos de suave plumón. Sus padres les llevan comida durante la noche y, en poco tiempo, los jóvenes búhos comienzan a practicar el estiramiento de sus alas.",
       "script_hr": "Mladunci sove zovu se sovice. Izlegu se iz jaja u gnijezdu ili šupljem stablu i prekriveni su mekim paperjem. Roditelji im donose hranu tijekom noći i ubrzo mlade sove počnu vježbati istezanje krila.",
-      "script_bs": "Mlade sove se zovu sove. Izlegu se iz jaja u gnijezdu ili šupljem drvetu i prekriveni su mekim paperjem. Roditelji im donose hranu tokom noći i ubrzo mlade sove počnu vježbati rastezanje krila.",
-      "script_sr": "Mlade sove se zovu sove. Izlegu se iz jaja u gnezdu ili šupljem drvetu i prekriveni su mekim paperjem. Roditelji im donose hranu tokom noći i ubrzo mlade sove počinju da vežbaju rastezanje krila.",
-      "script_cs": "Mláďata sovy se nazývají sovy. Líhnou se z vajec v hnízdě nebo v dutém stromě a jsou pokryty měkkým prachovým peřím. Jejich rodiče jim nosí jídlo přes noc a zanedlouho mladé sovy začnou cvičit protahování křídel.",
+      "script_bs": "Mladunci sove zovu se sovice. Izlegu se iz jaja u gnijezdu ili šupljem drvetu i prekriveni su mekim paperjem. Roditelji im donose hranu tokom noći i ubrzo mlade sove počnu vježbati rastezanje krila.",
+      "script_sr": "Mladunci sove zovu se sovice. Izlegu se iz jaja u gnezdu ili šupljem drvetu i prekriveni su mekim paperjem. Roditelji im donose hranu tokom noći i ubrzo mlade sove počinju da vežbaju rastezanje krila.",
+      "script_cs": "Mláďata sov se nazývají sovičky. Líhnou se z vajec v hnízdě nebo v dutém stromě a jsou pokryty měkkým prachovým peřím. Jejich rodiče jim nosí jídlo přes noc a zanedlouho mladé sovy začnou cvičit protahování křídel.",
       "script_pl": "Młode sowy nazywane są sówkami. Wykluwają się z jaj w gnieździe lub dziupli i są pokryte miękkim puchem. Rodzice przez całą noc przynoszą im jedzenie i wkrótce młode sowy zaczynają ćwiczyć rozciąganie skrzydeł.",
-      "script_fi": "Pöllövauvoja kutsutaan pöllöiksi. Ne kuoriutuvat pesässä tai ontossa puussa olevista munista ja peittyvät pehmeällä untuvalla. Heidän vanhempansa tuovat heille ruokaa läpi yön, ja ennen pitkää nuoret pöllöt alkavat harjoitella siipiensä venyttämistä.",
-      "script_sk": "Mláďatá sovy sa nazývajú sovy. Vyliahnu sa z vajec v hniezde alebo v dutom strome a sú pokryté mäkkým páperím. Rodičia im nosia potravu cez noc a zanedlho si mladé sovy začnú precvičovať rozťahovanie krídel.",
-      "script_da": "Babyugler kaldes ugler. De klækkes fra æg i en rede eller et hult træ og er dækket af blød dun. Deres forældre bringer dem mad natten igennem, og inden længe begynder de unge ugler at øve sig i at strække vingerne.",
+      "script_fi": "Pöllönpoikasia kutsutaan pöllönpennuiksi. Ne kuoriutuvat pesässä tai ontossa puussa olevista munista ja peittyvät pehmeällä untuvalla. Heidän vanhempansa tuovat heille ruokaa läpi yön, ja ennen pitkää nuoret pöllöt alkavat harjoitella siipiensä venyttämistä.",
+      "script_sk": "Mláďatá sov sa nazývajú sovičky. Vyliahnu sa z vajec v hniezde alebo v dutom strome a sú pokryté mäkkým páperím. Rodičia im nosia potravu cez noc a zanedlho si mladé sovy začnú precvičovať rozťahovanie krídel.",
+      "script_da": "Babyugler kaldes ugleunger. De klækkes fra æg i en rede eller et hult træ og er dækket af blød dun. Deres forældre bringer dem mad natten igennem, og inden længe begynder de unge ugler at øve sig i at strække vingerne.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "उल्लू के बच्चों को उल्लू का शावक कहा जाता है। वे घोंसले या खोखले पेड़ में अंडों से निकलते हैं और मुलायम आवरण से ढके होते हैं। उनके माता-पिता रात भर उनके लिए भोजन लाते हैं, और जल्द ही युवा उल्लू अपने पंख फैलाने का अभ्यास करना शुरू कर देते हैं।",
+      "script_ru": "Детёнышей совы называют совятами. Они вылупляются из яиц в гнезде или дупле дерева и покрыты мягким пухом. Родители всю ночь приносят им еду, и вскоре молодые совы начинают практиковаться в расправлении крыльев.",
+      "script_pt": "As crias de coruja chamam-se corujinhas. Eclodem de ovos num ninho ou numa árvore oca e são cobertos por uma penugem macia. Os seus pais trazem-lhes comida durante a noite, e logo as jovens corujas começam a praticar o alongamento das asas."
     },
     {
       "id": "life_today",
-      "script_en": "Today owls help farmers by catching mice and other small rodents. They are also symbols of wisdom in many stories and cultures. Like all wild animals, they do best when we leave them quiet places to live and hunt.",
-      "script_de": "Heute helfen Eulen den Bauern, indem sie Mäuse und andere kleine Nagetiere fangen. In vielen Geschichten und Kulturen sind sie auch Symbole der Weisheit. Wie allen Wildtieren geht es ihnen am besten, wenn wir ihnen ruhige Orte zum Leben und Jagen überlassen.",
-      "script_it": "Oggi i gufi aiutano gli agricoltori catturando topi e altri piccoli roditori. Sono anche simboli di saggezza in molte storie e culture. Come tutti gli animali selvatici, si comportano meglio quando lasciamo loro posti tranquilli dove vivere e cacciare.",
-      "script_fr": "Aujourd'hui, les hiboux aident les agriculteurs en attrapant des souris et d'autres petits rongeurs. Ils sont également des symboles de sagesse dans de nombreuses histoires et cultures. Comme tous les animaux sauvages, ils réussissent mieux lorsque nous leur laissons des endroits calmes pour vivre et chasser.",
-      "script_es": "Hoy en día, los búhos ayudan a los agricultores cazando ratones y otros pequeños roedores. También son símbolos de sabiduría en muchas historias y culturas. Como todos los animales salvajes, les va mejor cuando les dejamos lugares tranquilos para vivir y cazar.",
-      "script_hr": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodavce. Oni su također simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje im je kad im ostavimo mirna mjesta za život i lov.",
-      "script_bs": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodare. Oni su takođe simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje rade kada im ostavimo tiha mjesta za život i lov.",
-      "script_sr": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodare. Oni su takođe simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje rade kada im ostavimo tiha mesta za život i lov.",
-      "script_cs": "Dnes sovy pomáhají zemědělcům tím, že chytají myši a další drobné hlodavce. Jsou také symboly moudrosti v mnoha příbězích a kulturách. Jako všem divokým zvířatům se jim nejlépe daří, když jim necháme klidná místa k životu a lovu.",
-      "script_pl": "Dziś sowy pomagają rolnikom, łapiąc myszy i inne małe gryzonie. Są także symbolami mądrości w wielu historiach i kulturach. Jak wszystkie dzikie zwierzęta, radzą sobie najlepiej, gdy zostawiamy im spokojne miejsca do życia i polowania.",
-      "script_fi": "Nykyään pöllöt auttavat maanviljelijöitä pyydystämällä hiiriä ja muita pieniä jyrsijöitä. Ne ovat myös viisauden symboleja monissa tarinoissa ja kulttuureissa. Kuten kaikki villieläimet, ne pärjäävät parhaiten, kun jätämme niille hiljaisia ​​paikkoja asua ja metsästää.",
-      "script_sk": "Dnes sovy pomáhajú farmárom chytaním myší a iných malých hlodavcov. Sú tiež symbolmi múdrosti v mnohých príbehoch a kultúrach. Ako všetkým voľne žijúcim zvieratám sa im najlepšie darí, keď im necháme pokojné miesta na život a lov.",
-      "script_da": "I dag hjælper ugler landmænd ved at fange mus og andre små gnavere. De er også symboler på visdom i mange historier og kulturer. Som alle vilde dyr har de det bedst, når vi efterlader dem stille steder at leve og jage.",
+      "script_en": "Today owls help farmers by catching mice and other small rodents. They are also symbols of wisdom in many stories and cultures. Like all wild animals, they do best when we leave them quiet places to live and hunt. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heute helfen Eulen den Bauern, indem sie Mäuse und andere kleine Nagetiere fangen. In vielen Geschichten und Kulturen sind sie auch Symbole der Weisheit. Wie allen Wildtieren geht es ihnen am besten, wenn wir ihnen ruhige Orte zum Leben und Jagen überlassen. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi i gufi aiutano gli agricoltori catturando topi e altri piccoli roditori. Sono anche simboli di saggezza in molte storie e culture. Come tutti gli animali selvatici, si comportano meglio quando lasciamo loro posti tranquilli dove vivere e cacciare. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd'hui, les hiboux aident les agriculteurs en attrapant des souris et d'autres petits rongeurs. Ils sont également des symboles de sagesse dans de nombreuses histoires et cultures. Comme tous les animaux sauvages, ils réussissent mieux lorsque nous leur laissons des endroits calmes pour vivre et chasser. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, los búhos ayudan a los agricultores cazando ratones y otros pequeños roedores. También son símbolos de sabiduría en muchas historias y culturas. Como todos los animales salvajes, les va mejor cuando les dejamos lugares tranquilos para vivir y cazar. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodavce. Oni su također simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje im je kad im ostavimo mirna mjesta za život i lov. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodare. Oni su takođe simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje rade kada im ostavimo tiha mjesta za život i lov. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas sove pomažu poljoprivrednicima hvatajući miševe i druge male glodare. Oni su takođe simboli mudrosti u mnogim pričama i kulturama. Kao i sve divlje životinje, najbolje rade kada im ostavimo tiha mesta za život i lov. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes sovy pomáhají zemědělcům tím, že chytají myši a další drobné hlodavce. Jsou také symboly moudrosti v mnoha příbězích a kulturách. Jako všem divokým zvířatům se jim nejlépe daří, když jim necháme klidná místa k životu a lovu. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Dziś sowy pomagają rolnikom, łapiąc myszy i inne małe gryzonie. Są także symbolami mądrości w wielu historiach i kulturach. Jak wszystkie dzikie zwierzęta, radzą sobie najlepiej, gdy zostawiamy im spokojne miejsca do życia i polowania. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään pöllöt auttavat maanviljelijöitä pyydystämällä hiiriä ja muita pieniä jyrsijöitä. Ne ovat myös viisauden symboleja monissa tarinoissa ja kulttuureissa. Kuten kaikki villieläimet, ne pärjäävät parhaiten, kun jätämme niille hiljaisia ​​paikkoja asua ja metsästää. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes sovy pomáhajú farmárom chytaním myší a iných malých hlodavcov. Sú tiež symbolmi múdrosti v mnohých príbehoch a kultúrach. Ako všetkým voľne žijúcim zvieratám sa im najlepšie darí, keď im necháme pokojné miesta na život a lov. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag hjælper ugler landmænd ved at fange mus og andre små gnavere. De er også symboler på visdom i mange historier og kulturer. Som alle vilde dyr har de det bedst, når vi efterlader dem stille steder at leve og jage. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज उल्लू चूहों और अन्य छोटे कृन्तकों को पकड़कर किसानों की मदद करते हैं। वे कई कहानियों और संस्कृतियों में ज्ञान के प्रतीक भी हैं। सभी जंगली जानवरों की तरह, वे सबसे अच्छा तब करते हैं जब हम उन्हें रहने और शिकार करने के लिए शांत जगह छोड़ देते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня совы помогают фермерам ловить мышей и других мелких грызунов. Они также являются символами мудрости во многих историях и культурах. Как и все дикие животные, они чувствуют себя лучше, когда мы оставляем им тихие места для жизни и охоты. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje as corujas ajudam os agricultores capturando ratos e outros pequenos roedores. São também símbolos de sabedoria em muitas histórias e culturas. Como todos os animais selvagens, dão-se melhor quando os deixamos em locais tranquilos para viver e caçar. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "W nocy",
           "label_fi": "Yöllä",
           "label_sk": "V noci",
-          "label_da": "Om natten"
+          "label_da": "Om natten",
+          "label_hi": "रात में",
+          "label_ru": "Ночью",
+          "label_pt": "À noite"
         },
         {
           "id": "noon",
@@ -171,7 +192,10 @@
           "label_pl": "W południe",
           "label_fi": "Keskipäivällä",
           "label_sk": "Na poludnie",
-          "label_da": "Ved middagstid"
+          "label_da": "Ved middagstid",
+          "label_hi": "दोपहर के समय",
+          "label_ru": "В полдень",
+          "label_pt": "Ao meio-dia"
         },
         {
           "id": "winter",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko zimą",
           "label_fi": "Vain talvella",
           "label_sk": "Iba v zime",
-          "label_da": "Kun om vinteren"
+          "label_da": "Kun om vinteren",
+          "label_hi": "केवल सर्दियों में",
+          "label_ru": "Только зимой",
+          "label_pt": "Só no inverno"
         }
-      ]
+      ],
+      "question_hi": "उल्लू आमतौर पर कब शिकार करते हैं?",
+      "question_ru": "Когда совы обычно охотятся?",
+      "question_pt": "Quando é que as corujas costumam caçar?"
     },
     {
       "id": "baby",
@@ -199,9 +229,9 @@
       "question_it": "Come si chiama un cucciolo di gufo?",
       "question_fr": "Comment s’appelle un bébé hibou ?",
       "question_es": "¿Cómo se llama un búho bebé?",
-      "question_hr": "Kako se zove beba sove?",
+      "question_hr": "Kako se zove mladunče sove?",
       "question_bs": "Kako se zove mladunče sove?",
-      "question_sr": "Kako se zove beba sove?",
+      "question_sr": "Kako se zove mladunče sove?",
       "question_cs": "Jak se nazývá mládě sovy?",
       "question_pl": "Jak nazywa się mała sowa?",
       "question_fi": "Mikä on pöllönvauvan nimi?",
@@ -211,18 +241,21 @@
         {
           "id": "owlet",
           "label_en": "An owlet",
-          "label_de": "Eine Eule",
-          "label_it": "Una civetta",
-          "label_fr": "Une chouette",
-          "label_es": "un mochuelo",
-          "label_hr": "Sova",
-          "label_bs": "Sova",
-          "label_sr": "Sova",
+          "label_de": "Ein Eulenküken",
+          "label_it": "Un piccolo di gufo",
+          "label_fr": "Un bébé hibou",
+          "label_es": "Un polluelo de búho",
+          "label_hr": "Sovica",
+          "label_bs": "Sovica",
+          "label_sr": "Sovica",
           "label_cs": "Sovička",
-          "label_pl": "Sowa",
-          "label_fi": "Pöllö",
-          "label_sk": "Sova",
-          "label_da": "En ugle"
+          "label_pl": "Sówka",
+          "label_fi": "Pöllönpoikanen",
+          "label_sk": "Sovička",
+          "label_da": "En ugleunge",
+          "label_hi": "उल्लू का बच्चा",
+          "label_ru": "Совёнок",
+          "label_pt": "Uma cria de coruja"
         },
         {
           "id": "chick",
@@ -235,10 +268,13 @@
           "label_bs": "pile",
           "label_sr": "pile",
           "label_cs": "Kuřátko",
-          "label_pl": "Laska",
-          "label_fi": "Tyttö",
+          "label_pl": "Pisklę",
+          "label_fi": "Tipu",
           "label_sk": "kuriatko",
-          "label_da": "En kylling"
+          "label_da": "En kylling",
+          "label_hi": "एक चूजा",
+          "label_ru": "Цыпленок",
+          "label_pt": "Um pintinho"
         },
         {
           "id": "pup",
@@ -254,9 +290,15 @@
           "label_pl": "Szczeniak",
           "label_fi": "Pentu",
           "label_sk": "Šteniatko",
-          "label_da": "En hvalp"
+          "label_da": "En hvalp",
+          "label_hi": "एक पिल्ला",
+          "label_ru": "Щенок",
+          "label_pt": "Um cachorrinho"
         }
-      ]
+      ],
+      "question_hi": "उल्लू के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут совёнка?",
+      "question_pt": "Como se chama uma coruja bebé?"
     },
     {
       "id": "flight",
@@ -289,7 +331,10 @@
           "label_pl": "Jego pióra mają miękkie frędzle",
           "label_fi": "Sen höyhenissä on pehmeät hapsut",
           "label_sk": "Jeho perie má jemné strapce",
-          "label_da": "Dens fjer har bløde frynser"
+          "label_da": "Dens fjer har bløde frynser",
+          "label_hi": "इसके पंखों की झालरें मुलायम होती हैं",
+          "label_ru": "Его перья имеют мягкую бахрому.",
+          "label_pt": "As suas penas têm franjas macias"
         },
         {
           "id": "small_wings",
@@ -305,7 +350,10 @@
           "label_pl": "Jego skrzydła są bardzo małe",
           "label_fi": "Sen siivet ovat hyvin pienet",
           "label_sk": "Jeho krídla sú veľmi malé",
-          "label_da": "Dens vinger er meget små"
+          "label_da": "Dens vinger er meget små",
+          "label_hi": "इसके पंख बहुत छोटे होते हैं",
+          "label_ru": "Его крылья очень маленькие",
+          "label_pt": "As suas asas são muito pequenas"
         },
         {
           "id": "tail",
@@ -321,9 +369,17 @@
           "label_pl": "Używa ogona jako steru",
           "label_fi": "Se käyttää häntäänsä peräsimenä",
           "label_sk": "Používa svoj chvost ako kormidlo",
-          "label_da": "Den bruger halen som ror"
+          "label_da": "Den bruger halen som ror",
+          "label_hi": "यह अपनी पूँछ का उपयोग पतवार के रूप में करता है",
+          "label_ru": "Он использует свой хвост как руль",
+          "label_pt": "Ele usa a sua cauda como leme"
         }
-      ]
+      ],
+      "question_hi": "उल्लू की उड़ान लगभग मौन क्यों होती है?",
+      "question_ru": "Почему полет совы почти бесшумен?",
+      "question_pt": "Porque é que o voo de uma coruja é quase silencioso?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

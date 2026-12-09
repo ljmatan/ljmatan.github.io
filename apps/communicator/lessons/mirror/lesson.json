@@ -16,6 +16,9 @@
   "title_fi": "Peilit",
   "title_sk": "Zrkadlá",
   "title_da": "Spejle",
+  "title_hi": "दर्पण",
+  "title_ru": "Зеркала",
+  "title_pt": "Espelhos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम दर्पण के बारे में जानने जा रहे हैं। दर्पण कांच का एक चिकना टुकड़ा है जो प्रकाश को परावर्तित करता है। यह हमें दिखाता है कि हम कैसे दिखते हैं और कमरों को उज्ज्वल महसूस कराता है।",
+      "script_ru": "Сегодня мы познакомимся с зеркалами. Зеркало – это гладкий кусок стекла, отражающий свет. Он показывает нам, как мы выглядим, и делает комнаты ярче.",
+      "script_pt": "Hoje vamos aprender sobre os espelhos. Um espelho é um pedaço de vidro liso que reflete a luz. Mostra-nos como somos e faz com que os quartos pareçam mais luminosos."
     },
     {
       "id": "how",
@@ -57,7 +63,10 @@
         "how.webp",
         "how_2.webp",
         "how_3.webp"
-      ]
+      ],
+      "script_hi": "दर्पण में कांच के पीछे धातु की एक पतली परत होती है। प्रकाश इस परत से उछलकर हमारी आँखों में वापस आता है। इसीलिए हमें दर्पण के पीछे दीवार की बजाय प्रतिबिंब दिखाई देता है।",
+      "script_ru": "За стеклом зеркала находится тонкий слой металла. Свет отражается от этого слоя и возвращается к нашим глазам. Именно поэтому вместо стены за зеркалом мы видим отражение.",
+      "script_pt": "Um espelho possui uma fina camada de metal atrás do vidro. A luz reflete nesta camada e volta aos nossos olhos. É por isso que vemos um reflexo em vez da parede atrás do espelho."
     },
     {
       "id": "uses",
@@ -78,7 +87,10 @@
         "uses.webp",
         "uses_2.webp",
         "uses_3.webp"
-      ]
+      ],
+      "script_hi": "हम अपने बालों को ब्रश करने, अपना चेहरा धोने और अपने कपड़ों की जांच करने के लिए दर्पण का उपयोग करते हैं। ड्राइवर अपनी कारों के पीछे देखने के लिए दर्पण का उपयोग करते हैं। दंत चिकित्सक और डॉक्टर देखने में मुश्किल स्थानों को करीब से देखने के लिए छोटे दर्पणों का उपयोग करते हैं।",
+      "script_ru": "Мы используем зеркала, чтобы расчесывать волосы, умываться и проверять свою одежду. Водители используют зеркала, чтобы видеть позади своих машин. Стоматологи и врачи используют маленькие зеркала, чтобы внимательно рассмотреть труднодоступные места.",
+      "script_pt": "Usamos espelhos para escovar o cabelo, lavar o rosto e verificar as nossas roupas. Os condutores usam espelhos para ver atrás dos seus carros. Os dentistas e os médicos utilizam pequenos espelhos para observar atentamente locais difíceis de ver."
     },
     {
       "id": "nature",
@@ -99,7 +111,10 @@
         "nature.webp",
         "nature_2.webp",
         "nature_3.webp"
-      ]
+      ],
+      "script_hi": "प्रकृति के पास भी दर्पण हैं. एक शांत झील आकाश और पहाड़ों को प्रतिबिंबित कर सकती है। आप धूप वाले दिन में एक कटोरे में शांत पानी से दर्पण भी बना सकते हैं।",
+      "script_ru": "У природы тоже есть зеркала. В спокойном озере могут отражаться небо и горы. Вы даже можете сделать зеркало из стоячей воды в миске в солнечный день.",
+      "script_pt": "A natureza também tem espelhos. Um lago calmo pode refletir o céu e as montanhas. Você pode até fazer um espelho com água sem gás em uma tigela em um dia ensolarado."
     },
     {
       "id": "safe",
@@ -120,7 +135,10 @@
         "safe.webp",
         "safe_2.webp",
         "safe_3.webp"
-      ]
+      ],
+      "script_hi": "दर्पण कांच के बने होते हैं, इसलिए टूट सकते हैं। दर्पण के पास न दौड़ें और न ही उस पर कोई वस्तु फेंकें। यदि कोई दर्पण टूट जाता है, तो किसी वयस्क से टुकड़ों को सुरक्षित रूप से साफ करने के लिए कहें।",
+      "script_ru": "Зеркала сделаны из стекла, поэтому могут разбиться. Не бегайте рядом с зеркалом и не бросайте в него вещи. Если зеркало разбилось, попросите взрослого безопасно убрать осколки.",
+      "script_pt": "Os espelhos são feitos de vidro, por isso podem partir. Não corra perto de um espelho nem lhe atire coisas. Se um espelho se partir, peça a um adulto para limpar os pedaços em segurança."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Odbija światło",
           "label_fi": "Heijastaa valoa",
           "label_sk": "Odráža svetlo",
-          "label_da": "Reflekterer lys"
+          "label_da": "Reflekterer lys",
+          "label_hi": "प्रकाश को प्रतिबिंबित करता है",
+          "label_ru": "Отражает свет",
+          "label_pt": "Reflete a luz"
         },
         {
           "id": "cook",
@@ -171,7 +192,10 @@
           "label_pl": "Gotuje jedzenie",
           "label_fi": "Kokkaa ruokaa",
           "label_sk": "Varí jedlo",
-          "label_da": "laver mad"
+          "label_da": "laver mad",
+          "label_hi": "भोजन पकाता है",
+          "label_ru": "Готовит еду",
+          "label_pt": "Cozinha comida"
         },
         {
           "id": "make",
@@ -187,9 +211,15 @@
           "label_pl": "Robi wodę",
           "label_fi": "Tekee vettä",
           "label_sk": "Vytvára vodu",
-          "label_da": "laver vand"
+          "label_da": "laver vand",
+          "label_hi": "पानी बनाता है",
+          "label_ru": "Делает воду",
+          "label_pt": "Faz água"
         }
-      ]
+      ],
+      "question_hi": "दर्पण क्या करता है?",
+      "question_ru": "Что делает зеркало?",
+      "question_pt": "O que faz um espelho?"
     },
     {
       "id": "where",
@@ -222,7 +252,10 @@
           "label_pl": "W łazience",
           "label_fi": "Kylpyhuoneessa",
           "label_sk": "V kúpeľni",
-          "label_da": "På badeværelset"
+          "label_da": "På badeværelset",
+          "label_hi": "बाथरूम में",
+          "label_ru": "В ванной",
+          "label_pt": "No banheiro"
         },
         {
           "id": "oven",
@@ -238,7 +271,10 @@
           "label_pl": "Wewnątrz piekarnika",
           "label_fi": "Uunin sisällä",
           "label_sk": "Vo vnútri rúry",
-          "label_da": "Inde i en ovn"
+          "label_da": "Inde i en ovn",
+          "label_hi": "एक ओवन के अंदर",
+          "label_ru": "Внутри духовки",
+          "label_pt": "Dentro de um forno"
         },
         {
           "id": "river",
@@ -254,9 +290,15 @@
           "label_pl": "Pod rzeką",
           "label_fi": "Joen alla",
           "label_sk": "Pod riekou",
-          "label_da": "Under en flod"
+          "label_da": "Under en flod",
+          "label_hi": "एक नदी के नीचे",
+          "label_ru": "Под рекой",
+          "label_pt": "Debaixo de um rio"
         }
-      ]
+      ],
+      "question_hi": "लोग अक्सर दर्पण का उपयोग कहाँ करते हैं?",
+      "question_ru": "Где люди часто используют зеркало?",
+      "question_pt": "Onde é que as pessoas costumam usar um espelho?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Ostrożnie, bo może pęknąć",
           "label_fi": "Varovasti, koska se voi rikkoutua",
           "label_sk": "Opatrne, pretože sa môže zlomiť",
-          "label_da": "Forsigtigt, for den kan gå i stykker"
+          "label_da": "Forsigtigt, for den kan gå i stykker",
+          "label_hi": "सावधानी से, क्योंकि यह टूट सकता है",
+          "label_ru": "Осторожно, потому что может сломаться.",
+          "label_pt": "Com cuidado, porque pode partir"
         },
         {
           "id": "throw",
@@ -305,7 +350,10 @@
           "label_pl": "Rzuć to",
           "label_fi": "Heitä se",
           "label_sk": "Hoď to",
-          "label_da": "Smid den"
+          "label_da": "Smid den",
+          "label_hi": "फेंक दो",
+          "label_ru": "Брось это",
+          "label_pt": "Jogue"
         },
         {
           "id": "hit",
@@ -321,9 +369,17 @@
           "label_pl": "Uderz piłką",
           "label_fi": "Lyö sitä pallolla",
           "label_sk": "Odpáliť loptou",
-          "label_da": "Slå den med en bold"
+          "label_da": "Slå den med en bold",
+          "label_hi": "इसे एक गेंद से मारो",
+          "label_ru": "Ударь по нему мячом",
+          "label_pt": "Acerte com uma bola"
         }
-      ]
+      ],
+      "question_hi": "आपको दर्पण के साथ कैसा व्यवहार करना चाहिए?",
+      "question_ru": "Как следует обращаться с зеркалом?",
+      "question_pt": "Como deve tratar um espelho?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

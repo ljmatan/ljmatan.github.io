@@ -7,7 +7,7 @@
   "title_de": "Pinguine",
   "title_it": "Pinguini",
   "title_fr": "Pingouins",
-  "title_es": "pingüinos",
+  "title_es": "Pingüinos",
   "title_hr": "Pingvini",
   "title_bs": "Pingvini",
   "title_sr": "Pingvini",
@@ -16,6 +16,9 @@
   "title_fi": "Pingviinit",
   "title_sk": "Tučniaky",
   "title_da": "Pingviner",
+  "title_hi": "पेंगुइन",
+  "title_ru": "Пингвины",
+  "title_pt": "Pinguins",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम पेंगुइन के बारे में जानने जा रहे हैं। पेंगुइन पक्षी हैं, लेकिन वे हवा में उड़ नहीं सकते। इसके बजाय, वे अद्भुत तैराक हैं। अपने काले और सफेद पंखों और अजीब ढंग से चलने वाली चाल के साथ, पेंगुइन पृथ्वी पर सबसे अधिक पसंद किए जाने वाले जानवरों में से कुछ हैं।",
+      "script_ru": "Сегодня мы познакомимся с пингвинами. Пингвины — птицы, но они не умеют летать в воздухе. Напротив, они прекрасные пловцы. Пингвины с их черно-белыми перьями и забавной походкой вперевалку являются одними из самых любимых животных на Земле.",
+      "script_pt": "Hoje vamos aprender sobre os pinguins. Os pinguins são aves, mas não conseguem voar no ar. Em vez disso, são nadadores maravilhosos. Com as suas penas pretas e brancas e o seu andar engraçado, os pinguins são alguns dos animais mais adorados da Terra."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "पेंगुइन दुनिया के दक्षिणी हिस्से में रहते हैं, खासकर अंटार्कटिका में और दक्षिण अमेरिका, अफ्रीका, ऑस्ट्रेलिया और न्यूजीलैंड के तटों पर। वे बड़े समूहों में एकत्रित होते हैं जिन्हें उपनिवेश कहा जाता है। बर्फ और ठंडा पानी उनका घर है, और वे वहां जीवन के लिए बिल्कुल उपयुक्त हैं।",
+      "script_ru": "Пингвины живут в южной половине мира, особенно в Антарктиде и вдоль побережий Южной Америки, Африки, Австралии и Новой Зеландии. Они собираются в большие группы, называемые колониями. Лед и холодная вода — их дом, и они прекрасно подходят для жизни там.",
+      "script_pt": "Os pinguins vivem na metade sul do mundo, especialmente na Antártida e ao longo das costas da América do Sul, África, Austrália e Nova Zelândia. Reúnem-se em grandes grupos chamados colónias. O gelo e a água fria são o seu lar e são perfeitamente adequados para a vida ali."
     },
     {
       "id": "body",
@@ -78,7 +87,10 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "पेंगुइन का शरीर तैराकी के लिए बना है। इसके पंख कठोर फ़्लिपर्स बन गए हैं जो इसे चप्पू की तरह पानी में धकेलते हैं। इसके पंख छोटे और जलरोधक होते हैं, और वसा की एक मोटी परत इसे ठंडे समुद्र में गर्म रखती है। काली पीठ और सफेद पेट इसे ऊपर और नीचे के शिकारियों से छिपने में मदद करते हैं।",
+      "script_ru": "Тело пингвина создано для плавания. Его крылья превратились в жесткие ласты, которые толкают его по воде, как весла. Его перья маленькие и водонепроницаемые, а толстый слой жира сохраняет тепло в ледяном море. Черная спина и белый живот помогают ему скрываться от хищников сверху и снизу.",
+      "script_pt": "O corpo do pinguim foi feito para nadar. As suas asas tornaram-se barbatanas rígidas que o empurram pela água como remos. As suas penas são pequenas e impermeáveis, e uma espessa camada de gordura mantém-no quente em mares gelados. O dorso preto e a barriga branca ajudam-no a esconder-se dos predadores que estão por cima e por baixo."
     },
     {
       "id": "family",
@@ -99,28 +111,34 @@
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "पेंगुइन के माता-पिता बारी-बारी से अपने अंडे की देखभाल करते हैं। एक माता-पिता अंडे को अपने पैरों पर गर्म रखता है जबकि दूसरा मछली पकड़ने के लिए बाहर तैरता है। जब चूजा फूटता है तो वह रोएंदार और भूरे रंग का होता है। यह गर्मी और भोजन के लिए अपने माता-पिता के करीब तब तक रहता है जब तक कि यह अपने आप तैरने के लिए तैयार न हो जाए।",
+      "script_ru": "Родители-пингвины по очереди заботятся о своем яйце. Один родитель держит яйцо в тепле на ногах, а другой плывет ловить рыбу. Когда птенец вылупляется, он пушистый и серый. Он остается рядом со своими родителями, чтобы согреться и поесть, пока не будет готов плавать самостоятельно.",
+      "script_pt": "Os pais pinguins revezam-se no cuidado do ovo. Um dos progenitores mantém o ovo quente enquanto o outro nada para pescar. Quando o cachorro nasce, fica fofo e cinzento. Fica perto dos pais em busca de calor e comida até estar pronto para nadar sozinho."
     },
     {
       "id": "life_today",
-      "script_en": "Today penguins face changing seas and melting ice, and many people work to protect them. They are famous in films, books, and stories because of their cheerful walk and amazing swimming. Watching a penguin glide through the water is a wonderful reminder of how surprising nature can be.",
-      "script_de": "Heutzutage sind Pinguine mit wechselnden Meeresbedingungen und schmelzendem Eis konfrontiert, und viele Menschen setzen sich für ihren Schutz ein. Sie sind in Filmen, Büchern und Geschichten wegen ihres fröhlichen Gangs und ihrer erstaunlichen Schwimmfähigkeiten berühmt. Einen Pinguin beim Gleiten durch das Wasser zu beobachten, ist eine wunderbare Erinnerung daran, wie überraschend die Natur sein kann.",
-      "script_it": "Oggi i pinguini affrontano i cambiamenti dei mari e lo scioglimento dei ghiacci e molte persone lavorano per proteggerli. Sono famosi in film, libri e storie per la loro camminata allegra e il nuoto straordinario. Guardare un pinguino scivolare nell'acqua è un meraviglioso promemoria di quanto possa essere sorprendente la natura.",
-      "script_fr": "Aujourd’hui, les manchots sont confrontés aux changements des mers et à la fonte des glaces, et de nombreuses personnes s’efforcent de les protéger. Ils sont célèbres dans les films, les livres et les histoires en raison de leur démarche joyeuse et de leur nage incroyable. Regarder un pingouin glisser dans l’eau est un merveilleux rappel de la nature surprenante.",
-      "script_es": "Hoy en día, los pingüinos enfrentan mares cambiantes y hielo que se derrite, y muchas personas trabajan para protegerlos. Son famosos en películas, libros e historias por su alegre caminar y su increíble natación. Ver a un pingüino deslizarse por el agua es un maravilloso recordatorio de lo sorprendente que puede ser la naturaleza.",
-      "script_hr": "Danas se pingvini suočavaju s promjenom mora i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama zbog svog veselog hoda i nevjerojatnog plivanja. Gledanje pingvina kako klizi kroz vodu prekrasan je podsjetnik koliko priroda može biti iznenađujuća.",
-      "script_bs": "Danas se pingvini suočavaju sa promjenjivim morima i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama po svom veselom hodu i neverovatnom plivanju. Gledanje pingvina kako klize kroz vodu divan je podsjetnik koliko priroda može biti iznenađujuća.",
-      "script_sr": "Danas se pingvini suočavaju sa promenama mora i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama po svom veselom hodu i neverovatnom plivanju. Gledanje pingvina kako klize kroz vodu divan je podsetnik koliko priroda može biti iznenađujuća.",
-      "script_cs": "Dnes tučňáci čelí měnícím se mořím a tajícímu ledu a mnoho lidí pracuje na jejich ochraně. Jsou slavní ve filmech, knihách a příbězích díky své veselé procházce a úžasnému plavání. Pozorování tučňáka klouzajícího po vodě je nádhernou připomínkou toho, jak překvapivá dokáže příroda být.",
-      "script_pl": "Obecnie pingwiny muszą mierzyć się ze zmieniającymi się morzami i topniejącym lodem, a wiele osób pracuje nad ich ochroną. Są sławni w filmach, książkach i opowiadaniach ze względu na wesoły spacer i niesamowite pływanie. Obserwowanie pingwina ślizgającego się po wodzie jest wspaniałym przypomnieniem tego, jak zaskakująca może być przyroda.",
-      "script_fi": "Nykyään pingviinit kohtaavat muuttuvan meren ja sulavan jään, ja monet ihmiset työskentelevät suojellakseen niitä. He ovat kuuluisia elokuvissa, kirjoissa ja tarinoissa iloisen kävelynsä ja upean uintinsa ansiosta. Pingviinin liukumisen katsominen vedessä on upea muistutus siitä, kuinka yllättävää luonto voi olla.",
-      "script_sk": "Dnes tučniaky čelia meniacim sa moriam a topiacemu sa ľadu a veľa ľudí sa ich snaží chrániť. Sú slávni vo filmoch, knihách a príbehoch vďaka svojej veselej prechádzke a úžasnému plávaniu. Sledovanie tučniaka kĺzajúceho sa po vode je nádhernou pripomienkou toho, aká prekvapivá vie byť príroda.",
-      "script_da": "I dag står pingviner over for skiftende hav og smeltende is, og mange mennesker arbejder for at beskytte dem. De er berømte i film, bøger og historier på grund af deres muntre gåtur og fantastiske svømning. At se en pingvin glide gennem vandet er en vidunderlig påmindelse om, hvor overraskende naturen kan være.",
+      "script_en": "Today penguins face changing seas and melting ice, and many people work to protect them. They are famous in films, books, and stories because of their cheerful walk and amazing swimming. Watching a penguin glide through the water is a wonderful reminder of how surprising nature can be. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heutzutage sind Pinguine mit wechselnden Meeresbedingungen und schmelzendem Eis konfrontiert, und viele Menschen setzen sich für ihren Schutz ein. Sie sind in Filmen, Büchern und Geschichten wegen ihres fröhlichen Gangs und ihrer erstaunlichen Schwimmfähigkeiten berühmt. Einen Pinguin beim Gleiten durch das Wasser zu beobachten, ist eine wunderbare Erinnerung daran, wie überraschend die Natur sein kann. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi i pinguini affrontano i cambiamenti dei mari e lo scioglimento dei ghiacci e molte persone lavorano per proteggerli. Sono famosi in film, libri e storie per la loro camminata allegra e il nuoto straordinario. Guardare un pinguino scivolare nell'acqua è un meraviglioso promemoria di quanto possa essere sorprendente la natura. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les manchots sont confrontés aux changements des mers et à la fonte des glaces, et de nombreuses personnes s’efforcent de les protéger. Ils sont célèbres dans les films, les livres et les histoires en raison de leur démarche joyeuse et de leur nage incroyable. Regarder un pingouin glisser dans l’eau est un merveilleux rappel de la nature surprenante. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, los pingüinos enfrentan mares cambiantes y hielo que se derrite, y muchas personas trabajan para protegerlos. Son famosos en películas, libros e historias por su alegre caminar y su increíble natación. Ver a un pingüino deslizarse por el agua es un maravilloso recordatorio de lo sorprendente que puede ser la naturaleza. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas se pingvini suočavaju s promjenom mora i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama zbog svog veselog hoda i nevjerojatnog plivanja. Gledanje pingvina kako klizi kroz vodu prekrasan je podsjetnik koliko priroda može biti iznenađujuća. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas se pingvini suočavaju sa promjenjivim morima i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama po svom veselom hodu i neverovatnom plivanju. Gledanje pingvina kako klize kroz vodu divan je podsjetnik koliko priroda može biti iznenađujuća. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas se pingvini suočavaju sa promenama mora i topljenjem leda, a mnogi ljudi rade na njihovoj zaštiti. Poznati su u filmovima, knjigama i pričama po svom veselom hodu i neverovatnom plivanju. Gledanje pingvina kako klize kroz vodu divan je podsetnik koliko priroda može biti iznenađujuća. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes tučňáci čelí měnícím se mořím a tajícímu ledu a mnoho lidí pracuje na jejich ochraně. Jsou slavní ve filmech, knihách a příbězích díky své veselé procházce a úžasnému plavání. Pozorování tučňáka klouzajícího po vodě je nádhernou připomínkou toho, jak překvapivá dokáže příroda být. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Obecnie pingwiny muszą mierzyć się ze zmieniającymi się morzami i topniejącym lodem, a wiele osób pracuje nad ich ochroną. Są sławni w filmach, książkach i opowiadaniach ze względu na wesoły spacer i niesamowite pływanie. Obserwowanie pingwina ślizgającego się po wodzie jest wspaniałym przypomnieniem tego, jak zaskakująca może być przyroda. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään pingviinit kohtaavat muuttuvan meren ja sulavan jään, ja monet ihmiset työskentelevät suojellakseen niitä. He ovat kuuluisia elokuvissa, kirjoissa ja tarinoissa iloisen kävelynsä ja upean uintinsa ansiosta. Pingviinin liukumisen katsominen vedessä on upea muistutus siitä, kuinka yllättävää luonto voi olla. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes tučniaky čelia meniacim sa moriam a topiacemu sa ľadu a veľa ľudí sa ich snaží chrániť. Sú slávni vo filmoch, knihách a príbehoch vďaka svojej veselej prechádzke a úžasnému plávaniu. Sledovanie tučniaka kĺzajúceho sa po vode je nádhernou pripomienkou toho, aká prekvapivá vie byť príroda. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag står pingviner over for skiftende hav og smeltende is, og mange mennesker arbejder for at beskytte dem. De er berømte i film, bøger og historier på grund af deres muntre gåtur og fantastiske svømning. At se en pingvin glide gennem vandet er en vidunderlig påmindelse om, hvor overraskende naturen kan være. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज पेंगुइन बदलते समुद्रों और पिघलती बर्फ का सामना कर रहे हैं और कई लोग उनकी सुरक्षा के लिए काम कर रहे हैं। वे अपनी प्रसन्नचित्त चाल और अद्भुत तैराकी के कारण फिल्मों, किताबों और कहानियों में प्रसिद्ध हैं। पेंगुइन को पानी में सरकते हुए देखना इस बात की अद्भुत याद दिलाता है कि प्रकृति कितनी आश्चर्यजनक हो सकती है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня пингвины сталкиваются с изменением моря и таянием льдов, и многие люди стараются их защитить. Они известны в фильмах, книгах и рассказах благодаря своей веселой походке и потрясающему плаванию. Наблюдение за тем, как пингвин скользит по воде, является прекрасным напоминанием о том, какой удивительной может быть природа. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, os pinguins enfrentam mudanças nos mares e o degelo, e muitas pessoas trabalham para os proteger. São famosos em filmes, livros e histórias por causa do seu andar alegre e natação incrível. Observar um pinguim a deslizar pela água é um lembrete maravilhoso de como a natureza pode ser surpreendente. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Ptak, który pływa",
           "label_fi": "Lintu joka ui",
           "label_sk": "Vták, ktorý pláva",
-          "label_da": "En fugl der svømmer"
+          "label_da": "En fugl der svømmer",
+          "label_hi": "एक पक्षी जो तैरता है",
+          "label_ru": "Птица, которая плавает",
+          "label_pt": "Um pássaro que nada"
         },
         {
           "id": "fish",
@@ -171,7 +192,10 @@
           "label_pl": "Rodzaj ryby",
           "label_fi": "Eräänlainen kala",
           "label_sk": "Druh ryby",
-          "label_da": "En slags fisk"
+          "label_da": "En slags fisk",
+          "label_hi": "एक प्रकार की मछली",
+          "label_ru": "Вид рыбы",
+          "label_pt": "Uma espécie de peixe"
         },
         {
           "id": "mammal",
@@ -187,9 +211,15 @@
           "label_pl": "Futrzasty ssak",
           "label_fi": "Karvainen nisäkäs",
           "label_sk": "Chlpatý cicavec",
-          "label_da": "Et lodnet pattedyr"
+          "label_da": "Et lodnet pattedyr",
+          "label_hi": "एक रोएँदार स्तनपायी",
+          "label_ru": "Пушистое млекопитающее",
+          "label_pt": "Um mamífero peludo"
         }
-      ]
+      ],
+      "question_hi": "पेंगुइन किस प्रकार का जानवर है?",
+      "question_ru": "Что за животное пингвин?",
+      "question_pt": "Que tipo de animal é um pinguim?"
     },
     {
       "id": "home",
@@ -222,7 +252,10 @@
           "label_pl": "Na półkuli południowej",
           "label_fi": "Eteläisellä pallonpuoliskolla",
           "label_sk": "Na južnej pologuli",
-          "label_da": "På den sydlige halvkugle"
+          "label_da": "På den sydlige halvkugle",
+          "label_hi": "दक्षिणी गोलार्ध में",
+          "label_ru": "В южном полушарии",
+          "label_pt": "No hemisfério sul"
         },
         {
           "id": "desert",
@@ -238,7 +271,10 @@
           "label_pl": "Na gorących pustyniach",
           "label_fi": "Kuumissa aavikoissa",
           "label_sk": "V horúcich púšťach",
-          "label_da": "I varme ørkener"
+          "label_da": "I varme ørkener",
+          "label_hi": "गर्म रेगिस्तानों में",
+          "label_ru": "В жарких пустынях",
+          "label_pt": "Em desertos quentes"
         },
         {
           "id": "north",
@@ -254,9 +290,15 @@
           "label_pl": "Na biegunie północnym",
           "label_fi": "Pohjoisnavalla",
           "label_sk": "Na severnom póle",
-          "label_da": "På Nordpolen"
+          "label_da": "På Nordpolen",
+          "label_hi": "उत्तरी ध्रुव पर",
+          "label_ru": "На Северном полюсе",
+          "label_pt": "No Pólo Norte"
         }
-      ]
+      ],
+      "question_hi": "पेंगुइन अधिकतर कहाँ रहते हैं?",
+      "question_ru": "Где в основном живут пингвины?",
+      "question_pt": "Onde vivem sobretudo os pinguins?"
     },
     {
       "id": "baby",
@@ -266,9 +308,9 @@
       "question_it": "Come si chiama un cucciolo di pinguino?",
       "question_fr": "Comment s’appelle un bébé pingouin ?",
       "question_es": "¿Cómo se llama un pingüino bebé?",
-      "question_hr": "Kako se zove beba pingvina?",
-      "question_bs": "Kako se zove beba pingvina?",
-      "question_sr": "Kako se zove beba pingvina?",
+      "question_hr": "Kako se zove mladunče pingvina?",
+      "question_bs": "Kako se zove mladunče pingvina?",
+      "question_sr": "Kako se zove mladunče pingvina?",
       "question_cs": "Jak se nazývá mládě tučňáka?",
       "question_pl": "Jak nazywa się mały pingwin?",
       "question_fi": "Mikä on pingviinivauvan nimi?",
@@ -281,15 +323,18 @@
           "label_de": "Ein Küken",
           "label_it": "Un pulcino",
           "label_fr": "Un poussin",
-          "label_es": "un pollito",
-          "label_hr": "pilić",
-          "label_bs": "pile",
-          "label_sr": "pile",
-          "label_cs": "Kuřátko",
-          "label_pl": "Laska",
-          "label_fi": "Tyttö",
-          "label_sk": "kuriatko",
-          "label_da": "En kylling"
+          "label_es": "Un pollito",
+          "label_hr": "Pile",
+          "label_bs": "Pile",
+          "label_sr": "Pile",
+          "label_cs": "Mládě tučňáka",
+          "label_pl": "Pingwinek",
+          "label_fi": "Pingviininpoikanen",
+          "label_sk": "Tučniačie mláďa",
+          "label_da": "En pingvinunge",
+          "label_hi": "पेंगुइन का बच्चा",
+          "label_ru": "Пингвинёнок",
+          "label_pt": "Um filhote de pinguim"
         },
         {
           "id": "pup",
@@ -305,7 +350,10 @@
           "label_pl": "Szczeniak",
           "label_fi": "Pentu",
           "label_sk": "Šteniatko",
-          "label_da": "En hvalp"
+          "label_da": "En hvalp",
+          "label_hi": "एक पिल्ला",
+          "label_ru": "Щенок",
+          "label_pt": "Um cachorrinho"
         },
         {
           "id": "foal",
@@ -321,9 +369,17 @@
           "label_pl": "Źrebię",
           "label_fi": "Varsa",
           "label_sk": "Žriebätko",
-          "label_da": "Et føl"
+          "label_da": "Et føl",
+          "label_hi": "एक बछेड़ा",
+          "label_ru": "жеребенок",
+          "label_pt": "Um potro"
         }
-      ]
+      ],
+      "question_hi": "शिशु पेंगुइन को क्या कहा जाता है?",
+      "question_ru": "Как зовут детеныша пингвиненка?",
+      "question_pt": "Como se chama um pinguim bebé?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

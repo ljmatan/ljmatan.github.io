@@ -16,6 +16,9 @@
   "title_fi": "Kirsikat",
   "title_sk": "Čerešne",
   "title_da": "Kirsebær",
+  "title_hi": "चेरी",
+  "title_ru": "Вишня",
+  "title_pt": "Cerejas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम चेरी के बारे में जानने जा रहे हैं। चेरी छोटे, गोल फल होते हैं जिनकी त्वचा चमकदार लाल होती है और अंदर एक कठोर गुठली होती है। वे मीठे और रसदार होते हैं, और वे वर्ष के गर्म महीनों में पकते हैं।",
+      "script_ru": "Сегодня мы будем изучать вишню. Вишня – это маленькие круглые плоды с блестящей красной кожицей и твердой косточкой внутри. Они сладкие и сочные, созревают в теплые месяцы года.",
+      "script_pt": "Hoje vamos aprender sobre as cerejas. As cerejas são frutos pequenos e redondos com uma casca vermelha brilhante e um caroço duro no interior. São doces e suculentos e amadurecem nos meses mais quentes do ano."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "चेरी सबसे पहले यूरोप और एशिया के कुछ हिस्सों में उगाई गई। लोग हजारों वर्षों से चेरी के पेड़ उगा रहे हैं, उनके फल और उनके सुंदर वसंत फूलों के लिए। आज चेरी कई देशों में ठंडी सर्दियाँ और गर्म ग्रीष्मकाल में उगाई जाती हैं।",
+      "script_ru": "Впервые вишня выросла в некоторых частях Европы и Азии. Люди выращивали вишневые деревья на протяжении тысячелетий как ради плодов, так и ради красивого весеннего цветения. Сегодня вишню выращивают во многих странах с прохладной зимой и теплым летом.",
+      "script_pt": "As cerejas cresceram primeiro em partes da Europa e da Ásia. As pessoas cultivam cerejeiras há milhares de anos, tanto pelos seus frutos como pelas suas belas flores primaveris. Hoje as cerejas são cultivadas em muitos países com invernos frios e verões quentes."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "चेरी का पेड़ वसंत ऋतु में खिलता है, इसकी शाखाएं सफेद या गुलाबी फूलों से ढकी होती हैं। मधुमक्खियाँ और अन्य कीड़े फूलों पर आते हैं और उन्हें फल बनाने में मदद करते हैं। चेरी गर्मियों में बढ़ती हैं और रंग बदलती हैं जब तक कि वे तोड़ने के लिए तैयार न हो जाएं।",
+      "script_ru": "Весной цветет вишня, покрывая свои ветви белыми или розовыми цветами. Пчелы и другие насекомые посещают цветы и помогают им приносить плоды. Вишня растет и меняет цвет в течение лета, пока не будет готова к сбору.",
+      "script_pt": "Uma cerejeira floresce na primavera, cobrindo os seus ramos com flores brancas ou cor-de-rosa. As abelhas e outros insetos visitam as flores e ajudam-nas a produzir frutos. As cerejas crescem e mudam de cor durante o verão até estarem prontas para serem colhidas."
     },
     {
       "id": "varieties",
@@ -99,28 +111,34 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "चेरी के दो मुख्य प्रकार हैं: ताजी खाने के लिए मीठी चेरी और खाना पकाने के लिए खट्टी चेरी। वे लाल रंग के विभिन्न आकारों और रंगों में आते हैं, चमकीले लाल रंग से लेकर गहरे बरगंडी तक। प्रत्येक चेरी के बीच में एक छोटी गुठली होती है।",
+      "script_ru": "Существует два основных вида вишни: черешня для употребления в свежем виде и вишня для приготовления пищи. Они бывают разных размеров и оттенков красного: от ярко-алого до глубокого бордового. В середине каждой вишни есть маленькая косточка.",
+      "script_pt": "Existem dois tipos principais de cereja: as cerejas doces para comer frescas e as cerejas ácidas para cozinhar. Existem em diferentes tamanhos e tons de vermelho, desde o escarlate brilhante ao bordeaux profundo. Cada cereja tem um pequeno caroço no meio."
     },
     {
       "id": "kitchen",
-      "script_en": "In the kitchen, cherries are eaten fresh or used in pies, cakes, and jam. Sour cherries are often cooked with sugar because their flavour is sharp. A bowl of ripe cherries is a bright and cheerful summer treat.",
-      "script_de": "In der Küche werden Kirschen frisch gegessen oder in Kuchen, Kuchen und Marmelade verwendet. Sauerkirschen werden wegen ihres scharfen Geschmacks oft mit Zucker gekocht. Eine Schüssel mit reifen Kirschen ist ein fröhlicher und fröhlicher Sommergenuss.",
-      "script_it": "In cucina le ciliegie vengono consumate fresche o utilizzate in crostate, dolci e marmellate. Le amarene vengono spesso cotte con lo zucchero perché il loro sapore è deciso. Una ciotola di ciliegie mature è una delizia estiva luminosa e allegra.",
-      "script_fr": "En cuisine, les cerises se consomment fraîches ou utilisées dans les tartes, les gâteaux et les confitures. Les griottes sont souvent cuites avec du sucre car leur saveur est piquante. Un bol de cerises mûres est un régal estival lumineux et joyeux.",
-      "script_es": "En la cocina, las cerezas se comen frescas o se utilizan en tartas, pasteles y mermeladas. Las guindas a menudo se cocinan con azúcar porque su sabor es picante. Un plato de cerezas maduras es un regalo de verano brillante y alegre.",
-      "script_hr": "U kuhinji se trešnje jedu svježe ili se koriste u pitama, kolačima i pekmezu. Višnje se često kuhaju sa šećerom jer imaju oštar okus. Zdjela zrelih trešanja vedra je i vesela ljetna poslastica.",
-      "script_bs": "U kuhinji se trešnje jedu svježe ili se koriste za pite, kolače i džem. Trešnje se često kuvaju sa šećerom jer imaju oštar ukus. Zdjela zrelih trešanja je svijetla i vesela ljetna poslastica.",
-      "script_sr": "U kuhinji se trešnje jedu sveže ili se koriste za pite, kolače i džem. Trešnje se često kuvaju sa šećerom jer imaju oštar ukus. Zdela zrelih trešanja je svetla i vesela letnja poslastica.",
-      "script_cs": "V kuchyni se třešně jedí čerstvé nebo se používají do koláčů, koláčů a džemů. Višně se často vaří s cukrem, protože mají ostrou chuť. Mísa zralých třešní je jasná a veselá letní pochoutka.",
-      "script_pl": "W kuchni wiśnie są spożywane na świeżo lub dodawane do ciast, ciast i dżemów. Wiśnie często gotuje się z cukrem, ponieważ mają ostry smak. Miska dojrzałych wiśni to jasna i wesoła letnia uczta.",
-      "script_fi": "Keittiössä kirsikoita syödään tuoreena tai käytetään piirakoissa, kakuissa ja hilloissa. Hapankirsikoita keitetään usein sokerilla, koska niiden maku on terävä. Kulho kypsiä kirsikoita on valoisa ja iloinen kesäherkku.",
-      "script_sk": "V kuchyni sa čerešne jedia čerstvé alebo sa používajú na koláče, koláče a džem. Višne sa často varia s cukrom, pretože majú ostrú chuť. Miska zrelých čerešní je jasná a veselá letná pochúťka.",
-      "script_da": "I køkkenet spises kirsebær friske eller bruges i tærter, kager og marmelade. Surkirsebær koges ofte med sukker, fordi deres smag er skarp. En skål med modne kirsebær er en lys og munter sommerhygge.",
+      "script_en": "In the kitchen, cherries are eaten fresh or used in pies, cakes, and jam. Sour cherries are often cooked with sugar because their flavour is sharp. A bowl of ripe cherries is a bright and cheerful summer treat. Always spit out the stone, and never put a whole cherry in your mouth. Ask an adult to cut cherries in half for small children.",
+      "script_de": "In der Küche werden Kirschen frisch gegessen oder in Kuchen, Torten und Marmelade verwendet. Sauerkirschen werden oft mit Zucker gekocht, weil ihr Geschmack säuerlich ist. Eine Schüssel reifer Kirschen ist eine leuchtende, fröhliche Sommerfreude. Spucke den Stein immer aus und stecke niemals eine ganze Kirsche in den Mund. Bitte einen Erwachsenen, Kirschen für kleine Kinder halb durchzuschneiden.",
+      "script_it": "In cucina le ciliegie si mangiano fresche o si usano in torte, dolci e marmellate. Le amarene si cuociono spesso con lo zucchero perché hanno un sapore aspro. Una ciotola di ciliegie mature è una gioia estiva luminosa e allegra. Sputa sempre il nocciolo e non mettere mai una ciliegia intera in bocca. Chiedi a un adulto di tagliare a metà le ciliegie per i bambini piccoli.",
+      "script_fr": "En cuisine, les cerises se mangent fraîches ou servent dans les tartes, les gâteaux et la confiture. Les cerises acides sont souvent cuites avec du sucre car leur saveur est vive. Un bol de cerises mûres est une joyeuse gourmandise d'été. Crache toujours le noyau et ne mets jamais une cerise entière dans ta bouche. Demande à un adulte de couper les cerises en deux pour les jeunes enfants.",
+      "script_es": "En la cocina, las cerezas se comen frescas o se usan en tartas, pasteles y mermeladas. Las cerezas ácidas suelen cocinarse con azúcar porque su sabor es intenso. Un cuenco de cerezas maduras es un alegre capricho veraniego. Escupe siempre el hueso y nunca te metas una cereza entera en la boca. Pide a un adulto que corte las cerezas por la mitad para los niños pequeños.",
+      "script_hr": "U kuhinji se trešnje jedu svježe ili se koriste u pitama, kolačima i pekmezu. Višnje se često kuhaju sa šećerom jer imaju oštar okus. Zdjela zrelih trešanja vedra je i vesela ljetna poslastica. Uvijek ispljuni košticu i nikada ne stavljaj cijelu trešnju u usta. Zamoli odraslu osobu da prereže trešnje na pola za malu djecu.",
+      "script_bs": "U kuhinji se trešnje jedu svježe ili se koriste u pitama, kolačima i pekmezu. Višnje se često kuhaju sa šećerom jer imaju oštar ukus. Zdela zrelih trešanja vedra je i vesela ljetna poslastica. Uvijek ispljuni košticu i nikada ne stavljaj cijelu trešnju u usta. Zamoli odraslu osobu da prepolovi trešnje za malu djecu.",
+      "script_sr": "U kuhinji se trešnje jedu sveže ili se koriste u pitama, kolačima i pekmezu. Višnje se često kuvaju sa šećerom jer imaju oštar ukus. Zdela zrelih trešanja vedra je i vesela letnja poslastica. Uvek ispljuni košticu i nikada ne stavljaj celu trešnju u usta. Zamoli odraslu osobu da prepolovi trešnje za malu decu.",
+      "script_cs": "V kuchyni se třešně jedí čerstvé nebo se používají do koláčů, dortů a marmelád. Kysané třešně se často vaří s cukrem, protože mají výraznou chuť. Miska zralých třešní je veselá letní pochoutka. Pecku vždy vyplivni a nikdy si nedávej do pusy celou třešeň. Požádej dospělého, aby třešně pro malé děti rozpůlil.",
+      "script_pl": "W kuchni wiśnie je się świeże lub wykorzystuje w ciastach, tortach i dżemie. Kwaśne wiśnie często gotuje się z cukrem, ponieważ mają wyrazisty smak. Miska dojrzałych wiśni to wesoła letnia przekąska. Zawsze wypluwaj pestkę i nigdy nie wkładaj całej wiśni do ust. Poproś dorosłego, aby dla małych dzieci przekroił wiśnie na pół.",
+      "script_fi": "Keittiössä kirsikat syödään tuoreina tai niitä käytetään piirakoissa, kakuissa ja hillossa. Hapankirsikat kypsennetään usein sokerin kanssa, koska niiden maku on kirpeä. Kulho kypsiä kirsikoita on iloinen kesäherkku. Sylje kivi aina pois äläkä koskaan laita kokonaista kirsikkaa suuhusi. Pyydä aikuista leikkaamaan kirsikat puoliksi pienille lapsille.",
+      "script_sk": "V kuchyni sa čerešne jedia čerstvé alebo sa používajú do koláčov, tort a marmelád. Kyslé čerešne sa často varia s cukrom, pretože majú výraznú chuť. Misa zrelých čerešní je veselá letná pochúťka. Kôstku vždy vypľuj a nikdy si nedávaj do úst celú čerešňu. Popros dospelého, aby čerešne pre malé deti rozpolil.",
+      "script_da": "I køkkenet spises kirsebær friske eller bruges i tærter, kager og marmelade. Sure kirsebær koges ofte med sukker, fordi deres smag er skarp. En skål modne kirsebær er en lys og munter sommerforkælelse. Spyt altid stenen ud, og put aldrig et helt kirsebær i munden. Bed en voksen om at skære kirsebærrene over på midten til små børn.",
       "images": [
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में चेरी को ताज़ा खाया जाता है या पाई, केक और जैम में इस्तेमाल किया जाता है। खट्टी चेरी को अक्सर चीनी के साथ पकाया जाता है क्योंकि उनका स्वाद तीखा होता है। पकी चेरी का एक कटोरा गर्मियों की एक चमकदार और खुशनुमा मिठाई है। गुठली को हमेशा थूक दें और कभी भी पूरी चेरी मुँह में न डालें। छोटे बच्चों के लिए चेरी को आधा काटने के लिए किसी वयस्क से कहें।",
+      "script_ru": "На кухне вишню едят свежей или добавляют в пироги, торты и варенье. Кислую вишню часто варят с сахаром, потому что у неё яркий вкус. Миска спелой вишни — яркое летнее угощение. Всегда выплёвывай косточку и никогда не клади в рот целую вишню. Попроси взрослого разрезать вишни пополам для маленьких детей.",
+      "script_pt": "Na cozinha, as cerejas comem-se frescas ou usam-se em tartes, bolos e compota. As cerejas ácidas são frequentemente cozinhadas com açúcar porque o seu sabor é intenso. Uma taça de cerejas maduras é uma alegre delícia de verão. Cospe sempre o caroço e nunca metas uma cereja inteira na boca. Pede a um adulto para cortar as cerejas ao meio para crianças pequenas."
     }
   ],
   "quiz": [
@@ -144,18 +162,21 @@
         {
           "id": "stone",
           "label_en": "A hard stone",
-          "label_de": "Ein harter Stein",
-          "label_it": "Una pietra dura",
-          "label_fr": "Une pierre dure",
-          "label_es": "una piedra dura",
-          "label_hr": "Tvrd kamen",
-          "label_bs": "Tvrdi kamen",
-          "label_sr": "Tvrdi kamen",
-          "label_cs": "Tvrdý kámen",
-          "label_pl": "Twardy kamień",
+          "label_de": "Ein harter Kern",
+          "label_it": "Un nocciolo duro",
+          "label_fr": "Un noyau dur",
+          "label_es": "Un hueso duro",
+          "label_hr": "Tvrda koštica",
+          "label_bs": "Tvrda koštica",
+          "label_sr": "Tvrda koštica",
+          "label_cs": "Tvrdá pecka",
+          "label_pl": "Twarda pestka",
           "label_fi": "Kova kivi",
-          "label_sk": "Tvrdý kameň",
-          "label_da": "En hård sten"
+          "label_sk": "Tvrdá kôstka",
+          "label_da": "En hård sten",
+          "label_hi": "एक कठोर गुठली",
+          "label_ru": "Твёрдая косточка",
+          "label_pt": "Um caroço duro"
         },
         {
           "id": "shell",
@@ -171,7 +192,10 @@
           "label_pl": "Twarda skorupa",
           "label_fi": "Kova kuori",
           "label_sk": "Tvrdá škrupina",
-          "label_da": "En hård skal"
+          "label_da": "En hård skal",
+          "label_hi": "एक कठोर खोल",
+          "label_ru": "Твердая оболочка",
+          "label_pt": "Uma casca dura"
         },
         {
           "id": "juice",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko sok",
           "label_fi": "Vain mehua",
           "label_sk": "Iba šťava",
-          "label_da": "Kun juice"
+          "label_da": "Kun juice",
+          "label_hi": "केवल रस",
+          "label_ru": "Только сок",
+          "label_pt": "Apenas sumo"
         }
-      ]
+      ],
+      "question_hi": "चेरी के अंदर क्या है?",
+      "question_ru": "Что находится внутри вишни?",
+      "question_pt": "O que está dentro de uma cereja?"
     },
     {
       "id": "tree",
@@ -222,7 +252,10 @@
           "label_pl": "Drzewo",
           "label_fi": "Puu",
           "label_sk": "Strom",
-          "label_da": "Et træ"
+          "label_da": "Et træ",
+          "label_hi": "एक वृक्ष",
+          "label_ru": "Дерево",
+          "label_pt": "Uma árvore"
         },
         {
           "id": "vine",
@@ -238,7 +271,10 @@
           "label_pl": "Winorośl",
           "label_fi": "Viiniköynnös",
           "label_sk": "Vinič",
-          "label_da": "En vinstok"
+          "label_da": "En vinstok",
+          "label_hi": "एक लता",
+          "label_ru": "виноградная лоза",
+          "label_pt": "Uma videira"
         },
         {
           "id": "reed",
@@ -254,9 +290,15 @@
           "label_pl": "Trzcina",
           "label_fi": "Ruoko",
           "label_sk": "Trstina",
-          "label_da": "Et siv"
+          "label_da": "Et siv",
+          "label_hi": "एक ईख",
+          "label_ru": "Трость",
+          "label_pt": "Uma cana"
         }
-      ]
+      ],
+      "question_hi": "चेरी किस प्रकार के पौधे पर उगती है?",
+      "question_ru": "На каком растении растет вишня?",
+      "question_pt": "Em que tipo de planta crescem as cerejas?"
     },
     {
       "id": "kinds",
@@ -289,7 +331,10 @@
           "label_pl": "Słodkie i kwaśne wiśnie",
           "label_fi": "Hapanimeläkirsikoita",
           "label_sk": "Sladké a višne",
-          "label_da": "Søde og sure kirsebær"
+          "label_da": "Søde og sure kirsebær",
+          "label_hi": "मीठी और खट्टी चेरी",
+          "label_ru": "Кисло-сладкая вишня",
+          "label_pt": "Cerejas agridoces"
         },
         {
           "id": "red_blue",
@@ -305,7 +350,10 @@
           "label_pl": "Czerwone i niebieskie wiśnie",
           "label_fi": "Punaisia ​​ja sinisiä kirsikoita",
           "label_sk": "Červené a modré čerešne",
-          "label_da": "Røde og blå kirsebær"
+          "label_da": "Røde og blå kirsebær",
+          "label_hi": "लाल और नीली चेरी",
+          "label_ru": "Красная и синяя вишня",
+          "label_pt": "Cerejas vermelhas e azuis"
         },
         {
           "id": "big_small",
@@ -321,9 +369,17 @@
           "label_pl": "Duże i małe wiśnie",
           "label_fi": "Isoja ja pieniä kirsikoita",
           "label_sk": "Veľké a malé čerešne",
-          "label_da": "Store og små kirsebær"
+          "label_da": "Store og små kirsebær",
+          "label_hi": "बड़ी और छोटी चेरी",
+          "label_ru": "Большая и маленькая вишня",
+          "label_pt": "Cerejas grandes e pequenas"
         }
-      ]
+      ],
+      "question_hi": "चेरी के कौन से दो मुख्य प्रकार हैं?",
+      "question_ru": "Какие два основных вида вишни существуют?",
+      "question_pt": "Quais são os dois principais tipos de cereja?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Tuolit",
   "title_sk": "Stoličky",
   "title_da": "Stole",
+  "title_hi": "कुर्सियों",
+  "title_ru": "Стулья",
+  "title_pt": "Cadeiras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम कुर्सियों के बारे में जानने जा रहे हैं। कुर्सी एक पीठ और पैरों वाली सीट होती है। लोग मेजों पर, कक्षाओं में, काम पर और जब भी उन्हें आराम करने की आवश्यकता होती है, कुर्सियों का उपयोग करते हैं।",
+      "script_ru": "Сегодня мы познакомимся со стульями. Стул – это сиденье со спинкой и ножками. Люди используют стулья за столами, в классах, на работе и всякий раз, когда им нужно отдохнуть.",
+      "script_pt": "Hoje vamos aprender sobre as cadeiras. Uma cadeira é um assento com encosto e pernas. As pessoas utilizam as cadeiras nas mesas, nas salas de aula, no trabalho e sempre que necessitam de descansar."
     },
     {
       "id": "history",
@@ -45,19 +51,22 @@
       "script_it": "Le prime sedie erano semplici sgabelli senza schienale. Nel corso del tempo, le persone hanno aggiunto schienali e braccioli per il massimo comfort. Un tempo le sedie speciali erano un segno di importanza, come il trono di un re.",
       "script_fr": "Les premières chaises étaient de simples tabourets sans dossier. Au fil du temps, les gens ont ajouté des dossiers et des accoudoirs pour plus de confort. Les chaises spéciales étaient autrefois un signe d'importance, comme le trône d'un roi.",
       "script_es": "Las primeras sillas eran sencillos taburetes sin respaldo. Con el tiempo, la gente añadió respaldos y apoyabrazos para mayor comodidad. Las sillas especiales alguna vez fueron un signo de importancia, como el trono de un rey.",
-      "script_hr": "Prve stolice bile su jednostavne stolice bez naslona. S vremenom su ljudi dodavali naslone za leđa i ruke radi udobnosti. Posebne stolice nekada su bile znak važnosti, poput kraljevog prijestolja.",
-      "script_bs": "Prve stolice su bile jednostavne stolice bez naslona. Vremenom su ljudi dodali naslone za leđa i ruke radi udobnosti. Posebne stolice su nekada bile znak važnosti, poput kraljevskog trona.",
-      "script_sr": "Prve stolice su bile jednostavne stolice bez naslona. Vremenom su ljudi dodali naslone za leđa i ruke radi udobnosti. Posebne stolice su nekada bile znak važnosti, kao kraljev tron.",
-      "script_cs": "První židle byly jednoduché stoličky bez opěradel. Postupem času lidé přidali záda a područky pro pohodlí. Zvláštní židle byly kdysi znakem důležitosti, jako královský trůn.",
+      "script_hr": "Prve stolice bile su jednostavne klupice bez naslona. S vremenom su ljudi dodavali naslone za leđa i ruke radi udobnosti. Posebne stolice nekada su bile znak važnosti, poput kraljevog prijestolja.",
+      "script_bs": "Prve stolice su bile jednostavne klupice bez naslona. Vremenom su ljudi dodali naslone za leđa i ruke radi udobnosti. Posebne stolice su nekada bile znak važnosti, poput kraljevskog trona.",
+      "script_sr": "Prve stolice su bile jednostavne klupice bez naslona. Vremenom su ljudi dodali naslone za leđa i ruke radi udobnosti. Posebne stolice su nekada bile znak važnosti, kao kraljev tron.",
+      "script_cs": "První židle byly prosté sedačky bez opěradel. Postupem času lidé přidali opěradla a područky pro pohodlí. Speciální židle byly kdysi znakem důležitosti, jako královský trůn.",
       "script_pl": "Pierwsze krzesła były prostymi stołkami bez oparcia. Z czasem ludzie dodali oparcia i podłokietniki dla wygody. Specjalne krzesła były kiedyś oznaką ważności, niczym królewski tron.",
       "script_fi": "Ensimmäiset tuolit olivat yksinkertaisia ​​jakkaraita ilman selkänojaa. Ajan myötä ihmiset lisäsivät selkänojaa ja käsinojat mukavuuden lisäämiseksi. Erikoistuolit olivat kerran tärkeä merkki, kuten kuninkaan valtaistuin.",
-      "script_sk": "Prvé stoličky boli jednoduché stoličky bez operadiel. Postupom času ľudia pridali operadlá a podrúčky pre pohodlie. Špeciálne stoličky boli kedysi znakom dôležitosti, ako kráľovský trón.",
+      "script_sk": "Prvé stoličky boli jednoduché sedadlá bez operadiel. Postupne ľudia pridali operadlá a podrúčky pre pohodlie. Špeciálne stoličky boli kedysi znakom dôležitosti, ako kráľovský trón.",
       "script_da": "De første stole var simple skamler uden ryg. Med tiden tilføjede folk ryg og armlæn for komfort. Særlige stole var engang et tegn på betydning, som en konges trone.",
       "images": [
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "पहली कुर्सियाँ बिना पीठ के साधारण स्टूल थीं। समय के साथ, लोगों ने आराम के लिए पीठ और आर्मरेस्ट जोड़े। विशेष कुर्सियाँ एक समय राजा के सिंहासन की तरह महत्व का प्रतीक थीं।",
+      "script_ru": "Первые стулья представляли собой простые табуреты без спинок. Со временем для комфорта люди добавили спинки и подлокотники. Специальные стулья когда-то были признаком важности, как королевский трон.",
+      "script_pt": "As primeiras cadeiras eram bancos simples sem costas. Com o tempo, as pessoas foram acrescentando encostos e apoios de braços para maior conforto. As cadeiras especiais já foram um sinal de importância, como o trono de um rei."
     },
     {
       "id": "parts",
@@ -78,7 +87,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "कुर्सी पर बैठने के लिए एक सीट, रीढ़ को सहारा देने के लिए एक पीठ और उसे थामने के लिए पैर होते हैं। कुछ कुर्सियों में आर्मरेस्ट, पहिए या कुशन भी होते हैं। स्थिर कुर्सी को डगमगाना नहीं चाहिए।",
+      "script_ru": "У стула есть сиденье, на котором можно сидеть, спинка, поддерживающая позвоночник, и ножки, которые удерживают его. Некоторые стулья также имеют подлокотники, колеса или подушки. Устойчивый стул не должен раскачиваться.",
+      "script_pt": "Uma cadeira tem um assento para sentar, um encosto para apoiar a coluna e pernas para a sustentar. Algumas cadeiras possuem também apoios de braços, rodas ou almofadas. Uma cadeira estável não deve oscilar."
     },
     {
       "id": "uses",
@@ -99,7 +111,10 @@
         "uses.webp",
         "uses_2.webp",
         "uses_3.webp"
-      ]
+      ],
+      "script_hi": "कुर्सियाँ हमें एक साथ खाने, पढ़ने, चित्र बनाने और सीखने में मदद करती हैं। कार्यालय की कुर्सियाँ काम के लिए बैठने वाले लोगों को सहारा देती हैं, जबकि व्हीलचेयर लोगों को घूमने-फिरने में मदद करती हैं। सही ऊंचाई चुनने से पैरों को फर्श पर सपाट आराम करने में मदद मिलती है।",
+      "script_ru": "Стулья помогают нам вместе есть, читать, рисовать и учиться. Офисные стулья поддерживают людей, которые сидят на работе, а инвалидные коляски помогают людям передвигаться. Выбор правильной высоты помогает ногам ровно стоять на полу.",
+      "script_pt": "As cadeiras ajudam-nos a comer juntos, a ler, a desenhar e a aprender. As cadeiras de escritório apoiam as pessoas que se sentam para trabalhar, enquanto as cadeiras de rodas ajudam as pessoas a movimentar-se. Escolher a altura certa ajuda os pés a ficarem apoiados no chão."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज कुर्सियाँ लकड़ी, धातु, प्लास्टिक और कपड़े से बनाई जाती हैं। डिज़ाइनर आराम और समर्थन के बारे में सोचते हैं, खासकर उन लोगों के लिए जो लंबे समय तक बैठे रहते हैं। अच्छी मुद्रा शरीर को बेहतर महसूस करने में मदद करती है।",
+      "script_ru": "Сегодня стулья изготавливают из дерева, металла, пластика и ткани. Дизайнеры думают о комфорте и поддержке, особенно для людей, которые долго сидят. Хорошая осанка помогает телу чувствовать себя лучше.",
+      "script_pt": "Hoje as cadeiras são feitas de madeira, metal, plástico e tecido. Os designers pensam no conforto e no apoio, principalmente para as pessoas que estão sentadas por longos períodos. Uma boa postura ajuda o corpo a sentir-se melhor."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Oparcie",
           "label_fi": "Selkänoja",
           "label_sk": "Operadlo",
-          "label_da": "Ryglænet"
+          "label_da": "Ryglænet",
+          "label_hi": "बाक़ी",
+          "label_ru": "Спинка",
+          "label_pt": "O encosto"
         },
         {
           "id": "legs",
@@ -171,7 +192,10 @@
           "label_pl": "Nogi",
           "label_fi": "Jalat",
           "label_sk": "Nohy",
-          "label_da": "Benene"
+          "label_da": "Benene",
+          "label_hi": "पैर",
+          "label_ru": "Ноги",
+          "label_pt": "As pernas"
         },
         {
           "id": "seat",
@@ -187,9 +211,15 @@
           "label_pl": "Siedzisko",
           "label_fi": "Istuin",
           "label_sk": "Sedadlo",
-          "label_da": "Sædet"
+          "label_da": "Sædet",
+          "label_hi": "सीट",
+          "label_ru": "Сиденье",
+          "label_pt": "O assento"
         }
-      ]
+      ],
+      "question_hi": "कुर्सी पर आपकी पीठ को कौन सहारा देता है?",
+      "question_ru": "Что поддерживает спину на стуле?",
+      "question_pt": "O que sustenta as suas costas numa cadeira?"
     },
     {
       "id": "legs",
@@ -222,7 +252,10 @@
           "label_pl": "Jego nogi",
           "label_fi": "Sen jalat",
           "label_sk": "Jeho nohy",
-          "label_da": "dens ben"
+          "label_da": "dens ben",
+          "label_hi": "इसके पैर",
+          "label_ru": "Его ноги",
+          "label_pt": "As suas pernas"
         },
         {
           "id": "cushion",
@@ -238,7 +271,10 @@
           "label_pl": "Poduszka",
           "label_fi": "Tyyny",
           "label_sk": "Vankúš",
-          "label_da": "Puden"
+          "label_da": "Puden",
+          "label_hi": "गद्दी",
+          "label_ru": "Подушка",
+          "label_pt": "A almofada"
         },
         {
           "id": "back",
@@ -254,9 +290,15 @@
           "label_pl": "Plecy",
           "label_fi": "Takaosa",
           "label_sk": "Chrbát",
-          "label_da": "Bagsiden"
+          "label_da": "Bagsiden",
+          "label_hi": "पीठ",
+          "label_ru": "Спина",
+          "label_pt": "A parte de trás"
         }
-      ]
+      ],
+      "question_hi": "कुर्सी को ऊपर क्या रखता है?",
+      "question_ru": "Что держит стул?",
+      "question_pt": "O que mantém uma cadeira levantada?"
     },
     {
       "id": "use",
@@ -289,7 +331,10 @@
           "label_pl": "Przy stołach",
           "label_fi": "Pöydissä",
           "label_sk": "Pri stoloch",
-          "label_da": "Ved borde"
+          "label_da": "Ved borde",
+          "label_hi": "मेजों पर",
+          "label_ru": "За столами",
+          "label_pt": "Nas mesas"
         },
         {
           "id": "sky",
@@ -305,7 +350,10 @@
           "label_pl": "Na niebie",
           "label_fi": "Taivaalla",
           "label_sk": "Na oblohe",
-          "label_da": "I himlen"
+          "label_da": "I himlen",
+          "label_hi": "आकाश में",
+          "label_ru": "В небе",
+          "label_pt": "No céu"
         },
         {
           "id": "water",
@@ -321,9 +369,17 @@
           "label_pl": "Podwodny",
           "label_fi": "Vedenalainen",
           "label_sk": "Pod vodou",
-          "label_da": "Undervands"
+          "label_da": "Undervands",
+          "label_hi": "पानी के नीचे",
+          "label_ru": "Подводный",
+          "label_pt": "Subaquático"
         }
-      ]
+      ],
+      "question_hi": "लोग अक्सर कुर्सियों का उपयोग कहाँ करते हैं?",
+      "question_ru": "Где люди часто используют стулья?",
+      "question_pt": "Onde é que as pessoas costumam usar cadeiras?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

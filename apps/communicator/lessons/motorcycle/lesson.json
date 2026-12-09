@@ -16,6 +16,9 @@
   "title_fi": "Moottoripyörät",
   "title_sk": "Motocykle",
   "title_da": "Motorcykler",
+  "title_hi": "मोटरसाइकिलें",
+  "title_ru": "Мотоциклы",
+  "title_pt": "Motocicletas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम मोटरसाइकिल के बारे में जानने जा रहे हैं। मोटरसाइकिल एक इंजन वाला दोपहिया वाहन है। लोग जल्दी यात्रा करने और खुली सड़कों पर मौज-मस्ती करने के लिए इनकी सवारी करते हैं।",
+      "script_ru": "Сегодня мы будем изучать мотоциклы. Мотоцикл – это двухколесное транспортное средство с двигателем. Люди ездят на них, чтобы быстро путешествовать и развлечься на открытых дорогах.",
+      "script_pt": "Hoje vamos aprender sobre as motos. Um motociclo é um veículo de duas rodas com motor. As pessoas montam-nos para viajar rapidamente e se divertirem em estradas abertas."
     },
     {
       "id": "parts",
@@ -57,28 +63,34 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "मोटरसाइकिल के पहियों के बीच एक इंजन, स्टीयरिंग के लिए हैंडलबार और दोनों पहियों पर ब्रेक होते हैं। सवार जाने के लिए थ्रॉटल घुमाते हैं और गति धीमी करने के लिए ब्रेक दबाते हैं। अच्छे टायर सड़क पर पकड़ बनाने में मदद करते हैं।",
+      "script_ru": "Мотоцикл имеет двигатель между колесами, руль для рулевого управления и тормоза на обоих колесах. Гонщики крутят газ, чтобы ехать, и нажимают на тормоза, чтобы замедлиться. Хорошие шины помогают держать дорогу.",
+      "script_pt": "Uma moto tem um motor entre as rodas, um guiador para a direção e travões em ambas as rodas. Os pilotos rodam o acelerador para avançar e apertam os travões para abrandar. Bons pneus ajudam a aderência à estrada."
     },
     {
       "id": "safety",
-      "script_en": "Motorcycles are less protected than cars, so safety gear matters. A helmet protects the head, and a jacket and gloves protect the skin. Riders should be seen, stay out of blind spots, and never ride too fast.",
-      "script_de": "Motorräder sind weniger geschützt als Autos, daher ist Sicherheitsausrüstung wichtig. Ein Helm schützt den Kopf, Jacke und Handschuhe schützen die Haut. Fahrer sollten gesehen werden, sich aus toten Winkeln fernhalten und niemals zu schnell fahren.",
-      "script_it": "Le motociclette sono meno protette delle automobili, quindi l'attrezzatura di sicurezza è importante. Un casco protegge la testa e una giacca e guanti proteggono la pelle. I ciclisti dovrebbero essere visti, stare lontani dagli angoli ciechi e non guidare mai troppo velocemente.",
-      "script_fr": "Les motos sont moins protégées que les voitures, les équipements de sécurité sont donc importants. Un casque protège la tête et une veste et des gants protègent la peau. Les cyclistes doivent être vus, rester à l’écart des angles morts et ne jamais rouler trop vite.",
-      "script_es": "Las motocicletas están menos protegidas que los automóviles, por lo que el equipo de seguridad es importante. Un casco protege la cabeza y una chaqueta y guantes protegen la piel. Los pasajeros deben ser vistos, mantenerse alejados de los puntos ciegos y nunca conducir demasiado rápido.",
-      "script_hr": "Motocikli su manje zaštićeni od automobila, stoga je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba vidjeti, kloniti se mrtvih kutova i nikada ne voziti prebrzo.",
-      "script_bs": "Motocikli su manje zaštićeni od automobila, pa je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba vidjeti, izbjegavati mrtve uglove i nikada ne voziti prebrzo.",
-      "script_sr": "Motocikli su manje zaštićeni od automobila, pa je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba videti, izbegavati mrtve uglove i nikada ne voziti prebrzo.",
-      "script_cs": "Motocykly jsou chráněny méně než auta, takže na bezpečnostních zařízeních záleží. Přilba chrání hlavu a bunda a rukavice chrání pokožku. Jezdci by měli být vidět, držet se mimo slepá místa a nikdy nejezdit příliš rychle.",
-      "script_pl": "Motocykle są mniej chronione niż samochody, dlatego sprzęt ochronny ma znaczenie. Kask chroni głowę, a kurtka i rękawiczki chronią skórę. Jeźdźcy powinni być widoczni, unikać martwych punktów i nigdy nie jeździć zbyt szybko.",
-      "script_fi": "Moottoripyörät ovat vähemmän suojattuja kuin autot, joten turvavarusteilla on väliä. Kypärä suojaa päätä ja takki ja käsineet suojaavat ihoa. Ratsastajat tulee nähdä, pysy poissa kuolleista kulmista äläkä koskaan aja liian nopeasti.",
-      "script_sk": "Motocykle sú menej chránené ako autá, preto je dôležitá bezpečnostná výbava. Prilba chráni hlavu a bunda a rukavice chránia pokožku. Jazdcov treba vidieť, držať sa mimo slepých uhlov a nikdy nejazdiť príliš rýchlo.",
-      "script_da": "Motorcykler er mindre beskyttede end biler, så sikkerhedsudstyr betyder noget. En hjelm beskytter hovedet, og en jakke og handsker beskytter huden. Ryttere skal ses, holde sig ude af blinde vinkler og aldrig køre for hurtigt.",
+      "script_en": "Motorcycles are less protected than cars, so safety gear matters. A helmet protects the head, and a jacket and gloves protect the skin. Riders should be seen, stay out of blind spots, and never ride too fast. Always wear a helmet when you ride.",
+      "script_de": "Motorräder sind weniger geschützt als Autos, daher ist Sicherheitsausrüstung wichtig. Ein Helm schützt den Kopf, Jacke und Handschuhe schützen die Haut. Fahrer sollten gesehen werden, sich aus toten Winkeln fernhalten und niemals zu schnell fahren. Trage beim Fahren immer einen Helm.",
+      "script_it": "Le motociclette sono meno protette delle automobili, quindi l'attrezzatura di sicurezza è importante. Un casco protegge la testa e una giacca e guanti proteggono la pelle. I ciclisti dovrebbero essere visti, stare lontani dagli angoli ciechi e non guidare mai troppo velocemente. Indossa sempre un casco quando vai in moto.",
+      "script_fr": "Les motos sont moins protégées que les voitures, les équipements de sécurité sont donc importants. Un casque protège la tête et une veste et des gants protègent la peau. Les cyclistes doivent être vus, rester à l’écart des angles morts et ne jamais rouler trop vite. Porte toujours un casque quand tu fais de la moto.",
+      "script_es": "Las motocicletas están menos protegidas que los automóviles, por lo que el equipo de seguridad es importante. Un casco protege la cabeza y una chaqueta y guantes protegen la piel. Los pasajeros deben ser vistos, mantenerse alejados de los puntos ciegos y nunca conducir demasiado rápido. Lleva siempre un casco cuando montes.",
+      "script_hr": "Motocikli su manje zaštićeni od automobila, stoga je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba vidjeti, kloniti se mrtvih kutova i nikada ne voziti prebrzo. Uvijek nosi kacigu kad voziš.",
+      "script_bs": "Motocikli su manje zaštićeni od automobila, pa je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba vidjeti, izbjegavati mrtve uglove i nikada ne voziti prebrzo. Uvijek nosi kacigu kada voziš.",
+      "script_sr": "Motocikli su manje zaštićeni od automobila, pa je sigurnosna oprema važna. Kaciga štiti glavu, a jakna i rukavice štite kožu. Vozače treba videti, izbegavati mrtve uglove i nikada ne voziti prebrzo. Uvek nosi kacigu kada voziš.",
+      "script_cs": "Motocykly jsou chráněny méně než auta, takže na bezpečnostních zařízeních záleží. Přilba chrání hlavu a bunda a rukavice chrání pokožku. Jezdci by měli být vidět, držet se mimo slepá místa a nikdy nejezdit příliš rychle. Při jízdě vždy noste helmu.",
+      "script_pl": "Motocykle są mniej chronione niż samochody, dlatego sprzęt ochronny ma znaczenie. Kask chroni głowę, a kurtka i rękawiczki chronią skórę. Jeźdźcy powinni być widoczni, unikać martwych punktów i nigdy nie jeździć zbyt szybko. Zawsze noś kask, gdy jedziesz.",
+      "script_fi": "Moottoripyörät ovat vähemmän suojattuja kuin autot, joten turvavarusteilla on väliä. Kypärä suojaa päätä ja takki ja käsineet suojaavat ihoa. Ratsastajat tulee nähdä, pysy poissa kuolleista kulmista äläkä koskaan aja liian nopeasti. Käytä aina kypärää ajaessasi.",
+      "script_sk": "Motocykle sú menej chránené ako autá, preto je dôležitá bezpečnostná výbava. Prilba chráni hlavu a bunda a rukavice chránia pokožku. Jazdcov treba vidieť, držať sa mimo slepých uhlov a nikdy nejazdiť príliš rýchlo. Pri jazde vždy noste prilbu.",
+      "script_da": "Motorcykler er mindre beskyttede end biler, så sikkerhedsudstyr betyder noget. En hjelm beskytter hovedet, og en jakke og handsker beskytter huden. Ryttere skal ses, holde sig ude af blinde vinkler og aldrig køre for hurtigt. Bær altid hjelm, når du kører.",
       "images": [
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "मोटरसाइकिलें कारों की तुलना में कम सुरक्षित होती हैं, इसलिए सुरक्षा गियर मायने रखता है। एक हेलमेट सिर की रक्षा करता है, और एक जैकेट और दस्ताने त्वचा की रक्षा करते हैं। सवारों को देखा जाना चाहिए, अंधे स्थानों से दूर रहना चाहिए, और कभी भी बहुत तेज़ सवारी नहीं करनी चाहिए। जब भी सवारी करें, हमेशा हेलमेट पहनें।",
+      "script_ru": "Мотоциклы менее защищены, чем автомобили, поэтому защитное снаряжение имеет значение. Шлем защищает голову, а куртка и перчатки защищают кожу. Гонщиков следует видеть, держаться подальше от слепых зон и никогда не ездить слишком быстро. Всегда надевай шлем, когда едешь.",
+      "script_pt": "As motos são menos protegidas do que os automóveis, por isso os equipementos de segurança são importantes. Um capacete protege a cabeça e um casaco e luvas protegem a pele. Os condutores devem ser vistos, manter-se longe de ângulos mortos e nunca andar demasiado rápido. Usa sempre um capacete quando andares."
     },
     {
       "id": "sport",
@@ -99,7 +111,10 @@
         "sport.webp",
         "sport_2.webp",
         "sport_3.webp"
-      ]
+      ],
+      "script_hi": "मोटरसाइकिलों का उपयोग रेसिंग और छोटे पैकेज पहुंचाने के लिए भी किया जाता है। कुछ उबड़-खाबड़ गंदगी वाले रास्तों के लिए डिज़ाइन किए गए हैं, जबकि अन्य लंबी यात्राओं के लिए बनाए गए हैं। प्रत्येक प्रकार के टायर और सस्पेंशन अलग-अलग होते हैं।",
+      "script_ru": "Мотоциклы также используются для гонок и для доставки небольших посылок. Некоторые из них предназначены для неровных грунтовых дорог, а другие созданы для длительных поездок. Каждый тип имеет разные шины и подвеску.",
+      "script_pt": "As motos são também utilizadas para corridas e entrega de pequenos pacotes. Alguns são concebidos para trilhos de terra acidentada, enquanto outros são construídos para viagens longas. Cada tipo tem pneus e suspensão diferentes."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज इलेक्ट्रिक मोटरसाइकिलें आम होती जा रही हैं। वे शांत हैं और कोई निकास धुआं नहीं छोड़ते हैं। चाहे बिजली से चलने वाली हो या पेट्रोल से चलने वाली, मोटरसाइकिलें यात्रा करने का एक तेज़ और कॉम्पैक्ट तरीका बनी हुई हैं।",
+      "script_ru": "Сегодня электрические мотоциклы получают все большее распространение. Они тише и не производят выхлопного дыма. Мотоциклы, будь то электрические или бензиновые, остаются быстрым и компактным средством передвижения.",
+      "script_pt": "Hoje as motos elétricas estão a tornar-se mais comuns. São mais silenciosos e não produzem fumo de exaustão. Quer sejam elétricas ou a gasolina, as motos continuam a ser uma forma rápida e compacta de viajar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "four",
@@ -163,15 +184,18 @@
           "label_de": "Vier",
           "label_it": "Quattro",
           "label_fr": "Quatre",
-          "label_es": "cuatro",
-          "label_hr": "četiri",
-          "label_bs": "četiri",
-          "label_sr": "četiri",
+          "label_es": "Cuatro",
+          "label_hr": "Četiri",
+          "label_bs": "Četiri",
+          "label_sr": "Četiri",
           "label_cs": "Čtyři",
           "label_pl": "Cztery",
           "label_fi": "Neljä",
           "label_sk": "Štyri",
-          "label_da": "Fire"
+          "label_da": "Fire",
+          "label_hi": "चार",
+          "label_ru": "Четыре",
+          "label_pt": "Quatro"
         },
         {
           "id": "six",
@@ -187,9 +211,15 @@
           "label_pl": "Sześć",
           "label_fi": "Kuusi",
           "label_sk": "Šesť",
-          "label_da": "Seks"
+          "label_da": "Seks",
+          "label_hi": "छह",
+          "label_ru": "Шесть",
+          "label_pt": "Seis"
         }
-      ]
+      ],
+      "question_hi": "मोटरसाइकिल में कितने पहिये होते हैं?",
+      "question_ru": "Сколько колес у мотоцикла?",
+      "question_pt": "Quantas rodas tem um motociclo?"
     },
     {
       "id": "helmet",
@@ -199,9 +229,9 @@
       "question_it": "Cosa protegge la testa di un ciclista?",
       "question_fr": "Qu'est-ce qui protège la tête d'un cavalier ?",
       "question_es": "¿Qué protege la cabeza de un jinete?",
-      "question_hr": "Što štiti glavu jahača?",
-      "question_bs": "Šta štiti glavu jahača?",
-      "question_sr": "Šta štiti glavu jahača?",
+      "question_hr": "Što štiti glavu vozača?",
+      "question_bs": "Šta štiti glavu vozača?",
+      "question_sr": "Šta štiti glavu vozača?",
       "question_cs": "Co chrání hlavu jezdce?",
       "question_pl": "Co chroni głowę jeźdźca?",
       "question_fi": "Mikä suojaa ratsastajan päätä?",
@@ -222,7 +252,10 @@
           "label_pl": "Hełm",
           "label_fi": "Kypärä",
           "label_sk": "Prilba",
-          "label_da": "En hjelm"
+          "label_da": "En hjelm",
+          "label_hi": "हेलमेट",
+          "label_ru": "Шлем",
+          "label_pt": "Um capacete"
         },
         {
           "id": "scarf",
@@ -230,15 +263,18 @@
           "label_de": "Ein Schal",
           "label_it": "Una sciarpa",
           "label_fr": "Une écharpe",
-          "label_es": "una bufanda",
-          "label_hr": "šal",
-          "label_bs": "šal",
-          "label_sr": "šal",
-          "label_cs": "Šátek",
+          "label_es": "Una bufanda",
+          "label_hr": "Šal",
+          "label_bs": "Šal",
+          "label_sr": "Šal",
+          "label_cs": "Šála",
           "label_pl": "Szalik",
           "label_fi": "Huivi",
           "label_sk": "Šál",
-          "label_da": "Et tørklæde"
+          "label_da": "Et tørklæde",
+          "label_hi": "एक दुपट्टा",
+          "label_ru": "Шарф",
+          "label_pt": "Um lenço"
         },
         {
           "id": "boots",
@@ -254,9 +290,15 @@
           "label_pl": "Buty",
           "label_fi": "Saappaat",
           "label_sk": "Čižmy",
-          "label_da": "Støvler"
+          "label_da": "Støvler",
+          "label_hi": "घुटनों तक पहने जाने वाले जूते",
+          "label_ru": "Сапоги",
+          "label_pt": "Botas"
         }
-      ]
+      ],
+      "question_hi": "सवार के सिर की सुरक्षा किससे होती है?",
+      "question_ru": "Что защищает голову гонщика?",
+      "question_pt": "O que protege a cabeça de um piloto?"
     },
     {
       "id": "throttle",
@@ -266,9 +308,9 @@
       "question_it": "Cosa gira il ciclista per andare più veloce?",
       "question_fr": "Que fait le cavalier pour aller plus vite ?",
       "question_es": "¿Qué gira el ciclista para ir más rápido?",
-      "question_hr": "Što jahač okreće da bi išao brže?",
-      "question_bs": "Šta se jahač okreće da bi išao brže?",
-      "question_sr": "Šta se jahač okreće da bi išao brže?",
+      "question_hr": "Što vozač okreće da bi išao brže?",
+      "question_bs": "Šta vozač okreće da bi išao brže?",
+      "question_sr": "Šta vozač okreće da bi išao brže?",
       "question_cs": "Co točí jezdec, aby jel rychleji?",
       "question_pl": "Co skręca jeździec, żeby jechać szybciej?",
       "question_fi": "Mitä ratsastaja vääntää mennäkseen nopeammin?",
@@ -278,18 +320,21 @@
         {
           "id": "throttle",
           "label_en": "The throttle",
-          "label_de": "Der Gashebel",
+          "label_de": "Der Gasgriff",
           "label_it": "L'acceleratore",
-          "label_fr": "L'accélérateur",
-          "label_es": "el acelerador",
-          "label_hr": "Prigušnica",
-          "label_bs": "Gas",
-          "label_sr": "Gas",
+          "label_fr": "La poignée d'accélérateur",
+          "label_es": "El acelerador",
+          "label_hr": "Ručica gasa",
+          "label_bs": "Ručica gasa",
+          "label_sr": "Ručica gasa",
           "label_cs": "Plyn",
-          "label_pl": "Przepustnica",
-          "label_fi": "Kaasu",
+          "label_pl": "Manetka gazu",
+          "label_fi": "Kaasukahva",
           "label_sk": "Plyn",
-          "label_da": "Gashåndtaget"
+          "label_da": "Gashåndtaget",
+          "label_hi": "थ्रॉटल",
+          "label_ru": "Ручка газа",
+          "label_pt": "O acelerador"
         },
         {
           "id": "mirror",
@@ -305,7 +350,10 @@
           "label_pl": "Lustro",
           "label_fi": "Peili",
           "label_sk": "Zrkadlo",
-          "label_da": "Spejlet"
+          "label_da": "Spejlet",
+          "label_hi": "आईना",
+          "label_ru": "Зеркало",
+          "label_pt": "O espelho"
         },
         {
           "id": "seat",
@@ -321,9 +369,17 @@
           "label_pl": "Siedzisko",
           "label_fi": "Istuin",
           "label_sk": "Sedadlo",
-          "label_da": "Sædet"
+          "label_da": "Sædet",
+          "label_hi": "सीट",
+          "label_ru": "Сиденье",
+          "label_pt": "O assento"
         }
-      ]
+      ],
+      "question_hi": "सवार तेजी से जाने के लिए क्या मोड़ता है?",
+      "question_ru": "Что делает гонщик, чтобы ехать быстрее?",
+      "question_pt": "O que é que o piloto roda para ir mais rápido?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

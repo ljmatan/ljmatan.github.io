@@ -16,6 +16,9 @@
   "title_fi": "Jääkaapit",
   "title_sk": "Chladničky",
   "title_da": "Køleskabe",
+  "title_hi": "रेफ्रिजरेटर",
+  "title_ru": "Холодильники",
+  "title_pt": "Geladeiras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम रेफ्रिजरेटर के बारे में जानने जा रहे हैं। रेफ्रिजरेटर एक ऐसी मशीन है जो भोजन को ठंडा रखती है। ठंडा तापमान कीटाणुओं को धीमा कर देता है और भोजन को लंबे समय तक ताजा रहने में मदद करता है।",
+      "script_ru": "Сегодня мы познакомимся с холодильниками. Холодильник – это машина, которая сохраняет пищу холодной. Холодные температуры замедляют рост микробов и помогают пище дольше оставаться свежей.",
+      "script_pt": "Hoje vamos aprender sobre os frigoríficos. O frigorífico é uma máquina que mantém os alimentos frios. As temperaturas frias abrandam os germes e ajudam os alimentos a manterem-se frescos durante mais tempo."
     },
     {
       "id": "parts",
@@ -57,7 +63,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "एक रेफ्रिजरेटर में फल और सब्जियों के लिए अलमारियां, दराजें और बोतलों के लिए जगह वाला एक दरवाजा होता है। ऊपर या नीचे का फ्रीजर भोजन को जमाकर रखता है। दरवाजे के चारों ओर लगी सील ठंडी हवा को अंदर रखती है।",
+      "script_ru": "В холодильнике есть полки, ящики для фруктов и овощей и дверца с местом для бутылок. Морозильная камера в верхней или нижней части сохраняет продукты замороженными. Уплотнение вокруг двери удерживает холодный воздух внутри.",
+      "script_pt": "O frigorífico possui prateleiras, gavetas para frutas e legumes e uma porta com espaço para garrafas. O congelador na parte superior ou inferior mantém os alimentos congelados. Uma vedação à volta da porta mantém o ar frio no interior."
     },
     {
       "id": "history",
@@ -78,28 +87,34 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "रेफ्रिजरेटर से पहले, लोग भोजन को ठंडा रखने के लिए आइसबॉक्स और बर्फ के ब्लॉक का उपयोग करते थे। बीसवीं सदी के दौरान घरों में इलेक्ट्रिक रेफ्रिजरेटर आम हो गए। उन्होंने परिवारों के खरीदारी करने और खाना पकाने के तरीके को बदल दिया।",
+      "script_ru": "До появления холодильников люди использовали ящики со льдом и блоки льда, чтобы сохранять еду прохладной. Электрические холодильники стали обычным явлением в домах в двадцатом веке. Они изменили то, как семьи делали покупки и готовили.",
+      "script_pt": "Antes dos frigoríficos, as pessoas usavam caixas de gelo e blocos de gelo para manter os alimentos frescos. Os frigoríficos elétricos tornaram-se comuns nas habitações durante o século XX. Mudaram a forma como as famílias compravam e cozinhavam."
     },
     {
       "id": "food",
-      "script_en": "Put milk, meat, and other fresh food in the fridge soon after shopping. Keep raw meat away from ready-to-eat food. Check dates and throw away food that smells or looks bad.",
-      "script_de": "Stelle Milch, Fleisch und andere frische Lebensmittel kurz nach dem Einkaufen in den Kühlschrank. Halte rohes Fleisch von verzehrfertigen Lebensmitteln fern. Prüfe die Haltbarkeitsdaten und wirf Lebensmittel weg, die riechen oder schlecht aussehen.",
-      "script_it": "Metti il latte, la carne e gli altri alimenti freschi in frigorifero subito dopo la spesa. Tieni la carne cruda lontana dai cibi pronti da mangiare. Controlla le date e getta il cibo che ha un odore strano o un aspetto cattivo.",
-      "script_fr": "Mets le lait, la viande et les autres aliments frais au réfrigérateur peu après les courses. Garde la viande crue à l'écart des aliments prêts à manger. Vérifie les dates et jette les aliments qui sentent mauvais ou semblent abîmés.",
-      "script_es": "Guarda la leche, la carne y otros alimentos frescos en el refrigerador poco después de comprar. Mantén la carne cruda lejos de los alimentos listos para comer. Revisa las fechas y tira la comida que huela mal o se vea en mal estado.",
-      "script_hr": "Stavi mlijeko, meso i drugu svježu hranu u hladnjak ubrzo nakon kupnje. Drži sirovo meso dalje od hrane spremne za jelo. Provjeri datume i baci hranu koja neugodno miriše ili izgleda loše.",
-      "script_bs": "Mlijeko, meso i ostalu svježu hranu stavite u hladnjak ubrzo nakon kupovine. Držite sirovo meso dalje od hrane gotove za jelo. Provjerite datume i bacite hranu koja smrdi ili izgleda loše.",
-      "script_sr": "Mleko, meso i drugu svežu hranu stavite u frižider ubrzo nakon kupovine. Držite sirovo meso dalje od hrane spremne za jelo. Proverite datume i bacite hranu koja smrdi ili izgleda loše.",
-      "script_cs": "Po nákupu dej mléko, maso a další čerstvé potraviny brzy do ledničky. Uchovávej syrové maso odděleně od potravin určených k přímé konzumaci. Kontroluj data a vyhoď jídlo, které páchne nebo vypadá špatně.",
-      "script_pl": "Wkładaj mleko, mięso i inne świeże produkty do lodówki wkrótce po zakupach. Trzymaj surowe mięso z dala od jedzenia gotowego do spożycia. Sprawdzaj daty i wyrzucaj jedzenie, które brzydko pachnie lub źle wygląda.",
-      "script_fi": "Laita maito, liha ja muut tuoreet ruuat jääkaappiin pian ostamisen jälkeen. Pidä raaka liha erillään valmiiksi syötävistä ruuista. Tarkista päivämäärät ja heitä pois ruoka, joka haisee tai näyttää huonolta.",
-      "script_sk": "Po nákupe daj mlieko, mäso a ďalšie čerstvé potraviny čoskoro do chladničky. Uchovávaj surové mäso oddelene od potravín určených na priamu konzumáciu. Kontroluj dátumy a vyhoď jedlo, ktoré zapácha alebo vyzerá zle.",
-      "script_da": "Sæt mælk, kød og andre friske fødevarer i køleskabet kort efter indkøb. Hold rå kød væk fra mad, der er klar til at spise. Tjek datoerne, og smid mad ud, der lugter eller ser dårligt ud.",
+      "script_en": "Put milk, meat, and other fresh food in the fridge soon after shopping. Keep raw meat away from ready-to-eat food. Check dates and throw away food that smells or looks bad. Never climb inside a refrigerator or freezer.",
+      "script_de": "Stelle Milch, Fleisch und andere frische Lebensmittel kurz nach dem Einkaufen in den Kühlschrank. Halte rohes Fleisch von verzehrfertigen Lebensmitteln fern. Prüfe die Haltbarkeitsdaten und wirf Lebensmittel weg, die riechen oder schlecht aussehen. Klettere niemals in einen Kühlschrank oder Gefrierschrank.",
+      "script_it": "Metti il latte, la carne e gli altri alimenti freschi in frigorifero subito dopo la spesa. Tieni la carne cruda lontana dai cibi pronti da mangiare. Controlla le date e getta il cibo che ha un odore strano o un aspetto cattivo. Non entrare mai dentro un frigorifero o un congelatore.",
+      "script_fr": "Mets le lait, la viande et les autres aliments frais au réfrigérateur peu après les courses. Garde la viande crue à l'écart des aliments prêts à manger. Vérifie les dates et jette les aliments qui sentent mauvais ou semblent abîmés. N'entre jamais dans un réfrigérateur ou un congélateur.",
+      "script_es": "Guarda la leche, la carne y otros alimentos frescos en el refrigerador poco después de comprar. Mantén la carne cruda lejos de los alimentos listos para comer. Revisa las fechas y tira la comida que huela mal o se vea en mal estado. Nunca te metas dentro de un refrigerador o congelador.",
+      "script_hr": "Stavi mlijeko, meso i drugu svježu hranu u hladnjak ubrzo nakon kupnje. Drži sirovo meso dalje od hrane spremne za jelo. Provjeri datume i baci hranu koja neugodno miriše ili izgleda loše. Nikada ne ulazi u hladnjak ili zamrzivač.",
+      "script_bs": "Mlijeko, meso i ostalu svježu hranu stavite u hladnjak ubrzo nakon kupovine. Držite sirovo meso dalje od hrane gotove za jelo. Provjerite datume i bacite hranu koja smrdi ili izgleda loše. Nikada ne ulazi u frižider ili zamrzivač.",
+      "script_sr": "Mleko, meso i drugu svežu hranu stavite u frižider ubrzo nakon kupovine. Držite sirovo meso dalje od hrane spremne za jelo. Proverite datume i bacite hranu koja smrdi ili izgleda loše. Nikada ne ulazi u frižider ili zamrzivač.",
+      "script_cs": "Po nákupu dej mléko, maso a další čerstvé potraviny brzy do ledničky. Uchovávej syrové maso odděleně od potravin určených k přímé konzumaci. Kontroluj data a vyhoď jídlo, které páchne nebo vypadá špatně. Nikdy nelez do chladničky ani mrazničky.",
+      "script_pl": "Wkładaj mleko, mięso i inne świeże produkty do lodówki wkrótce po zakupach. Trzymaj surowe mięso z dala od jedzenia gotowego do spożycia. Sprawdzaj daty i wyrzucaj jedzenie, które brzydko pachnie lub źle wygląda. Nigdy nie wchodź do lodówki ani zamrażarki.",
+      "script_fi": "Laita maito, liha ja muut tuoreet ruuat jääkaappiin pian ostamisen jälkeen. Pidä raaka liha erillään valmiiksi syötävistä ruuista. Tarkista päivämäärät ja heitä pois ruoka, joka haisee tai näyttää huonolta. Älä koskaan kiipeä jääkaappiin tai pakastimeen.",
+      "script_sk": "Po nákupe daj mlieko, mäso a ďalšie čerstvé potraviny čoskoro do chladničky. Uchovávaj surové mäso oddelene od potravín určených na priamu konzumáciu. Kontroluj dátumy a vyhoď jedlo, ktoré zapácha alebo vyzerá zle. Nikdy nelez do chladničky ani mrazničky.",
+      "script_da": "Sæt mælk, kød og andre friske fødevarer i køleskabet kort efter indkøb. Hold rå kød væk fra mad, der er klar til at spise. Tjek datoerne, og smid mad ud, der lugter eller ser dårligt ud. Kravl aldrig ind i et køleskab eller en fryser.",
       "images": [
         "food.webp",
         "food_2.webp",
         "food_3.webp"
-      ]
+      ],
+      "script_hi": "खरीदारी के तुरंत बाद दूध, मांस और अन्य ताज़ा भोजन फ्रिज में रख दें। कच्चे मांस को खाने के लिए तैयार भोजन से दूर रखें। तारीखें जांचें और जिस भोजन से बदबू आ रही हो या खराब दिख रहा हो उसे फेंक दें। कभी भी रेफ्रिजरेटर या फ्रीज़र के अंदर न चढ़ें।",
+      "script_ru": "Положите молоко, мясо и другие свежие продукты в холодильник сразу после покупки. Держите сырое мясо отдельно от готовой еды. Проверьте даты и выбросьте еду, которая плохо пахнет или выглядит. Никогда не залезай внутрь холодильника или морозильника.",
+      "script_pt": "Coloque o leite, a carne e outros alimentos frescos no frigorífico logo após as compras. Mantenha a carne crua longe dos alimentos prontos a consumir. Verifique as datas e deite fora os alimentos que cheiram ou têm mau aspeto. Nunca entres dentro de um frigorífico ou congelador."
     },
     {
       "id": "energy",
@@ -120,7 +135,10 @@
         "energy.webp",
         "energy_2.webp",
         "energy_3.webp"
-      ]
+      ],
+      "script_hi": "आज रेफ्रिजरेटर पुराने मॉडलों की तुलना में कम ऊर्जा का उपयोग करते हैं। दरवाज़ा जल्दी से बंद करने और कॉइल्स को साफ़ रखने से उन्हें कुशलतापूर्वक चलने में मदद मिलती है। एक अच्छी तरह से भंडारित फ्रिज स्वस्थ भोजन को आसान बनाता है।",
+      "script_ru": "Сегодня холодильники потребляют меньше энергии, чем старые модели. Быстрое закрытие дверцы и поддержание чистоты катушек помогает им работать эффективно. Хорошо укомплектованный холодильник облегчает здоровое питание.",
+      "script_pt": "Hoje, os frigoríficos consomem menos energia do que os modelos mais antigos. Fechar a porta rapidamente e manter as bobinas limpas ajuda-as a funcionar de forma eficiente. Um frigorífico bem abastecido facilita refeições saudáveis."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Utrzymuje jedzenie w chłodzie",
           "label_fi": "Pitää ruuan kylmänä",
           "label_sk": "Udržiava jedlo chladné",
-          "label_da": "Det holder maden kold"
+          "label_da": "Det holder maden kold",
+          "label_hi": "भोजन को ठंडा रखता है",
+          "label_ru": "Сохраняет еду холодной",
+          "label_pt": "Mantém a comida fria"
         },
         {
           "id": "hot",
@@ -171,7 +192,10 @@
           "label_pl": "Gotuje jedzenie",
           "label_fi": "Laittaa ruokaa",
           "label_sk": "Varí jedlo",
-          "label_da": "Det laver mad"
+          "label_da": "Det laver mad",
+          "label_hi": "भोजन पकाता है",
+          "label_ru": "Готовит еду",
+          "label_pt": "Cozinha comida"
         },
         {
           "id": "wash",
@@ -187,9 +211,15 @@
           "label_pl": "Pierze ubrania",
           "label_fi": "Pesee vaatteet",
           "label_sk": "Perie prádlo",
-          "label_da": "Det vasker tøj"
+          "label_da": "Det vasker tøj",
+          "label_hi": "कपड़े धोता है",
+          "label_ru": "Стирает одежду",
+          "label_pt": "Lava roupas"
         }
-      ]
+      ],
+      "question_hi": "रेफ्रिजरेटर क्या करता है?",
+      "question_ru": "Что делает холодильник?",
+      "question_pt": "O que faz um frigorífico?"
     },
     {
       "id": "freezer",
@@ -222,7 +252,10 @@
           "label_pl": "Zamrażalnik",
           "label_fi": "Pakastin",
           "label_sk": "Mraznička",
-          "label_da": "Fryseren"
+          "label_da": "Fryseren",
+          "label_hi": "फ्रीजर",
+          "label_ru": "Морозильная камера",
+          "label_pt": "O congelador"
         },
         {
           "id": "shelf",
@@ -238,7 +271,10 @@
           "label_pl": "Półka",
           "label_fi": "Hylly",
           "label_sk": "Polica",
-          "label_da": "Hylden"
+          "label_da": "Hylden",
+          "label_hi": "अलमारी",
+          "label_ru": "Полка",
+          "label_pt": "A prateleira"
         },
         {
           "id": "door",
@@ -254,9 +290,15 @@
           "label_pl": "Drzwi",
           "label_fi": "Ovi",
           "label_sk": "Dvere",
-          "label_da": "Døren"
+          "label_da": "Døren",
+          "label_hi": "दरवाजा",
+          "label_ru": "Дверь",
+          "label_pt": "A porta"
         }
-      ]
+      ],
+      "question_hi": "कौन सा भाग भोजन को जमा देता है?",
+      "question_ru": "Какая часть замораживает продукты?",
+      "question_pt": "Qual a parte que congela os alimentos?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Z dala od jedzenia gotowego do spożycia",
           "label_fi": "Erillään valmiiksi syötävistä ruuista",
           "label_sk": "Oddelene od potravín na priamu konzumáciu",
-          "label_da": "Væk fra mad, der er klar til at spise"
+          "label_da": "Væk fra mad, der er klar til at spise",
+          "label_hi": "खाने के लिए तैयार भोजन से दूर",
+          "label_ru": "Вдали от готовой еды",
+          "label_pt": "Longe da comida pronta para consumo"
         },
         {
           "id": "top",
@@ -305,7 +350,10 @@
           "label_pl": "Na sałatce",
           "label_fi": "Salaatin päällä",
           "label_sk": "Na šaláte",
-          "label_da": "Oven på salaten"
+          "label_da": "Oven på salaten",
+          "label_hi": "सलाद के ऊपर",
+          "label_ru": "Поверх салата",
+          "label_pt": "Em cima da salada"
         },
         {
           "id": "floor",
@@ -321,9 +369,17 @@
           "label_pl": "Na podłodze",
           "label_fi": "Lattialla",
           "label_sk": "Na podlahe",
-          "label_da": "På gulvet"
+          "label_da": "På gulvet",
+          "label_hi": "फर्श पर",
+          "label_ru": "На полу",
+          "label_pt": "No chão"
         }
-      ]
+      ],
+      "question_hi": "कच्चे मांस को कहाँ संग्रहित किया जाना चाहिए?",
+      "question_ru": "Где хранить сырое мясо?",
+      "question_pt": "Onde deve ser armazenada a carne crua?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

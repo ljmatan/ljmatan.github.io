@@ -16,6 +16,9 @@
   "title_fi": "Laivat",
   "title_sk": "Lode",
   "title_da": "Skibe",
+  "title_hi": "जहाज़",
+  "title_ru": "Корабли",
+  "title_pt": "Navios",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम जहाजों के बारे में जानने जा रहे हैं। जहाज एक बड़ा वाहन है जो पानी पर चलता है। जहाज लोगों और सामानों को समुद्र और महासागरों के पार, अक्सर बहुत लंबी दूरी तक ले जाते हैं।",
+      "script_ru": "Сегодня мы будем изучать корабли. Корабль – большое транспортное средство, передвигающееся по воде. Корабли перевозят людей и товары через моря и океаны, зачастую на очень большие расстояния.",
+      "script_pt": "Hoje vamos aprender sobre os navios. Um navio é um veículo de grandes dimensões que viaja na água. Os navios transportam pessoas e mercadorias através de mares e oceanos, muitas vezes por distâncias muito longas."
     },
     {
       "id": "cargo",
@@ -57,7 +63,10 @@
         "cargo.webp",
         "cargo_2.webp",
         "cargo_3.webp"
-      ]
+      ],
+      "script_hi": "कई जहाज धातु के कंटेनरों में माल ले जाते हैं। कंटेनरों को डेक पर रखा जाता है और बंदरगाहों पर विशाल क्रेनों द्वारा लादा जाता है। एक बड़ा जहाज एक साथ हजारों कंटेनर ले जा सकता है।",
+      "script_ru": "Многие суда перевозят грузы в металлических контейнерах. Контейнеры штабелируются на палубе и загружаются огромными кранами в портах. Одно большое судно может перевозить одновременно тысячи контейнеров.",
+      "script_pt": "Muitos navios transportam carga em contentores metálicos. Os contentores são empilhados no convés e carregados por enormes gruas nos portos. Um navio de grande porte pode transportar milhares de contentores de uma só vez."
     },
     {
       "id": "port",
@@ -78,7 +87,10 @@
         "port.webp",
         "port_2.webp",
         "port_3.webp"
-      ]
+      ],
+      "script_hi": "जहाज बंदरगाहों के बीच यात्रा करते हैं, जहां वे सामान लोड और अनलोड करते हैं। टगबोट उन्हें भीड़-भाड़ वाले बंदरगाहों में सुरक्षित रूप से जाने में मदद करती हैं। बंदरगाह कर्मचारी हर चीज़ को व्यवस्थित रखने के लिए क्रेन और कंप्यूटर का उपयोग करते हैं।",
+      "script_ru": "Суда курсируют между портами, где загружают и разгружают товары. Буксиры помогают им безопасно передвигаться в переполненных гаванях. Работники порта используют краны и компьютеры, чтобы все было организовано.",
+      "script_pt": "Os navios viajam entre portos, onde carregam e descarregam mercadorias. Os rebocadores ajudam-nos a deslocar-nos em segurança em portos lotados. Os trabalhadores portuários utilizam gruas e computadores para manter tudo organizado."
     },
     {
       "id": "navigation",
@@ -99,7 +111,10 @@
         "navigation.webp",
         "navigation_2.webp",
         "navigation_3.webp"
-      ]
+      ],
+      "script_hi": "कैप्टन और क्रू नेविगेट करने के लिए मानचित्र, रडार और उपग्रहों का उपयोग करते हैं। वे मौसम पर नज़र रखते हैं और अन्य जहाजों के संपर्क में रहते हैं। लाइफ जैकेट और लाइफबोट आपात स्थिति में सभी को सुरक्षित रखते हैं।",
+      "script_ru": "Капитаны и экипажи используют карты, радары и спутники для навигации. Они следят за погодой и поддерживают связь с другими кораблями. Спасательные жилеты и спасательные шлюпки обеспечат безопасность всех в чрезвычайной ситуации.",
+      "script_pt": "Os capitães e as tripulações utilizam mapas, radares e satélites para navegar. Observam o tempo e mantêm contacto com outros navios. Os coletes salva-vidas e os botes salva-vidas mantêm todos em segurança em caso de emergência."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज जहाज कम ईंधन का उपयोग करने और कम प्रदूषण पैदा करने के लिए बनाए जाते हैं। कुछ लोग छोटी यात्राओं के लिए पाल या बिजली का उपयोग करते हैं। जहाज दुनिया भर में माल की आवाजाही का मुख्य जरिया बने हुए हैं।",
+      "script_ru": "Сегодня корабли строятся так, чтобы использовать меньше топлива и производить меньше загрязнений. Некоторые используют паруса или электроэнергию для коротких путешествий. Корабли остаются основным способом перемещения товаров по всему миру.",
+      "script_pt": "Hoje os navios são construídos para utilizar menos combustível e produzir menos poluição. Alguns utilizam velas ou energia elétrica para viagens curtas. Os navios continuam a ser o principal meio de transporte de mercadorias em todo o mundo."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Po wodzie",
           "label_fi": "Vedessä",
           "label_sk": "Po vode",
-          "label_da": "På vand"
+          "label_da": "På vand",
+          "label_hi": "पानी पर",
+          "label_ru": "На воде",
+          "label_pt": "Na água"
         },
         {
           "id": "road",
@@ -171,7 +192,10 @@
           "label_pl": "Po drogach",
           "label_fi": "Teillä",
           "label_sk": "Po cestách",
-          "label_da": "På veje"
+          "label_da": "På veje",
+          "label_hi": "सड़कों पर",
+          "label_ru": "На дорогах",
+          "label_pt": "Nas estradas"
         },
         {
           "id": "sky",
@@ -187,9 +211,15 @@
           "label_pl": "Na niebie",
           "label_fi": "Taivaalla",
           "label_sk": "Na oblohe",
-          "label_da": "På himlen"
+          "label_da": "På himlen",
+          "label_hi": "आकाश में",
+          "label_ru": "В небе",
+          "label_pt": "No céu"
         }
-      ]
+      ],
+      "question_hi": "जहाज कहाँ यात्रा करता है?",
+      "question_ru": "Куда движется корабль?",
+      "question_pt": "Para onde viaja um navio?"
     },
     {
       "id": "cargo",
@@ -222,7 +252,10 @@
           "label_pl": "Kontenery z towarami",
           "label_fi": "Kontteja, joissa on tavaraa",
           "label_sk": "Kontajnery s tovarom",
-          "label_da": "Containere med varer"
+          "label_da": "Containere med varer",
+          "label_hi": "माल के कंटेनर",
+          "label_ru": "Контейнеры грузовые",
+          "label_pt": "Recipientes de mercadorias"
         },
         {
           "id": "only people",
@@ -238,7 +271,10 @@
           "label_pl": "Tylko ludzi",
           "label_fi": "Vain ihmisiä",
           "label_sk": "Len ľudí",
-          "label_da": "Kun mennesker"
+          "label_da": "Kun mennesker",
+          "label_hi": "केवल लोग",
+          "label_ru": "Только люди",
+          "label_pt": "Somente pessoas"
         },
         {
           "id": "animals",
@@ -254,9 +290,15 @@
           "label_pl": "Tylko zwierzęta",
           "label_fi": "Vain eläimiä",
           "label_sk": "Len zvieratá",
-          "label_da": "Kun dyr"
+          "label_da": "Kun dyr",
+          "label_hi": "केवल जानवर",
+          "label_ru": "Только животные",
+          "label_pt": "Apenas animais"
         }
-      ]
+      ],
+      "question_hi": "मालवाहक जहाज क्या ले जाते हैं?",
+      "question_ru": "Что перевозят грузовые суда?",
+      "question_pt": "O que transportam os navios de carga?"
     },
     {
       "id": "port",
@@ -289,7 +331,10 @@
           "label_pl": "W porcie",
           "label_fi": "Satamassa",
           "label_sk": "V prístave",
-          "label_da": "I en havn"
+          "label_da": "I en havn",
+          "label_hi": "एक बंदरगाह पर",
+          "label_ru": "В порту",
+          "label_pt": "Num porto"
         },
         {
           "id": "garage",
@@ -305,7 +350,10 @@
           "label_pl": "W garażu",
           "label_fi": "Autotallissa",
           "label_sk": "V garáži",
-          "label_da": "I en garage"
+          "label_da": "I en garage",
+          "label_hi": "एक गैराज में",
+          "label_ru": "В гараже",
+          "label_pt": "Numa garagem"
         },
         {
           "id": "forest",
@@ -321,9 +369,17 @@
           "label_pl": "W lesie",
           "label_fi": "Metsässä",
           "label_sk": "V lese",
-          "label_da": "I en skov"
+          "label_da": "I en skov",
+          "label_hi": "एक जंगल में",
+          "label_ru": "В лесу",
+          "label_pt": "Numa floresta"
         }
-      ]
+      ],
+      "question_hi": "जहाज कहाँ लोड और अनलोड करते हैं?",
+      "question_ru": "Где загружаются и разгружаются корабли?",
+      "question_pt": "Onde carregam e descarregam os navios?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

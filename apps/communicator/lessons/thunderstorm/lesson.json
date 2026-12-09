@@ -16,6 +16,9 @@
   "title_fi": "Ukkosmyrskyt",
   "title_sk": "Búrky",
   "title_da": "Tordenvejr",
+  "title_hi": "गरज के साथ वर्षा",
+  "title_ru": "Грозы",
+  "title_pt": "Tempestades",
   "scenes": [
     {
       "id": "intro",
@@ -30,13 +33,16 @@
       "script_cs": "Dnes se budeme učit o bouřkách. Bouřka je bouře se silným deštěm, blesky a hromem. Obvykle vzniká ve vysokých tmavých oblacích zvaných cumulonimbus.",
       "script_pl": "Dziś dowiemy się czegoś o burzach. Burza to nawałnica z ulewnym deszczem, błyskawicami i grzmotami. Zwykle tworzy się w wysokich, ciemnych chmurach zwanych cumulonimbusami.",
       "script_fi": "Tänään opimme ukkosmyrskyistä. Ukkosmyrsky on myrsky, jossa on rankkaa sadetta, salamoita ja ukkosta. Se syntyy yleensä korkeisiin, tummiin pilviin, joita kutsutaan cumulonimbus-pilviksi.",
-      "script_sk": "Dnes sa budeme učiť o búrkach. Búrka je búrka so silným dažďom, bleskami a hrmením. Zvyčajne vzniká vo vysokých tmavých oblakoch nazývaných cumulonimbus.",
+      "script_sk": "Búrka je prudký atmosférický jav sprevádzaný silným dažďom, bleskami a hrmením.",
       "script_da": "I dag skal vi lære om tordenvejr. Et tordenvejr er en storm med kraftig regn, lyn og torden. Det dannes normalt i høje, mørke skyer kaldet cumulonimbusskyer.",
       "images": [
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम तूफान के बारे में जानने जा रहे हैं। तूफ़ान भारी बारिश, बिजली और गरज के साथ आने वाला तूफ़ान है। यह आमतौर पर लम्बे, काले बादलों में बनता है जिन्हें क्यूम्यलोनिम्बस बादल कहा जाता है।",
+      "script_ru": "Сегодня мы будем изучать грозу. Гроза — это буря с сильным дождём, молниями и громом. Обычно она образуется в виде высоких тёмных облаков, называемых кучево-дождевыми.",
+      "script_pt": "Uma tempestade é um fenómeno meteorológico com chuva forte, relâmpagos e trovões."
     },
     {
       "id": "lightning",
@@ -57,7 +63,10 @@
         "lightning.webp",
         "lightning_2.webp",
         "lightning_3.webp"
-      ]
+      ],
+      "script_hi": "बिजली हवा में बिजली की एक विशाल चिंगारी है। ऐसा तब होता है जब छोटे बर्फ और पानी के कण बादल के अंदर आपस में टकराते हैं और विद्युत आवेश का निर्माण करते हैं। चिंगारी दूसरे बादल या जमीन पर उछल जाती है।",
+      "script_ru": "Молния – это гигантская электрическая искра в воздухе. Это происходит, когда крошечные частицы льда и воды сталкиваются внутри облака и накапливают электрический заряд. Искра перескакивает на другое облако или на землю.",
+      "script_pt": "O relâmpago é uma faísca gigante de eletricidade no ar. Acontece quando pequenas partículas de gelo e água chocam dentro de uma nuvem e acumulam carga elétrica. A faísca salta para outra nuvem ou para o solo."
     },
     {
       "id": "thunder",
@@ -78,7 +87,10 @@
         "thunder.webp",
         "thunder_2.webp",
         "thunder_3.webp"
-      ]
+      ],
+      "script_hi": "गड़गड़ाहट वह ध्वनि है जो बिजली बनाती है। प्रकाश ध्वनि की तुलना में बहुत तेज़ यात्रा करता है, इसलिए हम गड़गड़ाहट सुनने से पहले बिजली देखते हैं। उनके बीच के सेकंड गिनने से आपको पता चल सकता है कि तूफ़ान कितनी दूर है।",
+      "script_ru": "Гром – это звук, который издает молния. Свет распространяется гораздо быстрее звука, поэтому мы видим молнию раньше, чем слышим гром. Подсчитав секунды между ними, можно определить, насколько далеко находится гроза.",
+      "script_pt": "O trovão é o som que o relâmpago faz. A luz viaja muito mais rápido que o som, por isso vemos os relâmpagos antes de ouvirmos os trovões. Contar os segundos entre eles pode dizer a que distância está a tempestade."
     },
     {
       "id": "rain",
@@ -99,7 +111,10 @@
         "rain.webp",
         "rain_2.webp",
         "rain_3.webp"
-      ]
+      ],
+      "script_hi": "गरज के साथ तूफान थोड़े ही समय में बहुत अधिक बारिश ला सकते हैं। इससे नदियाँ और पानी के बगीचे फिर से भर सकते हैं, लेकिन बहुत अधिक बारिश बाढ़ का कारण बन सकती है। तूफानी नालियाँ पानी को सुरक्षित रूप से बहने में मदद करती हैं।",
+      "script_ru": "Грозы могут принести много дождя за короткое время. Это может наполнить реки и водные сады, но слишком сильный дождь может вызвать наводнение. Ливневые стоки помогают воде безопасно стекать.",
+      "script_pt": "As tempestades podem trazer muita chuva em pouco tempo. Isto pode reabastecer os rios e os jardins aquáticos, mas a chuva em excesso pode causar inundações. Os drenos pluviais ajudam a água a fluir em segurança."
     },
     {
       "id": "safe",
@@ -120,7 +135,10 @@
         "safe.webp",
         "safe_2.webp",
         "safe_3.webp"
-      ]
+      ],
+      "script_hi": "तूफान के दौरान, खिड़कियों से दूर घर के अंदर रहें। यदि आप इससे बच सकते हैं तो प्लग-इन विद्युत उपकरण का उपयोग न करें। यदि आप बाहर हैं, तो किसी सुरक्षित इमारत या कार में पहुँच जाएँ।",
+      "script_ru": "Во время грозы оставайтесь в помещении подальше от окон. Не используйте подключенное к сети электрооборудование, если этого можно избежать. Если вы находитесь на улице, доберитесь до безопасного здания или автомобиля.",
+      "script_pt": "Durante uma tempestade, fique em casa, longe das janelas. Não utilize equipemento elétrico ligado à corrente se puder evitá-lo. Se estiver no exterior, vá para um edifício seguro ou para um carro."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dźwiękiem powstającym od błyskawicy",
           "label_fi": "Salaman aiheuttama ääni",
           "label_sk": "Zvuk, ktorý vytvára blesk",
-          "label_da": "Den lyd, lynet laver"
+          "label_da": "Den lyd, lynet laver",
+          "label_hi": "बिजली गिरने से उत्पन्न ध्वनि",
+          "label_ru": "Звук, издаваемый молнией",
+          "label_pt": "O som feito por um raio"
         },
         {
           "id": "rain",
@@ -171,7 +192,10 @@
           "label_pl": "Rodzajem deszczu",
           "label_fi": "Eräänlainen sade",
           "label_sk": "Druh dažďa",
-          "label_da": "En slags regn"
+          "label_da": "En slags regn",
+          "label_hi": "एक प्रकार की वर्षा",
+          "label_ru": "Тип дождя",
+          "label_pt": "Um tipo de chuva"
         },
         {
           "id": "cloud",
@@ -187,9 +211,15 @@
           "label_pl": "Chmurą",
           "label_fi": "Pilvi",
           "label_sk": "Oblak",
-          "label_da": "En sky"
+          "label_da": "En sky",
+          "label_hi": "बादल",
+          "label_ru": "Облако",
+          "label_pt": "Uma nuvem"
         }
-      ]
+      ],
+      "question_hi": "गड़गड़ाहट क्या है?",
+      "question_ru": "Что такое гром?",
+      "question_pt": "O que é o trovão?"
     },
     {
       "id": "see",
@@ -222,7 +252,10 @@
           "label_pl": "Światło podróżuje szybciej niż dźwięk",
           "label_fi": "Valo kulkee nopeammin kuin ääni",
           "label_sk": "Svetlo cestuje rýchlejšie ako zvuk",
-          "label_da": "Lys rejser hurtigere end lyd"
+          "label_da": "Lys rejser hurtigere end lyd",
+          "label_hi": "प्रकाश ध्वनि से तेज़ चलता है",
+          "label_ru": "Свет распространяется быстрее звука",
+          "label_pt": "A luz viaja mais rápido que o som"
         },
         {
           "id": "loud",
@@ -238,7 +271,10 @@
           "label_pl": "Błyskawica jest głośniejsza",
           "label_fi": "Salama on äänekkäämpi",
           "label_sk": "Blesk je hlasnejší",
-          "label_da": "Lynet er højere"
+          "label_da": "Lynet er højere",
+          "label_hi": "बिजली की तीव्रता अधिक है",
+          "label_ru": "Молния громче",
+          "label_pt": "O relâmpago é mais alto"
         },
         {
           "id": "cold",
@@ -254,9 +290,15 @@
           "label_pl": "Grzmot jest zimny",
           "label_fi": "Ukkonen on kylmä",
           "label_sk": "Hrom je studený",
-          "label_da": "Torden er kold"
+          "label_da": "Torden er kold",
+          "label_hi": "गरज ठंडी है",
+          "label_ru": "Гром холодный",
+          "label_pt": "O trovão está frio"
         }
-      ]
+      ],
+      "question_hi": "हमें गड़गड़ाहट सुनने से पहले बिजली क्यों दिखाई देती है?",
+      "question_ru": "Почему мы видим молнию раньше, чем слышим гром?",
+      "question_pt": "Porque vemos os relâmpagos antes de ouvirmos os trovões?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "W domu, z dala od okien",
           "label_fi": "Sisällä, kaukana ikkunoista",
           "label_sk": "Vnútri, ďaleko od okien",
-          "label_da": "Indenfor, væk fra vinduerne"
+          "label_da": "Indenfor, væk fra vinduerne",
+          "label_hi": "घर के अंदर, खिड़कियों से दूर",
+          "label_ru": "В помещении, вдали от окон",
+          "label_pt": "Dentro de casa, longe das janelas"
         },
         {
           "id": "tree",
@@ -305,7 +350,10 @@
           "label_pl": "Pod wysokim drzewem",
           "label_fi": "Korkean puun alla",
           "label_sk": "Pod vysokým stromom",
-          "label_da": "Under et højt træ"
+          "label_da": "Under et højt træ",
+          "label_hi": "एक ऊँचे पेड़ के नीचे",
+          "label_ru": "Под высоким деревом",
+          "label_pt": "Debaixo de uma árvore alta"
         },
         {
           "id": "lake",
@@ -321,9 +369,17 @@
           "label_pl": "W jeziorze",
           "label_fi": "Järvessä",
           "label_sk": "V jazere",
-          "label_da": "I en sø"
+          "label_da": "I en sø",
+          "label_hi": "एक झील में",
+          "label_ru": "В озере",
+          "label_pt": "Num lago"
         }
-      ]
+      ],
+      "question_hi": "तूफ़ान के दौरान आपको कहाँ होना चाहिए?",
+      "question_ru": "Где следует находиться во время грозы?",
+      "question_pt": "Onde deveria estar durante uma tempestade?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

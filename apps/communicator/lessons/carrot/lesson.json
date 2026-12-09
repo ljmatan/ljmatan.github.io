@@ -16,6 +16,9 @@
   "title_fi": "Porkkanat",
   "title_sk": "Mrkvy",
   "title_da": "Gulerødder",
+  "title_hi": "गाजर",
+  "title_ru": "Морковь",
+  "title_pt": "Cenouras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम गाजर के बारे में जानने जा रहे हैं। गाजर कुरकुरी, मीठी जड़ वाली सब्जियाँ हैं जो जमीन के नीचे उगती हैं। दुनिया भर में लोग इन्हें ताज़ा और स्वास्थ्यवर्धक नाश्ते के रूप में पसंद करते हैं।",
+      "script_ru": "Сегодня мы будем изучать морковь. Морковь — хрустящие, сладкие корнеплоды, растущие под землей. Люди во всем мире любят их как свежую и полезную закуску.",
+      "script_pt": "Hoje vamos aprender sobre cenouras. As cenouras são raízes crocantes e doces que crescem debaixo da terra. Pessoas de todo o mundo adoram-nos como um snack fresco e saudável."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "पहली गाजर हजारों साल पहले उस क्षेत्र में उगी थी जो अब अफगानिस्तान है। उस समय वे उन गाजरों की तरह नहीं दिखते थे जिन्हें हम आज जानते हैं। वे पतले थे, तीखे स्वाद वाले थे, और उनमें से अधिकांश नारंगी नहीं बल्कि बैंगनी थे।",
+      "script_ru": "Первая морковь выросла тысячи лет назад на территории современного Афганистана. Тогда они не были похожи на морковь, которую мы знаем сегодня. Они были тонкими, с сильным вкусом, и большинство из них были фиолетовыми, а не оранжевыми.",
+      "script_pt": "As primeiras cenouras cresceram há milhares de anos na zona que é hoje o Afeganistão. Nessa altura não se pareciam com as cenouras que conhecemos hoje. Eram finos, com um sabor forte, e a maioria era roxa, e não laranja."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "गाजर छोटे बीजों से उगती है जिन्हें नरम, ढीली मिट्टी में लगाया जाता है। हरे, पंखदार शीर्ष ज़मीन से ऊपर रहते हैं और सूरज की रोशनी को सोखते हैं। नीचे, नारंगी जड़ लंबी और नुकीली, जमीन में गहराई तक बढ़ती है।",
+      "script_ru": "Морковь вырастает из крошечных семян, которые сажают в мягкую рыхлую почву. Зеленые перистые верхушки возвышаются над землей и впитывают солнце. Под ним оранжевый корень растет длинным и заостренным, глубоко в земле.",
+      "script_pt": "As cenouras crescem a partir de pequenas sementes plantadas em solo macio e solto. As copas verdes e emplumadas estão acima do solo e absorvem o sol. Por baixo, a raiz da laranja cresce longa e pontiaguda, penetrando profundamente na terra."
     },
     {
       "id": "colors",
@@ -99,7 +111,10 @@
         "colors.webp",
         "colors_2.webp",
         "colors_3.webp"
-      ]
+      ],
+      "script_hi": "आज गाजर कई खूबसूरत रंगों में आती है। आप नारंगी, पीली, सफेद, गहरे बैंगनी और यहां तक ​​कि लाल गाजर भी पा सकते हैं। प्रत्येक रंग का अपना थोड़ा अलग स्वाद होता है, इसलिए अलग-अलग गाजर खाना थोड़ा रोमांचकारी है।",
+      "script_ru": "Сегодня морковь бывает разных красивых цветов. Вы можете найти оранжевую, желтую, белую, темно-фиолетовую и даже красную морковь. У каждого цвета свой вкус, поэтому есть разную морковь — это маленькое приключение.",
+      "script_pt": "Hoje as cenouras vêm em muitas cores bonitas. Pode encontrar cenouras laranja, amarelas, brancas, roxas profundas e até vermelhas. Cada cor tem o seu sabor ligeiramente diferente, por isso comer cenouras diferentes é uma pequena aventura."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "गाजर को कई तरह से खाया जा सकता है. ताज़ा क्रंच के लिए आप उन्हें कच्चा काट सकते हैं, या उन्हें कद्दूकस करके सलाद बना सकते हैं। इन्हें पकाया भी जाता है, गर्म सूप में पकाया जाता है या नरम और मीठा होने तक ओवन में भुना जाता है।",
+      "script_ru": "Морковь можно есть по-разному. Вы можете откусить их сырыми, чтобы они стали хрустящими, или натереть их в салат. Их также прекрасно готовят, варят в теплых супах или запекают в духовке, пока они не станут мягкими и сладкими.",
+      "script_pt": "As cenouras podem ser consumidas de muitas formas diferentes. Pode mordê-los crus para obter um crocante fresco ou ralá-los para fazer uma salada. Também ficam deliciosos cozidos, cozinhados em sopas quentes ou assados ​​no forno até ficarem tenros e doces."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Fioletowe",
           "label_fi": "Violetteja",
           "label_sk": "Fialové",
-          "label_da": "Lilla"
+          "label_da": "Lilla",
+          "label_hi": "बैंगनी",
+          "label_ru": "Фиолетовый",
+          "label_pt": "Roxo"
         },
         {
           "id": "orange",
@@ -171,7 +192,10 @@
           "label_pl": "Pomarańczowe",
           "label_fi": "Oransseja",
           "label_sk": "Oranžové",
-          "label_da": "Orange"
+          "label_da": "Orange",
+          "label_hi": "नारंगी",
+          "label_ru": "Апельсин",
+          "label_pt": "Laranja"
         },
         {
           "id": "green",
@@ -187,9 +211,15 @@
           "label_pl": "Zielone",
           "label_fi": "Vihreitä",
           "label_sk": "Zelené",
-          "label_da": "Grøn"
+          "label_da": "Grøn",
+          "label_hi": "हरा",
+          "label_ru": "Зеленый",
+          "label_pt": "Verde"
         }
-      ]
+      ],
+      "question_hi": "पहली गाजर किस रंग की थी?",
+      "question_ru": "Какого цвета была первая морковь?",
+      "question_pt": "Qual era a cor das primeiras cenouras?"
     },
     {
       "id": "part_eaten",
@@ -222,7 +252,10 @@
           "label_pl": "Korzeń, który rośnie pod ziemią",
           "label_fi": "Maan alla kasvavan juuren",
           "label_sk": "Koreň, ktorý rastie pod zemou",
-          "label_da": "Roden, der vokser under jorden"
+          "label_da": "Roden, der vokser under jorden",
+          "label_hi": "वह जड़ जो जमीन के अंदर उगती है",
+          "label_ru": "Корень, растущий под землей",
+          "label_pt": "A raiz que cresce no subsolo"
         },
         {
           "id": "leaves",
@@ -238,7 +271,10 @@
           "label_pl": "Zieloną nać na górze",
           "label_fi": "Vihreät naatit",
           "label_sk": "Zelenú vňať navrchu",
-          "label_da": "De grønne toppe"
+          "label_da": "De grønne toppe",
+          "label_hi": "पत्तेदार शीर्ष",
+          "label_ru": "Лиственные верхушки",
+          "label_pt": "Os topos frondosos"
         },
         {
           "id": "flowers",
@@ -254,9 +290,15 @@
           "label_pl": "Kwiaty",
           "label_fi": "Kukat",
           "label_sk": "Kvety",
-          "label_da": "Blomsterne"
+          "label_da": "Blomsterne",
+          "label_hi": "फूल",
+          "label_ru": "Цветы",
+          "label_pt": "As flores"
         }
-      ]
+      ],
+      "question_hi": "गाजर के पौधे का कौन सा भाग हम खाते हैं?",
+      "question_ru": "Какую часть моркови мы едим?",
+      "question_pt": "Que parte da cenoura comemos?"
     },
     {
       "id": "origin_place",
@@ -289,7 +331,10 @@
           "label_pl": "Na terenach dzisiejszego Afganistanu",
           "label_fi": "Alueella, jota nykyään kutsutaan Afganistaniksi",
           "label_sk": "V oblasti, ktorú dnes voláme Afganistan",
-          "label_da": "I det område, der i dag kaldes Afghanistan"
+          "label_da": "I det område, der i dag kaldes Afghanistan",
+          "label_hi": "उस क्षेत्र में जिसे अब अफगानिस्तान कहा जाता है",
+          "label_ru": "На территории, которая сейчас называется Афганистаном",
+          "label_pt": "Na área agora chamada Afeganistão"
         },
         {
           "id": "north_pole",
@@ -305,7 +350,10 @@
           "label_pl": "Na biegunie północnym",
           "label_fi": "Pohjoisnavalla",
           "label_sk": "Na severnom póle",
-          "label_da": "Ved Nordpolen"
+          "label_da": "Ved Nordpolen",
+          "label_hi": "उत्तरी ध्रुव पर",
+          "label_ru": "На Северном полюсе",
+          "label_pt": "No Pólo Norte"
         },
         {
           "id": "deep_sea",
@@ -321,9 +369,17 @@
           "label_pl": "W głębinach morza",
           "label_fi": "Syvällä meressä",
           "label_sk": "V hlbokom mori",
-          "label_da": "På dybt hav"
+          "label_da": "På dybt hav",
+          "label_hi": "गहरे समुद्र में",
+          "label_ru": "В глубоком море",
+          "label_pt": "No mar profundo"
         }
-      ]
+      ],
+      "question_hi": "गाजर सबसे पहले कहाँ उगी?",
+      "question_ru": "Где впервые выросла морковь?",
+      "question_pt": "Onde cresceram primeiro as cenouras?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Venus",
   "title_sk": "Venuša",
   "title_da": "Venus",
+  "title_hi": "शुक्र",
+  "title_ru": "Венера",
+  "title_pt": "Vénus",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम शुक्र ग्रह के बारे में जानने जा रहे हैं। शुक्र सूर्य से दूसरा ग्रह है और आकार में लगभग पृथ्वी के समान है। यह घने बादलों से ढका हुआ है जिससे यह हमारे आकाश में चमकता है।",
+      "script_ru": "Сегодня мы познакомимся с Венерой. Венера — вторая планета от Солнца и примерно такого же размера, как Земля. Он покрыт густыми облаками, благодаря которым он ярко сияет на нашем небе.",
+      "script_pt": "Hoje vamos aprender sobre Vénus. Vénus é o segundo planeta a contar do Sol e tem aproximadamente o mesmo tamanho que a Terra. Está coberto de nuvens espessas que o fazem brilhar intensamente no nosso céu."
     },
     {
       "id": "hottest",
@@ -57,7 +63,10 @@
         "hottest.webp",
         "hottest_2.webp",
         "hottest_3.webp"
-      ]
+      ],
+      "script_hi": "शुक्र हमारे सौर मंडल का सबसे गर्म ग्रह है। इसका घना वातावरण कंबल की तरह गर्मी को रोक लेता है, जिससे सतह इतनी गर्म रहती है कि सीसा पिघल जाए। भले ही बुध सूर्य के करीब है, शुक्र अधिक गर्म है।",
+      "script_ru": "Венера — самая горячая планета в нашей Солнечной системе. Его толстая атмосфера удерживает тепло, как одеяло, сохраняя поверхность достаточно горячей, чтобы расплавить свинец. Хотя Меркурий ближе к Солнцу, Венера горячее.",
+      "script_pt": "Vénus é o planeta mais quente do nosso sistema solar. A sua espessa atmosfera retém o calor como um cobertor, mantendo a superfície suficientemente quente para derreter o chumbo. Embora Mercúrio esteja mais próximo do Sol, Vénus é mais quente."
     },
     {
       "id": "clouds",
@@ -78,7 +87,10 @@
         "clouds.webp",
         "clouds_2.webp",
         "clouds_3.webp"
-      ]
+      ],
+      "script_hi": "शुक्र ग्रह पर बादल अम्ल की छोटी-छोटी बूंदों से बने हैं। वे नीचे चट्टानी सतह को छिपाते हैं। अंतरिक्ष यान को बादलों के पार जमीन तक देखने के लिए विशेष कैमरों की आवश्यकता होती है।",
+      "script_ru": "Облака на Венере состоят из крошечных капель кислоты. Они скрывают каменистую поверхность внизу. Космическому кораблю нужны специальные камеры, чтобы видеть землю сквозь облака.",
+      "script_pt": "As nuvens de Vénus são constituídas por pequenas gotas de ácido. Escondem a superfície rochosa abaixo. As naves espaciais precisam de câmaras especiais para ver o solo através das nuvens."
     },
     {
       "id": "star",
@@ -99,7 +111,10 @@
         "star.webp",
         "star_2.webp",
         "star_3.webp"
-      ]
+      ],
+      "script_hi": "पृथ्वी से शुक्र अक्सर एक चमकीले तारे जैसा दिखता है। इसे कभी-कभी सुबह का तारा या शाम का तारा भी कहा जाता है क्योंकि यह सूर्योदय या सूर्यास्त के निकट दिखाई देता है। यह हमारे रात्रि आकाश की सबसे चमकीली वस्तुओं में से एक है।",
+      "script_ru": "С Земли Венера часто выглядит как яркая звезда. Иногда ее называют утренней или вечерней звездой, потому что она появляется вблизи восхода или заката. Это один из самых ярких объектов на нашем ночном небе.",
+      "script_pt": "Vista da Terra, Vénus parece muitas vezes uma estrela brilhante. Por vezes é chamada de estrela da manhã ou estrela da tarde porque aparece perto do nascer ou do pôr do sol. É um dos objetos mais brilhantes do nosso céu noturno."
     },
     {
       "id": "explore",
@@ -120,7 +135,10 @@
         "explore.webp",
         "explore_2.webp",
         "explore_3.webp"
-      ]
+      ],
+      "script_hi": "कई अंतरिक्ष यान शुक्र का अध्ययन कर चुके हैं, और कुछ इसकी सतह पर उतरे हैं। गर्मी और दबाव के कारण वे अधिक समय तक जीवित नहीं रह सके। वैज्ञानिक यह समझना चाहते हैं कि शुक्र पृथ्वी से इतना अलग क्यों हो गया।",
+      "script_ru": "Многие космические корабли изучали Венеру, а некоторые приземлялись на ее поверхность. Из-за жары и давления они долго не прожили. Ученые хотят понять, почему Венера так сильно отличается от Земли.",
+      "script_pt": "Muitas naves espaciais estudaram Vénus e algumas aterraram na sua superfície. Não sobreviveram muito tempo por causa do calor e da pressão. Os cientistas querem perceber porque é que Vénus se tornou tão diferente da Terra."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Drugą planetą",
           "label_fi": "Toinen planeetta",
           "label_sk": "Druhá planéta",
-          "label_da": "Den anden planet"
+          "label_da": "Den anden planet",
+          "label_hi": "दूसरा ग्रह",
+          "label_ru": "Вторая планета",
+          "label_pt": "O segundo planeta"
         },
         {
           "id": "third",
@@ -171,7 +192,10 @@
           "label_pl": "Trzecią planetą",
           "label_fi": "Kolmas planeetta",
           "label_sk": "Tretia planéta",
-          "label_da": "Den tredje planet"
+          "label_da": "Den tredje planet",
+          "label_hi": "तीसरा ग्रह",
+          "label_ru": "Третья планета",
+          "label_pt": "O terceiro planeta"
         },
         {
           "id": "first",
@@ -187,9 +211,15 @@
           "label_pl": "Pierwszą planetą",
           "label_fi": "Ensimmäinen planeetta",
           "label_sk": "Prvá planéta",
-          "label_da": "Den første planet"
+          "label_da": "Den første planet",
+          "label_hi": "पहला ग्रह",
+          "label_ru": "Первая планета",
+          "label_pt": "O primeiro planeta"
         }
-      ]
+      ],
+      "question_hi": "शुक्र सूर्य से कौन सा ग्रह है?",
+      "question_ru": "Какая планета находится от Солнца от Венеры?",
+      "question_pt": "Que planeta é Vénus do Sol?"
     },
     {
       "id": "hot",
@@ -222,7 +252,10 @@
           "label_pl": "Wenus",
           "label_fi": "Venus",
           "label_sk": "Venuša",
-          "label_da": "Venus"
+          "label_da": "Venus",
+          "label_hi": "शुक्र",
+          "label_ru": "Венера",
+          "label_pt": "Vénus"
         },
         {
           "id": "mercury",
@@ -238,7 +271,10 @@
           "label_pl": "Merkury",
           "label_fi": "Merkurius",
           "label_sk": "Merkúr",
-          "label_da": "Merkur"
+          "label_da": "Merkur",
+          "label_hi": "बुध",
+          "label_ru": "Меркурий",
+          "label_pt": "Mercúrio"
         },
         {
           "id": "mars",
@@ -254,9 +290,15 @@
           "label_pl": "Mars",
           "label_fi": "Mars",
           "label_sk": "Mars",
-          "label_da": "Mars"
+          "label_da": "Mars",
+          "label_hi": "मंगल ग्रह",
+          "label_ru": "Марс",
+          "label_pt": "Marte"
         }
-      ]
+      ],
+      "question_hi": "कौन सा ग्रह सबसे गर्म है?",
+      "question_ru": "Какая планета самая горячая?",
+      "question_pt": "Qual o planeta mais quente?"
     },
     {
       "id": "clouds",
@@ -289,7 +331,10 @@
           "label_pl": "Jej gęste odbijające światło chmury",
           "label_fi": "Sen paksut heijastavat pilvet",
           "label_sk": "Jej husté odrazivé mraky",
-          "label_da": "Dens tykke reflekterende skyer"
+          "label_da": "Dens tykke reflekterende skyer",
+          "label_hi": "इसके घने परावर्तक बादल",
+          "label_ru": "Его густые отражающие облака",
+          "label_pt": "As suas espessas nuvens reflexivas"
         },
         {
           "id": "fire",
@@ -305,7 +350,10 @@
           "label_pl": "Płonie",
           "label_fi": "Se palaa",
           "label_sk": "Horí",
-          "label_da": "Den brænder"
+          "label_da": "Den brænder",
+          "label_hi": "इसमें आग लगी हुई है",
+          "label_ru": "Это в огне",
+          "label_pt": "Está a pegar fogo"
         },
         {
           "id": "ice",
@@ -321,9 +369,17 @@
           "label_pl": "Jej lodowa powierzchnia",
           "label_fi": "Sen jäinen pinta",
           "label_sk": "Jej ľadový povrch",
-          "label_da": "Dens iskolde overflade"
+          "label_da": "Dens iskolde overflade",
+          "label_hi": "इसकी बर्फीली सतह",
+          "label_ru": "Его ледяная поверхность",
+          "label_pt": "A sua superfície gelada"
         }
-      ]
+      ],
+      "question_hi": "शुक्र किस कारण से इतना चमकता है?",
+      "question_ru": "Что заставляет Венеру сиять так ярко?",
+      "question_pt": "O que faz Vénus brilhar tanto?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

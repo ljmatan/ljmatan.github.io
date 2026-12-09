@@ -16,6 +16,9 @@
   "title_fi": "Kellot",
   "title_sk": "Hodiny",
   "title_da": "Ure",
+  "title_hi": "घड़ियों",
+  "title_ru": "Часы",
+  "title_pt": "Relógios",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम घड़ियों के बारे में जानने जा रहे हैं। घड़ी एक ऐसा उपकरण है जो समय बताता है। घड़ियाँ हमें जागने, स्कूल जाने और यह जानने में मदद करती हैं कि दोस्तों से कब मिलना है।",
+      "script_ru": "Сегодня мы познакомимся с часами. Часы – это инструмент, показывающий время. Часы помогают нам просыпаться, идти в школу и знать, когда встретиться с друзьями.",
+      "script_pt": "Hoje vamos aprender sobre relógios. Um relógio é uma ferramenta que indica as horas. Os relógios ajudam-nos a acordar, a ir para a escola e a saber quando encontrar os amigos."
     },
     {
       "id": "hands",
@@ -45,19 +51,22 @@
       "script_it": "Molti orologi hanno due lancette. La lancetta corta mostra l'ora e la lancetta lunga mostra i minuti. Alcuni orologi hanno anche una lancetta sottile che conta i secondi.",
       "script_fr": "De nombreuses horloges ont deux aiguilles. L'aiguille courte indique l'heure et l'aiguille longue indique les minutes. Certaines horloges ont également une fine aiguille qui compte les secondes.",
       "script_es": "Muchos relojes tienen dos manecillas. La manecilla corta muestra la hora y la manecilla larga muestra los minutos. Algunos relojes también tienen una manecilla delgada que cuenta los segundos.",
-      "script_hr": "Mnogi satovi imaju dvije kazaljke. Kratka kazaljka pokazuje sat, a duga kazaljka minute. Neki satovi također imaju tanku kazaljku koja broji sekunde.",
-      "script_bs": "Mnogi satovi imaju dvije kazaljke. Kratka kazaljka pokazuje sat, a duga minute. Neki satovi imaju i tanku sekundarnu kazaljku.",
-      "script_sr": "Mnogi satovi imaju dve ruke. Kratka kazaljka pokazuje sat, a duga minuta. Neki satovi imaju i tanku sekundarnu kazaljku.",
+      "script_hr": "Mnogi satovi imaju dvije kazaljke. Kratka kazaljka pokazuje sate, a duga kazaljka minute. Neki satovi također imaju tanku kazaljku koja broji sekunde.",
+      "script_bs": "Mnogi satovi imaju dvije kazaljke. Kratka kazaljka pokazuje sate, a duga kazaljka pokazuje minute. Neki satovi također imaju tanku kazaljku koja broji sekunde.",
+      "script_sr": "Mnogi satovi imaju dve kazaljke. Kratka kazaljka pokazuje sate, a duga kazaljka pokazuje minute. Neki satovi imaju i tanku kazaljku koja broji sekunde.",
       "script_cs": "Mnoho hodin má dvě ručičky. Krátká ručička ukazuje hodiny a dlouhá ručička ukazuje minuty. Některé hodiny mají také tenkou ručičku, která počítá vteřiny.",
       "script_pl": "Wiele zegarów ma dwie wskazówki. Krótka wskazówka wskazuje godzinę, a długa wskazówka minuty. Niektóre zegary mają również cienką wskazówkę, która liczy sekundy.",
-      "script_fi": "Monissa kelloissa on kaksiosoitinta. Lyhyt osoitin näyttää tunnin ja pitkä osoitin minuutit. Joissakin kelloissa on myös ohut osoitin, joka laskee sekunteja.",
+      "script_fi": "Monissa kelloissa on kaksi osoitinta. Lyhyt osoitin näyttää tunnit ja pitkä osoitin minuutit. Joissakin kelloissa on myös ohut osoitin, joka laskee sekunteja.",
       "script_sk": "Mnohé hodiny majú dve ručičky. Krátka ručička ukazuje hodiny a dlhá ručička ukazuje minúty. Niektoré hodiny majú aj tenkú ručičku, ktorá počíta sekundy.",
       "script_da": "Mange ure har to visere. Den korte viser viser timen, og den lange viser minutterne. Nogle ure har også en tynd viser, der tæller sekunder.",
       "images": [
         "hands.webp",
         "hands_2.webp",
         "hands_3.webp"
-      ]
+      ],
+      "script_hi": "कई घड़ियों में दो सूइयां होती हैं। छोटी सुई घंटा दिखाती है, और लंबी सुई मिनट दिखाती है। कुछ घड़ियों में एक पतली सुई भी होती है जो सेकंड गिनती है।",
+      "script_ru": "Многие часы имеют две стрелки. Короткая стрелка показывает часы, а длинная — минуты. Некоторые часы также имеют тонкую стрелку, отсчитывающую секунды.",
+      "script_pt": "Muitos relógios têm dois ponteiros. O ponteiro curto mostra as horas e o ponteiro longo mostra os minutos. Alguns relógios possuem também um ponteiro fino que conta os segundos."
     },
     {
       "id": "history",
@@ -78,7 +87,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "बहुत पहले, लोग धूपघड़ी और पानी की घड़ियों का इस्तेमाल करते थे। बाद में, गियर और पेंडुलम वाली घड़ियाँ आम हो गईं। आज बहुत से लोग फोन और कंप्यूटर पर डिजिटल घड़ियों का भी उपयोग करते हैं।",
+      "script_ru": "Давным-давно люди пользовались солнечными и водяными часами. Позже стали распространены часы с шестернями и маятниками. Сегодня многие люди также используют цифровые часы на телефонах и компьютерах.",
+      "script_pt": "Há muito tempo, as pessoas usavam relógios de sol e de água. Mais tarde, os relógios com engrenagens e pêndulos tornaram-se comuns. Hoje muitas pessoas também usam relógios digitais nos telefones e nos computadores."
     },
     {
       "id": "routine",
@@ -99,28 +111,34 @@
         "routine.webp",
         "routine_2.webp",
         "routine_3.webp"
-      ]
+      ],
+      "script_hi": "घड़ियाँ हमें दिनचर्या बनाने में मदद करती हैं। यह जानने से कि किसी गतिविधि में कितना समय लगता है, हमें योजना बनाने में मदद मिलती है। कक्षा में एक घड़ी हर किसी को पाठ समाप्त करने और समय पर छुट्टी लेने में मदद करती है।",
+      "script_ru": "Часы помогают нам выстраивать распорядок дня. Знание того, сколько времени занимает какое-либо действие, помогает нам планировать. Часы в классе помогают каждому закончить уроки и вовремя прийти на перемену.",
+      "script_pt": "Os relógios ajudam-nos a construir rotinas. Saber quanto tempo demora uma atividade ajuda-nos a planear. Um relógio na sala de aula ajuda todos a terminar as aulas e a fazer o intervalo à hora certa."
     },
     {
       "id": "today",
       "script_en": "Today clocks are everywhere, from watches to ovens. They can be analogue with hands or digital with numbers. However they look, they all help us share the same time.",
       "script_de": "Heutzutage sind Uhren überall, von Armbanduhren bis hin zu Öfen. Sie können analog mit Zeigern oder digital mit Zahlen sein. Wie auch immer sie aussehen, sie alle helfen uns, die gleiche Zeit zu verbringen.",
-      "script_it": "Oggi gli orologi sono ovunque, dagli orologi ai forni. Possono essere analogici con le lancette o digitali con i numeri. Qualunque sia il loro aspetto, tutti ci aiutano a condividere lo stesso tempo.",
+      "script_it": "Oggi gli orologi sono ovunque, dagli orologi da polso ai forni. Possono essere analogici con le lancette o digitali con i numeri. Qualunque sia il loro aspetto, tutti ci aiutano a condividere lo stesso tempo.",
       "script_fr": "Aujourd’hui, les horloges sont partout, des montres aux fours. Ils peuvent être analogiques avec des aiguilles ou numériques avec des chiffres. Quelle que soit leur apparence, ils nous aident tous à partager le même temps.",
-      "script_es": "Hoy en día los relojes están en todas partes, desde relojes hasta hornos. Pueden ser analógicos con manecillas o digitales con números. Se vean como se vean, todos nos ayudan a compartir el mismo tiempo.",
-      "script_hr": "Danas su satovi posvuda, od satova do pećnica. Mogu biti analogni s kazaljkama ili digitalni s brojevima. Kako god izgledali, svi nam pomažu da dijelimo isto vrijeme.",
-      "script_bs": "Danas su satovi svuda, od satova do pećnica. Mogu biti analogni sa kazaljkama ili digitalni sa brojevima. Kako god da izgledaju, svi nam pomažu da dijelimo isto vrijeme.",
-      "script_sr": "Danas su satovi svuda, od satova do pećnica. Mogu biti analogni sa kazaljkama ili digitalni sa brojevima. Kako god da izgledaju, svi nam pomažu da delimo isto vreme.",
+      "script_es": "Hoy en día los relojes están en todas partes, desde relojes de pulso hasta hornos. Pueden ser analógicos con manecillas o digitales con números. Se vean como se vean, todos nos ayudan a compartir el mismo tiempo.",
+      "script_hr": "Danas su satovi posvuda, od ručnih satova do pećnica. Mogu biti analogni s kazaljkama ili digitalni s brojevima. Kako god izgledali, svi nam pomažu da dijelimo isto vrijeme.",
+      "script_bs": "Danas su satovi svuda, od ručnih satova do pećnica. Mogu biti analogni sa kazaljkama ili digitalni sa brojevima. Kako god da izgledaju, svi nam pomažu da dijelimo isto vrijeme.",
+      "script_sr": "Danas su satovi svuda, od ručnih satova do rerni. Mogu biti analogni sa kazaljkama ili digitalni sa brojevima. Kako god da izgledaju, svi nam pomažu da delimo isto vreme.",
       "script_cs": "Dnes jsou hodiny všude, od hodinek po pece. Mohou být analogové s ručičkami nebo digitální s čísly. Jakkoli vypadají, všechny nám pomáhají sdílet stejný čas.",
       "script_pl": "Obecnie zegary są wszędzie, od zegarków po piekarniki. Mogą być analogowe ze wskazówkami lub cyfrowe z liczbami. Jakkolwiek wyglądają, wszystkie pomagają nam dzielić ten sam czas.",
-      "script_fi": "Nykyään kelloja on kaikkialla kelloista uuneihin. Ne voivat olla analogisia käsillä tai digitaalisia numeroilla. Miltä he näyttävätkin, ne kaikki auttavat meitä jakamaan saman ajan.",
+      "script_fi": "Nykyään kelloja on kaikkialla rannekelloista uuneihin. Ne voivat olla analogisia osoittimilla tai digitaalisia numeroilla. Miltä ne näyttävätkin, ne kaikki auttavat meitä jakamaan saman ajan.",
       "script_sk": "Dnes sú hodiny všade, od hodiniek po pece. Môžu byť analógové s ručičkami alebo digitálne s číslami. Akokoľvek vyzerajú, všetky nám pomáhajú zdieľať rovnaký čas.",
-      "script_da": "I dag er ure overalt, fra ure til ovne. De kan være analoge med hænder eller digitale med tal. Uanset hvordan de ser ud, hjælper de os alle til at dele den samme tid.",
+      "script_da": "I dag er ure overalt, fra armbåndsure til ovne. De kan være analoge med visere eller digitale med tal. Uanset hvordan de ser ud, hjælper de os alle med at dele den samme tid.",
       "images": [
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज घड़ियाँ हर जगह हैं, कलाई की घड़ियों से लेकर ओवन तक। वे सूइयों वाली एनालॉग या संख्याओं वाली डिजिटल हो सकती हैं। वे जैसी भी दिखें, वे सभी हमें एक ही समय साझा करने में मदद करती हैं।",
+      "script_ru": "Сегодня часы повсюду: от наручных часов до духовок. Они могут быть аналоговыми со стрелками или цифровыми с числами. Как бы они ни выглядели, все они помогают нам жить по одному времени.",
+      "script_pt": "Hoje os relógios estão por todo o lado, desde os relógios de pulso aos fornos. Podem ser analógicos com ponteiros ou digitais com números. Não importa como parecem, todos nos ajudam a partilhar o mesmo tempo."
     }
   ],
   "quiz": [
@@ -145,7 +163,7 @@
           "id": "time",
           "label_en": "The time",
           "label_de": "Die Zeit",
-          "label_it": "Il tempo",
+          "label_it": "L'ora",
           "label_fr": "Le temps",
           "label_es": "el tiempo",
           "label_hr": "Vrijeme",
@@ -155,7 +173,10 @@
           "label_pl": "Czas",
           "label_fi": "Aika",
           "label_sk": "Čas",
-          "label_da": "Tiden"
+          "label_da": "Tiden",
+          "label_hi": "समय",
+          "label_ru": "Время",
+          "label_pt": "A hora"
         },
         {
           "id": "weather",
@@ -164,14 +185,17 @@
           "label_it": "Il tempo",
           "label_fr": "La météo",
           "label_es": "El clima",
-          "label_hr": "Vrijeme",
-          "label_bs": "Vrijeme",
-          "label_sr": "Vreme",
+          "label_hr": "Vremenska prognoza",
+          "label_bs": "Vremenska prognoza",
+          "label_sr": "Vremenska prognoza",
           "label_cs": "Počasí",
           "label_pl": "Pogoda",
           "label_fi": "Sää",
           "label_sk": "Počasie",
-          "label_da": "Vejret"
+          "label_da": "Vejret",
+          "label_hi": "मौसम",
+          "label_ru": "Погода",
+          "label_pt": "O clima"
         },
         {
           "id": "food",
@@ -187,9 +211,15 @@
           "label_pl": "Co jeść",
           "label_fi": "Mitä syödä",
           "label_sk": "Čo jesť",
-          "label_da": "Hvad skal man spise"
+          "label_da": "Hvad skal man spise",
+          "label_hi": "क्या खाने के लिए",
+          "label_ru": "Что есть",
+          "label_pt": "O que comer"
         }
-      ]
+      ],
+      "question_hi": "घड़ी क्या बताती है?",
+      "question_ru": "Что говорят часы?",
+      "question_pt": "O que diz um relógio?"
     },
     {
       "id": "hand",
@@ -211,52 +241,64 @@
         {
           "id": "short",
           "label_en": "The short hand",
-          "label_de": "Die kurze Hand",
-          "label_it": "La mano corta",
-          "label_fr": "La main courte",
-          "label_es": "la mano corta",
-          "label_hr": "Kratka ruka",
-          "label_bs": "Kratka ruka",
-          "label_sr": "Kratka ruka",
-          "label_cs": "Krátká ruka",
-          "label_pl": "Krótka ręka",
-          "label_fi": "Lyhyt käsi",
-          "label_sk": "Krátka ruka",
-          "label_da": "Den korte hånd"
+          "label_de": "Der kurze Zeiger",
+          "label_it": "La lancetta corta",
+          "label_fr": "La petite aiguille",
+          "label_es": "La manecilla corta",
+          "label_hr": "Kratka kazaljka",
+          "label_bs": "Kratka kazaljka",
+          "label_sr": "Kratka kazaljka",
+          "label_cs": "Krátká ručička",
+          "label_pl": "Krótka wskazówka",
+          "label_fi": "Lyhyt osoitin",
+          "label_sk": "Krátka ručička",
+          "label_da": "Den korte viser",
+          "label_hi": "छोटी सुई",
+          "label_ru": "Короткая стрелка",
+          "label_pt": "O ponteiro curto"
         },
         {
           "id": "long",
           "label_en": "The long hand",
-          "label_de": "Die lange Hand",
-          "label_it": "La mano lunga",
-          "label_fr": "La longue main",
-          "label_es": "la mano larga",
-          "label_hr": "Duga ruka",
-          "label_bs": "Duga ruka",
-          "label_sr": "Duga ruka",
-          "label_cs": "Dlouhá ruka",
-          "label_pl": "Długa ręka",
-          "label_fi": "Pitkä käsi",
-          "label_sk": "Dlhá ruka",
-          "label_da": "Den lange hånd"
+          "label_de": "Der lange Zeiger",
+          "label_it": "La lancetta lunga",
+          "label_fr": "La grande aiguille",
+          "label_es": "La manecilla larga",
+          "label_hr": "Duga kazaljka",
+          "label_bs": "Duga kazaljka",
+          "label_sr": "Duga kazaljka",
+          "label_cs": "Dlouhá ručička",
+          "label_pl": "Długa wskazówka",
+          "label_fi": "Pitkä osoitin",
+          "label_sk": "Dlhá ručička",
+          "label_da": "Den lange viser",
+          "label_hi": "लंबी सुई",
+          "label_ru": "Длинная стрелка",
+          "label_pt": "O ponteiro longo"
         },
         {
           "id": "thin",
           "label_en": "The thin hand",
-          "label_de": "Die dünne Hand",
-          "label_it": "La mano sottile",
-          "label_fr": "La main fine",
-          "label_es": "la mano delgada",
-          "label_hr": "Tanka ruka",
-          "label_bs": "Tanka ruka",
-          "label_sr": "Tanka ruka",
-          "label_cs": "Tenká ruka",
-          "label_pl": "Cienka dłoń",
-          "label_fi": "Ohut käsi",
-          "label_sk": "Tenká ruka",
-          "label_da": "Den tynde hånd"
+          "label_de": "Der dünne Zeiger",
+          "label_it": "La lancetta sottile",
+          "label_fr": "La fine aiguille",
+          "label_es": "La manecilla fina",
+          "label_hr": "Tanka kazaljka",
+          "label_bs": "Tanka kazaljka",
+          "label_sr": "Tanka kazaljka",
+          "label_cs": "Tenká ručička",
+          "label_pl": "Cienka wskazówka",
+          "label_fi": "Ohut osoitin",
+          "label_sk": "Tenká ručička",
+          "label_da": "Den tynde viser",
+          "label_hi": "पतली सुई",
+          "label_ru": "Тонкая стрелка",
+          "label_pt": "O ponteiro fino"
         }
-      ]
+      ],
+      "question_hi": "कौन सा हाथ घंटा दिखाता है?",
+      "question_ru": "Какая стрелка показывает час?",
+      "question_pt": "Qual o ponteiro que mostra a hora?"
     },
     {
       "id": "history",
@@ -289,7 +331,10 @@
           "label_pl": "Zegary słoneczne",
           "label_fi": "Aurinkokellot",
           "label_sk": "Slnečné hodiny",
-          "label_da": "Solur"
+          "label_da": "Solur",
+          "label_hi": "धूपघड़ी",
+          "label_ru": "Солнечные часы",
+          "label_pt": "Relógios de sol"
         },
         {
           "id": "phones",
@@ -298,14 +343,17 @@
           "label_it": "Telefoni",
           "label_fr": "Téléphones",
           "label_es": "Teléfonos",
-          "label_hr": "telefoni",
-          "label_bs": "telefoni",
+          "label_hr": "Telefoni",
+          "label_bs": "Telefoni",
           "label_sr": "telefoni",
           "label_cs": "Telefony",
           "label_pl": "Telefony",
           "label_fi": "Puhelimet",
           "label_sk": "Telefóny",
-          "label_da": "Telefoner"
+          "label_da": "Telefoner",
+          "label_hi": "फ़ोनों",
+          "label_ru": "Телефоны",
+          "label_pt": "Telefones"
         },
         {
           "id": "cars",
@@ -321,9 +369,17 @@
           "label_pl": "Samochody",
           "label_fi": "Autot",
           "label_sk": "Autá",
-          "label_da": "Biler"
+          "label_da": "Biler",
+          "label_hi": "कारें",
+          "label_ru": "Автомобили",
+          "label_pt": "Carros"
         }
-      ]
+      ],
+      "question_hi": "घड़ियों से पहले लोग क्या उपयोग करते थे?",
+      "question_ru": "Чем люди пользовались до появления часов?",
+      "question_pt": "O que usavam as pessoas antes dos relógios?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

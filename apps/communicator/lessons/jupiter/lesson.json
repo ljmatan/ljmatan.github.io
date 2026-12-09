@@ -16,6 +16,9 @@
   "title_fi": "Jupiter",
   "title_sk": "Jupiter",
   "title_da": "Jupiter",
+  "title_hi": "बृहस्पति",
+  "title_ru": "Юпитер",
+  "title_pt": "Júpiter",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बृहस्पति के बारे में जानने जा रहे हैं। बृहस्पति हमारे सौर मंडल का सबसे बड़ा ग्रह है। यह एक गैस दानव है, जिसका अर्थ है कि यह ठोस चट्टान के बजाय ज्यादातर घने बादलों और गैस से बना है।",
+      "script_ru": "Сегодня мы познакомимся с Юпитером. Юпитер – самая большая планета в нашей Солнечной системе. Это газовый гигант, а это значит, что он состоит в основном из толстых облаков и газа, а не из твердой породы.",
+      "script_pt": "Hoje vamos aprender sobre Júpiter. Júpiter é o maior planeta do nosso sistema solar. É um gigante gasoso, o que significa que é feito principalmente de nuvens espessas e gás, em vez de rocha sólida."
     },
     {
       "id": "bands",
@@ -57,7 +63,10 @@
         "bands.webp",
         "bands_2.webp",
         "bands_3.webp"
-      ]
+      ],
+      "script_hi": "बृहस्पति की सतह क्रीम, नारंगी और भूरे रंग की धारियों से ढकी हुई है। ये बैंड शक्तिशाली हवाओं द्वारा हिलाए गए बादल हैं। हवाएँ पृथ्वी पर आने वाले किसी भी तूफ़ान से भी तेज़ चल सकती हैं।",
+      "script_ru": "Поверхность Юпитера покрыта полосами кремового, оранжевого и коричневого цвета. Эти полосы представляют собой облака, перемещаемые сильными ветрами. Ветры могут дуть быстрее, чем любой шторм на Земле.",
+      "script_pt": "A superfície de Júpiter está coberta por riscas creme, laranja e castanhas. Estas faixas são nuvens movidas por ventos fortes. Os ventos podem soprar mais depressa do que qualquer tempestade na Terra."
     },
     {
       "id": "storm",
@@ -78,7 +87,10 @@
         "storm.webp",
         "storm_2.webp",
         "storm_3.webp"
-      ]
+      ],
+      "script_hi": "बृहस्पति पर एक विशाल तूफान आया है जिसे ग्रेट रेड स्पॉट कहा जाता है। यह पृथ्वी से अधिक चौड़ा है और सैकड़ों वर्षों से चक्कर लगा रहा है। इतना बड़ा होने के बावजूद भी समय के साथ यह धीरे-धीरे सिकुड़ता जा रहा है।",
+      "script_ru": "На Юпитере есть гигантский шторм под названием Большое Красное Пятно. Оно шире Земли и кружится уже сотни лет. Несмотря на то, что он такой большой, со временем он медленно уменьшается.",
+      "script_pt": "Júpiter tem uma tempestade gigante chamada Grande Mancha Vermelha. É mais largo que a Terra e gira há centenas de anos. Embora seja tão grande, está a diminuir lentamente com o tempo."
     },
     {
       "id": "moons",
@@ -99,7 +111,10 @@
         "moons.webp",
         "moons_2.webp",
         "moons_3.webp"
-      ]
+      ],
+      "script_hi": "बृहस्पति के कई चंद्रमा हैं। उनमें से चार विशाल हैं: आयो, यूरोपा, गेनीमेड और कैलिस्टो। यूरोपा के बर्फीले खोल के नीचे एक गहरा महासागर छिपा हो सकता है, जो इसे वैज्ञानिकों के लिए विशेष रूप से दिलचस्प बनाता है।",
+      "script_ru": "У Юпитера много спутников. Четыре из них огромны: Ио, Европа, Ганимед и Каллисто. Под ледяной оболочкой Европы может скрываться глубокий океан, что делает ее особенно интересной для ученых.",
+      "script_pt": "Júpiter tem muitas luas. Quatro deles são enormes: Io, Europa, Ganimedes e Calisto. Europa pode ter um oceano profundo escondido sob a sua concha gelada, o que a torna especialmente interessante para os cientistas."
     },
     {
       "id": "exploration",
@@ -120,7 +135,10 @@
         "exploration.webp",
         "exploration_2.webp",
         "exploration_3.webp"
-      ]
+      ],
+      "script_hi": "आज जूनो जैसे अंतरिक्ष यान कक्षा से बृहस्पति का अध्ययन करते हैं। वे इसके तूफानों, चुंबकीय क्षेत्र और चंद्रमाओं को मापते हैं। बृहस्पति का विशाल आकार और गुरुत्वाकर्षण बाहरी सौर मंडल को एक साथ रखने में भी मदद करता है।",
+      "script_ru": "Сегодня космические корабли, такие как Юнона, изучают Юпитер с орбиты. Они измеряют его штормы, магнитное поле и спутники. Огромные размеры и гравитация Юпитера также помогают удерживать внешнюю Солнечную систему вместе.",
+      "script_pt": "Hoje, naves espaciais como a Juno estudam Júpiter em órbita. Medem as suas tempestades, campo magnético e luas. O grande tamanho e a gravidade de Júpiter também ajudam a manter unido o sistema solar exterior."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Jupiter",
           "label_fi": "Jupiter",
           "label_sk": "Jupiter",
-          "label_da": "Jupiter"
+          "label_da": "Jupiter",
+          "label_hi": "बृहस्पति",
+          "label_ru": "Юпитер",
+          "label_pt": "Júpiter"
         },
         {
           "id": "earth",
@@ -171,7 +192,10 @@
           "label_pl": "Ziemia",
           "label_fi": "Maapallo",
           "label_sk": "Zem",
-          "label_da": "Jord"
+          "label_da": "Jord",
+          "label_hi": "धरती",
+          "label_ru": "Земля",
+          "label_pt": "Terra"
         },
         {
           "id": "saturn",
@@ -187,9 +211,15 @@
           "label_pl": "Saturn",
           "label_fi": "Saturnus",
           "label_sk": "Saturn",
-          "label_da": "Saturn"
+          "label_da": "Saturn",
+          "label_hi": "शनि ग्रह",
+          "label_ru": "Сатурн",
+          "label_pt": "Saturno"
         }
-      ]
+      ],
+      "question_hi": "हमारे सौर मंडल में कौन सा ग्रह सबसे बड़ा है?",
+      "question_ru": "Какая планета в нашей Солнечной системе самая большая?",
+      "question_pt": "Qual o planeta que é o maior do nosso sistema solar?"
     },
     {
       "id": "spot",
@@ -222,7 +252,10 @@
           "label_pl": "Gigantyczna burza",
           "label_fi": "Jättimäinen myrsky",
           "label_sk": "Obrovská búrka",
-          "label_da": "En kæmpestorm"
+          "label_da": "En kæmpestorm",
+          "label_hi": "एक विशाल तूफ़ान",
+          "label_ru": "Гигантский шторм",
+          "label_pt": "Uma tempestade gigante"
         },
         {
           "id": "moon",
@@ -238,7 +271,10 @@
           "label_pl": "Księżyc",
           "label_fi": "Kuu",
           "label_sk": "Mesiac",
-          "label_da": "En måne"
+          "label_da": "En måne",
+          "label_hi": "एक चाँद",
+          "label_ru": "Луна",
+          "label_pt": "Uma lua"
         },
         {
           "id": "mountain",
@@ -254,9 +290,15 @@
           "label_pl": "Góra",
           "label_fi": "Vuori",
           "label_sk": "Hora",
-          "label_da": "Et bjerg"
+          "label_da": "Et bjerg",
+          "label_hi": "एक पहाड़",
+          "label_ru": "Гора",
+          "label_pt": "Uma montanha"
         }
-      ]
+      ],
+      "question_hi": "ग्रेट रेड स्पॉट क्या है?",
+      "question_ru": "Что такое Большое Красное Пятно?",
+      "question_pt": "O que é a Grande Mancha Vermelha?"
     },
     {
       "id": "type",
@@ -289,7 +331,10 @@
           "label_pl": "Gazowy gigant",
           "label_fi": "Kaasujättiläinen",
           "label_sk": "Plynový gigant",
-          "label_da": "En gasgigant"
+          "label_da": "En gasgigant",
+          "label_hi": "एक गैस विशाल",
+          "label_ru": "Газовый гигант",
+          "label_pt": "Um gigante gasoso"
         },
         {
           "id": "rock",
@@ -305,7 +350,10 @@
           "label_pl": "Skalista planeta",
           "label_fi": "Kivinen planeetta",
           "label_sk": "Skalnatá planéta",
-          "label_da": "En stenet planet"
+          "label_da": "En stenet planet",
+          "label_hi": "एक चट्टानी ग्रह",
+          "label_ru": "Скалистая планета",
+          "label_pt": "Um planeta rochoso"
         },
         {
           "id": "ice",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko kula lodu",
           "label_fi": "Vain jääpallo",
           "label_sk": "Iba ľadová guľa",
-          "label_da": "Kun en iskugle"
+          "label_da": "Kun en iskugle",
+          "label_hi": "केवल बर्फ का एक गोला",
+          "label_ru": "Только ледяной шар",
+          "label_pt": "Uma bola de gelo apenas"
         }
-      ]
+      ],
+      "question_hi": "बृहस्पति किस प्रकार का ग्रह है?",
+      "question_ru": "Что за планета Юпитер?",
+      "question_pt": "Que tipo de planeta é Júpiter?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Tulivuoret",
   "title_sk": "Sopky",
   "title_da": "Vulkaner",
+  "title_hi": "ज्वालामुखी",
+  "title_ru": "Вулканы",
+  "title_pt": "Vulcões",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम ज्वालामुखी के बारे में जानने जा रहे हैं। ज्वालामुखी एक ऐसा पर्वत है जिसमें एक छेद होता है जो गर्म चट्टान, राख और गैस को पृथ्वी के अंदर से बाहर निकलने देता है।",
+      "script_ru": "Сегодня мы будем изучать вулканы. Вулкан — это гора с отверстием, через которое горячие камни, пепел и газ могут выйти из глубины Земли.",
+      "script_pt": "Hoje vamos aprender sobre os vulcões. Um vulcão é uma montanha com uma abertura que pode permitir que rochas quentes, cinzas e gases escapem das profundezas da Terra."
     },
     {
       "id": "inside",
@@ -57,7 +63,10 @@
         "inside.webp",
         "inside_2.webp",
         "inside_3.webp"
-      ]
+      ],
+      "script_hi": "ज्वालामुखी के नीचे मैग्मा नामक पिघली हुई चट्टान एक कक्ष में एकत्रित हो जाती है। दबाव इसे वेंट नामक चैनल के माध्यम से ऊपर की ओर धकेलता है। जब यह सतह पर पहुंचता है तो इसे लावा कहा जाता है।",
+      "script_ru": "Под вулканом расплавленная порода, называемая магмой, собирается в камере. Давление выталкивает его вверх через канал, называемый вентиляционным отверстием. Когда она достигает поверхности, ее называют лавой.",
+      "script_pt": "Sob um vulcão, uma rocha derretida chamada magma acumula-se numa câmara. A pressão empurra-o para cima através de um canal chamado respiradouro. Quando chega à superfície é designada por lava."
     },
     {
       "id": "eruption",
@@ -78,7 +87,10 @@
         "eruption.webp",
         "eruption_2.webp",
         "eruption_3.webp"
-      ]
+      ],
+      "script_hi": "कुछ विस्फोट धीमे होते हैं, जिनमें लावा मोटी नदी की तरह बहता है। अन्य विस्फोटक हैं, राख और चट्टान को आसमान में उछालते हैं। विस्फोट का प्रकार मैग्मा और उसके अंदर की गैसों पर निर्भर करता है।",
+      "script_ru": "Некоторые извержения происходят медленно, лава течет, как густая река. Другие взрывоопасны, выбрасывая пепел и камни высоко в небо. Тип извержения зависит от магмы и газов внутри нее.",
+      "script_pt": "Algumas erupções são lentas, com lava a fluir como um rio espesso. Outros são explosivos, lançando cinzas e pedras para o céu. O tipo de erupção depende do magma e dos gases no seu interior."
     },
     {
       "id": "help",
@@ -99,7 +111,10 @@
         "help.webp",
         "help_2.webp",
         "help_3.webp"
-      ]
+      ],
+      "script_hi": "ज्वालामुखीय राख बहुत समृद्ध मिट्टी में टूट सकती है, जो खेतों को बढ़ने में मदद करती है। ज्वालामुखी गर्म झरने और भूतापीय ऊर्जा भी बनाते हैं। हजारों वर्षों से लोग ज्वालामुखियों के निकट रहते आये हैं।",
+      "script_ru": "Вулканический пепел может распадаться на очень плодородную почву, которая помогает фермам расти. Вулканы также создают горячие источники и геотермальную энергию. Люди жили вблизи вулканов на протяжении тысячелетий.",
+      "script_pt": "As cinzas vulcânicas podem decompor-se em solos muito ricos, o que ajuda as explorações agrícolas a crescer. Os vulcões também criam fontes termais e energia geotérmica. As pessoas vivem perto de vulcões há milhares de anos."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज वैज्ञानिक ज्वालामुखियों पर नज़र रखने के लिए सेंसर, कैमरे और उपग्रहों का उपयोग करते हैं। जब विस्फोट हो सकता है तो वे आस-पास के शहरों को चेतावनी देते हैं। यदि ज्वालामुखी खतरनाक हो जाता है, तो लोगों को खाली करने की आवश्यकता हो सकती है।",
+      "script_ru": "Сегодня ученые используют датчики, камеры и спутники для наблюдения за вулканами. Они предупреждают близлежащие города о возможном извержении. Если вулкан станет опасным, людям, возможно, придется эвакуироваться.",
+      "script_pt": "Hoje os cientistas utilizam sensores, câmaras e satélites para observar os vulcões. Alertam as cidades próximas quando uma erupção pode acontecer. Se um vulcão se tornar perigoso, as pessoas poderão ter de evacuar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Lawa",
           "label_fi": "Laava",
           "label_sk": "Láva",
-          "label_da": "Lava"
+          "label_da": "Lava",
+          "label_hi": "लावा",
+          "label_ru": "Лава",
+          "label_pt": "Lava"
         },
         {
           "id": "magma",
@@ -171,7 +192,10 @@
           "label_pl": "Magma",
           "label_fi": "Magma",
           "label_sk": "Magma",
-          "label_da": "Magma"
+          "label_da": "Magma",
+          "label_hi": "मेग्मा",
+          "label_ru": "Магма",
+          "label_pt": "Magma"
         },
         {
           "id": "ash",
@@ -186,10 +210,16 @@
           "label_cs": "Popel",
           "label_pl": "Popiół",
           "label_fi": "Tuhka",
-          "label_sk": "Ash",
-          "label_da": "Aske"
+          "label_sk": "Popol",
+          "label_da": "Aske",
+          "label_hi": "राख",
+          "label_ru": "Пепел",
+          "label_pt": "Cinza"
         }
-      ]
+      ],
+      "question_hi": "पिघली हुई चट्टान जब सतह पर पहुँचती है तो उसे क्या कहते हैं?",
+      "question_ru": "Как называется расплавленная порода, когда она достигает поверхности?",
+      "question_pt": "Como se designa a rocha fundida quando atinge a superfície?"
     },
     {
       "id": "inside",
@@ -222,7 +252,10 @@
           "label_pl": "Magma",
           "label_fi": "Magma",
           "label_sk": "Magma",
-          "label_da": "Magma"
+          "label_da": "Magma",
+          "label_hi": "मेग्मा",
+          "label_ru": "Магма",
+          "label_pt": "Magma"
         },
         {
           "id": "lava",
@@ -238,7 +271,10 @@
           "label_pl": "Lawa",
           "label_fi": "Laava",
           "label_sk": "Láva",
-          "label_da": "Lava"
+          "label_da": "Lava",
+          "label_hi": "लावा",
+          "label_ru": "Лава",
+          "label_pt": "Lava"
         },
         {
           "id": "soil",
@@ -254,9 +290,15 @@
           "label_pl": "Gleba",
           "label_fi": "Maaperä",
           "label_sk": "Pôda",
-          "label_da": "Jord"
+          "label_da": "Jord",
+          "label_hi": "मिट्टी",
+          "label_ru": "Земля",
+          "label_pt": "Solo"
         }
-      ]
+      ],
+      "question_hi": "भूमिगत पिघली हुई चट्टान को क्या कहते हैं?",
+      "question_ru": "Как называется расплавленная горная порода под землей?",
+      "question_pt": "Como se designa a rocha fundida no subsolo?"
     },
     {
       "id": "soil",
@@ -289,7 +331,10 @@
           "label_pl": "Tworzą bogatą glebę",
           "label_fi": "Ne luovat rikkaan maaperän",
           "label_sk": "Vytvárajú bohatú pôdu",
-          "label_da": "De skaber rig jord"
+          "label_da": "De skaber rig jord",
+          "label_hi": "वे समृद्ध मिट्टी बनाते हैं",
+          "label_ru": "Они создают богатую почву",
+          "label_pt": "Criam um solo rico"
         },
         {
           "id": "rain",
@@ -305,7 +350,10 @@
           "label_pl": "Zatrzymują wszelki deszcz",
           "label_fi": "Ne pysäyttävät kaiken sateen",
           "label_sk": "Zastavia každý dážď",
-          "label_da": "De stopper al regn"
+          "label_da": "De stopper al regn",
+          "label_hi": "वे सारी वर्षा रोक देते हैं",
+          "label_ru": "Они останавливают любой дождь",
+          "label_pt": "Eles param toda a chuva"
         },
         {
           "id": "cold",
@@ -321,9 +369,17 @@
           "label_pl": "Sprawiają, że ziemia staje się zimniejsza",
           "label_fi": "Ne tekevät maasta kylmemmän",
           "label_sk": "Robia krajinu chladnejšou",
-          "label_da": "De gør landet koldere"
+          "label_da": "De gør landet koldere",
+          "label_hi": "वे भूमि को ठंडा बनाते हैं",
+          "label_ru": "Они делают землю холоднее",
+          "label_pt": "Tornam a terra mais fria"
         }
-      ]
+      ],
+      "question_hi": "ज्वालामुखी किसानों की कैसे मदद कर सकते हैं?",
+      "question_ru": "Как вулканы могут помочь фермерам?",
+      "question_pt": "Como podem os vulcões ajudar os agricultores?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

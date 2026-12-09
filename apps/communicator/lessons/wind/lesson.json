@@ -16,6 +16,9 @@
   "title_fi": "Tuuli",
   "title_sk": "Vietor",
   "title_da": "Vind",
+  "title_hi": "हवा",
+  "title_ru": "Ветер",
+  "title_pt": "Vento",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम हवा के बारे में जानने जा रहे हैं। पवन एक स्थान से दूसरे स्थान तक जाने वाली हवा है। एक हल्की हवा हमें ठंडक पहुँचाती है, और एक तेज़ आँधी पेड़ों को मोड़ सकती है और लहरें उठा सकती है।",
+      "script_ru": "Сегодня мы будем изучать ветер. Ветер – это воздух, перемещающийся из одного места в другое. Легкий ветерок охлаждает нас, а сильный шторм может погнуть деревья и поднять волны.",
+      "script_pt": "Hoje vamos aprender sobre o vento. O vento é o ar que se move de um lugar para outro. Uma brisa suave refresca-nos, e um forte vendaval pode dobrar árvores e agitar ondas."
     },
     {
       "id": "how",
@@ -57,7 +63,10 @@
         "how.webp",
         "how_2.webp",
         "how_3.webp"
-      ]
+      ],
+      "script_hi": "हवा इसलिए होती है क्योंकि सूर्य भूमि और समुद्र को असमान रूप से गर्म करता है। गर्म हवा ऊपर उठती है, और ठंडी हवा जगह को भरने के लिए अंदर आती है। यह हलचल हमें हवा के रूप में महसूस होती है।",
+      "script_ru": "Ветер возникает потому, что Солнце неравномерно нагревает сушу и море. Теплый воздух поднимается вверх, а более холодный воздух перемещается, заполняя пространство. Это движение и есть то, что мы ощущаем как ветер.",
+      "script_pt": "O vento acontece porque o Sol aquece a terra e o mar de forma desigual. O ar quente sobe e o ar mais frio entra para preencher o espaço. Este movimento é o que sentimos como vento."
     },
     {
       "id": "power",
@@ -78,7 +87,10 @@
         "power.webp",
         "power_2.webp",
         "power_3.webp"
-      ]
+      ],
+      "script_hi": "लोग बिजली बनाने के लिए हवा का उपयोग करते हैं। पवन टर्बाइनों में लंबे ब्लेड होते हैं जो हवा चलने पर घूमते हैं। कताई से एक जनरेटर चालू होता है और घरों और स्कूलों के लिए बिजली बनती है।",
+      "script_ru": "Люди используют ветер для производства электроэнергии. Ветровые турбины имеют длинные лопасти, которые вращаются при дуновении ветра. Вращение вращает генератор и дает электроэнергию для домов и школ.",
+      "script_pt": "As pessoas utilizam o vento para produzir eletricidade. As turbinas eólicas têm pás longas que giram quando o vento sopra. A cablagem faz girar um gerador e fornece energia a casas e escolas."
     },
     {
       "id": "nature",
@@ -99,7 +111,10 @@
         "nature.webp",
         "nature_2.webp",
         "nature_3.webp"
-      ]
+      ],
+      "script_hi": "हवा पौधों को उनके बीज फैलाने में मदद करती है। यह फूलों के बीच परागकण ले जाता है और रेत को हिलाकर समुद्र तट को आकार देता है। पक्षी और कीड़े भी यात्रा के लिए हवा का उपयोग करते हैं।",
+      "script_ru": "Ветер помогает растениям распространять семена. Он переносит пыльцу между цветами и формирует береговые линии, перемещая песок. Птицы и насекомые также используют ветер для путешествий.",
+      "script_pt": "O vento ajuda as plantas a espalharem as suas sementes. Transporta o pólen entre as flores e molda a linha de costa movendo a areia. Os pássaros e os insetos também usam o vento para viajar."
     },
     {
       "id": "safe",
@@ -120,7 +135,10 @@
         "safe.webp",
         "safe_2.webp",
         "safe_3.webp"
-      ]
+      ],
+      "script_hi": "हवा मज़ेदार हो सकती है, लेकिन तेज़ हवाएँ खतरनाक हो सकती हैं। बिजली लाइनों से दूर खुले स्थान पर पतंग उड़ाएं। तूफ़ान के दौरान घर के अंदर रहें और टोपियाँ और ढीली चीज़ें पकड़कर रखें।",
+      "script_ru": "Ветер может быть веселым, но сильный ветер может быть опасным. Запускайте воздушных змеев на открытых пространствах вдали от линий электропередач. Оставайтесь дома во время грозы и держитесь за головные уборы и незакрепленные предметы.",
+      "script_pt": "O vento pode ser divertido, mas os ventos fortes podem ser perigosos. Empine papagaios em espaços abertos, longe de linhas de energia. Fique em casa durante uma tempestade e segure chapéus e artigos soltos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Poruszające się powietrze",
           "label_fi": "Liikkuva ilma",
           "label_sk": "Pohybujúci sa vzduch",
-          "label_da": "Luft i bevægelse"
+          "label_da": "Luft i bevægelse",
+          "label_hi": "चलती हुई हवा",
+          "label_ru": "Движущийся воздух",
+          "label_pt": "Ar em movimento"
         },
         {
           "id": "water",
@@ -171,7 +192,10 @@
           "label_pl": "Poruszająca się woda",
           "label_fi": "Liikkuva vesi",
           "label_sk": "Pohybujúca sa voda",
-          "label_da": "Vand i bevægelse"
+          "label_da": "Vand i bevægelse",
+          "label_hi": "बहता पानी",
+          "label_ru": "Движущаяся вода",
+          "label_pt": "Água em movimento"
         },
         {
           "id": "sand",
@@ -187,9 +211,15 @@
           "label_pl": "Piasek",
           "label_fi": "Hiekka",
           "label_sk": "Piesok",
-          "label_da": "Sand"
+          "label_da": "Sand",
+          "label_hi": "रेत",
+          "label_ru": "Песок",
+          "label_pt": "Areia"
         }
-      ]
+      ],
+      "question_hi": "हवा क्या है?",
+      "question_ru": "Что такое ветер?",
+      "question_pt": "O que é o vento?"
     },
     {
       "id": "power",
@@ -222,7 +252,10 @@
           "label_pl": "Prąd",
           "label_fi": "Sähköä",
           "label_sk": "Elektrinu",
-          "label_da": "Elektricitet"
+          "label_da": "Elektricitet",
+          "label_hi": "बिजली",
+          "label_ru": "Электричество",
+          "label_pt": "Eletricidade"
         },
         {
           "id": "food",
@@ -238,7 +271,10 @@
           "label_pl": "Jedzenie",
           "label_fi": "Ruokaa",
           "label_sk": "Jedlo",
-          "label_da": "Mad"
+          "label_da": "Mad",
+          "label_hi": "खाना",
+          "label_ru": "Еда",
+          "label_pt": "Comida"
         },
         {
           "id": "rain",
@@ -254,9 +290,15 @@
           "label_pl": "Deszcz",
           "label_fi": "Sadetta",
           "label_sk": "Dážď",
-          "label_da": "Regn"
+          "label_da": "Regn",
+          "label_hi": "बारिश",
+          "label_ru": "Дождь",
+          "label_pt": "Chuva"
         }
-      ]
+      ],
+      "question_hi": "पवन टरबाइन क्या बना सकते हैं?",
+      "question_ru": "Что могут производить ветряные турбины?",
+      "question_pt": "O que podem fazer as turbinas eólicas?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Na otwartej przestrzeni z dala od linii energetycznych",
           "label_fi": "Avoimella alueella kaukana voimalinjoista",
           "label_sk": "Na otvorenom priestranstve ďaleko od elektrického vedenia",
-          "label_da": "På et åbent sted væk fra elledninger"
+          "label_da": "På et åbent sted væk fra elledninger",
+          "label_hi": "बिजली लाइनों से दूर खुले स्थान में",
+          "label_ru": "На открытом пространстве вдали от линий электропередач",
+          "label_pt": "Num espaço aberto longe de linhas de energia"
         },
         {
           "id": "road",
@@ -305,7 +350,10 @@
           "label_pl": "Na ruchliwej drodze",
           "label_fi": "Vilikkaalla tiellä",
           "label_sk": "Na rušnej ceste",
-          "label_da": "På en travl vej"
+          "label_da": "På en travl vej",
+          "label_hi": "व्यस्त सड़क पर",
+          "label_ru": "На оживленной дороге",
+          "label_pt": "Numa estrada movimentada"
         },
         {
           "id": "roof",
@@ -321,9 +369,17 @@
           "label_pl": "Na dachu",
           "label_fi": "Katolla",
           "label_sk": "Na streche",
-          "label_da": "På et tag"
+          "label_da": "På et tag",
+          "label_hi": "एक छत पर",
+          "label_ru": "На крыше",
+          "label_pt": "Num telhado"
         }
-      ]
+      ],
+      "question_hi": "आपको पतंग कहाँ उड़ानी चाहिए?",
+      "question_ru": "Где запустить воздушного змея?",
+      "question_pt": "Onde deve lançar pipa?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

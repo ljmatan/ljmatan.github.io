@@ -7,7 +7,7 @@
   "title_de": "Tomaten",
   "title_it": "Pomodori",
   "title_fr": "Tomates",
-  "title_es": "tomates",
+  "title_es": "Tomates",
   "title_hr": "Rajčice",
   "title_bs": "Paradajz",
   "title_sr": "Paradajz",
@@ -16,6 +16,9 @@
   "title_fi": "Tomaatit",
   "title_sk": "Paradajky",
   "title_da": "Tomater",
+  "title_hi": "टमाटर",
+  "title_ru": "Помидоры",
+  "title_pt": "Tomates",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम टमाटर के बारे में जानने जा रहे हैं। टमाटर चमकीले लाल, रसीले फल हैं जिन्हें लोग अक्सर सब्जियों की तरह इस्तेमाल करते हैं। इनका उपयोग दुनिया भर में सलाद, सॉस और सैंडविच में किया जाता है।",
+      "script_ru": "Сегодня мы будем изучать помидоры. Помидоры — ярко-красные, сочные фрукты, которые люди часто используют как овощи. Их используют в салатах, соусах и сэндвичах по всему миру.",
+      "script_pt": "Hoje vamos aprender sobre os tomates. Os tomates são frutos vermelhos e suculentos que as pessoas costumam usar como legumes. São utilizados em saladas, molhos e sanduíches em todo o mundo."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "टमाटर सबसे पहले दक्षिण अमेरिका में उगाये गये। बहुत पहले, मेक्सिको और यूरोप में लोगों ने उनके साथ खाना बनाना शुरू कर दिया और जल्द ही वे कई देशों में लोकप्रिय हो गए। आज टमाटर बगीचों और खेतों में लगभग हर जगह उगाए जाते हैं, जहां मौसम काफी गर्म होता है।",
+      "script_ru": "Помидоры впервые выросли в Южной Америке. Давным-давно с ними начали готовить в Мексике и Европе, и вскоре они стали популярны во многих странах. Сегодня помидоры выращивают в садах и на фермах, почти везде стоит достаточно теплая погода.",
+      "script_pt": "Os tomates cresceram pela primeira vez na América do Sul. Há muito tempo, as pessoas no México e na Europa começaram a cozinhar com eles e logo se tornaram populares em muitos países. Hoje os tomates são cultivados em jardins e em quintas em quase todos os locais onde o clima é suficientemente quente."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "टमाटर के पौधे छोटे पीले फूलों के साथ बेलों या झाड़ियों के रूप में उगते हैं। फूल हरे टमाटर में बदल जाते हैं, जो पकने पर धीरे-धीरे लाल, नारंगी या पीले रंग में बदल जाते हैं। माली अक्सर बेलों को किसी सहारे से बांध देते हैं ताकि भारी फल जमीन को न छुएं।",
+      "script_ru": "Растения томатов растут в виде лоз или кустов с маленькими желтыми цветками. Цветки превращаются в зеленые помидоры, которые по мере созревания постепенно становятся красными, оранжевыми или желтыми. Садоводы часто подвязывают лозы к опоре, чтобы тяжелые плоды не касались земли.",
+      "script_pt": "Os tomateiros crescem como videiras ou arbustos com pequenas flores amarelas. As flores transformam-se em tomates verdes, que se tornam lentamente vermelhos, laranja ou amarelos à medida que amadurecem. Os jardineiros costumam amarrar as videiras a um suporte para que os frutos pesados ​​não toquem no solo."
     },
     {
       "id": "nutrition",
@@ -99,7 +111,10 @@
         "nutrition.webp",
         "nutrition_2.webp",
         "nutrition_3.webp"
-      ]
+      ],
+      "script_hi": "टमाटर में विटामिन सी और लाइकोपीन नामक लाल रंगद्रव्य होता है। इनमें पानी भी भरपूर होता है, जो इन्हें तरोताजा बनाता है। पके टमाटर नरम और मीठे होते हैं, जबकि हरे टमाटर सख्त और अधिक खट्टे होते हैं।",
+      "script_ru": "Помидоры содержат витамин С и красный пигмент ликопин. Они также полны воды, что делает их освежающими. Спелые помидоры мягкие и сладкие, а зеленые — более твердые и кислые.",
+      "script_pt": "Os tomates contêm vitamina C e um pigmento vermelho chamado licopeno. Estão também cheios de água, o que os torna refrescantes. Os tomates maduros são macios e doces, enquanto os tomates verdes são mais firmes e azedos."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में टमाटर सॉस, सूप, केचप और सलाद बन जाते हैं। वे पिज़्ज़ा और पास्ता व्यंजनों में एक प्रमुख घटक हैं। बगीचे से गर्म पका हुआ टमाटर तोड़कर थोड़े से नमक के साथ खाया जाना गर्मियों के साधारण आनंदों में से एक है।",
+      "script_ru": "На кухне помидоры превращаются в соусы, супы, кетчупы и салаты. Они являются ключевым ингредиентом блюд из пиццы и пасты. Спелый помидор, собранный теплым в саду и съеденный с небольшим количеством соли, — одно из простых летних удовольствий.",
+      "script_pt": "Na cozinha, os tomates transformam-se em molhos, sopas, ketchup e saladas. São um ingrediente chave em pratos de pizza e massas. Um tomate maduro colhido quente na horta e comido com um pouco de sal é um dos prazeres simples do verão."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Owoc",
           "label_fi": "Hedelmä",
           "label_sk": "Ovocie",
-          "label_da": "En frugt"
+          "label_da": "En frugt",
+          "label_hi": "एक फल",
+          "label_ru": "Фрукт",
+          "label_pt": "Uma fruta"
         },
         {
           "id": "root",
@@ -171,7 +192,10 @@
           "label_pl": "Korzeń",
           "label_fi": "Juuri",
           "label_sk": "Koreň",
-          "label_da": "En rod"
+          "label_da": "En rod",
+          "label_hi": "जड़",
+          "label_ru": "корень",
+          "label_pt": "Uma raiz"
         },
         {
           "id": "grain",
@@ -187,9 +211,15 @@
           "label_pl": "Ziarno",
           "label_fi": "Vilja",
           "label_sk": "Zrnko",
-          "label_da": "Et korn"
+          "label_da": "Et korn",
+          "label_hi": "एक तिनका",
+          "label_ru": "Зерно",
+          "label_pt": "Um grão"
         }
-      ]
+      ],
+      "question_hi": "वानस्पतिक दृष्टि से टमाटर क्या है?",
+      "question_ru": "Что такое помидор с ботанической точки зрения?",
+      "question_pt": "O que é um tomate, botanicamente falando?"
     },
     {
       "id": "origin",
@@ -222,7 +252,10 @@
           "label_pl": "W Ameryce Południowej",
           "label_fi": "Etelä-Amerikassa",
           "label_sk": "V Južnej Amerike",
-          "label_da": "I Sydamerika"
+          "label_da": "I Sydamerika",
+          "label_hi": "दक्षिण अमेरिका में",
+          "label_ru": "В Южной Америке",
+          "label_pt": "Na América do Sul"
         },
         {
           "id": "arctic",
@@ -238,7 +271,10 @@
           "label_pl": "W Arktyce",
           "label_fi": "Arktisella alueella",
           "label_sk": "V Arktíde",
-          "label_da": "I Arktis"
+          "label_da": "I Arktis",
+          "label_hi": "आर्कटिक में",
+          "label_ru": "В Арктике",
+          "label_pt": "No Ártico"
         },
         {
           "id": "australia",
@@ -254,9 +290,15 @@
           "label_pl": "W Australii",
           "label_fi": "Australiassa",
           "label_sk": "V Austrálii",
-          "label_da": "I Australien"
+          "label_da": "I Australien",
+          "label_hi": "ऑस्ट्रेलिया मै",
+          "label_ru": "В Австралии",
+          "label_pt": "Na Austrália"
         }
-      ]
+      ],
+      "question_hi": "टमाटर सबसे पहले कहाँ उगे?",
+      "question_ru": "Где впервые выросли помидоры?",
+      "question_pt": "Onde cresceram primeiro os tomates?"
     },
     {
       "id": "ripe",
@@ -289,7 +331,10 @@
           "label_pl": "Jest czerwony i lekko miękki",
           "label_fi": "Se on punainen ja hieman pehmeä",
           "label_sk": "Je červená a mierne mäkká",
-          "label_da": "Den er rød og lidt blød"
+          "label_da": "Den er rød og lidt blød",
+          "label_hi": "यह लाल और थोड़ा मुलायम होता है",
+          "label_ru": "Он красный и слегка мягкий",
+          "label_pt": "É vermelho e ligeiramente macio"
         },
         {
           "id": "green_hard",
@@ -305,7 +350,10 @@
           "label_pl": "Jest zielony i twardy",
           "label_fi": "Se on vihreää ja kovaa",
           "label_sk": "Je zelený a tvrdý",
-          "label_da": "Den er grøn og hård"
+          "label_da": "Den er grøn og hård",
+          "label_hi": "यह हरा और कठोर होता है",
+          "label_ru": "Он зеленый и твердый",
+          "label_pt": "É verde e duro"
         },
         {
           "id": "dry",
@@ -321,9 +369,17 @@
           "label_pl": "Jest sucha i pomarszczona",
           "label_fi": "Se on kuiva ja ryppyinen",
           "label_sk": "Je suchá a pokrčená",
-          "label_da": "Den er tør og rynket"
+          "label_da": "Den er tør og rynket",
+          "label_hi": "यह सूखा और झुर्रीदार होता है",
+          "label_ru": "Он сухой и морщинистый",
+          "label_pt": "Está seco e enrugado"
         }
-      ]
+      ],
+      "question_hi": "आप कैसे बता सकते हैं कि टमाटर पक गया है?",
+      "question_ru": "Как определить, что помидор созрел?",
+      "question_pt": "Como saber se um tomate está maduro?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

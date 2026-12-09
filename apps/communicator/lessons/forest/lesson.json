@@ -16,6 +16,9 @@
   "title_fi": "Metsät",
   "title_sk": "Lesy",
   "title_da": "Skove",
+  "title_hi": "जंगलों",
+  "title_ru": "Леса",
+  "title_pt": "Florestas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम जंगलों के बारे में जानने जा रहे हैं। वन अनेक वृक्षों से आच्छादित एक बड़ा क्षेत्र है। जंगल पक्षियों, कीड़ों, हिरणों और अनगिनत अन्य जीवित चीजों का घर हैं।",
+      "script_ru": "Сегодня мы будем изучать лес. Лес – это большая территория, покрытая множеством деревьев. Леса являются домом для птиц, насекомых, оленей и множества других живых существ.",
+      "script_pt": "Hoje vamos aprender sobre as florestas. Uma floresta é uma grande área coberta por muitas árvores. As florestas são o lar de aves, insetos, veados e inúmeros outros seres vivos."
     },
     {
       "id": "layers",
@@ -57,7 +63,10 @@
         "layers.webp",
         "layers_2.webp",
         "layers_3.webp"
-      ]
+      ],
+      "script_hi": "वनों में परतें होती हैं। छोटे पौधे और काई जमीन के पास उगते हैं, झाड़ियाँ उनके ऊपर उगती हैं, और ऊँचे पेड़ रोशनी की ओर बढ़ते हैं। प्रत्येक परत विभिन्न जानवरों को भोजन और आश्रय देती है।",
+      "script_ru": "Леса имеют слои. У земли растут небольшие растения и мох, над ними растут кустарники, а высокие деревья тянутся к свету. Каждый слой дает пищу и кров разным животным.",
+      "script_pt": "As florestas têm camadas. Pequenas plantas e musgo crescem perto do solo, arbustos crescem acima deles e árvores altas procuram a luz. Cada camada fornece alimento e abrigo para diferentes animais."
     },
     {
       "id": "air",
@@ -78,7 +87,10 @@
         "air.webp",
         "air_2.webp",
         "air_3.webp"
-      ]
+      ],
+      "script_hi": "पेड़ हवा को साफ़ करते हैं और ऑक्सीजन बनाते हैं। वे मिट्टी को एक स्थान पर रखते हैं और पानी का भंडारण भी करते हैं। वन जलवायु को स्थिर रखने और भूमि को कटाव से बचाने में मदद करते हैं।",
+      "script_ru": "Деревья очищают воздух и выделяют кислород. Они также удерживают почву на месте и хранят воду. Леса помогают поддерживать климат устойчивым и защищают землю от эрозии.",
+      "script_pt": "As árvores limpam o ar e produzem oxigénio. Também mantêm o solo no lugar e armazenam água. As florestas ajudam a manter o clima estável e protegem os terrenos da erosão."
     },
     {
       "id": "people",
@@ -99,7 +111,10 @@
         "people.webp",
         "people_2.webp",
         "people_3.webp"
-      ]
+      ],
+      "script_hi": "लोग जंगलों में घूमने, शिविर लगाने और प्रकृति के बारे में जानने के लिए जाते हैं। कुछ समुदाय लकड़ी, फल और औषधि के लिए जंगलों पर निर्भर हैं। इन संसाधनों का बुद्धिमानी से उपयोग करना महत्वपूर्ण है।",
+      "script_ru": "Люди посещают леса, чтобы прогуляться, разбить лагерь и узнать о природе. Некоторые общины зависят от лесов как источника древесины, фруктов и лекарств. Важно разумно использовать эти ресурсы.",
+      "script_pt": "As pessoas visitam as florestas para caminhar, acampar e aprender sobre a natureza. Algumas comunidades dependem das florestas para obter madeira, frutos e medicamentos. É importante utilizar estes recursos com sabedoria."
     },
     {
       "id": "care",
@@ -120,7 +135,10 @@
         "care.webp",
         "care_2.webp",
         "care_3.webp"
-      ]
+      ],
+      "script_hi": "जंगलों को आग, कटाई और बीमारी से खतरा है। नए पेड़ लगाने और पुराने जंगलों की रक्षा करने से उन्हें ठीक होने में मदद मिलती है। हर छोटी-छोटी कार्रवाई, जैसे कूड़ा न फैलाना, मदद करती है।",
+      "script_ru": "Лесам угрожают пожары, вырубки и болезни. Посадка новых деревьев и защита старых лесов помогают им восстановиться. Любое маленькое действие, например, не оставлять мусор, помогает.",
+      "script_pt": "As florestas estão ameaçadas por incêndios, exploração de madeira e doenças. Plantar novas árvores e proteger florestas antigas ajuda-as a recuperar. Cada pequena ação, como não deixar lixo, ajuda."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Duży obszar drzew",
           "label_fi": "Suuri alue puita",
           "label_sk": "Veľká plocha stromov",
-          "label_da": "Et stort område med træer"
+          "label_da": "Et stort område med træer",
+          "label_hi": "पेड़ों का एक बड़ा क्षेत्र",
+          "label_ru": "Большая территория с деревьями",
+          "label_pt": "Uma grande área de árvores"
         },
         {
           "id": "water",
@@ -171,7 +192,10 @@
           "label_pl": "Głębokie jezioro",
           "label_fi": "Syvä järvi",
           "label_sk": "Hlboké jazero",
-          "label_da": "En dyb sø"
+          "label_da": "En dyb sø",
+          "label_hi": "एक गहरी झील",
+          "label_ru": "Глубокое озеро",
+          "label_pt": "Um lago profundo"
         },
         {
           "id": "sand",
@@ -187,9 +211,15 @@
           "label_pl": "Piaszczysta plaża",
           "label_fi": "Hiekkaranta",
           "label_sk": "Piesočnatá pláž",
-          "label_da": "En sandstrand"
+          "label_da": "En sandstrand",
+          "label_hi": "एक रेतीला समुद्रतट",
+          "label_ru": "Песчаный пляж",
+          "label_pt": "Uma praia arenosa"
         }
-      ]
+      ],
+      "question_hi": "जंगल क्या है?",
+      "question_ru": "Что такое лес?",
+      "question_pt": "O que é uma floresta?"
     },
     {
       "id": "air",
@@ -222,7 +252,10 @@
           "label_pl": "Tlen",
           "label_fi": "Happi",
           "label_sk": "Kyslík",
-          "label_da": "Ilt"
+          "label_da": "Ilt",
+          "label_hi": "ऑक्सीजन",
+          "label_ru": "Кислород",
+          "label_pt": "Oxigênio"
         },
         {
           "id": "salt",
@@ -238,7 +271,10 @@
           "label_pl": "Sól",
           "label_fi": "Suolaa",
           "label_sk": "Soľ",
-          "label_da": "Salt"
+          "label_da": "Salt",
+          "label_hi": "नमक",
+          "label_ru": "Соль",
+          "label_pt": "Sal"
         },
         {
           "id": "snow",
@@ -254,9 +290,15 @@
           "label_pl": "Śnieg",
           "label_fi": "Lumi",
           "label_sk": "Sneh",
-          "label_da": "Sne"
+          "label_da": "Sne",
+          "label_hi": "बर्फ",
+          "label_ru": "Снег",
+          "label_pt": "Neve"
         }
-      ]
+      ],
+      "question_hi": "पेड़ हमें सांस लेने के लिए क्या बनाते हैं?",
+      "question_ru": "Чем деревья помогают нам дышать?",
+      "question_pt": "O que fazem as árvores para respirarmos?"
     },
     {
       "id": "care",
@@ -289,7 +331,10 @@
           "label_pl": "Sadź drzewa i unikaj śmieci",
           "label_fi": "Istuta puita ja vältä roskaa",
           "label_sk": "Vysádzajte stromy a vyhýbajte sa odpadkom",
-          "label_da": "Plant træer og undgå affald"
+          "label_da": "Plant træer og undgå affald",
+          "label_hi": "पेड़ लगाएं और कूड़े से बचें",
+          "label_ru": "Сажайте деревья и избегайте мусора",
+          "label_pt": "Plante árvores e evite o lixo"
         },
         {
           "id": "burn",
@@ -305,7 +350,10 @@
           "label_pl": "Spal je",
           "label_fi": "Polta ne",
           "label_sk": "Spáliť ich",
-          "label_da": "Brænd dem"
+          "label_da": "Brænd dem",
+          "label_hi": "उन्हें जला दो",
+          "label_ru": "Сожгите их",
+          "label_pt": "Queime-os"
         },
         {
           "id": "cut",
@@ -321,9 +369,17 @@
           "label_pl": "Wytnij każde drzewo",
           "label_fi": "Leikkaa jokainen puu",
           "label_sk": "Vyrežte každý strom",
-          "label_da": "Klip hvert træ"
+          "label_da": "Klip hvert træ",
+          "label_hi": "हर पेड़ को काटो",
+          "label_ru": "Срубить каждое дерево",
+          "label_pt": "Corte todas as árvores"
         }
-      ]
+      ],
+      "question_hi": "लोग वनों की सहायता कैसे कर सकते हैं?",
+      "question_ru": "Как люди могут помочь лесам?",
+      "question_pt": "Como podem as pessoas ajudar as florestas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

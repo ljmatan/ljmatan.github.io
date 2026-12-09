@@ -16,6 +16,9 @@
   "title_fi": "Vesimeloni",
   "title_sk": "Vodný melón",
   "title_da": "Vandmelon",
+  "title_hi": "तरबूज",
+  "title_ru": "Арбуз",
+  "title_pt": "Melancia",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम तरबूज के बारे में जानने जा रहे हैं। तरबूज़ हरे छिलके और मीठे लाल गूदे वाला एक बड़ा, रसदार फल है। यह पानी से भरा हुआ है, जो गर्मी के दिनों में इसे एक ताजगी प्रदान करता है।",
+      "script_ru": "Сегодня мы познакомимся с арбузом. Арбуз — крупный сочный фрукт с зеленой кожурой и сладкой красной мякотью. Он наполнен водой, что делает его освежающим лакомством в жаркий летний день.",
+      "script_pt": "Hoje vamos aprender sobre a melancia. A melancia é um fruto grande e sumarento, com casca verde e polpa vermelha doce. Está cheio de água, o que o torna um deleite refrescante num dia quente de verão."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "तरबूज़ सबसे पहले अफ़्रीका में उगे, जहाँ हज़ारों सालों से लोग इन्हें खाते आ रहे हैं। बहुत पहले वे आज की तुलना में छोटे और कम मीठे थे। व्यापारी उन्हें दुनिया के अन्य हिस्सों में ले गए, और अब वे कई गर्म देशों में उगते हैं।",
+      "script_ru": "Арбузы впервые выросли в Африке, где люди ели их на протяжении тысячелетий. Давным-давно они были меньше и менее сладкими, чем те, которые мы знаем сегодня. Торговцы развезли их в другие части света, и теперь они растут во многих теплых странах.",
+      "script_pt": "As melancias cresceram pela primeira vez em África, onde as pessoas as comem há milhares de anos. Há muito tempo atrás eram mais pequenos e menos doces do que os que conhecemos hoje. Os comerciantes levaram-nos para outras partes do mundo e agora crescem em muitos países quentes."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "तरबूज के पौधे जमीन के साथ लंबी लताओं के रूप में उगते हैं। गर्मियों में उनमें पीले फूल खिलते हैं और मधुमक्खियाँ उन्हें परागित करने में मदद करती हैं। एक छोटा हरा फल दिखाई देता है और धीरे-धीरे बड़ा और भारी होता जाता है जब तक कि वह तोड़ने के लिए तैयार न हो जाए।",
+      "script_ru": "Растения арбуза растут в виде длинных лоз, тянущихся по земле. Летом они раскрывают желтые цветки, а их опылять помогают пчелы. Появляется маленький зеленый плод, который постепенно становится больше и тяжелее, пока его не можно будет собрать.",
+      "script_pt": "As plantas de melancia crescem como longas trepadeiras ao longo do solo. No verão abrem as flores amarelas e as abelhas ajudam a polinizá-las. Uma pequena fruta verde aparece e lentamente vai ficando maior e mais pesada até estar pronta para ser colhida."
     },
     {
       "id": "varieties",
@@ -99,7 +111,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "तरबूज़ कई प्रकार के होते हैं. कुछ में काले बीज होते हैं, कुछ में छोटे मुलायम बीज होते हैं, और कुछ में बिल्कुल भी बीज नहीं होते हैं। मांस लाल, गुलाबी, नारंगी या पीला भी हो सकता है। किसान पारिवारिक भोजन और बाज़ारों के लिए अलग-अलग आकार के पौधे उगाते हैं।",
+      "script_ru": "Существует много видов арбуза. У некоторых семена черные, у некоторых маленькие мягкие, а у некоторых вообще нет семян. Мякоть может быть красной, розовой, оранжевой или даже желтой. Фермеры выращивают продукты разных размеров для семейного обеда и для рынков.",
+      "script_pt": "Existem muitos tipos de melancia. Alguns têm sementes pretas, outros têm sementes pequenas e macias e outros não têm sementes. A polpa pode ser vermelha, rosa, laranja ou até amarela. Os agricultores cultivam diferentes tamanhos para as refeições familiares e para os mercados."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में तरबूज़ को स्लाइस या क्यूब्स में ताज़ा खाया जाता है। इसे जूस या स्मूदी में मिलाया जा सकता है, फलों के सलाद में मिलाया जा सकता है, या आइस लॉलीज़ में जमाया जा सकता है। यहां तक ​​कि छिलके का अचार भी बनाया जा सकता है. यह एक ऐसा फल है जो थोड़ी गर्मी लाता है।",
+      "script_ru": "На кухне арбуз едят свежим ломтиками или кубиками. Его можно добавлять в соки или смузи, добавлять во фруктовые салаты или замораживать в леденцах. Даже кожуру можно мариновать. Это фрукт, который приносит на стол немного лета.",
+      "script_pt": "Na cozinha, a melancia é consumida fresca em rodelas ou cubos. Pode ser misturado em sumos ou batidos, adicionado a saladas de fruta ou congelado em picolés. Até a casca pode ser conservada. É um fruto que traz um pouco do verão para a mesa."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "W Afryce",
           "label_fi": "Afrikassa",
           "label_sk": "V Afrike",
-          "label_da": "I Afrika"
+          "label_da": "I Afrika",
+          "label_hi": "अफ़्रीका में",
+          "label_ru": "В Африке",
+          "label_pt": "Na África"
         },
         {
           "id": "arctic",
@@ -171,7 +192,10 @@
           "label_pl": "W Arktyce",
           "label_fi": "Arktisella alueella",
           "label_sk": "V Arktíde",
-          "label_da": "I Arktis"
+          "label_da": "I Arktis",
+          "label_hi": "आर्कटिक में",
+          "label_ru": "В Арктике",
+          "label_pt": "No Ártico"
         },
         {
           "id": "europe",
@@ -187,9 +211,15 @@
           "label_pl": "W północnej Europie",
           "label_fi": "Pohjois-Euroopassa",
           "label_sk": "V severnej Európe",
-          "label_da": "I det nordlige Europa"
+          "label_da": "I det nordlige Europa",
+          "label_hi": "उत्तरी यूरोप में",
+          "label_ru": "В северной Европе",
+          "label_pt": "No norte da Europa"
         }
-      ]
+      ],
+      "question_hi": "तरबूज सबसे पहले कहाँ उगे थे?",
+      "question_ru": "Где впервые выросли арбузы?",
+      "question_pt": "Onde cresceram primeiro as melancias?"
     },
     {
       "id": "plant",
@@ -222,7 +252,10 @@
           "label_pl": "Jak długa winorośl wzdłuż ziemi",
           "label_fi": "Kuten pitkä viiniköynnös pitkin maata",
           "label_sk": "Ako dlhý vinič pozdĺž zeme",
-          "label_da": "Som en lang vinstok langs jorden"
+          "label_da": "Som en lang vinstok langs jorden",
+          "label_hi": "ज़मीन के साथ लगी एक लंबी लता की तरह",
+          "label_ru": "Как длинная лоза по земле",
+          "label_pt": "Como uma longa videira ao longo do solo"
         },
         {
           "id": "tree",
@@ -238,7 +271,10 @@
           "label_pl": "Jako wysokie drzewo",
           "label_fi": "Kuten korkea puu",
           "label_sk": "Ako vysoký strom",
-          "label_da": "Som et højt træ"
+          "label_da": "Som et højt træ",
+          "label_hi": "एक ऊंचे पेड़ की तरह",
+          "label_ru": "Как высокое дерево",
+          "label_pt": "Como uma árvore alta"
         },
         {
           "id": "underwater",
@@ -254,9 +290,15 @@
           "label_pl": "Podwodny",
           "label_fi": "Vedenalainen",
           "label_sk": "Pod vodou",
-          "label_da": "Undervands"
+          "label_da": "Undervands",
+          "label_hi": "पानी के नीचे",
+          "label_ru": "Подводный",
+          "label_pt": "Subaquático"
         }
-      ]
+      ],
+      "question_hi": "तरबूज का पौधा कैसे बढ़ता है?",
+      "question_ru": "Как растет арбуз?",
+      "question_pt": "Como cresce uma planta de melancia?"
     },
     {
       "id": "water",
@@ -283,13 +325,16 @@
           "label_fr": "C'est plein d'eau",
           "label_es": "esta lleno de agua",
           "label_hr": "Puna je vode",
-          "label_bs": "Pun je vode",
+          "label_bs": "Puna je vode",
           "label_sr": "Puna je vode",
           "label_cs": "Je plná vody",
           "label_pl": "Jest pełne wody",
           "label_fi": "Se on täynnä vettä",
           "label_sk": "Je plná vody",
-          "label_da": "Den er fuld af vand"
+          "label_da": "Den er fuld af vand",
+          "label_hi": "यह पानी से भरा हुआ है",
+          "label_ru": "Он полон воды",
+          "label_pt": "Está cheio de água"
         },
         {
           "id": "salt",
@@ -299,13 +344,16 @@
           "label_fr": "C'est plein de sel",
           "label_es": "esta lleno de sal",
           "label_hr": "Puna je soli",
-          "label_bs": "Pun je soli",
-          "label_sr": "Pun je soli",
+          "label_bs": "Puna je soli",
+          "label_sr": "Puna je soli",
           "label_cs": "Je plná soli",
           "label_pl": "Jest pełne soli",
           "label_fi": "Se on täynnä suolaa",
           "label_sk": "Je plná soli",
-          "label_da": "Den er fuld af salt"
+          "label_da": "Den er fuld af salt",
+          "label_hi": "यह नमक से भरा है",
+          "label_ru": "Он полон соли",
+          "label_pt": "Está cheio de sal"
         },
         {
           "id": "oil",
@@ -314,16 +362,24 @@
           "label_it": "E' pieno d'olio",
           "label_fr": "C'est plein d'huile",
           "label_es": "esta lleno de aceite",
-          "label_hr": "Pun je ulja",
-          "label_bs": "Pun je ulja",
-          "label_sr": "Pun je ulja",
+          "label_hr": "Puna je ulja",
+          "label_bs": "Puna je ulja",
+          "label_sr": "Puna je ulja",
           "label_cs": "Je plná oleje",
           "label_pl": "Jest pełen oleju",
           "label_fi": "Se on täynnä öljyä",
           "label_sk": "Je plná oleja",
-          "label_da": "Den er fuld af olie"
+          "label_da": "Den er fuld af olie",
+          "label_hi": "यह तेल से भरा है",
+          "label_ru": "Он полон масла",
+          "label_pt": "Está cheio de óleo"
         }
-      ]
+      ],
+      "question_hi": "तरबूज़ इतना ताज़ा क्यों है?",
+      "question_ru": "Почему арбуз такой освежающий?",
+      "question_pt": "Porque é que a melancia é tão refrescante?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

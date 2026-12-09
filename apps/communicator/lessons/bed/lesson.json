@@ -16,6 +16,9 @@
   "title_fi": "Sängyt",
   "title_sk": "Postele",
   "title_da": "Senge",
+  "title_hi": "बेड",
+  "title_ru": "Кровати",
+  "title_pt": "Camas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बिस्तरों के बारे में जानने जा रहे हैं। बिस्तर फर्नीचर का एक टुकड़ा है जो सोने और आराम करने के लिए बनाया जाता है। इसमें आमतौर पर एक मुलायम गद्दा, सिर के लिए एक तकिया और एक गर्म कंबल होता है।",
+      "script_ru": "Сегодня мы познакомимся с кроватями. Кровать – это предмет мебели, предназначенный для сна и отдыха. Обычно это мягкий матрас, подушка для головы и теплое одеяло.",
+      "script_pt": "Hoje vamos aprender sobre camas. A cama é um móvel feito para dormir e descansar. Geralmente tem um colchão macio, uma almofada para a cabeça e um cobertor quente."
     },
     {
       "id": "history",
@@ -57,7 +63,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "लोग हजारों वर्षों से बिस्तर बनाते आ रहे हैं। शुरुआती बिस्तर पत्तों, पुआल या जानवरों की खाल के साधारण ढेर होते थे। बाद में, लकड़ी के तख्ते और मोटे गद्दों ने नींद को और अधिक आरामदायक बना दिया।",
+      "script_ru": "Люди застилали кровати на протяжении тысячелетий. Ранние грядки представляли собой простые кучи листьев, соломы или шкур животных. Позже деревянные рамы и толстые матрасы сделали сон более комфортным.",
+      "script_pt": "As pessoas fazem camas há milhares de anos. Os primeiros canteiros eram simples montes de folhas, palha ou peles de animais. Mais tarde, as armações de madeira e os colchões grossos tornaram o sono mais confortável."
     },
     {
       "id": "parts",
@@ -78,7 +87,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "बिस्तर में एक फ्रेम होता है जो गद्दे को फर्श से दूर रखता है। गद्दा शरीर को सहारा देता है, जबकि तकिए सिर और गर्दन को आरामदायक रखते हैं। चादरें और कंबल सोने वालों को गर्म और साफ रखते हैं।",
+      "script_ru": "Кровать имеет каркас, который удерживает матрас от пола. Матрас поддерживает тело, а подушки обеспечивают комфорт голове и шее. Простыни и одеяла сохранят спящих в тепле и чистоте.",
+      "script_pt": "A cama possui uma estrutura que mantém o colchão afastado do chão. O colchão apoia o corpo, enquanto as almofadas mantêm a cabeça e o pescoço confortáveis. Lençóis e cobertores mantêm as pessoas que dormem quentes e limpas."
     },
     {
       "id": "sleep",
@@ -99,7 +111,10 @@
         "sleep.webp",
         "sleep_2.webp",
         "sleep_3.webp"
-      ]
+      ],
+      "script_hi": "बच्चों को बढ़ने, सीखने और खुश महसूस करने के लिए भरपूर नींद की ज़रूरत होती है। एक शांत, अँधेरा कमरा और नियमित सोने का समय शरीर को आराम देने में मदद करता है। स्क्रीन के कारण सोना मुश्किल हो सकता है, इसलिए सोने से पहले उन्हें दूर रख देना अच्छा है।",
+      "script_ru": "Детям нужно много спать, чтобы расти, учиться и чувствовать себя счастливыми. Тихая, темная комната и регулярное время сна помогают организму расслабиться. Экраны могут затруднить засыпание, поэтому лучше убирать их перед сном.",
+      "script_pt": "As crianças precisam de dormir muito para crescer, aprender e se sentirem felizes. Um quarto silencioso e escuro e uma hora de deitar regular ajudam o corpo a relaxar. Os telas podem dificultar o adormecimento, por isso é bom guardá-los antes de dormir."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज बिस्तर कई आकार और साइज़ में आते हैं। वहाँ चारपाई बिस्तर, मोड़ने योग्य बिस्तर, झूले और विशेष अस्पताल बिस्तर हैं। हर कोई आराम करने के लिए एक सुरक्षित, आरामदायक जगह का हकदार है।",
+      "script_ru": "Сегодня кровати бывают разных форм и размеров. Есть двухъярусные кровати, раскладные кровати, гамаки и специальные больничные кровати. Каждый заслуживает безопасного и комфортного места для отдыха.",
+      "script_pt": "Hoje as camas existem em vários formatos e tamanhos. Existem beliches, camas dobráveis, redes e camas hospitalares especiais. Todos merecem um lugar seguro e confortável para descansar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Spanie i odpoczynek",
           "label_fi": "Nukkuminen ja lepo",
           "label_sk": "Spánok a odpočinok",
-          "label_da": "Sove og hvile"
+          "label_da": "Sove og hvile",
+          "label_hi": "सोना और आराम करना",
+          "label_ru": "Спать и отдыхать",
+          "label_pt": "Dormir e descansar"
         },
         {
           "id": "cooking",
@@ -171,7 +192,10 @@
           "label_pl": "Gotowanie",
           "label_fi": "Ruoanlaitto",
           "label_sk": "Varenie",
-          "label_da": "Madlavning"
+          "label_da": "Madlavning",
+          "label_hi": "खाना बनाना",
+          "label_ru": "Кулинария",
+          "label_pt": "Cozinhar"
         },
         {
           "id": "washing",
@@ -187,9 +211,15 @@
           "label_pl": "Mycie",
           "label_fi": "Pesu",
           "label_sk": "Umývanie",
-          "label_da": "Vask"
+          "label_da": "Vask",
+          "label_hi": "धुलाई",
+          "label_ru": "Стирка",
+          "label_pt": "Lavando"
         }
-      ]
+      ],
+      "question_hi": "बिस्तर मुख्य रूप से किसके लिए उपयोग किया जाता है?",
+      "question_ru": "Для чего в основном используется кровать?",
+      "question_pt": "Para que serve principalmente uma cama?"
     },
     {
       "id": "pillow",
@@ -222,7 +252,10 @@
           "label_pl": "Poduszka",
           "label_fi": "Tyyny",
           "label_sk": "Vankúš",
-          "label_da": "En pude"
+          "label_da": "En pude",
+          "label_hi": "एक तकिया",
+          "label_ru": "Подушка",
+          "label_pt": "Um travesseiro"
         },
         {
           "id": "blanket",
@@ -238,7 +271,10 @@
           "label_pl": "Koc",
           "label_fi": "Peitto",
           "label_sk": "Prikrývka",
-          "label_da": "Et tæppe"
+          "label_da": "Et tæppe",
+          "label_hi": "एक कम्बल",
+          "label_ru": "Одеяло",
+          "label_pt": "Um cobertor"
         },
         {
           "id": "frame",
@@ -254,9 +290,15 @@
           "label_pl": "Rama",
           "label_fi": "Kehys",
           "label_sk": "Rám",
-          "label_da": "Rammen"
+          "label_da": "Rammen",
+          "label_hi": "फ़्रेम",
+          "label_ru": "Рамка",
+          "label_pt": "O quadro"
         }
-      ]
+      ],
+      "question_hi": "बिस्तर पर आपके सिर को कौन सहारा देता है?",
+      "question_ru": "Что поддерживает вашу голову в постели?",
+      "question_pt": "O que lhe sustenta a cabeça na cama?"
     },
     {
       "id": "sleep",
@@ -289,7 +331,10 @@
           "label_pl": "Około 8–10 godzin",
           "label_fi": "Noin 8-10 tuntia",
           "label_sk": "Asi 8-10 hodín",
-          "label_da": "Cirka 8-10 timer"
+          "label_da": "Cirka 8-10 timer",
+          "label_hi": "लगभग 8-10 घंटे",
+          "label_ru": "Около 8–10 часов",
+          "label_pt": "Cerca de 8 a 10 horas"
         },
         {
           "id": "one",
@@ -305,7 +350,10 @@
           "label_pl": "Jedna godzina",
           "label_fi": "Yksi tunti",
           "label_sk": "Jedna hodina",
-          "label_da": "En time"
+          "label_da": "En time",
+          "label_hi": "एक घंटा",
+          "label_ru": "Один час",
+          "label_pt": "Uma hora"
         },
         {
           "id": "none",
@@ -321,9 +369,17 @@
           "label_pl": "Żadnego snu",
           "label_fi": "Ei unta",
           "label_sk": "Žiadny spánok",
-          "label_da": "Ingen søvn"
+          "label_da": "Ingen søvn",
+          "label_hi": "बिना नींद के",
+          "label_ru": "Нет сна",
+          "label_pt": "Sem dormir"
         }
-      ]
+      ],
+      "question_hi": "अधिकांश बच्चों को कितनी नींद की आवश्यकता होती है?",
+      "question_ru": "Сколько сна нужно большинству детей?",
+      "question_pt": "De quanto sono precisa a maioria das crianças?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

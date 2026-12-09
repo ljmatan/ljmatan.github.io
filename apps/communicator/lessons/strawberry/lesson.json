@@ -7,7 +7,7 @@
   "title_de": "Erdbeeren",
   "title_it": "Fragole",
   "title_fr": "Fraises",
-  "title_es": "fresas",
+  "title_es": "Fresas",
   "title_hr": "Jagode",
   "title_bs": "Jagode",
   "title_sr": "Jagode",
@@ -16,6 +16,9 @@
   "title_fi": "Mansikoita",
   "title_sk": "Jahody",
   "title_da": "Jordbær",
+  "title_hi": "स्ट्रॉबेरी",
+  "title_ru": "Клубника",
+  "title_pt": "Morangos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम स्ट्रॉबेरी के बारे में जानने जा रहे हैं। स्ट्रॉबेरी छोटे, मीठे लाल फल हैं जिन्हें बहुत से लोग पसंद करते हैं। उनके बाहर छोटे-छोटे बीज होते हैं और चमकीला, ताज़ा स्वाद उन्हें गर्मियों में पसंदीदा बनाता है।",
+      "script_ru": "Сегодня мы познакомимся с клубникой. Клубника – это маленькие сладкие красные плоды, которые нравятся многим людям. У них крошечные семена снаружи и яркий, свежий вкус, который делает их фаворитами летом.",
+      "script_pt": "Hoje vamos aprender sobre os morangos. Os morangos são frutos vermelhos pequenos e doces que muitas pessoas adoram. Têm sementes minúsculas por fora e um sabor fresco e brilhante que os torna os favoritos no verão."
     },
     {
       "id": "growth",
@@ -57,7 +63,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "स्ट्रॉबेरी जमीन के करीब निचले पौधों पर उगती है। वसंत ऋतु में पौधों पर छोटे सफेद फूल खिलते हैं और इसके तुरंत बाद हरे जामुन दिखाई देते हैं। जैसे-जैसे वे पकते हैं वे हरे से गुलाबी और फिर गहरे लाल रंग में बदल जाते हैं। जब ये मीठे और मुलायम होते हैं तो किसान और बागवान इन्हें तोड़ लेते हैं।",
+      "script_ru": "Клубника растет на невысоких растениях, прилегающих к земле. Весной растения раскрывают маленькие белые цветки, а вскоре появляются зеленые ягоды. По мере созревания они меняют цвет с зеленого на розовый, а затем на темно-красный. Фермеры и садоводы собирают их, когда они сладкие и мягкие.",
+      "script_pt": "Os morangueiros crescem em plantas baixas, perto do solo. Na primavera, as plantas abrem pequenas flores brancas e, pouco depois, surgem bagas verdes. À medida que amadurecem, passam de verdes a rosadas e depois a vermelho-escuro. Os agricultores e jardineiros colhem-nas quando estão doces e macias."
     },
     {
       "id": "varieties",
@@ -70,7 +79,7 @@
       "script_bs": "Postoji mnogo vrsta jagoda, od sitnih divljih do velikih baštenskih sorti. Šumske jagode su male, ali veoma slatke, dok su kultivisane jagode krupnije i sočnije. Svaka je prekrivena sitnim sjemenkama koje se nalaze na vanjskoj strani ploda.",
       "script_sr": "Postoji mnogo vrsta jagoda, od malih divljih do velikih baštenskih sorti. Šumske jagode su male, ali veoma slatke, dok su kultivisane jagode krupnije i sočnije. Svaka je prekrivena sitnim semenkama koje se nalaze na spoljnoj strani ploda.",
       "script_cs": "Existuje mnoho druhů jahod, od drobných divokých až po velké zahradní odrůdy. Lesní jahody jsou malé, ale velmi sladké, zatímco pěstované jahody jsou větší a šťavnatější. Každý z nich je pokryt drobnými semeny, která sedí na vnější straně ovoce.",
-      "script_pl": "Istnieje wiele rodzajów truskawek, od małych dzikich po duże odmiany ogrodowe. Poziomki poziomkowe są małe, ale bardzo słodkie, natomiast truskawki uprawiane są większe i bardziej soczyste. Każdy z nich pokryty jest drobnymi nasionami, które znajdują się na zewnętrznej stronie owocu.",
+      "script_pl": "Istnieje wiele rodzajów truskawek, od małych dzikich po duże odmiany ogrodowe. Poziomki są małe, ale bardzo słodkie, natomiast uprawiane truskawki są większe i bardziej soczyste. Każdy owoc pokryty jest drobnymi nasionami, które znajdują się na jego zewnętrznej stronie.",
       "script_fi": "Mansikoita on monenlaisia, pienistä luonnonvaraisista suuriin puutarhalajikkeisiin. Villimansikat ovat pieniä, mutta erittäin makeita, kun taas viljellyt mansikat ovat suurempia ja mehukkaampia. Jokainen niistä on peitetty pienillä siemenillä, jotka istuvat hedelmän ulkopuolella.",
       "script_sk": "Existuje mnoho druhov jahôd, od malých divokých až po veľké záhradné odrody. Lesné jahody sú malé, ale veľmi sladké, zatiaľ čo pestované jahody sú väčšie a šťavnatejšie. Každý z nich je pokrytý drobnými semienkami, ktoré sedia na vonkajšej strane ovocia.",
       "script_da": "Der findes mange slags jordbær, fra små vilde til store havevarianter. Vilde jordbær er små, men meget søde, mens dyrkede jordbær er større og saftigere. Hver enkelt er dækket med bittesmå frø, der sidder på ydersiden af ​​frugten.",
@@ -78,7 +87,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "स्ट्रॉबेरी के कई प्रकार होते हैं, छोटे जंगली से लेकर बड़े बगीचे की किस्मों तक। जंगली स्ट्रॉबेरी छोटी लेकिन बहुत मीठी होती हैं, जबकि खेती की गई स्ट्रॉबेरी बड़ी और रसदार होती हैं। प्रत्येक फल के बाहर छोटे-छोटे बीजों से ढका होता है।",
+      "script_ru": "Существует множество видов клубники: от крошечных диких до крупных садовых сортов. Лесная клубника маленькая, но очень сладкая, а культурная клубника крупнее и сочнее. Каждый из них покрыт крошечными семенами, расположенными снаружи плода.",
+      "script_pt": "Existem muitos tipos de morangos, desde pequenos silvestres a grandes variedades de jardim. Os morangos silvestres são pequenos, mas muito doces, enquanto os morangos cultivados são maiores e mais suculentos. Cada um está coberto por pequenas sementes que ficam na parte exterior do fruto."
     },
     {
       "id": "nutrition",
@@ -99,7 +111,10 @@
         "nutrition.webp",
         "nutrition_2.webp",
         "nutrition_3.webp"
-      ]
+      ],
+      "script_hi": "स्ट्रॉबेरी स्वादिष्ट होने के साथ-साथ हमारे लिए अच्छी भी होती है। इनमें विटामिन सी होता है, जो हमारे शरीर को स्वस्थ रहने में मदद करता है और ये पानी से भरपूर होते हैं। इन्हें ताज़ा खाया जा सकता है, दही में मिलाया जा सकता है, या स्मूदी में मिलाया जा सकता है।",
+      "script_ru": "Клубника для нас полезна и вкусна. Они содержат витамин С, который помогает нашему организму оставаться здоровым, и полны воды. Их можно есть свежими, добавлять в йогурт или добавлять в смузи.",
+      "script_pt": "Os morangos são bons para nós e também saborosos. Contêm vitamina C, que ajuda o nosso corpo a manter-se saudável, e estão cheios de água. Podem ser consumidos frescos, adicionados ao iogurte ou misturados num batido."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "किचन में स्ट्रॉबेरी का इस्तेमाल कई तरह से किया जाता है. लोग इनसे जैम, सॉस, आइसक्रीम और केक बनाते हैं। गर्मियों की मेज पर ताज़ी स्ट्रॉबेरी का एक कटोरा एक साधारण आनंद है जिसका आनंद लोग सैकड़ों वर्षों से लेते आ रहे हैं।",
+      "script_ru": "На кухне клубнику используют по-разному. Из них готовят варенье, соусы, мороженое и торты. Миска свежей клубники на летнем столе – простое удовольствие, которым люди наслаждаются уже сотни лет.",
+      "script_pt": "Na cozinha, os morangos são utilizados de várias formas. As pessoas fazem com eles compotas, molhos, gelados e bolos. Uma taça de morangos frescos numa mesa de verão é um prazer simples que as pessoas desfrutam há centenas de anos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Na zewnątrz owocu",
           "label_fi": "Hedelmän ulkopuolelta",
           "label_sk": "Na vonkajšej strane ovocia",
-          "label_da": "På ydersiden af ​​frugten"
+          "label_da": "På ydersiden af ​​frugten",
+          "label_hi": "फल के बाहरी भाग पर",
+          "label_ru": "На внешней стороне плода",
+          "label_pt": "Do lado de fora da fruta"
         },
         {
           "id": "center",
@@ -171,7 +192,10 @@
           "label_pl": "Głęboko w centrum",
           "label_fi": "Syvällä keskustassa",
           "label_sk": "Hlboko v strede",
-          "label_da": "Dybt i midten"
+          "label_da": "Dybt i midten",
+          "label_hi": "केंद्र में गहरा",
+          "label_ru": "Глубоко в центре",
+          "label_pt": "Bem no centro"
         },
         {
           "id": "leaves",
@@ -187,9 +211,15 @@
           "label_pl": "Na liściach",
           "label_fi": "Lehtien päällä",
           "label_sk": "Na listoch",
-          "label_da": "På bladene"
+          "label_da": "På bladene",
+          "label_hi": "पत्तों पर",
+          "label_ru": "На листьях",
+          "label_pt": "Nas folhas"
         }
-      ]
+      ],
+      "question_hi": "स्ट्रॉबेरी के बीज कहाँ हैं?",
+      "question_ru": "Где семена клубники?",
+      "question_pt": "Onde estão as sementes de morango?"
     },
     {
       "id": "plant",
@@ -222,7 +252,10 @@
           "label_pl": "Nisko do ziemi",
           "label_fi": "Matala maahan",
           "label_sk": "Nízko pri zemi",
-          "label_da": "Lavt til jorden"
+          "label_da": "Lavt til jorden",
+          "label_hi": "ज़मीन से नीचे",
+          "label_ru": "Низко к земле",
+          "label_pt": "Baixo no chão"
         },
         {
           "id": "tall",
@@ -238,7 +271,10 @@
           "label_pl": "Wysoko na wysokich drzewach",
           "label_fi": "Korkealla korkeissa puissa",
           "label_sk": "Vysoko vo vysokých stromoch",
-          "label_da": "Højt i høje træer"
+          "label_da": "Højt i høje træer",
+          "label_hi": "ऊँचे ऊँचे वृक्षों में",
+          "label_ru": "Высоко среди высоких деревьев",
+          "label_pt": "No cimo de árvores altas"
         },
         {
           "id": "water",
@@ -254,9 +290,15 @@
           "label_pl": "Podwodny",
           "label_fi": "Vedenalainen",
           "label_sk": "Pod vodou",
-          "label_da": "Undervands"
+          "label_da": "Undervands",
+          "label_hi": "पानी के नीचे",
+          "label_ru": "Подводный",
+          "label_pt": "Subaquático"
         }
-      ]
+      ],
+      "question_hi": "स्ट्रॉबेरी के पौधे कैसे बढ़ते हैं?",
+      "question_ru": "Как растут растения клубники?",
+      "question_pt": "Como crescem os morangueiros?"
     },
     {
       "id": "vitamin",
@@ -289,7 +331,10 @@
           "label_pl": "Witamina C",
           "label_fi": "C-vitamiini",
           "label_sk": "vitamín C",
-          "label_da": "C-vitamin"
+          "label_da": "C-vitamin",
+          "label_hi": "विटामिन सी",
+          "label_ru": "Витамин С",
+          "label_pt": "Vitamina C"
         },
         {
           "id": "d",
@@ -305,7 +350,10 @@
           "label_pl": "Witamina D",
           "label_fi": "D-vitamiini",
           "label_sk": "Vitamín D",
-          "label_da": "D-vitamin"
+          "label_da": "D-vitamin",
+          "label_hi": "विटामिन डी",
+          "label_ru": "Витамин Д",
+          "label_pt": "Vitamina D"
         },
         {
           "id": "b12",
@@ -321,9 +369,17 @@
           "label_pl": "Witamina B12",
           "label_fi": "B12-vitamiini",
           "label_sk": "Vitamín B12",
-          "label_da": "Vitamin B12"
+          "label_da": "Vitamin B12",
+          "label_hi": "विटामिन बी 12",
+          "label_ru": "Витамин В12",
+          "label_pt": "Vitamina B12"
         }
-      ]
+      ],
+      "question_hi": "स्ट्रॉबेरी किस विटामिन से भरपूर होती है?",
+      "question_ru": "Какими витаминами богата клубника?",
+      "question_pt": "Em que vitamina são ricos os morangos?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

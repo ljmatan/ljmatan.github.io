@@ -7,7 +7,7 @@
   "title_de": "Roller",
   "title_it": "Scooter",
   "title_fr": "Trottinettes",
-  "title_es": "scooters",
+  "title_es": "Scooters",
   "title_hr": "Skuteri",
   "title_bs": "Skuteri",
   "title_sr": "Skuteri",
@@ -16,6 +16,9 @@
   "title_fi": "Skootterit",
   "title_sk": "Kolobežky",
   "title_da": "Scootere",
+  "title_hi": "स्कूटर",
+  "title_ru": "Скутеры",
+  "title_pt": "Patinetes",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम स्कूटर के बारे में जानने जा रहे हैं। स्कूटर में खड़े होने के लिए एक डेक, दो छोटे पहिये और हैंडलबार होते हैं। लोग छोटी दूरी तय करने और मौज-मस्ती करने के लिए स्कूटर का इस्तेमाल करते हैं।",
+      "script_ru": "Сегодня мы познакомимся с самокатами. У самоката есть платформа, на которой можно стоять, два маленьких колеса и руль. Люди используют самокаты, чтобы путешествовать на короткие расстояния и развлекаться.",
+      "script_pt": "Hoje vamos aprender sobre as trotinetes. Uma scooter tem um deck para se apoiar, duas rodas pequenas e um guiador. As pessoas usam trotinetes para percorrer curtas distâncias e se divertirem."
     },
     {
       "id": "parts",
@@ -57,7 +63,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "डेक वह समतल भाग है जिस पर आप खड़े होते हैं। हैंडलबार आपको चलाने में मदद करते हैं, और ब्रेक आपको धीमा कर देता है। एक घंटी या लाइट अन्य लोगों को आपकी ओर ध्यान आकर्षित करने में मदद करती है।",
+      "script_ru": "Палуба — это плоская часть, на которой вы стоите. Руль помогает вам управлять, а тормоз замедляет вас. Звонок или свет помогут другим людям заметить вас.",
+      "script_pt": "O deck é a parte plana em que se fica. O guiador ajuda-o a conduzir e o travão retarda-o. Um sino ou luz ajuda as outras pessoas a repararem em si."
     },
     {
       "id": "safety",
@@ -78,7 +87,10 @@
         "safety.webp",
         "safety_2.webp",
         "safety_3.webp"
-      ]
+      ],
+      "script_hi": "जब आप सवारी करें तो हमेशा हेलमेट और पैड पहनें। व्यस्त सड़कों से दूर रहें और चिकने, खुले रास्तों का उपयोग करें। प्रस्थान करने से पहले ब्रेक और पहियों की जाँच करें।",
+      "script_ru": "Во время езды всегда надевайте шлем и подкладки. Держитесь подальше от оживленных дорог и используйте ровные открытые дороги. Прежде чем отправиться в путь, проверьте тормоза и колеса.",
+      "script_pt": "Use sempre capacete e protetores ao andar. Mantenha-se longe de estradas movimentadas e utilize caminhos abertos e suaves. Verifique o travão e as rodas antes de arrancar."
     },
     {
       "id": "learn",
@@ -99,7 +111,10 @@
         "learn.webp",
         "learn_2.webp",
         "learn_3.webp"
-      ]
+      ],
+      "script_hi": "सवारी करना सीखने के लिए अभ्यास की आवश्यकता होती है। हैंडलबार पर दोनों हाथों से धीरे-धीरे शुरुआत करें। आगे देखें, एक पैर तैयार रखें और आराम करने के लिए बार-बार रुकें।",
+      "script_ru": "Обучение катанию требует практики. Начните медленно, держа обе руки на руле. Смотрите вперед, держите одну ногу наготове и часто останавливайтесь, чтобы отдохнуть.",
+      "script_pt": "Aprender a andar exige prática. Comece devagar com as duas mãos no guiador. Olhe em frente, mantenha um pé pronto e pare frequentemente para descansar."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज कई स्कूटर इलेक्ट्रिक हैं और तेज़ चल सकते हैं। उन्हें साफ-सुथरे ढंग से पार्क करें ताकि वे रास्ते को अवरुद्ध न करें। आप चाहे जैसी भी सवारी करें, शिष्टाचार और सुरक्षा सबसे अधिक मायने रखती है।",
+      "script_ru": "Сегодня многие скутеры являются электрическими и могут передвигаться быстрее. Паркуйте их аккуратно, чтобы они не загораживали пути. Как бы вы ни ездили, вежливость и безопасность важнее всего.",
+      "script_pt": "Hoje, muitas scooters são elétricas e podem viajar mais rapidamente. Estacione-os com cuidado para que não bloqueiem os caminhos. Seja como for, a cortesia e a segurança são o que mais importa."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "four",
@@ -171,7 +192,10 @@
           "label_pl": "Cztery",
           "label_fi": "Neljä",
           "label_sk": "Štyri",
-          "label_da": "Fire"
+          "label_da": "Fire",
+          "label_hi": "चार",
+          "label_ru": "Четыре",
+          "label_pt": "Quatro"
         },
         {
           "id": "six",
@@ -187,9 +211,15 @@
           "label_pl": "Sześć",
           "label_fi": "Kuusi",
           "label_sk": "Šesť",
-          "label_da": "Seks"
+          "label_da": "Seks",
+          "label_hi": "छह",
+          "label_ru": "Шесть",
+          "label_pt": "Seis"
         }
-      ]
+      ],
+      "question_hi": "स्कूटर में कितने पहिये होते हैं?",
+      "question_ru": "Сколько колес у самоката?",
+      "question_pt": "Quantas rodas tem uma scooter?"
     },
     {
       "id": "safety",
@@ -222,7 +252,10 @@
           "label_pl": "Hełm",
           "label_fi": "Kypärä",
           "label_sk": "Prilba",
-          "label_da": "En hjelm"
+          "label_da": "En hjelm",
+          "label_hi": "हेलमेट",
+          "label_ru": "Шлем",
+          "label_pt": "Um capacete"
         },
         {
           "id": "scarf",
@@ -238,7 +271,10 @@
           "label_pl": "Szalik",
           "label_fi": "Huivi",
           "label_sk": "Šál",
-          "label_da": "Et tørklæde"
+          "label_da": "Et tørklæde",
+          "label_hi": "एक दुपट्टा",
+          "label_ru": "шарф",
+          "label_pt": "Um lenço"
         },
         {
           "id": "gloves",
@@ -254,9 +290,15 @@
           "label_pl": "Rękawice",
           "label_fi": "Käsineet",
           "label_sk": "Rukavice",
-          "label_da": "Handsker"
+          "label_da": "Handsker",
+          "label_hi": "दस्ताने",
+          "label_ru": "Перчатки",
+          "label_pt": "Luvas"
         }
-      ]
+      ],
+      "question_hi": "स्कूटर पर आपके सिर की सुरक्षा किससे होती है?",
+      "question_ru": "Что защищает голову на самокате?",
+      "question_pt": "O que protege a sua cabeça numa scooter?"
     },
     {
       "id": "brake",
@@ -289,7 +331,10 @@
           "label_pl": "Hamulec",
           "label_fi": "Jarru",
           "label_sk": "Brzda",
-          "label_da": "Bremsen"
+          "label_da": "Bremsen",
+          "label_hi": "ब्रेक",
+          "label_ru": "Тормоз",
+          "label_pt": "O freio"
         },
         {
           "id": "bell",
@@ -305,7 +350,10 @@
           "label_pl": "Dzwon",
           "label_fi": "Kello",
           "label_sk": "Zvonček",
-          "label_da": "Klokken"
+          "label_da": "Klokken",
+          "label_hi": "घंटी",
+          "label_ru": "Колокольчик",
+          "label_pt": "O sino"
         },
         {
           "id": "deck",
@@ -321,9 +369,17 @@
           "label_pl": "Pokład",
           "label_fi": "Kansi",
           "label_sk": "Paluba",
-          "label_da": "Dækket"
+          "label_da": "Dækket",
+          "label_hi": "डेक",
+          "label_ru": "Колода",
+          "label_pt": "O baralho"
         }
-      ]
+      ],
+      "question_hi": "स्कूटर की गति धीमी क्यों होती है?",
+      "question_ru": "Что замедляет самокат?",
+      "question_pt": "O que abranda uma scooter?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

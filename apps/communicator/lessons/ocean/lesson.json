@@ -10,12 +10,15 @@
   "title_es": "Océano",
   "title_hr": "Ocean",
   "title_bs": "Ocean",
-  "title_sr": "The Ocean",
+  "title_sr": "Okean",
   "title_cs": "Oceán",
   "title_pl": "Ocean",
   "title_fi": "Valtameri",
   "title_sk": "Oceán",
   "title_da": "Hav",
+  "title_hi": "सागर",
+  "title_ru": "Океан",
+  "title_pt": "O oceano",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम समुद्र के बारे में जानने जा रहे हैं। महासागर खारे पानी का एक विशाल भंडार है जो पृथ्वी के अधिकांश भाग को कवर करता है। यह मछली, व्हेल, मूंगा चट्टानें और कई अन्य जीवित चीजों का घर है।",
+      "script_ru": "Сегодня мы будем изучать океан. Океан – это огромный водоем с соленой водой, который покрывает большую часть Земли. Здесь обитают рыбы, киты, коралловые рифы и многие другие живые существа.",
+      "script_pt": "Hoje vamos aprender sobre o oceano. O oceano é uma enorme massa de água salgada que cobre a maior parte da Terra. É o lar de peixes, baleias, recifes de coral e muitos outros seres vivos."
     },
     {
       "id": "five",
@@ -45,9 +51,9 @@
       "script_it": "Ci sono cinque oceani: Pacifico, Atlantico, Indiano, Meridionale e Artico. Il Pacifico è il più grande e il più profondo. Insieme si collegano e muovono l'acqua in tutto il pianeta.",
       "script_fr": "Il existe cinq océans : Pacifique, Atlantique, Indien, Austral et Arctique. Le Pacifique est le plus grand et le plus profond. Ensemble, ils connectent et déplacent l’eau partout sur la planète.",
       "script_es": "Hay cinco océanos: el Pacífico, el Atlántico, el Índico, el Austral y el Ártico. El Pacífico es el más grande y profundo. Juntos conectan y mueven agua por todo el planeta.",
-      "script_hr": "Postoji pet oceana: Tihi, Atlantski, Indijski, Južni i Arktički. Pacifik je najveći i najdublji. Zajedno se povezuju i pomiču vodu diljem planeta.",
-      "script_bs": "Postoji pet okeana: Pacifik, Atlantik, Indijski, Južni i Arktički. Pacifik je najveći i najdublji. Zajedno se povezuju i pokreću vodu širom planete.",
-      "script_sr": "Postoji pet okeana: Pacifik, Atlantik, Indijski, Južni i Arktički. Pacifik je najveći i najdublji. Zajedno se povezuju i pokreću vodu širom planete.",
+      "script_hr": "Postoji pet oceana: Tihi, Atlantski, Indijski, Južni i Arktički. Tihi ocean je najveći i najdublji. Zajedno se povezuju i pomiču vodu diljem planeta.",
+      "script_bs": "Postoji pet okeana: Tihi, Atlantski, Indijski, Južni i Arktički. Tihi okean je najveći i najdublji. Zajedno se povezuju i pomiču vodu diljem planete.",
+      "script_sr": "Postoji pet okeana: Tihi, Atlantski, Indijski, Južni i Arktički. Tihi okean je najveći i najdublji. Zajedno se povezuju i pomeraju vodu po celoj planeti.",
       "script_cs": "Existuje pět oceánů: Tichý, Atlantský, Indický, Jižní a Arktida. Pacifik je největší a nejhlubší. Společně spojují a pohybují vodou po celé planetě.",
       "script_pl": "Istnieje pięć oceanów: Pacyfik, Atlantyk, Indyjski, Południowy i Arktyczny. Pacyfik jest największy i najgłębszy. Razem łączą i przemieszczają wodę po całej planecie.",
       "script_fi": "Valtameriä on viisi: Tyynimeri, Atlantin valtameri, Intian valtameri, eteläinen ja arktinen. Tyynimeri on suurin ja syvin. Yhdessä ne yhdistävät ja siirtävät vettä ympäri planeettaa.",
@@ -57,7 +63,10 @@
         "five.webp",
         "five_2.webp",
         "five_3.webp"
-      ]
+      ],
+      "script_hi": "पाँच महासागर हैं: प्रशांत, अटलांटिक, भारतीय, दक्षिणी और आर्कटिक। प्रशांत महासागर सबसे बड़ा और गहरा है। साथ में वे ग्रह के चारों ओर पानी को जोड़ते हैं और स्थानांतरित करते हैं।",
+      "script_ru": "Существует пять океанов: Тихий, Атлантический, Индийский, Южный и Северный Ледовитый. Тихий океан является самым большим и глубоким. Вместе они соединяют и перемещают воду по всей планете.",
+      "script_pt": "Existem cinco oceanos: Pacífico, Atlântico, Índico, Sul e Ártico. O Pacífico é o maior e mais profundo. Juntos, ligam e movimentam água por todo o planeta."
     },
     {
       "id": "waves",
@@ -78,7 +87,10 @@
         "waves.webp",
         "waves_2.webp",
         "waves_3.webp"
-      ]
+      ],
+      "script_hi": "समुद्र का पानी सदैव गतिशील रहता है। लहरें सतह पर बहने वाली हवा से बनती हैं। चंद्रमा के गुरुत्वाकर्षण के कारण ज्वार-भाटे उठते और गिरते हैं, और धाराएँ दुनिया भर में गर्म और ठंडा पानी ले जाती हैं।",
+      "script_ru": "Океанская вода всегда движется. Волны создаются ветром, дующим по поверхности. Приливы и отливы возникают из-за гравитации Луны, а течения разносят теплую и холодную воду по всему миру.",
+      "script_pt": "A água do oceano está sempre em movimento. As ondas são formadas pelo vento que sopra à superfície. As marés sobem e descem devido à gravidade da Lua, e as correntes transportam água quente e fria por todo o mundo."
     },
     {
       "id": "life",
@@ -99,28 +111,34 @@
         "life.webp",
         "life_2.webp",
         "life_3.webp"
-      ]
+      ],
+      "script_hi": "सागर जीवन से भरपूर है. छोटे प्लवक छोटी मछलियों को खिलाते हैं, और छोटी मछलियाँ बड़ी मछलियों को खिलाती हैं। मूंगे की चट्टानें पानी के नीचे के शहरों की तरह हैं, जो हजारों प्रजातियों को आश्रय देती हैं।",
+      "script_ru": "Океан полон жизни. Крошечный планктон питает мелкую рыбу, а мелкая рыба питается более крупной. Коралловые рифы подобны подводным городам, укрывающим тысячи видов.",
+      "script_pt": "O oceano está cheio de vida. O minúsculo plâncton alimenta os peixes pequenos, e os peixes pequenos alimentam os maiores. Os recifes de coral são como cidades subaquáticas, albergando milhares de espécies."
     },
     {
       "id": "care",
-      "script_en": "The ocean needs our care. Plastic rubbish can hurt animals and pollute the water. Using less plastic and keeping beaches clean helps protect the sea for everyone.",
-      "script_de": "Der Ozean braucht unsere Fürsorge. Plastikmüll kann Tieren schaden und das Wasser verschmutzen. Weniger Plastik zu verwenden und die Strände sauber zu halten, trägt dazu bei, das Meer für alle zu schützen.",
-      "script_it": "L’oceano ha bisogno delle nostre cure. I rifiuti di plastica possono ferire gli animali e inquinare l’acqua. Usare meno plastica e mantenere le spiagge pulite aiuta a proteggere il mare per tutti.",
-      "script_fr": "L'océan a besoin de nos soins. Les déchets plastiques peuvent blesser les animaux et polluer l’eau. Utiliser moins de plastique et garder les plages propres contribue à protéger la mer pour tous.",
-      "script_es": "El océano necesita nuestro cuidado. La basura plástica puede dañar a los animales y contaminar el agua. Usar menos plástico y mantener las playas limpias ayuda a proteger el mar para todos.",
-      "script_hr": "Ocean treba našu brigu. Plastično smeće može ozlijediti životinje i zagaditi vodu. Upotreba manje plastike i održavanje plaža čistima pomaže u zaštiti mora za sve.",
-      "script_bs": "Okean treba našu brigu. Plastično smeće može ozlijediti životinje i zagaditi vodu. Korištenje manje plastike i održavanje plaža čistima pomaže u zaštiti mora za sve.",
-      "script_sr": "Okeanu je potrebna naša briga. Plastično smeće može da povredi životinje i zagadi vodu. Korišćenje manje plastike i održavanje plaža čistim pomaže u zaštiti mora za sve.",
-      "script_cs": "Oceán potřebuje naši péči. Plastový odpad může ublížit zvířatům a znečistit vodu. Používání méně plastu a udržování čistoty na plážích pomáhá chránit moře pro každého.",
-      "script_pl": "Ocean potrzebuje naszej opieki. Plastikowe śmieci mogą ranić zwierzęta i zanieczyszczać wodę. Używanie mniejszej ilości plastiku i utrzymywanie plaż w czystości pomaga chronić morze dla wszystkich.",
-      "script_fi": "Meri tarvitsee hoitoamme. Muoviroskat voivat vahingoittaa eläimiä ja saastuttaa vettä. Vähemmän muovin käyttö ja rantojen puhtaana pitäminen suojaavat merta kaikille.",
-      "script_sk": "Oceán potrebuje našu starostlivosť. Plastový odpad môže ublížiť zvieratám a znečistiť vodu. Používanie menšieho množstva plastov a udržiavanie čistých pláží pomáha chrániť more pre každého.",
-      "script_da": "Havet har brug for vores pleje. Plastikaffald kan skade dyr og forurene vandet. At bruge mindre plastik og holde strandene rene hjælper med at beskytte havet for alle.",
+      "script_en": "The ocean needs our care. Plastic rubbish can hurt animals and pollute the water. Using less plastic and keeping beaches clean helps protect the sea for everyone. Never swim in the ocean without an adult.",
+      "script_de": "Der Ozean braucht unsere Fürsorge. Plastikmüll kann Tieren schaden und das Wasser verschmutzen. Weniger Plastik zu verwenden und die Strände sauber zu halten, trägt dazu bei, das Meer für alle zu schützen. Schwimme niemals ohne einen Erwachsenen im Ozean.",
+      "script_it": "L’oceano ha bisogno delle nostre cure. I rifiuti di plastica possono ferire gli animali e inquinare l’acqua. Usare meno plastica e mantenere le spiagge pulite aiuta a proteggere il mare per tutti. Non nuotare mai nell'oceano senza un adulto.",
+      "script_fr": "L'océan a besoin de nos soins. Les déchets plastiques peuvent blesser les animaux et polluer l’eau. Utiliser moins de plastique et garder les plages propres contribue à protéger la mer pour tous. Ne nage jamais dans l'océan sans un adulte.",
+      "script_es": "El océano necesita nuestro cuidado. La basura plástica puede dañar a los animales y contaminar el agua. Usar menos plástico y mantener las playas limpias ayuda a proteger el mar para todos. Nunca nades en el océano sin un adulto.",
+      "script_hr": "Ocean treba našu brigu. Plastično smeće može ozlijediti životinje i zagaditi vodu. Upotreba manje plastike i održavanje plaža čistima pomaže u zaštiti mora za sve. Nikada ne plivaj u oceanu bez odrasle osobe.",
+      "script_bs": "Okean treba našu brigu. Plastično smeće može ozlijediti životinje i zagaditi vodu. Korištenje manje plastike i održavanje plaža čistima pomaže u zaštiti mora za sve. Nikada ne plivaj u okeanu bez odrasle osobe.",
+      "script_sr": "Okeanu je potrebna naša briga. Plastično smeće može da povredi životinje i zagadi vodu. Korišćenje manje plastike i održavanje plaža čistim pomaže u zaštiti mora za sve. Nikada ne plivaj u okeanu bez odrasle osobe.",
+      "script_cs": "Oceán potřebuje naši péči. Plastový odpad může ublížit zvířatům a znečistit vodu. Používání méně plastu a udržování čistoty na plážích pomáhá chránit moře pro každého. Nikdy neplav v oceánu bez dospělého.",
+      "script_pl": "Ocean potrzebuje naszej opieki. Plastikowe śmieci mogą ranić zwierzęta i zanieczyszczać wodę. Używanie mniejszej ilości plastiku i utrzymywanie plaż w czystości pomaga chronić morze dla wszystkich. Nigdy nie pływaj w oceanie bez osoby dorosłej.",
+      "script_fi": "Meri tarvitsee hoitoamme. Muoviroskat voivat vahingoittaa eläimiä ja saastuttaa vettä. Vähemmän muovin käyttö ja rantojen puhtaana pitäminen suojaavat merta kaikille. Älä koskaan ui valtameressä ilman aikuista.",
+      "script_sk": "Oceán potrebuje našu starostlivosť. Plastový odpad môže ublížiť zvieratám a znečistiť vodu. Používanie menšieho množstva plastov a udržiavanie čistých pláží pomáha chrániť more pre každého. Nikdy neplávaj v oceáne bez dospelého.",
+      "script_da": "Havet har brug for vores pleje. Plastikaffald kan skade dyr og forurene vandet. At bruge mindre plastik og holde strandene rene hjælper med at beskytte havet for alle. Svøm aldrig i havet uden en voksen.",
       "images": [
         "care.webp",
         "care_2.webp",
         "care_3.webp"
-      ]
+      ],
+      "script_hi": "सागर को हमारी देखभाल की ज़रूरत है। प्लास्टिक का कचरा जानवरों को नुकसान पहुंचा सकता है और पानी को प्रदूषित कर सकता है। कम प्लास्टिक का उपयोग करने और समुद्र तटों को साफ रखने से सभी के लिए समुद्र की रक्षा करने में मदद मिलती है। किसी वयस्क के बिना कभी समुद्र में न तैरें।",
+      "script_ru": "Океан нуждается в нашей заботе. Пластиковый мусор может причинить вред животным и загрязнить воду. Использование меньшего количества пластика и поддержание чистоты пляжей помогает защитить море для всех. Никогда не плавай в океане без взрослого.",
+      "script_pt": "O oceano precisa dos nossos cuidados. O lixo plástico pode ferir os animais e poluir a água. Usar menos plástico e manter as praias limpas ajuda a proteger o mar para todos. Nunca nades no oceano sem um adulto."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Słona woda",
           "label_fi": "Suolavesi",
           "label_sk": "Slaná voda",
-          "label_da": "Saltvand"
+          "label_da": "Saltvand",
+          "label_hi": "नमक का पानी",
+          "label_ru": "Соленая вода",
+          "label_pt": "Água salgada"
         },
         {
           "id": "milk",
@@ -171,7 +192,10 @@
           "label_pl": "Mleko",
           "label_fi": "Maito",
           "label_sk": "Mlieko",
-          "label_da": "Mælk"
+          "label_da": "Mælk",
+          "label_hi": "दूध",
+          "label_ru": "Молоко",
+          "label_pt": "Leite"
         },
         {
           "id": "sand",
@@ -187,9 +211,15 @@
           "label_pl": "Piasek",
           "label_fi": "Hiekka",
           "label_sk": "Piesok",
-          "label_da": "Sand"
+          "label_da": "Sand",
+          "label_hi": "रेत",
+          "label_ru": "Песок",
+          "label_pt": "Areia"
         }
-      ]
+      ],
+      "question_hi": "महासागर किससे बना है?",
+      "question_ru": "Из чего состоит океан?",
+      "question_pt": "De que é constituído o oceano?"
     },
     {
       "id": "largest",
@@ -215,14 +245,17 @@
           "label_it": "Il Pacifico",
           "label_fr": "Le Pacifique",
           "label_es": "El Pacífico",
-          "label_hr": "Pacifik",
-          "label_bs": "Pacifik",
-          "label_sr": "Pacifik",
-          "label_cs": "Pacifik",
+          "label_hr": "Tihi ocean",
+          "label_bs": "Tihi okean",
+          "label_sr": "Tihi okean",
+          "label_cs": "Tichý oceán",
           "label_pl": "Pacyfik",
-          "label_fi": "Tyynenmeren",
-          "label_sk": "Pacifik",
-          "label_da": "Stillehavet"
+          "label_fi": "Tyyni valtameri",
+          "label_sk": "Tichý oceán",
+          "label_da": "Stillehavet",
+          "label_hi": "प्रशांत महासागर",
+          "label_ru": "Тихий океан",
+          "label_pt": "O Pacífico"
         },
         {
           "id": "arctic",
@@ -238,25 +271,34 @@
           "label_pl": "Arktyka",
           "label_fi": "Arktinen alue",
           "label_sk": "Arktída",
-          "label_da": "Arktis"
+          "label_da": "Arktis",
+          "label_hi": "आर्कटिक",
+          "label_ru": "Арктика",
+          "label_pt": "O Ártico"
         },
         {
           "id": "indian",
           "label_en": "The Indian",
-          "label_de": "Der Inder",
-          "label_it": "L'indiano",
-          "label_fr": "L'Indien",
-          "label_es": "el indio",
-          "label_hr": "Indijanac",
-          "label_bs": "Indijanac",
-          "label_sr": "Indijanac",
-          "label_cs": "Indián",
-          "label_pl": "Indianin",
-          "label_fi": "Intiaani",
-          "label_sk": "Indián",
-          "label_da": "Inderen"
+          "label_de": "Der Indische Ozean",
+          "label_it": "L'Oceano Indiano",
+          "label_fr": "L'océan Indien",
+          "label_es": "El Índico",
+          "label_hr": "Indijski ocean",
+          "label_bs": "Indijski okean",
+          "label_sr": "Indijski okean",
+          "label_cs": "Indický oceán",
+          "label_pl": "Ocean Indyjski",
+          "label_fi": "Intian valtameri",
+          "label_sk": "Indický oceán",
+          "label_da": "Det Indiske Ocean",
+          "label_hi": "हिंद महासागर",
+          "label_ru": "Индийский океан",
+          "label_pt": "O Índico"
         }
-      ]
+      ],
+      "question_hi": "कौन सा महासागर सबसे बड़ा है?",
+      "question_ru": "Какой океан самый большой?",
+      "question_pt": "Qual dos oceanos é o maior?"
     },
     {
       "id": "tides",
@@ -289,7 +331,10 @@
           "label_pl": "Grawitacja Księżyca",
           "label_fi": "Kuun painovoima",
           "label_sk": "Gravitácia Mesiaca",
-          "label_da": "Månens tyngdekraft"
+          "label_da": "Månens tyngdekraft",
+          "label_hi": "चंद्रमा का गुरुत्वाकर्षण",
+          "label_ru": "Гравитация Луны",
+          "label_pt": "A gravidade da Lua"
         },
         {
           "id": "wind",
@@ -305,7 +350,10 @@
           "label_pl": "Tylko wiatr",
           "label_fi": "Vain tuuli",
           "label_sk": "Iba vietor",
-          "label_da": "Kun vind"
+          "label_da": "Kun vind",
+          "label_hi": "केवल हवा",
+          "label_ru": "Только ветер",
+          "label_pt": "Somente vento"
         },
         {
           "id": "fish",
@@ -321,9 +369,17 @@
           "label_pl": "Ryba",
           "label_fi": "Kalastaa",
           "label_sk": "Ryby",
-          "label_da": "Fisk"
+          "label_da": "Fisk",
+          "label_hi": "मछली",
+          "label_ru": "Рыба",
+          "label_pt": "Peixe"
         }
-      ]
+      ],
+      "question_hi": "समुद्री ज्वार पैदा करने में क्या मदद करता है?",
+      "question_ru": "Что помогает создавать океанские приливы?",
+      "question_pt": "O que ajuda a criar as marés oceânicas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

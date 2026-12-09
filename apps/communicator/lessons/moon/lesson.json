@@ -16,6 +16,9 @@
   "title_fi": "Kuu",
   "title_sk": "Mesiac",
   "title_da": "Måne",
+  "title_hi": "चांद",
+  "title_ru": "Луна",
+  "title_pt": "A Lua",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम चंद्रमा के बारे में जानने जा रहे हैं। चंद्रमा पृथ्वी का एकमात्र प्राकृतिक उपग्रह है। यह हमारे ग्रह का चक्कर लगाता है और हमारे रात के आकाश को रोशन करता है।",
+      "script_ru": "Сегодня мы будем изучать Луну. Луна — единственный естественный спутник Земли. Он вращается вокруг нашей планеты и освещает наше ночное небо.",
+      "script_pt": "Hoje vamos aprender sobre a Lua. A Lua é o único satélite natural da Terra. Circunda o nosso planeta e ilumina o nosso céu noturno."
     },
     {
       "id": "surface",
@@ -57,7 +63,10 @@
         "surface.webp",
         "surface_2.webp",
         "surface_3.webp"
-      ]
+      ],
+      "script_hi": "चंद्रमा की सतह गड्ढों, पहाड़ों और अंधेरे मैदानों से ढकी हुई है। इसमें लगभग कोई हवा नहीं है, इसलिए चट्टानों को चिकना करने के लिए कोई हवा या बारिश नहीं है। अंतरिक्ष यात्रियों द्वारा छोड़े गए पैरों के निशान लाखों वर्षों तक बने रह सकते हैं।",
+      "script_ru": "Поверхность Луны покрыта кратерами, горами и темными равнинами. Здесь почти нет воздуха, поэтому нет ветра или дождя, которые сглаживали бы скалы. Следы, оставленные астронавтами, могут сохраняться миллионы лет.",
+      "script_pt": "A superfície da Lua está coberta de crateras, montanhas e planícies escuras. Quase não há ar, por isso não há vento nem chuva para alisar as rochas. As pegadas deixadas pelos astronautas podem durar milhões de anos."
     },
     {
       "id": "phases",
@@ -78,7 +87,10 @@
         "phases.webp",
         "phases_2.webp",
         "phases_3.webp"
-      ]
+      ],
+      "script_hi": "चंद्रमा पूरे महीने अपना आकार बदलता रहता है। ये चरण इसलिए घटित होते हैं क्योंकि हम इसके सूर्य प्रकाशित पक्ष को अलग-अलग मात्रा में देखते हैं। यह एक पतले अर्धचंद्र के रूप में शुरू होता है, पूर्णिमा तक बढ़ता है और फिर सिकुड़ जाता है।",
+      "script_ru": "Луна, кажется, меняет форму в течение месяца. Эти фазы происходят потому, что мы видим разное количество освещенной солнечной стороны. Он начинается как тонкий серп, вырастает до полной луны, а затем снова сжимается.",
+      "script_pt": "A Lua parece mudar de forma ao longo do mês. Estas fases acontecem porque vemos diferentes quantidades do seu lado iluminado pelo sol. Começa como um fino crescente, cresce até à lua cheia e depois encolhe novamente."
     },
     {
       "id": "tides",
@@ -99,7 +111,10 @@
         "tides.webp",
         "tides_2.webp",
         "tides_3.webp"
-      ]
+      ],
+      "script_hi": "चंद्रमा का गुरुत्वाकर्षण पृथ्वी के महासागरों को खींचता है और ज्वार पैदा करने में मदद करता है। जैसे-जैसे चंद्रमा पृथ्वी के चारों ओर घूमता है, ज्वार-भाटा हर दिन बढ़ता और गिरता है। तट के पास रहने वाले कई जानवर इस लय पर निर्भर हैं।",
+      "script_ru": "Гравитация Луны притягивает земные океаны и помогает создавать приливы и отливы. Когда Луна движется вокруг Земли, приливы и отливы происходят каждый день. От этого ритма зависят многие животные, живущие вблизи берега.",
+      "script_pt": "A gravidade da Lua atrai os oceanos da Terra e ajuda a criar as marés. À medida que a Lua se move em torno da Terra, as marés sobem e descem todos os dias. Muitos animais que vivem perto da costa dependem deste ritmo."
     },
     {
       "id": "explore",
@@ -120,7 +135,10 @@
         "explore.webp",
         "explore_2.webp",
         "explore_3.webp"
-      ]
+      ],
+      "script_hi": "लोग पहली बार चंद्रमा पर 1969 में अपोलो मिशन के दौरान चले थे। आज रोबोट और नए मिशन फिर से चंद्रमा का अध्ययन कर रहे हैं। यह अंतरिक्ष में आगे की यात्रा करने वाले मनुष्यों के लिए अगला कदम है।",
+      "script_ru": "Люди впервые ступили на Луну в 1969 году во время миссии «Аполлон». Сегодня роботы и новые миссии вновь изучают Луну. Это следующий шаг для людей, путешествующих дальше в космос.",
+      "script_pt": "As pessoas caminharam pela primeira vez na Lua em 1969, durante as missões Apollo. Hoje, os robôs e as novas missões voltam a estudar a Lua. É o próximo passo para os humanos viajarem mais longe no espaço."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Naturalny satelita Ziemi",
           "label_fi": "Maan luonnollinen satelliitti",
           "label_sk": "Prirodzený satelit Zeme",
-          "label_da": "Jordens naturlige satellit"
+          "label_da": "Jordens naturlige satellit",
+          "label_hi": "पृथ्वी का प्राकृतिक उपग्रह",
+          "label_ru": "Естественный спутник Земли",
+          "label_pt": "Satélite natural da Terra"
         },
         {
           "id": "star",
@@ -171,7 +192,10 @@
           "label_pl": "Gwiazda",
           "label_fi": "Tähti",
           "label_sk": "Hviezda",
-          "label_da": "En stjerne"
+          "label_da": "En stjerne",
+          "label_hi": "एक सितारा",
+          "label_ru": "Звезда",
+          "label_pt": "Uma estrela"
         },
         {
           "id": "planet",
@@ -187,9 +211,15 @@
           "label_pl": "Planeta",
           "label_fi": "Planeetta",
           "label_sk": "Planéta",
-          "label_da": "En planet"
+          "label_da": "En planet",
+          "label_hi": "एक ग्रह",
+          "label_ru": "Планета",
+          "label_pt": "Um planeta"
         }
-      ]
+      ],
+      "question_hi": "चंद्रमा क्या है?",
+      "question_ru": "Что такое Луна?",
+      "question_pt": "O que é a Lua?"
     },
     {
       "id": "phases",
@@ -222,7 +252,10 @@
           "label_pl": "Widzimy różną ilość jego nasłonecznionej strony",
           "label_fi": "Näemme eri määriä sen auringon valaista puolta",
           "label_sk": "Vidíme rôzne množstvá jeho slnečnej strany",
-          "label_da": "Vi ser forskellige mængder af dens solbeskinnede side"
+          "label_da": "Vi ser forskellige mængder af dens solbeskinnede side",
+          "label_hi": "हम इसके सूर्यप्रकाशित पक्ष की अलग-अलग मात्रा देखते हैं",
+          "label_ru": "Мы видим различную часть его освещенной солнечной стороны.",
+          "label_pt": "Vemos diferentes quantidades do seu lado iluminado pelo sol"
         },
         {
           "id": "clouds",
@@ -238,7 +271,10 @@
           "label_pl": "Zakrywają go chmury",
           "label_fi": "Pilvet peittävät sen",
           "label_sk": "Zakrývajú to mraky",
-          "label_da": "Skyer dækker det"
+          "label_da": "Skyer dækker det",
+          "label_hi": "बादल इसे ढक लेते हैं",
+          "label_ru": "Облака покрывают это",
+          "label_pt": "Nuvens cobrem isso"
         },
         {
           "id": "spin",
@@ -254,9 +290,15 @@
           "label_pl": "Obraca się szybciej",
           "label_fi": "Se pyörii nopeammin",
           "label_sk": "Točí sa rýchlejšie",
-          "label_da": "Den snurrer hurtigere"
+          "label_da": "Den snurrer hurtigere",
+          "label_hi": "यह तेजी से घूमता है",
+          "label_ru": "Он вращается быстрее",
+          "label_pt": "Ele gira mais depressa"
         }
-      ]
+      ],
+      "question_hi": "चंद्रमा का आकार क्यों बदलता प्रतीत होता है?",
+      "question_ru": "Почему Луна меняет форму?",
+      "question_pt": "Porque é que a Lua parece mudar de forma?"
     },
     {
       "id": "tides",
@@ -289,7 +331,10 @@
           "label_pl": "Pływy oceaniczne",
           "label_fi": "Valtameren vuorovesi",
           "label_sk": "Oceánske prílivy",
-          "label_da": "Hav tidevand"
+          "label_da": "Hav tidevand",
+          "label_hi": "समुद्री ज्वार",
+          "label_ru": "Океанские приливы",
+          "label_pt": "Marés oceânicas"
         },
         {
           "id": "rain",
@@ -305,7 +350,10 @@
           "label_pl": "Deszcz",
           "label_fi": "Sade",
           "label_sk": "Dážď",
-          "label_da": "Regn"
+          "label_da": "Regn",
+          "label_hi": "बारिश",
+          "label_ru": "Дождь",
+          "label_pt": "Chuva"
         },
         {
           "id": "wind",
@@ -321,9 +369,17 @@
           "label_pl": "Wiatr",
           "label_fi": "Tuuli",
           "label_sk": "Vietor",
-          "label_da": "Vind"
+          "label_da": "Vind",
+          "label_hi": "हवा",
+          "label_ru": "Ветер",
+          "label_pt": "Vento"
         }
-      ]
+      ],
+      "question_hi": "चंद्रमा पृथ्वी पर क्या बनाने में मदद करता है?",
+      "question_ru": "Что Луна помогает создавать на Земле?",
+      "question_pt": "O que é que a Lua ajuda a criar na Terra?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

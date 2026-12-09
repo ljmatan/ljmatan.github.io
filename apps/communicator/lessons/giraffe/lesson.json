@@ -7,15 +7,18 @@
   "title_de": "Giraffen",
   "title_it": "Giraffe",
   "title_fr": "Girafes",
-  "title_es": "jirafas",
+  "title_es": "Jirafas",
   "title_hr": "Žirafe",
   "title_bs": "Žirafe",
   "title_sr": "Žirafe",
   "title_cs": "Žirafy",
   "title_pl": "Żyrafy",
-  "title_fi": "kirahvit",
+  "title_fi": "Kirahvit",
   "title_sk": "Žirafy",
   "title_da": "Giraffer",
+  "title_hi": "जिराफ",
+  "title_ru": "Жирафы",
+  "title_pt": "Girafas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम जिराफ के बारे में जानने जा रहे हैं। जिराफ़ ज़मीन पर सबसे ऊँचे जानवर हैं। अपनी लंबी गर्दन, पैटर्न वाले कोट और कोमल आंखों के साथ, वे दुनिया में सबसे ज्यादा पहचाने जाने वाले जानवरों में से एक हैं।",
+      "script_ru": "Сегодня мы познакомимся с жирафами. Жирафы — самые высокие животные на суше. Благодаря своей длинной шее, узорчатой ​​шерсти и нежным глазам они являются одними из самых узнаваемых животных в мире.",
+      "script_pt": "Hoje vamos aprender sobre as girafas. As girafas são os animais mais altos da terra. Com pescoços compridos, pelagem estampada e olhos gentis, são um dos animais mais reconhecidos do mundo."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "जिराफ अफ्रीका में, खुले सवाना और हल्के जंगलों में रहते हैं। वे ढीले समूहों में यात्रा करते हैं और दिन का अधिकांश समय ऊँचे पेड़ों, विशेषकर बबूल की पत्तियाँ खाकर बिताते हैं। उनकी ऊंचाई उन्हें उस भोजन तक पहुंचने में मदद करती है जो अन्य जानवर नहीं कर सकते।",
+      "script_ru": "Жирафы живут в Африке, в открытых саваннах и светлых лесах. Они путешествуют разрозненными группами и проводят большую часть дня, поедая листья с высоких деревьев, особенно акации. Их рост позволяет им добираться до еды, чего не могут другие животные.",
+      "script_pt": "As girafas vivem em África, em savanas abertas e em florestas límpidas. Viajam em grupos soltos e passam grande parte do dia a comer folhas de árvores altas, especialmente acácias. A sua altura permite-lhes atingir alimentos que outros animais não conseguem."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "जिराफ़ की गर्दन दो मीटर लंबी हो सकती है, फिर भी उसकी गर्दन की हड्डियों की संख्या आपकी जितनी ही होती है। इसकी लंबी जीभ कांटेदार शाखाओं से पत्तियां खींच सकती है, और इसके सिर पर छोटे सींगों को ओस्सिकोन कहा जाता है। प्रत्येक जिराफ़ के धब्बे का पैटर्न फिंगरप्रिंट की तरह अलग होता है।",
+      "script_ru": "Шея жирафа может достигать двух метров в длину, но у нее такое же количество шейных костей, как и у вас. Его длинный язык может срывать листья с колючих ветвей, а маленькие рожки на голове называются оссиконами. Рисунок пятен у каждого жирафа различен, как отпечатки пальцев.",
+      "script_pt": "O pescoço de uma girafa pode ter dois metros de comprimento, mas tem o mesmo número de ossos do pescoço que tu. A sua longa língua pode arrancar folhas de ramos espinhosos, e os pequenos chifres na sua cabeça são chamados de ossicones. O padrão de manchas de cada girafa é diferente, como uma impressão digital."
     },
     {
       "id": "family",
       "script_en": "Baby giraffes are called calves. A newborn calf is already almost two metres tall and can stand within an hour. Its mother keeps it close and protects it, while other females in the herd often help watch over the young.",
-      "script_de": "Babygiraffen werden Kälber genannt. Ein neugeborenes Kalb ist bereits fast zwei Meter groß und kann innerhalb einer Stunde stehen. Seine Mutter hält es in der Nähe und beschützt es, während andere Weibchen in der Herde oft dabei helfen, auf die Jungen aufzupassen.",
-      "script_it": "Le giraffe dei cuccioli sono chiamate vitelli. Un vitello appena nato è già alto quasi due metri e può stare in piedi entro un'ora. La madre lo tiene vicino e lo protegge, mentre le altre femmine del branco spesso aiutano a vegliare sui piccoli.",
-      "script_fr": "Les bébés girafes sont appelés veaux. Un veau nouveau-né mesure déjà près de deux mètres et peut se tenir debout en une heure. Sa mère le garde près de lui et le protège, tandis que d'autres femelles du troupeau aident souvent à surveiller les petits.",
-      "script_es": "Las crías de jirafa se llaman crías. Un ternero recién nacido mide ya casi dos metros y puede mantenerse en pie en una hora. Su madre lo mantiene cerca y lo protege, mientras que otras hembras de la manada a menudo ayudan a cuidar a las crías.",
-      "script_hr": "Mladunci žirafe nazivaju se teladi. Novorođeno tele već je visoko gotovo dva metra i može stajati za sat vremena. Majka ga drži blizu i štiti, dok druge ženke u krdu često pomažu u čuvanju mladih.",
-      "script_bs": "Bebe žirafe se zovu telad. Novorođeno tele već je visoko skoro dva metra i može stajati za sat vremena. Majka ga drži blizu i štiti, dok druge ženke u stadu često pomažu u čuvanju mladih.",
-      "script_sr": "Bebe žirafe se zovu telad. Novorođeno tele je već skoro dva metra visoko i može da stoji za sat vremena. Majka ga drži blizu i štiti, dok druge ženke u stadu često pomažu u čuvanju mladih.",
-      "script_cs": "Mláďata žiraf se nazývají telata. Novorozené mládě má už skoro dva metry a do hodiny se postaví. Jeho matka ho drží blízko a chrání, zatímco ostatní samice ve stádě často pomáhají hlídat mláďata.",
-      "script_pl": "Młode żyrafy nazywane są cielętami. Nowonarodzone cielę ma już prawie dwa metry wzrostu i może stać w ciągu godziny. Matka trzyma go blisko i chroni, podczas gdy inne samice w stadzie często pomagają opiekować się młodymi.",
-      "script_fi": "Kirahvin poikasia kutsutaan vasikoiksi. Vastasyntynyt vasikka on jo lähes kaksi metriä pitkä ja pystyy seisomaan tunnin sisällä. Sen emo pitää sen lähellä ja suojelee sitä, kun taas lauman muut naaraat auttavat usein valvomaan poikasia.",
-      "script_sk": "Mláďatá žirafy sa nazývajú teľatá. Novonarodené teliatko má už takmer dva metre a do hodiny dokáže stáť. Jeho matka ho drží blízko a chráni, zatiaľ čo ostatné samice v stáde často pomáhajú strážiť mláďatá.",
-      "script_da": "Babygiraffer kaldes kalve. En nyfødt kalv er allerede næsten to meter høj og kan stå inden for en time. Dens mor holder den tæt og beskytter den, mens andre hunner i flokken ofte hjælper med at passe på ungerne.",
+      "script_de": "Giraffenbabys heißen Giraffenkälber. Ein neugeborenes Kalb ist bereits fast zwei Meter groß und kann innerhalb einer Stunde stehen. Seine Mutter hält es in der Nähe und beschützt es, während andere Weibchen in der Herde oft dabei helfen, auf die Jungen aufzupassen.",
+      "script_it": "I piccoli di giraffa si chiamano giraffini. Un vitello appena nato è già alto quasi due metri e può stare in piedi entro un'ora. La madre lo tiene vicino e lo protegge, mentre le altre femmine del branco spesso aiutano a vegliare sui piccoli.",
+      "script_fr": "Les bébés girafes s'appellent des girafons. Un veau nouveau-né mesure déjà près de deux mètres et peut se tenir debout en une heure. Sa mère le garde près de lui et le protège, tandis que d'autres femelles du troupeau aident souvent à surveiller les petits.",
+      "script_es": "Las crías de jirafa se llaman jirafitas. Un ternero recién nacido mide ya casi dos metros y puede mantenerse en pie en una hora. Su madre lo mantiene cerca y lo protege, mientras que otras hembras de la manada a menudo ayudan a cuidar a las crías.",
+      "script_hr": "Mladunci žirafe zovu se žirafice. Novorođeno tele već je visoko gotovo dva metra i može stajati u roku od jednog sata. Majka ga drži blizu i štiti, dok druge ženke u krdu često pomažu u čuvanju mladih.",
+      "script_bs": "Mladunci žirafe zovu se žirafice. Novorođeno tele je već visoko skoro dva metra i može stajati u roku od jednog sata. Majka ga drži blizu i štiti, dok druge ženke u krdu često pomažu u čuvanju mladih.",
+      "script_sr": "Mladunci žirafe zovu se žirafice. Novorođeno tele je već visoko skoro dva metra i može stajati u roku od jednog sata. Majka ga drži blizu i štiti, dok druge ženke u krdu često pomažu u čuvanju mladih.",
+      "script_cs": "Mláďata žiraf se nazývají žirafata. Novorozené mládě má už skoro dva metry a do hodiny se postaví. Jeho matka ho drží blízko a chrání, zatímco ostatní samice ve stádě často pomáhají hlídat mláďata.",
+      "script_pl": "Młode żyrafy nazywane są żyrafiątkami. Nowonarodzone cielę ma już prawie dwa metry wzrostu i może stać w ciągu godziny. Matka trzyma go blisko i chroni, podczas gdy inne samice w stadzie często pomagają opiekować się młodymi.",
+      "script_fi": "Kirahvinpoikasia kutsutaan kirahvinvasoiksi. Vastasyntynyt vasikka on jo lähes kaksi metriä pitkä ja pystyy seisomaan tunnin sisällä. Sen emo pitää sen lähellä ja suojelee sitä, kun taas lauman muut naaraat auttavat usein valvomaan poikasia.",
+      "script_sk": "Mláďatá žiráf sa nazývajú žirafiatka. Novonarodené teliatko má už takmer dva metre a do hodiny dokáže stáť. Jeho matka ho drží blízko a chráni, zatiaľ čo ostatné samice v stáde často pomáhajú strážiť mláďatá.",
+      "script_da": "En girafbaby kaldes en girafunge. En nyfødt kalv er allerede næsten to meter høj og kan stå inden for en time. Dens mor holder den tæt og beskytter den, mens andre hunner i flokken ofte hjælper med at passe på ungerne.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "जिराफ़ के बच्चों को जिराफ़ का शावक कहा जाता है। एक नवजात बछड़ा पहले से ही लगभग दो मीटर लंबा होता है और एक घंटे के भीतर खड़ा हो सकता है। इसकी माँ इसे अपने पास रखती है और इसकी रक्षा करती है, जबकि झुंड की अन्य मादाएँ अक्सर बच्चों की देखभाल करने में मदद करती हैं।",
+      "script_ru": "Детёнышей жирафа называют жирафятами. Новорожденный теленок уже имеет рост почти два метра и может стоять на ногах уже через час. Мать держит его рядом и защищает, а другие самки стада часто помогают присматривать за детенышами.",
+      "script_pt": "As crias de girafa chamam-se girafinhas. Um vitelo recém-nascido já tem quase dois metros de altura e consegue manter-se de pé no espaço de uma hora. A sua mãe mantém-no por perto e protege-o, enquanto outras fêmeas do rebanho ajudam frequentemente a cuidar das crias."
     },
     {
       "id": "life_today",
-      "script_en": "Today giraffes face losing their homes as grasslands are turned into farms. People are working to protect the places where they live. Seeing a herd of giraffes move slowly across the savanna is one of the most beautiful sights in nature.",
-      "script_de": "Heutzutage droht den Giraffen der Verlust ihres Zuhauses, da Grasland in Farmen umgewandelt wird. Die Menschen arbeiten daran, die Orte, an denen sie leben, zu schützen. Eine Herde Giraffen dabei zu beobachten, wie sie sich langsam durch die Savanne bewegt, ist einer der schönsten Anblicke in der Natur.",
-      "script_it": "Oggi le giraffe rischiano di perdere le loro case poiché le praterie vengono trasformate in fattorie. Le persone stanno lavorando per proteggere i luoghi in cui vivono. Vedere un branco di giraffe muoversi lentamente attraverso la savana è uno degli spettacoli più belli della natura.",
-      "script_fr": "Aujourd’hui, les girafes risquent de perdre leur foyer à mesure que les prairies sont transformées en fermes. Les gens travaillent pour protéger les endroits où ils vivent. Voir un troupeau de girafes se déplacer lentement à travers la savane est l'un des plus beaux spectacles de la nature.",
-      "script_es": "Hoy en día, las jirafas se enfrentan a la pérdida de sus hogares a medida que los pastizales se convierten en granjas. La gente está trabajando para proteger los lugares donde viven. Ver una manada de jirafas moverse lentamente por la sabana es uno de los espectáculos más bellos de la naturaleza.",
-      "script_hr": "Danas se žirafe suočavaju s gubitkom svojih domova jer se travnjaci pretvaraju u farme. Ljudi rade na zaštiti mjesta u kojima žive. Vidjeti krdo žirafa kako se polako kreću savanom jedan je od najljepših prizora u prirodi.",
-      "script_bs": "Danas se žirafe suočavaju s gubitkom svojih domova jer se pašnjaci pretvaraju u farme. Ljudi rade na zaštiti mjesta u kojima žive. Vidjeti krdo žirafa kako se polako kreće kroz savanu jedan je od najljepših prizora u prirodi.",
-      "script_sr": "Danas se žirafe suočavaju sa gubitkom svojih domova jer se pašnjaci pretvaraju u farme. Ljudi rade na zaštiti mesta u kojima žive. Videti krdo žirafa kako se polako kreće kroz savanu jedan je od najlepših prizora u prirodi.",
-      "script_cs": "Dnes žirafy čelí ztrátě svých domovů, protože pastviny se mění na farmy. Lidé pracují na ochraně míst, kde žijí. Vidět stádo žiraf pomalu se pohybovat po savaně je jednou z nejkrásnějších památek v přírodě.",
-      "script_pl": "Dziś żyrafom grozi utrata domów, gdy łąki zamieniają się w farmy. Ludzie pracują, aby chronić miejsca, w których żyją. Widok stada żyraf poruszających się powoli po sawannie to jeden z najpiękniejszych widoków w przyrodzie.",
-      "script_fi": "Nykyään kirahvit joutuvat menettämään kotinsa, kun niityt muutetaan maatiloiksi. Ihmiset työskentelevät suojellakseen paikkoja, joissa he asuvat. Kirahvilauma liikkuu hitaasti savannilla on yksi luonnon kauneimmista nähtävyyksistä.",
-      "script_sk": "Dnes žirafy čelia tomu, že prídu o svoje domovy, pretože pasienky sa menia na farmy. Ľudia pracujú na ochrane miest, kde žijú. Vidieť, ako sa stádo žiráf pomaly presúva po savane, je jedným z najkrajších pohľadov v prírode.",
-      "script_da": "I dag risikerer giraffer at miste deres hjem, da græsarealer forvandles til gårde. Folk arbejder på at beskytte de steder, hvor de bor. At se en flok giraffer bevæge sig langsomt hen over savannen er en af ​​de smukkeste seværdigheder i naturen.",
+      "script_en": "Today giraffes face losing their homes as grasslands are turned into farms. People are working to protect the places where they live. Seeing a herd of giraffes move slowly across the savanna is one of the most beautiful sights in nature. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heutzutage droht den Giraffen der Verlust ihres Zuhauses, da Grasland in Farmen umgewandelt wird. Die Menschen arbeiten daran, die Orte, an denen sie leben, zu schützen. Eine Herde Giraffen dabei zu beobachten, wie sie sich langsam durch die Savanne bewegt, ist einer der schönsten Anblicke in der Natur. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi le giraffe rischiano di perdere le loro case poiché le praterie vengono trasformate in fattorie. Le persone stanno lavorando per proteggere i luoghi in cui vivono. Vedere un branco di giraffe muoversi lentamente attraverso la savana è uno degli spettacoli più belli della natura. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les girafes risquent de perdre leur foyer à mesure que les prairies sont transformées en fermes. Les gens travaillent pour protéger les endroits où ils vivent. Voir un troupeau de girafes se déplacer lentement à travers la savane est l'un des plus beaux spectacles de la nature. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, las jirafas se enfrentan a la pérdida de sus hogares a medida que los pastizales se convierten en granjas. La gente está trabajando para proteger los lugares donde viven. Ver una manada de jirafas moverse lentamente por la sabana es uno de los espectáculos más bellos de la naturaleza. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas se žirafe suočavaju s gubitkom svojih domova jer se travnjaci pretvaraju u farme. Ljudi rade na zaštiti mjesta u kojima žive. Vidjeti krdo žirafa kako se polako kreću savanom jedan je od najljepših prizora u prirodi. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas se žirafe suočavaju s gubitkom svojih domova jer se pašnjaci pretvaraju u farme. Ljudi rade na zaštiti mjesta u kojima žive. Vidjeti krdo žirafa kako se polako kreće kroz savanu jedan je od najljepših prizora u prirodi. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas se žirafe suočavaju sa gubitkom svojih domova jer se pašnjaci pretvaraju u farme. Ljudi rade na zaštiti mesta u kojima žive. Videti krdo žirafa kako se polako kreće kroz savanu jedan je od najlepših prizora u prirodi. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes žirafy čelí ztrátě svých domovů, protože pastviny se mění na farmy. Lidé pracují na ochraně míst, kde žijí. Vidět stádo žiraf pomalu se pohybovat po savaně je jednou z nejkrásnějších památek v přírodě. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Dziś żyrafom grozi utrata domów, gdy łąki zamieniają się w farmy. Ludzie pracują, aby chronić miejsca, w których żyją. Widok stada żyraf poruszających się powoli po sawannie to jeden z najpiękniejszych widoków w przyrodzie. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään kirahvit joutuvat menettämään kotinsa, kun niityt muutetaan maatiloiksi. Ihmiset työskentelevät suojellakseen paikkoja, joissa he asuvat. Kirahvilauma liikkuu hitaasti savannilla on yksi luonnon kauneimmista nähtävyyksistä. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes žirafy čelia tomu, že prídu o svoje domovy, pretože pasienky sa menia na farmy. Ľudia pracujú na ochrane miest, kde žijú. Vidieť, ako sa stádo žiráf pomaly presúva po savane, je jedným z najkrajších pohľadov v prírode. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag risikerer giraffer at miste deres hjem, da græsarealer forvandles til gårde. Folk arbejder på at beskytte de steder, hvor de bor. At se en flok giraffer bevæge sig langsomt hen over savannen er en af ​​de smukkeste seværdigheder i naturen. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज जिराफ़ों को अपने घर खोने का सामना करना पड़ रहा है क्योंकि घास के मैदान खेतों में बदल गए हैं। लोग उन स्थानों की सुरक्षा के लिए काम कर रहे हैं जहां वे रहते हैं। जिराफों के झुंड को सवाना में धीरे-धीरे चलते हुए देखना प्रकृति के सबसे खूबसूरत दृश्यों में से एक है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня жирафам грозит потеря своих домов, поскольку луга превращаются в фермы. Люди работают, чтобы защитить места, где они живут. Видеть, как стадо жирафов медленно движется по саванне, — одно из самых красивых зрелищ в природе. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, as girafas enfrentam a perda das suas casas à medida que as pastagens são transformadas em quintas. As pessoas estão a trabalhar para proteger os locais onde vivem. Ver uma manada de girafas a mover-se lentamente pela savana é uma das mais belas paisagens da natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Jest najwyższym zwierzęciem lądowym",
           "label_fi": "Se on korkein maaeläin",
           "label_sk": "Je to najvyššie suchozemské zviera",
-          "label_da": "Det er det højeste landdyr"
+          "label_da": "Det er det højeste landdyr",
+          "label_hi": "यह ज़मीन पर रहने वाला सबसे ऊँचा जानवर है",
+          "label_ru": "Это самое высокое наземное животное",
+          "label_pt": "É o animal terrestre mais alto"
         },
         {
           "id": "fastest",
@@ -171,7 +192,10 @@
           "label_pl": "Jest najszybszym zwierzęciem lądowym",
           "label_fi": "Se on nopein maaeläin",
           "label_sk": "Je to najrýchlejšie suchozemské zviera",
-          "label_da": "Det er det hurtigste landdyr"
+          "label_da": "Det er det hurtigste landdyr",
+          "label_hi": "यह ज़मीन पर सबसे तेज़ चलने वाला जानवर है",
+          "label_ru": "Это самое быстрое наземное животное",
+          "label_pt": "É o animal terrestre mais rápido"
         },
         {
           "id": "smallest",
@@ -187,9 +211,15 @@
           "label_pl": "To najmniejsze zwierzę lądowe",
           "label_fi": "Se on pienin maaeläin",
           "label_sk": "Je to najmenšie suchozemské zviera",
-          "label_da": "Det er det mindste landdyr"
+          "label_da": "Det er det mindste landdyr",
+          "label_hi": "यह ज़मीन पर रहने वाला सबसे छोटा जानवर है",
+          "label_ru": "Это самое маленькое наземное животное",
+          "label_pt": "É o mais pequeno animal terrestre"
         }
-      ]
+      ],
+      "question_hi": "ज़मीनी जानवरों में जिराफ़ को क्या खास बनाता है?",
+      "question_ru": "Что делает жирафа особенным среди наземных животных?",
+      "question_pt": "O que torna a girafa especial entre os animais terrestres?"
     },
     {
       "id": "home",
@@ -222,7 +252,10 @@
           "label_pl": "Afryka",
           "label_fi": "Afrikka",
           "label_sk": "Afriky",
-          "label_da": "Afrika"
+          "label_da": "Afrika",
+          "label_hi": "अफ़्रीका",
+          "label_ru": "Африка",
+          "label_pt": "África"
         },
         {
           "id": "asia",
@@ -238,7 +271,10 @@
           "label_pl": "Azja",
           "label_fi": "Aasia",
           "label_sk": "Ázie",
-          "label_da": "Asien"
+          "label_da": "Asien",
+          "label_hi": "एशिया",
+          "label_ru": "Азия",
+          "label_pt": "Ásia"
         },
         {
           "id": "australia",
@@ -254,9 +290,15 @@
           "label_pl": "Australia",
           "label_fi": "Australia",
           "label_sk": "Austrália",
-          "label_da": "Australien"
+          "label_da": "Australien",
+          "label_hi": "ऑस्ट्रेलिया",
+          "label_ru": "Австралия",
+          "label_pt": "Austrália"
         }
-      ]
+      ],
+      "question_hi": "जिराफ किस महाद्वीप के जंगल में रहते हैं?",
+      "question_ru": "На каком континенте живут жирафы в дикой природе?",
+      "question_pt": "Em que continente vivem as girafas em estado selvagem?"
     },
     {
       "id": "baby",
@@ -266,9 +308,9 @@
       "question_it": "Come si chiama un cucciolo di giraffa?",
       "question_fr": "Comment s’appelle un bébé girafe ?",
       "question_es": "¿Cómo se llama una jirafa bebé?",
-      "question_hr": "Kako se zove beba žirafa?",
-      "question_bs": "Kako se zove beba žirafe?",
-      "question_sr": "Kako se zove beba žirafe?",
+      "question_hr": "Kako se zove mladunče žirafe?",
+      "question_bs": "Kako se zove mladunče žirafe?",
+      "question_sr": "Kako se zove mladunče žirafe?",
       "question_cs": "Jak se jmenuje žirafí mládě?",
       "question_pl": "Jak nazywa się mała żyrafa?",
       "question_fi": "Mikä on kirahvivauvan nimi?",
@@ -281,15 +323,18 @@
           "label_de": "Ein Kalb",
           "label_it": "Un vitello",
           "label_fr": "Un veau",
-          "label_es": "un ternero",
-          "label_hr": "tele",
-          "label_bs": "tele",
-          "label_sr": "tele",
+          "label_es": "Un ternero",
+          "label_hr": "Tele",
+          "label_bs": "Tele",
+          "label_sr": "Tele",
           "label_cs": "Tele",
           "label_pl": "Cielę",
           "label_fi": "Vasikka",
           "label_sk": "Telíčko",
-          "label_da": "En kalv"
+          "label_da": "En kalv",
+          "label_hi": "बछड़ा",
+          "label_ru": "Телёнок",
+          "label_pt": "Um bezerro"
         },
         {
           "id": "cub",
@@ -305,7 +350,10 @@
           "label_pl": "Młode",
           "label_fi": "Pentu",
           "label_sk": "Mláďa",
-          "label_da": "En unge"
+          "label_da": "En unge",
+          "label_hi": "एक शावक",
+          "label_ru": "детеныш",
+          "label_pt": "Um filhote"
         },
         {
           "id": "chick",
@@ -313,17 +361,25 @@
           "label_de": "Ein Küken",
           "label_it": "Un pulcino",
           "label_fr": "Un poussin",
-          "label_es": "un pollito",
-          "label_hr": "pilić",
-          "label_bs": "pile",
-          "label_sr": "pile",
+          "label_es": "Un pollito",
+          "label_hr": "Pile",
+          "label_bs": "Pile",
+          "label_sr": "Pile",
           "label_cs": "Kuřátko",
-          "label_pl": "Laska",
-          "label_fi": "Tyttö",
-          "label_sk": "kuriatko",
-          "label_da": "En kylling"
+          "label_pl": "Pisklę",
+          "label_fi": "Tipu",
+          "label_sk": "Kuriatko",
+          "label_da": "En kylling",
+          "label_hi": "एक चूजा",
+          "label_ru": "Цыплёнок",
+          "label_pt": "Um pintinho"
         }
-      ]
+      ],
+      "question_hi": "जिराफ़ के बच्चे को क्या कहा जाता है?",
+      "question_ru": "Как зовут детеныша жирафа?",
+      "question_pt": "Como se chama uma girafa bebé?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

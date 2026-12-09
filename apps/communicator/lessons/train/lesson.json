@@ -16,6 +16,9 @@
   "title_fi": "Junat",
   "title_sk": "Vlaky",
   "title_da": "Tog",
+  "title_hi": "ट्रेनें",
+  "title_ru": "Поезда",
+  "title_pt": "Trens",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम ट्रेनों के बारे में जानने जा रहे हैं। रेलगाड़ी धातु की पटरियों पर खींची जाने वाली गाड़ियों का एक समूह है। रेलगाड़ियाँ एक ही समय में कई लोगों या भारी सामान को ले जा सकती हैं।",
+      "script_ru": "Сегодня мы будем изучать поезда. Поезд – это группа вагонов, тянущихся по металлическим рельсам. Поезда могут перевозить одновременно много людей или тяжелые грузы.",
+      "script_pt": "Hoje vamos aprender sobre os comboios. Um comboio é um grupo de vagões puxados por carris de metal. Os comboios podem transportar muitas pessoas ou mercadorias pesadas ao mesmo tempo."
     },
     {
       "id": "history",
@@ -57,7 +63,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "पहली रेलगाड़ियाँ भाप इंजन से चलती थीं। उन्होंने लंबी दूरी की त्वरित यात्रा को संभव बनाकर दुनिया को बदल दिया। बाद में, कई भाप इंजनों की जगह डीजल और इलेक्ट्रिक ट्रेनों ने ले ली।",
+      "script_ru": "Первые поезда приводились в движение паровыми двигателями. Они изменили мир, дав возможность быстро путешествовать на большие расстояния. Позже дизельные и электропоезда заменили многие паровые машины.",
+      "script_pt": "Os primeiros comboios eram movidos por motores a vapor. Mudaram o mundo ao tornar possível viajar longas distâncias rapidamente. Mais tarde, os comboios a diesel e elétricos substituíram muitas locomotivas a vapor."
     },
     {
       "id": "parts",
@@ -78,7 +87,10 @@
         "parts.webp",
         "parts_2.webp",
         "parts_3.webp"
-      ]
+      ],
+      "script_hi": "एक ट्रेन दो स्टील पटरियों पर चलती है। इसके पहियों को ट्रैक पर बने रहने के लिए आकार दिया गया है, और सिग्नल ड्राइवर को बताते हैं कि कब जाना सुरक्षित है। आगे का इंजन गाड़ियों को अपने पीछे खींचता है।",
+      "script_ru": "Поезд движется по двум стальным рельсам. Его колеса имеют такую ​​форму, чтобы оставаться на трассе, а сигналы сообщают водителю, когда можно безопасно двигаться. Паровоз спереди тянет за собой вагоны.",
+      "script_pt": "Um comboio corre sobre dois carris de aço. As suas rodas são moldadas para permanecerem na pista e os sinais informam o condutor quando é seguro seguir. O motor da frente puxa os vagões atrás dele."
     },
     {
       "id": "types",
@@ -99,7 +111,10 @@
         "types.webp",
         "types_2.webp",
         "types_3.webp"
-      ]
+      ],
+      "script_hi": "रेलगाड़ियाँ कई प्रकार की होती हैं। कुछ शहरों के बीच यात्रियों को ले जाते हैं, कुछ कोयला या कंटेनर ले जाते हैं, और कुछ बड़े शहरों में भूमिगत होकर दौड़ते हैं। हाई-स्पीड ट्रेनें कई कारों की तुलना में तेज़ यात्रा कर सकती हैं।",
+      "script_ru": "Есть много видов поездов. Некоторые перевозят пассажиров между городами, некоторые перевозят уголь или контейнеры, а некоторые работают под землей в больших городах. Высокоскоростные поезда могут двигаться быстрее, чем многие автомобили.",
+      "script_pt": "Existem muitos tipos de comboios. Alguns transportam passageiros entre cidades, outros transportam carvão ou contentores e outros operam no subsolo nas grandes cidades. Os comboios de alta velocidade podem viajar mais depressa do que muitos automóveis."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज रेलगाड़ियाँ कारों जितनी जगह या ईंधन का उपयोग किए बिना लोगों को स्थानांतरित करने का एक महत्वपूर्ण तरीका है। मेट्रो प्रणालियाँ शहरों को सांस लेने में मदद करती हैं, और लंबी दूरी की ट्रेनें देशों को जोड़ती हैं। इंजीनियर ट्रेनों को और भी तेज और शांत बना रहे हैं।",
+      "script_ru": "Сегодня поезда являются важным способом передвижения людей, не требуя при этом столько места и топлива, сколько автомобили. Системы метро помогают городам дышать, а поезда дальнего следования соединяют страны. Инженеры делают поезда еще быстрее и тише.",
+      "script_pt": "Hoje, os comboios são uma forma importante de transportar pessoas sem utilizar tanto espaço ou combustível como os automóveis. Os sistemas de metro ajudam as cidades a respirar e os comboios de longo curso ligam os países. Os engenheiros estão a tornar os comboios ainda mais rápidos e silenciosos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Na metalowych szynach",
           "label_fi": "Metallikiskoilla",
           "label_sk": "Na kovových koľajniciach",
-          "label_da": "På metalskinner"
+          "label_da": "På metalskinner",
+          "label_hi": "धातु की पटरियों पर",
+          "label_ru": "На металлических рельсах",
+          "label_pt": "Em carris de metal"
         },
         {
           "id": "road",
@@ -171,7 +192,10 @@
           "label_pl": "Na zwykłych drogach",
           "label_fi": "Tavallisilla teillä",
           "label_sk": "Na bežných cestách",
-          "label_da": "På almindelige veje"
+          "label_da": "På almindelige veje",
+          "label_hi": "सामान्य सड़कों पर",
+          "label_ru": "По обычным дорогам",
+          "label_pt": "Em estradas comuns"
         },
         {
           "id": "water",
@@ -187,9 +211,15 @@
           "label_pl": "Na wodzie",
           "label_fi": "Veden päällä",
           "label_sk": "Na vode",
-          "label_da": "På vandet"
+          "label_da": "På vandet",
+          "label_hi": "पानी पर",
+          "label_ru": "На воде",
+          "label_pt": "Na água"
         }
-      ]
+      ],
+      "question_hi": "रेलगाड़ियाँ कहाँ चलती हैं?",
+      "question_ru": "Где ходят поезда?",
+      "question_pt": "Onde circulam os comboios?"
     },
     {
       "id": "engine",
@@ -222,7 +252,10 @@
           "label_pl": "Lokomotywa",
           "label_fi": "Veturi",
           "label_sk": "Lokomotíva",
-          "label_da": "Lokomotivet"
+          "label_da": "Lokomotivet",
+          "label_hi": "लोकोमोटिव",
+          "label_ru": "Локомотив",
+          "label_pt": "A locomotiva"
         },
         {
           "id": "carriage",
@@ -238,7 +271,10 @@
           "label_pl": "Powóz",
           "label_fi": "Vaunu",
           "label_sk": "Kočiar",
-          "label_da": "Vognen"
+          "label_da": "Vognen",
+          "label_hi": "गाड़ी",
+          "label_ru": "Карета",
+          "label_pt": "A carruagem"
         },
         {
           "id": "platform",
@@ -254,9 +290,15 @@
           "label_pl": "Platforma",
           "label_fi": "Alusta",
           "label_sk": "Platforma",
-          "label_da": "Platformen"
+          "label_da": "Platformen",
+          "label_hi": "प्लेटफ़ॉर्म",
+          "label_ru": "Платформа",
+          "label_pt": "A plataforma"
         }
-      ]
+      ],
+      "question_hi": "रेलगाड़ी के अगले भाग को क्या कहते हैं?",
+      "question_ru": "Как называется передняя часть поезда?",
+      "question_pt": "Como se designa a parte frontal de um comboio?"
     },
     {
       "id": "fast",
@@ -289,7 +331,10 @@
           "label_pl": "Pociągi dużych prędkości",
           "label_fi": "Suurnopeusjunat",
           "label_sk": "Vysokorýchlostné vlaky",
-          "label_da": "Højhastighedstog"
+          "label_da": "Højhastighedstog",
+          "label_hi": "हाई-स्पीड ट्रेनें",
+          "label_ru": "Высокоскоростные поезда",
+          "label_pt": "Comboios de alta velocidade"
         },
         {
           "id": "steam",
@@ -305,7 +350,10 @@
           "label_pl": "Pociągi parowe",
           "label_fi": "Höyryjunat",
           "label_sk": "Parné vlaky",
-          "label_da": "Damptog"
+          "label_da": "Damptog",
+          "label_hi": "भाप चलित ट्रेन",
+          "label_ru": "Паровозы",
+          "label_pt": "Comboios a vapor"
         },
         {
           "id": "freight",
@@ -321,9 +369,17 @@
           "label_pl": "Pociągi towarowe",
           "label_fi": "Tavarajunat",
           "label_sk": "Nákladné vlaky",
-          "label_da": "Godstog"
+          "label_da": "Godstog",
+          "label_hi": "माल गाडियां",
+          "label_ru": "Грузовые поезда",
+          "label_pt": "Comboios de carga"
         }
-      ]
+      ],
+      "question_hi": "कौन सी ट्रेनें विशेष रूप से तेज़ हैं?",
+      "question_ru": "Какие поезда особенно быстрые?",
+      "question_pt": "Que comboios são especialmente rápidos?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

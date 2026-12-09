@@ -7,15 +7,18 @@
   "title_de": "Bären",
   "title_it": "Orsi",
   "title_fr": "Ours",
-  "title_es": "osos",
+  "title_es": "Osos",
   "title_hr": "Medvjedi",
   "title_bs": "Medvjedi",
   "title_sr": "Medvedi",
-  "title_cs": "medvědi",
+  "title_cs": "Medvědi",
   "title_pl": "Niedźwiedzie",
   "title_fi": "Karhuja",
-  "title_sk": "medvede",
+  "title_sk": "Medvede",
   "title_da": "Bjørne",
+  "title_hi": "भालू",
+  "title_ru": "Медведи",
+  "title_pt": "Ursos",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम भालू के बारे में जानने जा रहे हैं। भालू मोटे फर और मजबूत पंजे वाले बड़े, शक्तिशाली स्तनधारी हैं। भालू आठ प्रकार के होते हैं, और वे जंगलों, पहाड़ों और यहाँ तक कि आर्कटिक की जमी हुई बर्फ पर भी रहते हैं।",
+      "script_ru": "Сегодня мы будем изучать медведей. Медведи — крупные, мощные млекопитающие с густым мехом и сильными когтями. Существует восемь видов медведей, и они обитают в лесах, горах и даже на замерзшем арктическом льду.",
+      "script_pt": "Hoje vamos aprender sobre os ursos. Os ursos são mamíferos grandes e poderosos, com pêlo grosso e garras fortes. Existem oito tipos de ursos e vivem em florestas, montanhas e até no gelo gelado do Ártico."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "भालू उत्तरी दुनिया के कई हिस्सों में रहते हैं, उत्तरी अमेरिका और यूरोप से लेकर एशिया और एंडीज़ पहाड़ों तक। वे जंगलों, पहाड़ों और टुंड्रा में अपना घर बनाते हैं। ठंडे स्थानों में, भालू खुदाई कर सकता है या एक मांद ढूंढ सकता है जहां वह सर्दियों में आराम कर सके।",
+      "script_ru": "Медведи обитают во многих частях северного мира, от Северной Америки и Европы до Азии и Анд. Они строят свои дома в лесах, горах и тундре. В холодных местах медведь может выкопать или найти берлогу, где он сможет отдохнуть зимой.",
+      "script_pt": "Os ursos vivem em muitas partes do norte do mundo, desde a América do Norte e a Europa até à Ásia e às montanhas dos Andes. Vivem em florestas, montanhas e tundras. Em locais frios, um urso pode escavar ou encontrar uma toca onde possa descansar durante o inverno."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "भालू का शरीर ताकत के लिए बनाया गया है। इसके शक्तिशाली पैर तेजी से दौड़ सकते हैं, इसके पंजे खुदाई और चढ़ाई कर सकते हैं, और इसकी गंध की गहरी इंद्रिय दूर से भी भोजन ढूंढ सकती है। अधिकांश भालू पौधे और जानवर दोनों खाते हैं, यही कारण है कि उन्हें सर्वाहारी कहा जाता है।",
+      "script_ru": "У медведя тело создано для силы. Его мощные ноги могут быстро бегать, когти могут копать и карабкаться, а острое обоняние позволяет находить пищу издалека. Большинство медведей питаются как растениями, так и животными, поэтому их называют всеядными.",
+      "script_pt": "Um urso tem um corpo construído para ser forte. As suas poderosas pernas podem correr rápido, as suas garras podem escavar e escalar e o seu apurado olfato pode encontrar comida de longe. A maioria dos ursos come plantas e animais, por isso são chamados de omnívoros."
     },
     {
       "id": "family",
       "script_en": "Baby bears are called cubs. They are born very small and helpless in the winter den, and their mother keeps them warm and feeds them milk. The cubs stay with her for one or two years, learning where to find food and how to stay safe.",
-      "script_de": "Bärenbabys werden Junge genannt. Sie werden sehr klein und hilflos in der Winterhöhle geboren, und ihre Mutter hält sie warm und füttert sie mit Milch. Die Jungen bleiben ein bis zwei Jahre bei ihr und lernen, wo sie Nahrung finden und wie sie sich in Sicherheit bringen können.",
-      "script_it": "Gli orsetti sono chiamati cuccioli. Nascono molto piccoli e indifesi nella tana invernale, e la loro madre li tiene al caldo e li nutre con il latte. I cuccioli restano con lei per uno o due anni, imparando dove trovare il cibo e come stare al sicuro.",
-      "script_fr": "Les bébés ours sont appelés petits. Ils naissent très petits et sans défense dans la tanière d'hiver, et leur mère les garde au chaud et leur donne du lait. Les oursons restent avec elle pendant un ou deux ans, apprenant où trouver de la nourriture et comment rester en sécurité.",
-      "script_es": "Los ositos se llaman cachorros. Nacen muy pequeños e indefensos en la madriguera de invierno, y su madre los mantiene calientes y les da leche. Los cachorros permanecen con ella durante uno o dos años, aprendiendo dónde encontrar comida y cómo mantenerse a salvo.",
-      "script_hr": "Medvjedići se zovu mladunci. Rađaju se vrlo male i bespomoćne u zimskoj jazbini, a majka ih grije i hrani mlijekom. Mladunci ostaju s njom godinu ili dvije, uče gdje pronaći hranu i kako biti sigurni.",
-      "script_bs": "Medvjedići se zovu mladunčad. Rađaju se vrlo mali i bespomoćni u zimskoj jazbini, a majka ih grije i hrani mlijekom. Mladunci ostaju s njom godinu-dvije, učeći gdje da nađu hranu i kako da budu sigurni.",
-      "script_sr": "Plišani medvedi se zovu mladunci. Rađaju se veoma mali i bespomoćni u zimskoj jazbini, a majka ih greje i hrani mlekom. Mladunci ostaju sa njom godinu ili dve, učeći gde da nađu hranu i kako da budu bezbedni.",
-      "script_cs": "Medvídkům se říká mláďata. Rodí se velmi malá a bezmocná v zimním pelíšku a matka je udržuje v teple a krmí je mlékem. Mláďata s ní zůstávají jeden nebo dva roky a učí se, kde najít potravu a jak zůstat v bezpečí.",
-      "script_pl": "Małe niedźwiadki nazywane są młodymi. Rodzą się bardzo małe i bezradne w zimowej norze, a ich matka ogrzewa je i karmi mlekiem. Młode pozostają z nią przez rok lub dwa lata, ucząc się, gdzie znaleźć pożywienie i jak zachować bezpieczeństwo.",
-      "script_fi": "Karhuvauvoja kutsutaan pennuiksi. Ne syntyvät hyvin pieninä ja avuttomia talviluolassa, ja heidän äitinsä pitää ne lämpimänä ja ruokkii maitoa. Pennut asuvat hänen luonaan vuoden tai kaksi ja oppivat, mistä löytää ruokaa ja kuinka pysyä turvassa.",
-      "script_sk": "Mláďatá medveďov sa nazývajú mláďatá. Narodia sa veľmi malé a bezmocné v zimnom brlohu a matka ich udržiava v teple a kŕmi ich mliekom. Mláďatá s ňou zostávajú jeden alebo dva roky a učia sa, kde nájsť potravu a ako zostať v bezpečí.",
-      "script_da": "Babybjørne kaldes unger. De er født meget små og hjælpeløse i vinterhulen, og deres mor holder dem varme og giver dem mælk. Ungerne bliver hos hende i et eller to år og lærer, hvor de kan finde mad, og hvordan de kan holde sig i sikkerhed.",
+      "script_de": "Bärenbabys heißen Bärenjunge. Sie werden sehr klein und hilflos in der Winterhöhle geboren, und ihre Mutter hält sie warm und füttert sie mit Milch. Die Jungen bleiben ein bis zwei Jahre bei ihr und lernen, wo sie Nahrung finden und wie sie sich in Sicherheit bringen können.",
+      "script_it": "I piccoli di orso si chiamano orsetti. Nascono molto piccoli e indifesi nella tana invernale, e la loro madre li tiene al caldo e li nutre con il latte. I cuccioli restano con lei per uno o due anni, imparando dove trovare il cibo e come stare al sicuro.",
+      "script_fr": "Les bébés ours s'appellent des oursons. Ils naissent très petits et sans défense dans la tanière d'hiver, et leur mère les garde au chaud et leur donne du lait. Les oursons restent avec elle pendant un ou deux ans, apprenant où trouver de la nourriture et comment rester en sécurité.",
+      "script_es": "Las crías de oso se llaman oseznos. Nacen muy pequeños e indefensos en la madriguera de invierno, y su madre los mantiene calientes y les da leche. Los cachorros permanecen con ella durante uno o dos años, aprendiendo dónde encontrar comida y cómo mantenerse a salvo.",
+      "script_hr": "Mladunci medvjeda zovu se medvjedići. Rađaju se vrlo male i bespomoćne u zimskoj jazbini, a majka ih grije i hrani mlijekom. Mladunci ostaju s njom godinu ili dvije, uče gdje pronaći hranu i kako biti sigurni.",
+      "script_bs": "Mladunci medvjeda zovu se medvjedići. Rađaju se vrlo mali i bespomoćni u zimskoj jazbini, a majka ih grije i hrani mlijekom. Mladunci ostaju s njom godinu-dvije, učeći gdje da nađu hranu i kako da budu sigurni.",
+      "script_sr": "Mladunci medveda zovu se medvedići. Rađaju se veoma mali i bespomoćni u zimskoj jazbini, a majka ih greje i hrani mlekom. Mladunci ostaju sa njom godinu ili dve, učeći gde da nađu hranu i kako da budu bezbedni.",
+      "script_cs": "Mláďata medvědů se nazývají medvíďata. Rodí se velmi malá a bezmocná v zimním pelíšku a matka je udržuje v teple a krmí je mlékem. Mláďata s ní zůstávají jeden nebo dva roky a učí se, kde najít potravu a jak zůstat v bezpečí.",
+      "script_pl": "Młode niedźwiedzie nazywane są niedźwiadkami. Rodzą się bardzo małe i bezradne w zimowej norze, a ich matka ogrzewa je i karmi mlekiem. Młode pozostają z nią przez rok lub dwa lata, ucząc się, gdzie znaleźć pożywienie i jak zachować bezpieczeństwo.",
+      "script_fi": "Karhunpoikasia kutsutaan karhunpennuiksi. Ne syntyvät hyvin pieninä ja avuttomia talviluolassa, ja heidän äitinsä pitää ne lämpimänä ja ruokkii maitoa. Pennut asuvat hänen luonaan vuoden tai kaksi ja oppivat, mistä löytää ruokaa ja kuinka pysyä turvassa.",
+      "script_sk": "Mláďatá medveďov sa nazývajú medvieďatá. Narodia sa veľmi malé a bezmocné v zimnom brlohu a matka ich udržiava v teple a kŕmi ich mliekom. Mláďatá s ňou zostávajú jeden alebo dva roky a učia sa, kde nájsť potravu a ako zostať v bezpečí.",
+      "script_da": "Bjørnebabyer kaldes bjørneunger. De er født meget små og hjælpeløse i vinterhulen, og deres mor holder dem varme og giver dem mælk. Ungerne bliver hos hende i et eller to år og lærer, hvor de kan finde mad, og hvordan de kan holde sig i sikkerhed.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "भालू के बच्चों को शावक कहा जाता है। वे सर्दियों की मांद में बहुत छोटे और असहाय पैदा होते हैं, और उनकी मां उन्हें गर्म रखती है और दूध पिलाती है। शावक एक या दो साल तक उसके साथ रहते हैं, सीखते हैं कि भोजन कहाँ मिलेगा और कैसे सुरक्षित रहना है।",
+      "script_ru": "Детёнышей медведей называют медвежатами. Они рождаются совсем маленькими и беспомощными в зимней берлоге, а мать согревает их и кормит молоком. Детёныши остаются с ней один или два года, обучаясь, где найти еду и как оставаться в безопасности.",
+      "script_pt": "As crias de urso chamam-se ursinhos. Nascem muito pequenos e indefesos na toca de inverno, e a mãe mantém-nos quentes e alimenta-os com leite. Os cachorros ficam com ela durante um ou dois anos, aprendendo onde encontrar alimento e como se manter em segurança."
     },
     {
       "id": "life_today",
-      "script_en": "Today bears face shrinking wild spaces and, in the far north, melting ice. People work to protect their forests and to keep bears away from towns. These remarkable animals are loved in stories around the world, and they need wild places to survive.",
-      "script_de": "Heutzutage sind Bären mit schrumpfenden Wildräumen und im hohen Norden mit schmelzendem Eis konfrontiert. Die Menschen arbeiten daran, ihre Wälder zu schützen und Bären von den Städten fernzuhalten. Diese bemerkenswerten Tiere werden in Geschichten auf der ganzen Welt geliebt und brauchen wilde Orte zum Überleben.",
-      "script_it": "Oggi gli orsi devono affrontare il restringimento degli spazi selvaggi e, nell’estremo nord, lo scioglimento dei ghiacci. Le persone lavorano per proteggere le loro foreste e per tenere gli orsi lontani dalle città. Questi straordinari animali sono amati nelle storie di tutto il mondo e hanno bisogno di luoghi selvaggi per sopravvivere.",
-      "script_fr": "Aujourd’hui, les ours sont confrontés à la diminution des espaces sauvages et, dans l’extrême nord, à la fonte des glaces. Les gens travaillent pour protéger leurs forêts et éloigner les ours des villes. Ces animaux remarquables sont adorés dans les histoires du monde entier et ils ont besoin d’endroits sauvages pour survivre.",
-      "script_es": "Hoy en día, los osos se enfrentan a espacios salvajes cada vez más reducidos y, en el extremo norte, al deshielo. La gente trabaja para proteger sus bosques y mantener a los osos alejados de las ciudades. Estos extraordinarios animales son amados en historias de todo el mundo y necesitan lugares salvajes para sobrevivir.",
-      "script_hr": "Danas se medvjedi suočavaju sa sve manjim divljim prostorima i, na krajnjem sjeveru, s topljenjem leda. Ljudi se trude zaštititi svoje šume i držati medvjede podalje od gradova. Ove izvanredne životinje omiljene su u pričama diljem svijeta i potrebna su im divlja mjesta da prežive.",
-      "script_bs": "Danas se medvjedi suočavaju sa sve manjim divljim prostorima i, na krajnjem sjeveru, sa otapanjem leda. Ljudi pokušavaju zaštititi svoje šume i držati medvjede podalje od gradova. Ove izvanredne životinje su omiljene u pričama širom svijeta i potrebna su im divlja mjesta za preživljavanje.",
-      "script_sr": "Danas se medvedi suočavaju sa sve manjim divljim prostorima i, na krajnjem severu, sa topljenjem leda. Ljudi pokušavaju da zaštite svoje šume i drže medvede podalje od gradova. Ove izuzetne životinje su omiljene u pričama širom sveta i potrebna su im divlja mesta za preživljavanje.",
-      "script_cs": "Dnes medvědi čelí zmenšujícím se divokým prostorům a na dalekém severu tajícímu ledu. Lidé se snaží chránit své lesy a držet medvědy daleko od měst. Tato pozoruhodná zvířata jsou milována v příbězích po celém světě a k přežití potřebují divoká místa.",
-      "script_pl": "Dziś niedźwiedzie borykają się z kurczącymi się dzikimi przestrzeniami, a na dalekiej północy z topniejącym lodem. Ludzie pracują nad ochroną swoich lasów i odpędzaniem niedźwiedzi od miast. Te niezwykłe zwierzęta są uwielbiane w opowieściach na całym świecie i potrzebują dzikich miejsc, aby przetrwać.",
-      "script_fi": "Nykyään karhut kohtaavat kutistuvia villiä tiloja ja kaukaa pohjoisessa sulavaa jäätä. Ihmiset työskentelevät suojellakseen metsiään ja pitääkseen karhut poissa kaupungeista. Näitä merkittäviä eläimiä rakastetaan tarinoissa ympäri maailmaa, ja ne tarvitsevat villipaikkoja selviytyäkseen.",
-      "script_sk": "Dnes medvede čelia zmenšujúcim sa divokým priestorom a na ďalekom severe topiacemu sa ľadu. Ľudia sa snažia chrániť svoje lesy a držať medvede mimo miest. Tieto pozoruhodné zvieratá sú milované v príbehoch po celom svete a na prežitie potrebujú divoké miesta.",
-      "script_da": "I dag står bjørne over for skrumpende vilde rum og i det fjerne nord smeltende is. Folk arbejder for at beskytte deres skove og holde bjørne væk fra byer. Disse bemærkelsesværdige dyr er elsket i historier rundt om i verden, og de har brug for vilde steder for at overleve.",
+      "script_en": "Today bears face shrinking wild spaces and, in the far north, melting ice. People work to protect their forests and to keep bears away from towns. These remarkable animals are loved in stories around the world, and they need wild places to survive. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heutzutage sind Bären mit schrumpfenden Wildräumen und im hohen Norden mit schmelzendem Eis konfrontiert. Die Menschen arbeiten daran, ihre Wälder zu schützen und Bären von den Städten fernzuhalten. Diese bemerkenswerten Tiere werden in Geschichten auf der ganzen Welt geliebt und brauchen wilde Orte zum Überleben. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi gli orsi devono affrontare il restringimento degli spazi selvaggi e, nell’estremo nord, lo scioglimento dei ghiacci. Le persone lavorano per proteggere le loro foreste e per tenere gli orsi lontani dalle città. Questi straordinari animali sono amati nelle storie di tutto il mondo e hanno bisogno di luoghi selvaggi per sopravvivere. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les ours sont confrontés à la diminution des espaces sauvages et, dans l’extrême nord, à la fonte des glaces. Les gens travaillent pour protéger leurs forêts et éloigner les ours des villes. Ces animaux remarquables sont adorés dans les histoires du monde entier et ils ont besoin d’endroits sauvages pour survivre. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, los osos se enfrentan a espacios salvajes cada vez más reducidos y, en el extremo norte, al deshielo. La gente trabaja para proteger sus bosques y mantener a los osos alejados de las ciudades. Estos extraordinarios animales son amados en historias de todo el mundo y necesitan lugares salvajes para sobrevivir. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas se medvjedi suočavaju sa sve manjim divljim prostorima i, na krajnjem sjeveru, s topljenjem leda. Ljudi se trude zaštititi svoje šume i držati medvjede podalje od gradova. Ove izvanredne životinje omiljene su u pričama diljem svijeta i potrebna su im divlja mjesta da prežive. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas se medvjedi suočavaju sa sve manjim divljim prostorima i, na krajnjem sjeveru, sa otapanjem leda. Ljudi pokušavaju zaštititi svoje šume i držati medvjede podalje od gradova. Ove izvanredne životinje su omiljene u pričama širom svijeta i potrebna su im divlja mjesta za preživljavanje. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas se medvedi suočavaju sa sve manjim divljim prostorima i, na krajnjem severu, sa topljenjem leda. Ljudi pokušavaju da zaštite svoje šume i drže medvede podalje od gradova. Ove izuzetne životinje su omiljene u pričama širom sveta i potrebna su im divlja mesta za preživljavanje. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes medvědi čelí zmenšujícím se divokým prostorům a na dalekém severu tajícímu ledu. Lidé se snaží chránit své lesy a držet medvědy daleko od měst. Tato pozoruhodná zvířata jsou milována v příbězích po celém světě a k přežití potřebují divoká místa. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Dziś niedźwiedzie borykają się z kurczącymi się dzikimi przestrzeniami, a na dalekiej północy z topniejącym lodem. Ludzie pracują nad ochroną swoich lasów i odpędzaniem niedźwiedzi od miast. Te niezwykłe zwierzęta są uwielbiane w opowieściach na całym świecie i potrzebują dzikich miejsc, aby przetrwać. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään karhut kohtaavat kutistuvia villiä tiloja ja kaukaa pohjoisessa sulavaa jäätä. Ihmiset työskentelevät suojellakseen metsiään ja pitääkseen karhut poissa kaupungeista. Näitä merkittäviä eläimiä rakastetaan tarinoissa ympäri maailmaa, ja ne tarvitsevat villipaikkoja selviytyäkseen. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes medvede čelia zmenšujúcim sa divokým priestorom a na ďalekom severe topiacemu sa ľadu. Ľudia sa snažia chrániť svoje lesy a držať medvede mimo miest. Tieto pozoruhodné zvieratá sú milované v príbehoch po celom svete a na prežitie potrebujú divoké miesta. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag står bjørne over for skrumpende vilde rum og i det fjerne nord smeltende is. Folk arbejder for at beskytte deres skove og holde bjørne væk fra byer. Disse bemærkelsesværdige dyr er elsket i historier rundt om i verden, og de har brug for vilde steder for at overleve. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज भालू सिकुड़ते जंगली स्थानों और सुदूर उत्तर में पिघलती बर्फ का सामना कर रहे हैं। लोग अपने जंगलों की रक्षा करने और भालुओं को शहरों से दूर रखने के लिए काम करते हैं। इन उल्लेखनीय जानवरों को दुनिया भर की कहानियों में पसंद किया जाता है, और उन्हें जीवित रहने के लिए जंगली स्थानों की आवश्यकता होती है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня медведи сталкиваются с сокращением дикой природы и, на крайнем севере, с таянием льдов. Люди работают, чтобы защитить свои леса и отпугнуть медведей от городов. Этих замечательных животных любят в историях по всему миру, и им нужны дикие места, чтобы выжить. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje, os ursos enfrentam espaços selvagens cada vez mais pequenos e, no extremo norte, o degelo. As pessoas trabalham para proteger as suas florestas e manter os ursos longe das cidades. Estes notáveis ​​animais são adorados em histórias de todo o mundo e precisam de lugares selvagens para sobreviver. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Młode",
           "label_fi": "Pentu",
           "label_sk": "Mláďa",
-          "label_da": "En unge"
+          "label_da": "En unge",
+          "label_hi": "एक शावक",
+          "label_ru": "детеныш",
+          "label_pt": "Um filhote"
         },
         {
           "id": "chick",
@@ -168,10 +189,13 @@
           "label_bs": "pile",
           "label_sr": "pile",
           "label_cs": "Kuřátko",
-          "label_pl": "Laska",
-          "label_fi": "Tyttö",
+          "label_pl": "Pisklę",
+          "label_fi": "Tipu",
           "label_sk": "kuriatko",
-          "label_da": "En kylling"
+          "label_da": "En kylling",
+          "label_hi": "एक चूजा",
+          "label_ru": "Цыпленок",
+          "label_pt": "Um pintinho"
         },
         {
           "id": "calf",
@@ -187,9 +211,15 @@
           "label_pl": "Cielę",
           "label_fi": "Vasikka",
           "label_sk": "Telíčko",
-          "label_da": "En kalv"
+          "label_da": "En kalv",
+          "label_hi": "बछड़ा",
+          "label_ru": "теленок",
+          "label_pt": "Um bezerro"
         }
-      ]
+      ],
+      "question_hi": "भालू के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут медвежонка?",
+      "question_pt": "Como se chama um ursinho?"
     },
     {
       "id": "winter",
@@ -222,7 +252,10 @@
           "label_pl": "Odpoczynek w jaskini przez całą zimę",
           "label_fi": "Lepää luolassa talven yli",
           "label_sk": "Oddýchnite si cez zimu v brlohu",
-          "label_da": "Hvil i en hule gennem vinteren"
+          "label_da": "Hvil i en hule gennem vinteren",
+          "label_hi": "सर्दियों के दौरान मांद में आराम करें",
+          "label_ru": "Отдых в берлоге зимой",
+          "label_pt": "Descanse numa toca durante o inverno"
         },
         {
           "id": "migrate",
@@ -238,7 +271,10 @@
           "label_pl": "Na zimę leć na południe",
           "label_fi": "Lennä etelään talveksi",
           "label_sk": "Odleťte na zimu na juh",
-          "label_da": "Flyv sydpå til vinteren"
+          "label_da": "Flyv sydpå til vinteren",
+          "label_hi": "सर्दियों के लिए दक्षिण की ओर उड़ें",
+          "label_ru": "Лети на юг на зиму",
+          "label_pt": "Voe para sul durante o inverno"
         },
         {
           "id": "swim",
@@ -254,9 +290,15 @@
           "label_pl": "Przepłyń przez ocean",
           "label_fi": "Ui valtameren yli",
           "label_sk": "Plávať cez oceán",
-          "label_da": "Svøm over havet"
+          "label_da": "Svøm over havet",
+          "label_hi": "समुद्र के पार तैरें",
+          "label_ru": "Переплыть океан",
+          "label_pt": "Nade através do oceano"
         }
-      ]
+      ],
+      "question_hi": "सर्द सर्दियों में भालू अक्सर क्या करता है?",
+      "question_ru": "Что часто делает медведь холодной зимой?",
+      "question_pt": "O que costuma fazer um urso nos invernos frios?"
     },
     {
       "id": "food",
@@ -289,7 +331,10 @@
           "label_pl": "Jedzą zarówno rośliny, jak i zwierzęta",
           "label_fi": "He syövät sekä kasveja että eläimiä",
           "label_sk": "Jedia rastliny aj zvieratá",
-          "label_da": "De spiser både planter og dyr"
+          "label_da": "De spiser både planter og dyr",
+          "label_hi": "वे पौधे और जानवर दोनों खाते हैं",
+          "label_ru": "Они едят и растения, и животных",
+          "label_pt": "Comem plantas e animais"
         },
         {
           "id": "plants",
@@ -305,7 +350,10 @@
           "label_pl": "Jedzą tylko rośliny",
           "label_fi": "He syövät vain kasveja",
           "label_sk": "Jedia iba rastliny",
-          "label_da": "De spiser kun planter"
+          "label_da": "De spiser kun planter",
+          "label_hi": "वे केवल पौधे खाते हैं",
+          "label_ru": "Они едят только растения",
+          "label_pt": "Comem apenas plantas"
         },
         {
           "id": "meat",
@@ -321,9 +369,17 @@
           "label_pl": "Jedzą tylko mięso",
           "label_fi": "He syövät vain lihaa",
           "label_sk": "Jedia iba mäso",
-          "label_da": "De spiser kun kød"
+          "label_da": "De spiser kun kød",
+          "label_hi": "वे केवल मांस खाते हैं",
+          "label_ru": "Они едят только мясо",
+          "label_pt": "Comem apenas carne"
         }
-      ]
+      ],
+      "question_hi": "इसका क्या मतलब है कि अधिकांश भालू सर्वाहारी होते हैं?",
+      "question_ru": "Что означает, что большинство медведей всеядны?",
+      "question_pt": "O que significa que a maioria dos ursos são omnívoros?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

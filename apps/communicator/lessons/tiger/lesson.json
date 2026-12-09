@@ -7,15 +7,18 @@
   "title_de": "Tiger",
   "title_it": "Tigri",
   "title_fr": "Tigres",
-  "title_es": "tigres",
+  "title_es": "Tigres",
   "title_hr": "Tigrovi",
   "title_bs": "Tigrovi",
   "title_sr": "Tigrovi",
-  "title_cs": "tygři",
+  "title_cs": "Tygři",
   "title_pl": "Tygrysy",
   "title_fi": "Tiikerit",
   "title_sk": "Tigre",
   "title_da": "Tigre",
+  "title_hi": "टाइगर्स",
+  "title_ru": "Тигры",
+  "title_pt": "Tigres",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम बाघों के बारे में जानने जा रहे हैं। बाघ दुनिया की सबसे बड़ी जंगली बिल्लियाँ हैं। अपने चमकीले नारंगी फर, गहरी धारियों और शक्तिशाली शरीर के साथ, वे हमारे ग्रह पर सबसे आकर्षक जानवरों में से हैं।",
+      "script_ru": "Сегодня мы собираемся узнать о тиграх. Тигры — самые крупные дикие кошки в мире. Благодаря ярко-оранжевому меху, темным полосам и мощному телу они являются одними из самых ярких животных на нашей планете.",
+      "script_pt": "Hoje vamos aprender sobre os tigres. Os tigres são os maiores felinos selvagens do mundo. Com o seu pelo laranja brilhante, riscas escuras e corpos poderosos, estão entre os animais mais marcantes do nosso planeta."
     },
     {
       "id": "habitat",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "बाघ एशिया में जंगलों, घास के मैदानों और दलदलों में रहते हैं। वे अकेले रहने वाले जानवर हैं और अकेले रहना पसंद करते हैं, सिवाय इसके कि जब माँ अपने बच्चों का पालन-पोषण कर रही हो। प्रत्येक बाघ का अपना बड़ा क्षेत्र होता है, जिसे वह गंध से चिह्नित करता है ताकि अन्य बाघों को पता चले कि वह वहां है।",
+      "script_ru": "Тигры живут в Азии, в лесах, лугах и болотах. Они одиночные животные и предпочитают жить в одиночестве, за исключением случаев, когда мать воспитывает детенышей. У каждого тигра есть своя большая территория, которую он помечает запахом, чтобы другие тигры знали, что он там находится.",
+      "script_pt": "Os tigres vivem na Ásia, em florestas, pastagens e pântanos. São animais solitários e preferem viver sozinhos, exceto quando a mãe está a criar as suas crias. Cada tigre tem o seu próprio território, que marca com o seu cheiro para que os outros tigres saibam que está lá."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "प्रत्येक बाघ की उंगलियों की उंगलियों की तरह ही धारियों का अपना पैटर्न होता है। इसके मजबूत पैर और नुकीले पंजे इसे चुपचाप पीछा करने और लंबी दूरी तक छलांग लगाने में मदद करते हैं। बाघ अंधेरे में अच्छी तरह देख सकते हैं, और उनके नारंगी और काले रंग जंगल की छाया में मिल जाते हैं।",
+      "script_ru": "У каждого тигра свой рисунок полос, как отпечаток пальца. Сильные ноги и острые когти помогают ему бесшумно преследовать и прыгать на большие расстояния. Тигры хорошо видят в темноте, а их оранжевый и черный цвета сливаются с тенями леса.",
+      "script_pt": "Cada tigre tem o seu próprio padrão de riscas, assim como uma impressão digital. As suas pernas fortes e as garras afiadas ajudam-no a caminhar silenciosamente e a saltar grandes distâncias. Os tigres vêem bem no escuro e as suas cores laranja e preta misturam-se com as sombras da floresta."
     },
     {
       "id": "family",
       "script_en": "Baby tigers are called cubs. They are born blind and helpless, so their mother keeps them hidden in a safe den. She teaches them to hunt as they grow, and the cubs stay with her for about two years before they set off to live on their own.",
-      "script_de": "Tigerbabys werden Jungtiere genannt. Sie werden blind und hilflos geboren, deshalb hält ihre Mutter sie in einer sicheren Höhle versteckt. Sie bringt ihnen das Jagen bei, während sie heranwachsen, und die Jungen bleiben etwa zwei Jahre bei ihr, bevor sie sich auf den Weg machen, um alleine zu leben.",
-      "script_it": "I cuccioli di tigre sono chiamati cuccioli. Nascono ciechi e indifesi, quindi la madre li tiene nascosti in una tana sicura. Insegna loro a cacciare man mano che crescono, e i cuccioli rimangono con lei per circa due anni prima di partire per vivere da soli.",
-      "script_fr": "Les bébés tigres sont appelés petits. Ils naissent aveugles et impuissants, alors leur mère les garde cachés dans une tanière sûre. Elle leur apprend à chasser à mesure qu'ils grandissent, et les petits restent avec elle pendant environ deux ans avant de partir vivre seuls.",
-      "script_es": "Los tigres bebés se llaman cachorros. Nacen ciegos e indefensos, por lo que su madre los mantiene escondidos en un lugar seguro. Ella les enseña a cazar a medida que crecen, y los cachorros se quedan con ella durante unos dos años antes de partir a vivir solos.",
-      "script_hr": "Mladunce tigrova nazivamo mladuncima. Rođeni su slijepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Uči ih loviti dok rastu, a mladunci ostaju s njom oko dvije godine prije nego što krenu živjeti sami.",
-      "script_bs": "Mladunčad tigrića zovemo mladuncima. Rađaju se slijepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Ona ih uči da love dok rastu, a mladunci ostaju s njom oko dvije godine prije nego što počnu živjeti sami.",
-      "script_sr": "Mladunčad tigrića zovemo mladuncima. Rađaju se slepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Ona ih uči da love dok rastu, a mladunci ostaju kod nje oko dve godine pre nego što počnu da žive sami.",
-      "script_cs": "Mláďata tygrů se nazývají mláďata. Rodí se slepí a bezmocní, a tak je matka drží schované v bezpečném doupěti. Učí je lovit, když rostou, a mláďata u ní zůstávají asi dva roky, než se vydají žít sama.",
-      "script_pl": "Małe tygrysy nazywane są młodymi. Rodzą się ślepe i bezradne, więc matka trzyma je w ukryciu w bezpiecznej jaskini. Gdy podrosną, uczy je polować, a młode pozostają z nią przez około dwa lata, zanim zaczną żyć samodzielnie.",
-      "script_fi": "Tiikerivauvoja kutsutaan pennuiksi. He syntyvät sokeina ja avuttomina, joten heidän äitinsä pitää heidät piilossa turvallisessa luolassa. Hän opettaa heitä metsästämään kasvaessaan, ja pennut pysyvät hänen luonaan noin kaksi vuotta, ennen kuin he lähtevät asumaan omaan elämäänsä.",
-      "script_sk": "Mláďatá tigrov sa nazývajú mláďatá. Narodia sa slepé a bezmocné, preto ich matka drží ukryté v bezpečnom brlohu. Počas rastu ich učí loviť a mláďatá u nej zostávajú asi dva roky, kým sa vydajú žiť samostatne.",
-      "script_da": "Babytigre kaldes unger. De er født blinde og hjælpeløse, så deres mor holder dem skjult i en sikker hule. Hun lærer dem at jage, efterhånden som de vokser, og ungerne bliver hos hende i omkring to år, før de drager af sted for at bo alene.",
+      "script_de": "Tigerbabys heißen Tigerjunge. Sie werden blind und hilflos geboren, deshalb hält ihre Mutter sie in einer sicheren Höhle versteckt. Sie bringt ihnen das Jagen bei, während sie heranwachsen, und die Jungen bleiben etwa zwei Jahre bei ihr, bevor sie sich auf den Weg machen, um alleine zu leben.",
+      "script_it": "I piccoli di tigre si chiamano tigrotti. Nascono ciechi e indifesi, quindi la madre li tiene nascosti in una tana sicura. Insegna loro a cacciare man mano che crescono, e i cuccioli rimangono con lei per circa due anni prima di partire per vivere da soli.",
+      "script_fr": "Les bébés tigres s'appellent des tigreaux. Ils naissent aveugles et impuissants, alors leur mère les garde cachés dans une tanière sûre. Elle leur apprend à chasser à mesure qu'ils grandissent, et les tigreaux restent avec elle pendant environ deux ans avant de partir vivre seuls.",
+      "script_es": "Las crías de tigre se llaman cachorros de tigre. Nacen ciegos e indefensos, por lo que su madre los mantiene escondidos en un lugar seguro. Ella les enseña a cazar a medida que crecen, y los cachorros se quedan con ella durante unos dos años antes de partir a vivir solos.",
+      "script_hr": "Mladunci tigra zovu se tigrići. Rođeni su slijepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Uči ih loviti dok rastu, a mladunci ostaju s njom oko dvije godine prije nego što krenu živjeti sami.",
+      "script_bs": "Mladunci tigra zovu se tigrići. Rađaju se slijepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Ona ih uči da love dok rastu, a mladunci ostaju s njom oko dvije godine prije nego što počnu živjeti sami.",
+      "script_sr": "Mladunci tigra zovu se tigrići. Rađaju se slepi i bespomoćni, pa ih majka čuva skrivene u sigurnoj jazbini. Ona ih uči da love dok rastu, a mladunci ostaju kod nje oko dve godine pre nego što počnu da žive sami.",
+      "script_cs": "Mláďata tygrů se nazývají tygřata. Rodí se slepí a bezmocní, a tak je matka drží schované v bezpečném doupěti. Učí je lovit, když rostou, a mláďata u ní zůstávají asi dva roky, než se vydají žít sama.",
+      "script_pl": "Młode tygrysy nazywane są tygrysiętami. Rodzą się ślepe i bezradne, więc matka trzyma je w ukryciu w bezpiecznej jaskini. Gdy podrosną, uczy je polować, a młode pozostają z nią przez około dwa lata, zanim zaczną żyć samodzielnie.",
+      "script_fi": "Tiikerinpoikasia kutsutaan tiikerinpennuiksi. He syntyvät sokeina ja avuttomina, joten heidän äitinsä pitää heidät piilossa turvallisessa luolassa. Hän opettaa heitä metsästämään kasvaessaan, ja pennut pysyvät hänen luonaan noin kaksi vuotta, ennen kuin he lähtevät asumaan omaan elämäänsä.",
+      "script_sk": "Mláďatá tigrov sa nazývajú tigríčatá. Narodia sa slepé a bezmocné, preto ich matka drží ukryté v bezpečnom brlohu. Počas rastu ich učí loviť a mláďatá u nej zostávajú asi dva roky, kým sa vydajú žiť samostatne.",
+      "script_da": "Babytigre kaldes tigerunger. De er født blinde og hjælpeløse, så deres mor holder dem skjult i en sikker hule. Hun lærer dem at jage, efterhånden som de vokser, og ungerne bliver hos hende i omkring to år, før de drager af sted for at bo alene.",
       "images": [
         "family.webp",
         "family_2.webp",
         "family_3.webp"
-      ]
+      ],
+      "script_hi": "बाघ के बच्चे को शावक कहा जाता है। वे अंधे और असहाय पैदा होते हैं, इसलिए उनकी मां उन्हें सुरक्षित मांद में छिपाकर रखती है। जैसे-जैसे वे बड़े होते हैं, वह उन्हें शिकार करना सिखाती है और शावक अकेले रहने के लिए प्रस्थान करने से पहले लगभग दो साल तक उसके साथ रहते हैं।",
+      "script_ru": "Детёнышей тигра называют тигрятами. Они рождаются слепыми и беспомощными, поэтому мать прячет их в безопасном логове. Она учит их охотиться, пока они растут, и детеныши остаются с ней около двух лет, прежде чем отправиться жить самостоятельно.",
+      "script_pt": "As crias de tigre chamam-se tigrinhos. Nascem cegos e indefesos, por isso a mãe mantém-nos escondidos num covil seguro. Ensina-os a caçar à medida que crescem, e as crias ficam com ela durante cerca de dois anos antes de partirem para viver por conta própria."
     },
     {
       "id": "life_today",
-      "script_en": "Today tigers are endangered, and only a few thousand remain in the wild. People are working to protect their forests and stop illegal hunting. Tigers are a symbol of strength and beauty in many cultures, and with care we can help them continue to roam the wild.",
-      "script_de": "Heute sind Tiger vom Aussterben bedroht und nur noch wenige Tausend leben in freier Wildbahn. Die Menschen setzen sich dafür ein, ihre Wälder zu schützen und die illegale Jagd zu stoppen. Tiger sind in vielen Kulturen ein Symbol für Stärke und Schönheit, und mit Sorgfalt können wir ihnen helfen, weiterhin in der Wildnis umherzustreifen.",
-      "script_it": "Oggi le tigri sono in pericolo di estinzione e ne rimangono solo poche migliaia in natura. Le persone stanno lavorando per proteggere le loro foreste e fermare la caccia illegale. Le tigri sono un simbolo di forza e bellezza in molte culture e, con la massima attenzione, possiamo aiutarle a continuare a vagare nella natura selvaggia.",
-      "script_fr": "Aujourd’hui, les tigres sont en voie de disparition et il n’en reste que quelques milliers à l’état sauvage. Les gens travaillent pour protéger leurs forêts et mettre fin à la chasse illégale. Les tigres sont un symbole de force et de beauté dans de nombreuses cultures, et avec soin, nous pouvons les aider à continuer à parcourir la nature.",
-      "script_es": "Hoy en día, los tigres están en peligro de extinción y sólo quedan unos pocos miles en estado salvaje. La gente está trabajando para proteger sus bosques y detener la caza ilegal. Los tigres son un símbolo de fuerza y ​​belleza en muchas culturas y, con cuidado, podemos ayudarlos a seguir vagando en su hábitat natural.",
-      "script_hr": "Danas su tigrovi ugroženi, au divljini ih je ostalo samo nekoliko tisuća. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i ljepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave lutati divljinom.",
-      "script_bs": "Danas su tigrovi ugroženi, a u divljini ih je ostalo svega nekoliko hiljada. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i ljepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave lutati divljinom.",
-      "script_sr": "Danas su tigrovi ugroženi, a u divljini ih je ostalo svega nekoliko hiljada. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i lepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave da lutaju divljinom.",
-      "script_cs": "Dnes jsou tygři ohroženi a ve volné přírodě jich zůstává jen několik tisíc. Lidé pracují na ochraně svých lesů a zastavení nelegálního lovu. Tygři jsou v mnoha kulturách symbolem síly a krásy a s péčí jim můžeme pomoci pokračovat v toulkách divočinou.",
-      "script_pl": "Dziś tygrysy są zagrożone, a na wolności żyje tylko kilka tysięcy. Ludzie pracują nad ochroną swoich lasów i powstrzymaniem nielegalnych polowań. Tygrysy są w wielu kulturach symbolem siły i piękna, dlatego też, zachowując ostrożność, możemy pomóc im w dalszym wędrówce po dziczy.",
-      "script_fi": "Nykyään tiikerit ovat uhanalaisia, ja vain muutama tuhat on jäljellä luonnossa. Ihmiset työskentelevät suojellakseen metsiään ja lopettaakseen laittoman metsästyksen. Tiikerit ovat voiman ja kauneuden symboli monissa kulttuureissa, ja huolella voimme auttaa heitä jatkamaan vaeltamista luonnossa.",
-      "script_sk": "Dnes sú tigre ohrozené a vo voľnej prírode ich zostáva len niekoľko tisíc. Ľudia sa snažia chrániť svoje lesy a zastaviť nelegálny lov. Tigre sú symbolom sily a krásy v mnohých kultúrach a s opatrnosťou im môžeme pomôcť pokračovať v túlaní sa divočinou.",
-      "script_da": "I dag er tigre truet, og kun få tusinde er tilbage i naturen. Folk arbejder på at beskytte deres skove og stoppe ulovlig jagt. Tigre er et symbol på styrke og skønhed i mange kulturer, og med omhu kan vi hjælpe dem med at fortsætte med at strejfe i naturen.",
+      "script_en": "Today tigers are endangered, and only a few thousand remain in the wild. People are working to protect their forests and stop illegal hunting. Tigers are a symbol of strength and beauty in many cultures, and with care we can help them continue to roam the wild. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Heute sind Tiger vom Aussterben bedroht und nur noch wenige Tausend leben in freier Wildbahn. Die Menschen setzen sich dafür ein, ihre Wälder zu schützen und die illegale Jagd zu stoppen. Tiger sind in vielen Kulturen ein Symbol für Stärke und Schönheit, und mit Sorgfalt können wir ihnen helfen, weiterhin in der Wildnis umherzustreifen. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "Oggi le tigri sono in pericolo di estinzione e ne rimangono solo poche migliaia in natura. Le persone stanno lavorando per proteggere le loro foreste e fermare la caccia illegale. Le tigri sono un simbolo di forza e bellezza in molte culture e, con la massima attenzione, possiamo aiutarle a continuare a vagare nella natura selvaggia. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Aujourd’hui, les tigres sont en voie de disparition et il n’en reste que quelques milliers à l’état sauvage. Les gens travaillent pour protéger leurs forêts et mettre fin à la chasse illégale. Les tigres sont un symbole de force et de beauté dans de nombreuses cultures, et avec soin, nous pouvons les aider à continuer à parcourir la nature. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Hoy en día, los tigres están en peligro de extinción y sólo quedan unos pocos miles en estado salvaje. La gente está trabajando para proteger sus bosques y detener la caza ilegal. Los tigres son un símbolo de fuerza y ​​belleza en muchas culturas y, con cuidado, podemos ayudarlos a seguir vagando en su hábitat natural. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Danas su tigrovi ugroženi, au divljini ih je ostalo samo nekoliko tisuća. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i ljepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave lutati divljinom. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Danas su tigrovi ugroženi, a u divljini ih je ostalo svega nekoliko hiljada. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i ljepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave lutati divljinom. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Danas su tigrovi ugroženi, a u divljini ih je ostalo svega nekoliko hiljada. Ljudi rade na zaštiti svojih šuma i zaustavljanju ilegalnog lova. Tigrovi su simbol snage i lepote u mnogim kulturama, a pažnjom im možemo pomoći da nastave da lutaju divljinom. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Dnes jsou tygři ohroženi a ve volné přírodě jich zůstává jen několik tisíc. Lidé pracují na ochraně svých lesů a zastavení nelegálního lovu. Tygři jsou v mnoha kulturách symbolem síly a krásy a s péčí jim můžeme pomoci pokračovat v toulkách divočinou. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Dziś tygrysy są zagrożone, a na wolności żyje tylko kilka tysięcy. Ludzie pracują nad ochroną swoich lasów i powstrzymaniem nielegalnych polowań. Tygrysy są w wielu kulturach symbolem siły i piękna, dlatego też, zachowując ostrożność, możemy pomóc im w dalszym wędrówce po dziczy. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Nykyään tiikerit ovat uhanalaisia, ja vain muutama tuhat on jäljellä luonnossa. Ihmiset työskentelevät suojellakseen metsiään ja lopettaakseen laittoman metsästyksen. Tiikerit ovat voiman ja kauneuden symboli monissa kulttuureissa, ja huolella voimme auttaa heitä jatkamaan vaeltamista luonnossa. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Dnes sú tigre ohrozené a vo voľnej prírode ich zostáva len niekoľko tisíc. Ľudia sa snažia chrániť svoje lesy a zastaviť nelegálny lov. Tigre sú symbolom sily a krásy v mnohých kultúrach a s opatrnosťou im môžeme pomôcť pokračovať v túlaní sa divočinou. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "I dag er tigre truet, og kun få tusinde er tilbage i naturen. Folk arbejder på at beskytte deres skove og stoppe ulovlig jagt. Tigre er et symbol på styrke og skønhed i mange kulturer, og med omhu kan vi hjælpe dem med at fortsætte med at strejfe i naturen. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "life_today.webp",
         "life_today_2.webp",
         "life_today_3.webp"
-      ]
+      ],
+      "script_hi": "आज बाघ ख़तरे में हैं, और केवल कुछ हज़ार ही जंगल में बचे हैं। लोग अपने जंगलों की रक्षा करने और अवैध शिकार को रोकने के लिए काम कर रहे हैं। बाघ कई संस्कृतियों में ताकत और सुंदरता का प्रतीक हैं, और देखभाल के साथ हम उन्हें जंगल में घूमते रहने में मदद कर सकते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Сегодня тигры находятся под угрозой исчезновения, и в дикой природе осталось всего несколько тысяч. Люди работают над защитой своих лесов и прекращением незаконной охоты. Тигры являются символом силы и красоты во многих культурах, и, проявив заботу, мы можем помочь им продолжать бродить по дикой природе. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Hoje os tigres estão ameaçados de extinção e apenas alguns milhares permanecem na natureza. As pessoas estão a trabalhar para proteger as suas florestas e acabar com a caça ilegal. Os tigres são um símbolo de força e beleza em muitas culturas e, com cuidado, podemos ajudá-los a continuar a vaguear pela natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Wzór każdego tygrysa jest inny",
           "label_fi": "Jokaisen tiikerin kuvio on erilainen",
           "label_sk": "Vzor každého tigra je iný",
-          "label_da": "Hver tigers mønster er forskelligt"
+          "label_da": "Hver tigers mønster er forskelligt",
+          "label_hi": "हर बाघ का पैटर्न अलग होता है",
+          "label_ru": "Рисунок каждого тигра различен",
+          "label_pt": "O padrão de cada tigre é diferente"
         },
         {
           "id": "same",
@@ -171,7 +192,10 @@
           "label_pl": "Wszystkie tygrysy mają dokładnie takie same paski",
           "label_fi": "Kaikilla tiikereillä on täsmälleen samat raidat",
           "label_sk": "Všetky tigre majú úplne rovnaké pruhy",
-          "label_da": "Alle tigre har nøjagtig de samme striber"
+          "label_da": "Alle tigre har nøjagtig de samme striber",
+          "label_hi": "सभी बाघों की धारियाँ बिल्कुल एक जैसी होती हैं",
+          "label_ru": "У всех тигров одинаковые полосы",
+          "label_pt": "Todos os tigres têm exatamente as mesmas riscas"
         },
         {
           "id": "glow",
@@ -187,9 +211,15 @@
           "label_pl": "Świecą w ciemności",
           "label_fi": "Ne hehkuvat pimeässä",
           "label_sk": "V tme svietia",
-          "label_da": "De lyser i mørket"
+          "label_da": "De lyser i mørket",
+          "label_hi": "वे अंधेरे में चमकते हैं",
+          "label_ru": "Они светятся в темноте",
+          "label_pt": "Eles brilham no escuro"
         }
-      ]
+      ],
+      "question_hi": "बाघ की धारियों में क्या खास है?",
+      "question_ru": "Что особенного в полосках тигра?",
+      "question_pt": "O que há de especial nas riscas de um tigre?"
     },
     {
       "id": "baby",
@@ -222,7 +252,10 @@
           "label_pl": "Młode",
           "label_fi": "Pentu",
           "label_sk": "Mláďa",
-          "label_da": "En unge"
+          "label_da": "En unge",
+          "label_hi": "एक शावक",
+          "label_ru": "детеныш",
+          "label_pt": "Um filhote"
         },
         {
           "id": "kitten",
@@ -238,7 +271,10 @@
           "label_pl": "Kociak",
           "label_fi": "Kissanpentu",
           "label_sk": "Mačiatko",
-          "label_da": "En killing"
+          "label_da": "En killing",
+          "label_hi": "एक बिल्ली का बच्चा",
+          "label_ru": "Котёнок",
+          "label_pt": "Um gatinho"
         },
         {
           "id": "foal",
@@ -254,9 +290,15 @@
           "label_pl": "Źrebię",
           "label_fi": "Varsa",
           "label_sk": "Žriebätko",
-          "label_da": "Et føl"
+          "label_da": "Et føl",
+          "label_hi": "एक बछेड़ा",
+          "label_ru": "жеребенок",
+          "label_pt": "Um potro"
         }
-      ]
+      ],
+      "question_hi": "बाघ के बच्चे को क्या कहते हैं?",
+      "question_ru": "Как зовут тигренка?",
+      "question_pt": "Como se chama um tigre bebé?"
     },
     {
       "id": "home",
@@ -289,7 +331,10 @@
           "label_pl": "Azja",
           "label_fi": "Aasia",
           "label_sk": "Ázie",
-          "label_da": "Asien"
+          "label_da": "Asien",
+          "label_hi": "एशिया",
+          "label_ru": "Азия",
+          "label_pt": "Ásia"
         },
         {
           "id": "africa",
@@ -305,7 +350,10 @@
           "label_pl": "Afryka",
           "label_fi": "Afrikka",
           "label_sk": "Afriky",
-          "label_da": "Afrika"
+          "label_da": "Afrika",
+          "label_hi": "अफ़्रीका",
+          "label_ru": "Африка",
+          "label_pt": "África"
         },
         {
           "id": "australia",
@@ -321,9 +369,17 @@
           "label_pl": "Australia",
           "label_fi": "Australia",
           "label_sk": "Austrália",
-          "label_da": "Australien"
+          "label_da": "Australien",
+          "label_hi": "ऑस्ट्रेलिया",
+          "label_ru": "Австралия",
+          "label_pt": "Austrália"
         }
-      ]
+      ],
+      "question_hi": "जंगल में बाघ किस महाद्वीप पर रहते हैं?",
+      "question_ru": "На каком континенте обитают тигры в дикой природе?",
+      "question_pt": "Em que continente vivem os tigres em estado selvagem?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

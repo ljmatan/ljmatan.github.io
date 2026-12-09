@@ -16,6 +16,9 @@
   "title_fi": "Komeetat",
   "title_sk": "Kométy",
   "title_da": "Kometer",
+  "title_hi": "धूमकेतु",
+  "title_ru": "Кометы",
+  "title_pt": "Cometas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम धूमकेतुओं के बारे में जानने जा रहे हैं। धूमकेतु बर्फ, धूल और चट्टान का एक गोला है जो सूर्य के चारों ओर घूमता है। जब यह सूर्य के करीब पहुंचता है तो इसकी एक चमकदार पूँछ उग आती है।",
+      "script_ru": "Сегодня мы будем изучать кометы. Комета — это шар изо льда, пыли и камня, который движется вокруг Солнца. Когда он приближается к Солнцу, у него вырастает яркий хвост.",
+      "script_pt": "Hoje vamos aprender sobre os cometas. Um cometa é uma bola de gelo, poeira e rocha que viaja em torno do Sol. Quando se aproxima do Sol, desenvolve uma cauda brilhante."
     },
     {
       "id": "tail",
@@ -57,7 +63,10 @@
         "tail.webp",
         "tail_2.webp",
         "tail_3.webp"
-      ]
+      ],
+      "script_hi": "सूर्य धूमकेतु को गर्म करता है और उसकी बर्फ को गैस में बदल देता है। यह गैस और धूल दूर बहती है और एक पूंछ बनाती है जो लाखों किलोमीटर तक फैल सकती है। पूँछ सदैव सूर्य से दूर रहती है।",
+      "script_ru": "Солнце нагревает комету и превращает ее лед в газ. Этот газ и пыль улетучиваются и образуют хвост, который может простираться на миллионы километров. Хвост всегда направлен в сторону от Солнца.",
+      "script_pt": "O Sol aquece um cometa e transforma o seu gelo em gás. Este gás e poeira dispersam-se e formam uma cauda que se pode estender por milhões de quilómetros. A cauda aponta sempre para longe do Sol."
     },
     {
       "id": "orbit",
@@ -78,7 +87,10 @@
         "orbit.webp",
         "orbit_2.webp",
         "orbit_3.webp"
-      ]
+      ],
+      "script_hi": "कई धूमकेतु लंबे अंडाकार पथों पर यात्रा करते हैं। कुछ कुछ वर्षों के बाद लौट आते हैं, जबकि कुछ को हजारों साल लग जाते हैं। हैली धूमकेतु इसलिए प्रसिद्ध है क्योंकि यह लगभग हर छिहत्तर साल में वापस आता है।",
+      "script_ru": "Многие кометы путешествуют по длинным овальным траекториям. Некоторые возвращаются через несколько лет, а другим требуются тысячи лет. Комета Галлея знаменита тем, что возвращается примерно каждые семьдесят шесть лет.",
+      "script_pt": "Muitos cometas viajam em longos caminhos ovais. Alguns regressam passados ​​alguns anos, enquanto outros demoram milhares de anos. O cometa Halley é famoso porque regressa a cada setenta e seis anos."
     },
     {
       "id": "history",
@@ -99,7 +111,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "हजारों वर्षों से लोग धूमकेतुओं को देखते आ रहे हैं। बहुत पहले, कुछ लोग सोचते थे कि ये परिवर्तन या खतरे के संकेत हैं। आज हम जानते हैं कि वे प्रारंभिक सौर मंडल से बची हुई प्राकृतिक वस्तुएं हैं।",
+      "script_ru": "Люди наблюдали за кометами на протяжении тысячелетий. Давным-давно некоторые считали, что это признаки перемен или опасности. Сегодня мы знаем, что это естественные объекты, оставшиеся от ранней Солнечной системы.",
+      "script_pt": "As pessoas observam cometas há milhares de anos. Há muito tempo, alguns pensavam que eram sinais de mudança ou de perigo. Hoje sabemos que são objetos naturais que sobraram do início do sistema solar."
     },
     {
       "id": "explore",
@@ -120,7 +135,10 @@
         "explore.webp",
         "explore_2.webp",
         "explore_3.webp"
-      ]
+      ],
+      "script_hi": "अंतरिक्ष यान धूमकेतुओं के करीब से उड़ान भर चुके हैं और एक पर उतरे भी हैं। उन्हें आग नहीं बल्कि काली बर्फ और धूल मिली। धूमकेतुओं के अध्ययन से हमें यह समझने में मदद मिलती है कि सौर मंडल का निर्माण कैसे हुआ।",
+      "script_ru": "Космические корабли пролетали близко к кометам и даже приземлялись на одной из них. Они нашли темный лед и пыль, а не огонь. Изучение комет помогает нам понять, как сформировалась Солнечная система.",
+      "script_pt": "Naves espaciais voaram perto de cometas e até aterraram num. Encontraram gelo escuro e poeira, não fogo. Estudar os cometas ajuda-nos a compreender como se formou o sistema solar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Lód, pył i skały",
           "label_fi": "Jää, pöly ja kivi",
           "label_sk": "Ľad, prach a skala",
-          "label_da": "Is, støv og sten"
+          "label_da": "Is, støv og sten",
+          "label_hi": "बर्फ, धूल और चट्टान",
+          "label_ru": "Лед, пыль и камень",
+          "label_pt": "Gelo, poeira e rocha"
         },
         {
           "id": "fire",
@@ -171,7 +192,10 @@
           "label_pl": "Tylko ogień",
           "label_fi": "Vain tulipalo",
           "label_sk": "Iba oheň",
-          "label_da": "Kun ild"
+          "label_da": "Kun ild",
+          "label_hi": "केवल आग",
+          "label_ru": "Только огонь",
+          "label_pt": "Apenas fogo"
         },
         {
           "id": "metal",
@@ -187,9 +211,15 @@
           "label_pl": "Solidny metal",
           "label_fi": "Kiinteä metalli",
           "label_sk": "Pevný kov",
-          "label_da": "Solidt metal"
+          "label_da": "Solidt metal",
+          "label_hi": "ठोस धातु",
+          "label_ru": "Твердый металл",
+          "label_pt": "Metal sólido"
         }
-      ]
+      ],
+      "question_hi": "धूमकेतु किससे बना होता है?",
+      "question_ru": "Из чего состоит комета?",
+      "question_pt": "De que é constituído um cometa?"
     },
     {
       "id": "tail",
@@ -222,7 +252,10 @@
           "label_pl": "Kiedy zbliży się do Słońca",
           "label_fi": "Kun se tulee lähelle aurinkoa",
           "label_sk": "Keď sa priblíži k Slnku",
-          "label_da": "Når den kommer tæt på Solen"
+          "label_da": "Når den kommer tæt på Solen",
+          "label_hi": "जब यह सूर्य के करीब आता है",
+          "label_ru": "Когда он приближается к Солнцу",
+          "label_pt": "Quando chega perto do Sol"
         },
         {
           "id": "night",
@@ -238,7 +271,10 @@
           "label_pl": "Tylko nocą na Ziemi",
           "label_fi": "Vain yöllä maan päällä",
           "label_sk": "Na Zemi iba v noci",
-          "label_da": "Kun om natten på Jorden"
+          "label_da": "Kun om natten på Jorden",
+          "label_hi": "पृथ्वी पर केवल रात में",
+          "label_ru": "Только ночью на Земле",
+          "label_pt": "Só à noite na Terra"
         },
         {
           "id": "moon",
@@ -254,9 +290,15 @@
           "label_pl": "Kiedy księżyc świeci",
           "label_fi": "Kun Kuu paistaa",
           "label_sk": "Keď Mesiac svieti",
-          "label_da": "Når månen skinner"
+          "label_da": "Når månen skinner",
+          "label_hi": "जब चंद्रमा चमकता है",
+          "label_ru": "Когда светит Луна",
+          "label_pt": "Quando a Lua brilha"
         }
-      ]
+      ],
+      "question_hi": "धूमकेतु की पूँछ कब बढ़ती है?",
+      "question_ru": "Когда у кометы вырастает хвост?",
+      "question_pt": "Quando é que um cometa cria cauda?"
     },
     {
       "id": "halley",
@@ -287,9 +329,12 @@
           "label_sr": "Halejeva kometa",
           "label_cs": "Halleyova kometa",
           "label_pl": "Kometa Halleya",
-          "label_fi": "Halley's Comet",
+          "label_fi": "Halleyin komeetta",
           "label_sk": "Halleyho kométa",
-          "label_da": "Halleys komet"
+          "label_da": "Halleys komet",
+          "label_hi": "हैली धूमकेतु",
+          "label_ru": "Комета Галлея",
+          "label_pt": "Cometa Halley"
         },
         {
           "id": "earth",
@@ -305,7 +350,10 @@
           "label_pl": "Kometa Ziemia",
           "label_fi": "Maa komeetta",
           "label_sk": "Kométa Zem",
-          "label_da": "Komet Jorden"
+          "label_da": "Komet Jorden",
+          "label_hi": "धूमकेतु पृथ्वी",
+          "label_ru": "Комета Земля",
+          "label_pt": "Cometa Terra"
         },
         {
           "id": "sun",
@@ -321,9 +369,17 @@
           "label_pl": "Kometa Słońce",
           "label_fi": "Komeetta Sun",
           "label_sk": "Kométa Slnko",
-          "label_da": "Komet Sol"
+          "label_da": "Komet Sol",
+          "label_hi": "धूमकेतु सूर्य",
+          "label_ru": "Комета Солнца",
+          "label_pt": "Cometa Sol"
         }
-      ]
+      ],
+      "question_hi": "कौन सा प्रसिद्ध धूमकेतु लगभग हर 76 वर्ष में लौटता है?",
+      "question_ru": "Какая знаменитая комета возвращается примерно каждые 76 лет?",
+      "question_pt": "Que cometa famoso regressa a cada 76 anos?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

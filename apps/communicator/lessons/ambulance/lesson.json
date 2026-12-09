@@ -16,6 +16,9 @@
   "title_fi": "Ambulanssit",
   "title_sk": "Ambulancie",
   "title_da": "Ambulancer",
+  "title_hi": "एंबुलेंस",
+  "title_ru": "Машины скорой помощи",
+  "title_pt": "Ambulâncias",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम एम्बुलेंस के बारे में जानने जा रहे हैं। एम्बुलेंस एक ऐसा वाहन है जो बीमार या घायल लोगों को अस्पताल ले जाता है। यह यातायात के माध्यम से तेजी से और सुरक्षित रूप से यात्रा कर सकता है।",
+      "script_ru": "Сегодня мы познакомимся с машинами скорой помощи. Скорая помощь – это транспортное средство, которое доставляет больных или раненых в больницу. Он может быстро и безопасно передвигаться по пробкам.",
+      "script_pt": "Hoje vamos aprender sobre ambulâncias. Uma ambulância é um veículo que leva pessoas doentes ou feridas para o hospital. Pode viajar com rapidez e segurança no trânsito."
     },
     {
       "id": "lights",
@@ -57,7 +63,10 @@
         "lights.webp",
         "lights_2.webp",
         "lights_3.webp"
-      ]
+      ],
+      "script_hi": "एम्बुलेंस अन्य ड्राइवरों को रास्ता देने के लिए नीली बत्ती और सायरन का उपयोग करती हैं। लोगों को एक बात सुनते ही सुरक्षित रूप से हट जाना चाहिए। मरीज के अस्पताल पहुंचने से पहले मदद करने के लिए चालक दल को प्रशिक्षित किया जाता है।",
+      "script_ru": "Машины скорой помощи используют синие огни и сирену, чтобы попросить других водителей уступить дорогу. Людям следует безопасно отойти в сторону, когда они услышат такой звук. Экипаж обучен оказывать помощь до того, как пациент попадет в больницу.",
+      "script_pt": "As ambulâncias usam luzes azuis e uma sirene para pedir aos outros condutores que abram caminho. As pessoas devem afastar-se com segurança ao ouvir um. A tripulação é treinada para ajudar antes da chegada do paciente ao hospital."
     },
     {
       "id": "inside",
@@ -78,7 +87,10 @@
         "inside.webp",
         "inside_2.webp",
         "inside_3.webp"
-      ]
+      ],
+      "script_hi": "अंदर चालक दल के लिए एक स्ट्रेचर, चिकित्सा उपकरण और सीट बेल्ट हैं। पैरामेडिक्स सांस की जांच करते हैं, रक्तस्राव रोकते हैं और रोगी को शांत रखते हैं। परिवार के सदस्य आगे की यात्रा कर सकते हैं।",
+      "script_ru": "Внутри есть носилки, медицинское оборудование и ремни безопасности для экипажа. Парамедики проверяют дыхание, останавливают кровотечение и сохраняют спокойствие пациента. Члены семьи могут путешествовать спереди.",
+      "script_pt": "No interior há uma maca, equipemento médico e cintos de segurança para a tripulação. Os paramédicos verificam a respiração, param a hemorragia e mantêm o paciente calmo. Os familiares poderão viajar à frente."
     },
     {
       "id": "call",
@@ -99,7 +111,10 @@
         "call.webp",
         "call_2.webp",
         "call_3.webp"
-      ]
+      ],
+      "script_hi": "किसी आपात स्थिति में, आपातकालीन नंबर पर कॉल करें और बताएं कि आप कहां हैं। लाइन पर रहें और ऑपरेटर के निर्देशों का पालन करें। कभी भी मौज-मस्ती के लिए कॉल न करें, क्योंकि किसी और को मदद की जरूरत पड़ सकती है।",
+      "script_ru": "В случае чрезвычайной ситуации позвоните по номеру службы экстренной помощи и скажите, где вы находитесь. Оставайтесь на линии и следуйте инструкциям оператора. Никогда не звоните ради развлечения, потому что кому-то еще может понадобиться помощь.",
+      "script_pt": "Em caso de emergência, ligue para o número de emergência e diga onde se encontra. Mantenha-se na linha e siga as instruções do operador. Nunca ligue para se divertir, porque outra pessoa pode precisar de ajuda."
     },
     {
       "id": "today",
@@ -113,14 +128,17 @@
       "script_sr": "Danas se kola hitne pomoći nalaze u svakom gradu. Neki su automobili, neki kombiji, a neki motori. Oni pomažu ljudima da dobiju hitnu pomoć kada je svaki minut važan.",
       "script_cs": "Sanitky dnes najdete v každém městě. Některé jsou auta, některé dodávky a některé jsou motorky. Pomáhají lidem získat naléhavou péči, když záleží na každé minutě.",
       "script_pl": "Dziś karetki pogotowia znajdują się w każdym mieście. Niektóre z nich to samochody osobowe, inne vany, a jeszcze inne motocykle. Pomagają ludziom uzyskać pilną pomoc, gdy liczy się każda minuta.",
-      "script_fi": "Nykyään ambulansseja löytyy jokaisesta kaupungista ja kaupungista. Jotkut ovat henkilöautoja, jotkut pakettiautoja ja jotkut moottoripyöriä. Ne auttavat ihmisiä saamaan kiireellistä hoitoa, kun jokainen minuutti on tärkeä.",
+      "script_fi": "Nykyään ambulansseja löytyy jokaisesta kaupungista ja kylästä. Jotkut ovat henkilöautoja, jotkut pakettiautoja ja jotkut moottoripyöriä. Ne auttavat ihmisiä saamaan kiireellistä hoitoa, kun jokainen minuutti on tärkeä.",
       "script_sk": "Dnes sa ambulancie nachádzajú v každom meste. Niektoré sú autá, iné dodávky a niektoré sú motorky. Pomáhajú ľuďom získať neodkladnú starostlivosť, keď záleží na každej minúte.",
-      "script_da": "I dag findes ambulancer i enhver by og by. Nogle er biler, nogle er varevogne, og nogle er motorcykler. De hjælper folk med at få akut hjælp, når hvert minut betyder noget.",
+      "script_da": "I dag findes ambulancer i enhver by og landsby. Nogle er biler, nogle er varevogne, og nogle er motorcykler. De hjælper folk med at få akut hjælp, når hvert minut betyder noget.",
       "images": [
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज हर कस्बे और शहर में एम्बुलेंस मिल जाती हैं। कुछ कारें हैं, कुछ वैन हैं, और कुछ मोटरसाइकिलें हैं। जब हर मिनट महत्वपूर्ण होता है तो वे लोगों को तत्काल देखभाल दिलाने में मदद करते हैं।",
+      "script_ru": "Сегодня машины скорой помощи есть в каждом городе. Некоторые из них — автомобили, некоторые — фургоны, а некоторые — мотоциклы. Они помогают людям получить неотложную помощь, когда важна каждая минута.",
+      "script_pt": "Hoje as ambulâncias encontram-se em todas as cidades. Alguns são carros, outros são carrinhas e outros são motas. Ajudam as pessoas a receber cuidados urgentes quando cada minuto é importante."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Zabiera ludzi do szpitala",
           "label_fi": "Vie ihmiset sairaalaan",
           "label_sk": "Odváža ľudí do nemocnice",
-          "label_da": "Tager folk på hospitalet"
+          "label_da": "Tager folk på hospitalet",
+          "label_hi": "लोगों को अस्पताल ले जाता है",
+          "label_ru": "Отвозит людей в больницу",
+          "label_pt": "Leva as pessoas ao hospital"
         },
         {
           "id": "school",
@@ -171,7 +192,10 @@
           "label_pl": "Zawozi dzieci do szkoły",
           "label_fi": "Vie lapset kouluun",
           "label_sk": "Vodí deti do školy",
-          "label_da": "Tager børn i skole"
+          "label_da": "Tager børn i skole",
+          "label_hi": "बच्चों को स्कूल ले जाता है",
+          "label_ru": "Отвозит детей в школу",
+          "label_pt": "Leva as crianças à escola"
         },
         {
           "id": "shop",
@@ -187,9 +211,15 @@
           "label_pl": "Dostarcza jedzenie",
           "label_fi": "Toimittaa ruokaa",
           "label_sk": "Dodáva jedlo",
-          "label_da": "Leverer mad"
+          "label_da": "Leverer mad",
+          "label_hi": "खाना पहुंचाता है",
+          "label_ru": "Доставляет еду",
+          "label_pt": "Entrega comida"
         }
-      ]
+      ],
+      "question_hi": "एम्बुलेंस क्या करती है?",
+      "question_ru": "Что делает скорая помощь?",
+      "question_pt": "O que faz uma ambulância?"
     },
     {
       "id": "lights",
@@ -222,7 +252,10 @@
           "label_pl": "Niebieskie światła i syrena",
           "label_fi": "Siniset valot ja sireeni",
           "label_sk": "Modré svetlá a siréna",
-          "label_da": "Blåt lys og en sirene"
+          "label_da": "Blåt lys og en sirene",
+          "label_hi": "नीली बत्तियाँ और एक सायरन",
+          "label_ru": "Синие огни и сирена",
+          "label_pt": "Luzes azuis e uma sirene"
         },
         {
           "id": "flags",
@@ -238,7 +271,10 @@
           "label_pl": "Flagi",
           "label_fi": "Liput",
           "label_sk": "Vlajky",
-          "label_da": "Flag"
+          "label_da": "Flag",
+          "label_hi": "झंडे",
+          "label_ru": "Флаги",
+          "label_pt": "Bandeiras"
         },
         {
           "id": "music",
@@ -254,9 +290,15 @@
           "label_pl": "Głośna muzyka",
           "label_fi": "Kovaa musiikkia",
           "label_sk": "Hlasná hudba",
-          "label_da": "Høj musik"
+          "label_da": "Høj musik",
+          "label_hi": "जोर से संगीत",
+          "label_ru": "Громкая музыка",
+          "label_pt": "Música alta"
         }
-      ]
+      ],
+      "question_hi": "यातायात में एम्बुलेंस क्या उपयोग करती हैं?",
+      "question_ru": "Что используют машины скорой помощи в дорожном движении?",
+      "question_pt": "O que utilizam as ambulâncias no trânsito?"
     },
     {
       "id": "call",
@@ -289,7 +331,10 @@
           "label_pl": "W prawdziwej sytuacji awaryjnej",
           "label_fi": "Oikeassa hätätilanteessa",
           "label_sk": "V skutočnej núdzi",
-          "label_da": "I en rigtig nødsituation"
+          "label_da": "I en rigtig nødsituation",
+          "label_hi": "एक वास्तविक आपातकाल में",
+          "label_ru": "В реальной чрезвычайной ситуации",
+          "label_pt": "Numa emergência real"
         },
         {
           "id": "fun",
@@ -305,7 +350,10 @@
           "label_pl": "Dla zabawy",
           "label_fi": "huvin vuoksi",
           "label_sk": "Pre zábavu",
-          "label_da": "For sjov"
+          "label_da": "For sjov",
+          "label_hi": "मनोरंजन के लिए",
+          "label_ru": "Для развлечения",
+          "label_pt": "Para se divertir"
         },
         {
           "id": "daily",
@@ -321,9 +369,17 @@
           "label_pl": "Codziennie",
           "label_fi": "Joka päivä",
           "label_sk": "Každý deň",
-          "label_da": "Hver dag"
+          "label_da": "Hver dag",
+          "label_hi": "रोज रोज",
+          "label_ru": "Каждый день",
+          "label_pt": "Diariamente"
         }
-      ]
+      ],
+      "question_hi": "आपको एम्बुलेंस कब बुलानी चाहिए?",
+      "question_ru": "Когда следует вызывать скорую помощь?",
+      "question_pt": "Quando deve chamar uma ambulância?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

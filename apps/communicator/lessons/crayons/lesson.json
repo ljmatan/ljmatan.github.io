@@ -16,6 +16,9 @@
   "title_fi": "Väriliidut",
   "title_sk": "Pastelky",
   "title_da": "Farveblyanter",
+  "title_hi": "क्रेयॉन",
+  "title_ru": "Мелки",
+  "title_pt": "Giz de cera",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम क्रेयॉन के बारे में जानने जा रहे हैं। क्रेयॉन रंगीन मोम की एक छोटी छड़ी है जिसका उपयोग ड्राइंग के लिए किया जाता है। क्रेयॉन को पकड़ना आसान होता है और ये कई चमकीले रंगों में आते हैं।",
+      "script_ru": "Сегодня мы будем изучать цветные карандаши. Мелок — это небольшая палочка цветного воска, используемая для рисования. Мелки легко держать в руках, они представлены в различных ярких цветах.",
+      "script_pt": "Hoje vamos aprender sobre os lápis de cera. Um lápis de cera é um pequeno pau de cera colorida utilizado para desenhar. Os lápis de cor são fáceis de segurar e vêm em muitas cores brilhantes."
     },
     {
       "id": "wax",
@@ -57,7 +63,10 @@
         "wax.webp",
         "wax_2.webp",
         "wax_3.webp"
-      ]
+      ],
+      "script_hi": "क्रेयॉन रंग के साथ मिश्रित मोम से बनाये जाते हैं। जैसे ही आप चित्र बनाते हैं मोम कागज पर रगड़ता है। नरम क्रेयॉन बोल्ड रेखाएँ बनाते हैं, जबकि सख्त क्रेयॉन विवरण के लिए अच्छे होते हैं।",
+      "script_ru": "Мелки изготавливаются из воска, смешанного с краской. Воск стирается с бумаги, пока вы рисуете. Мягкие мелки создают жирные линии, а более твердые — для деталей.",
+      "script_pt": "Os lápis de cera são feitos de cera misturada com cores. A cera passa para o papel à medida que desenha. O lápis de cera macio cria linhas ousadas, enquanto os mais duros são bons para os detalhes."
     },
     {
       "id": "draw",
@@ -78,28 +87,34 @@
         "draw.webp",
         "draw_2.webp",
         "draw_3.webp"
-      ]
+      ],
+      "script_hi": "आप रूपरेखा, छायांकन और रंग भरने के लिए क्रेयॉन का उपयोग कर सकते हैं। हल्के से दबाने पर रंग हल्के पड़ जाते हैं और अधिक जोर से दबाने पर गहरे रंग के हो जाते हैं। दो रंगों की परतें बनाकर उन्हें मिलाने का प्रयास करें।",
+      "script_ru": "Вы можете использовать мелки для контуров, штриховки и раскрашивания. Легкое нажатие делает цвета бледными, а более сильное нажатие делает их темнее. Попробуйте смешать два цвета, наложив их слоями.",
+      "script_pt": "Pode usar lápis de cera para contornos, sombreado e coloração. Pressionar levemente torna as cores pálidas e pressionar com mais força torna-as mais escuras. Experimente misturar duas cores em camadas."
     },
     {
       "id": "care",
-      "script_en": "Keep crayons in their box so they do not roll away. Avoid leaving them in the sun, because they can melt. A broken crayon can still be used, or you can peel it and draw with the side.",
-      "script_de": "Bewahren Sie Buntstifte in ihrer Schachtel auf, damit sie nicht wegrollen. Vermeiden Sie es, sie in der Sonne zu lassen, da sie schmelzen können. Ein zerbrochener Buntstift kann weiterhin verwendet werden, oder man schält ihn ab und zeichnet mit der Seite.",
-      "script_it": "Conserva i pastelli nella loro scatola in modo che non rotolino via. Evitate di lasciarli al sole perché potrebbero sciogliersi. Puoi ancora usare un pastello rotto, oppure puoi sbucciarlo e disegnare con il lato.",
-      "script_fr": "Gardez les crayons dans leur boîte pour qu'ils ne roulent pas. Évitez de les laisser au soleil, car ils pourraient fondre. Un crayon cassé peut toujours être utilisé, ou vous pouvez le décoller et dessiner avec le côté.",
-      "script_es": "Mantenga los crayones en su caja para que no se escapen. Evita dejarlos al sol, porque pueden derretirse. Aún puedes usar un crayón roto o puedes pelarlo y dibujar con el costado.",
-      "script_hr": "Držite bojice u njihovoj kutiji kako se ne bi otkotrljale. Izbjegavajte ih ostavljati na suncu jer se mogu rastopiti. I dalje možete koristiti slomljenu bojicu ili je možete oguliti i crtati stranom.",
-      "script_bs": "Držite bojice u kutiji kako se ne bi otkotrljale. Izbjegavajte da ih ostavljate na suncu jer se mogu istopiti. Još uvijek možete koristiti slomljenu bojicu ili je možete odlijepiti i nacrtati sa strane.",
-      "script_sr": "Držite bojice u kutiji kako se ne bi otkotrljale. Izbegavajte da ih ostavljate na suncu jer se mogu istopiti. Još uvek možete da koristite slomljenu bojicu ili je možete odlepiti i nacrtati sa strane.",
-      "script_cs": "Pastelky mějte v krabici, aby se neodkutálely. Nenechávejte je na slunci, protože se mohou roztavit. Zlomená pastelka se dá ještě použít, nebo ji můžete sloupnout a kreslit stranou.",
-      "script_pl": "Trzymaj kredki w pudełku, aby się nie potoczyły. Unikaj pozostawiania ich na słońcu, ponieważ mogą się stopić. Złamanej kredki można nadal używać lub można ją obrać i rysować bokiem.",
-      "script_fi": "Pidä väriliidut laatikossaan, jotta ne eivät rullaa pois. Vältä jättämästä niitä aurinkoon, koska ne voivat sulaa. Rikkoutunutta väriliidua voidaan edelleen käyttää, tai voit kuoria sen ja piirtää sivuilla.",
-      "script_sk": "Pastelky majte v krabici, aby sa neodkotúľali. Nenechávajte ich na slnku, pretože sa môžu roztopiť. Zlomená pastelka sa dá ešte použiť, alebo ju môžete ošúpať a kresliť bokom.",
-      "script_da": "Opbevar farveblyanter i deres æske, så de ikke ruller væk. Undgå at efterlade dem i solen, da de kan smelte. En knækket farveblyant kan stadig bruges, eller du kan skrælle den og tegne med siden.",
+      "script_en": "Keep crayons in their box so they do not roll away. Avoid leaving them in the sun, because they can melt. A broken crayon can still be used, or you can peel it and draw with the side. Crayons are for drawing, not for eating. Never put them in your mouth.",
+      "script_de": "Bewahren Sie Buntstifte in ihrer Schachtel auf, damit sie nicht wegrollen. Vermeiden Sie es, sie in der Sonne zu lassen, da sie schmelzen können. Ein zerbrochener Buntstift kann weiterhin verwendet werden, oder man schält ihn ab und zeichnet mit der Seite. Buntstifte sind zum Malen da, nicht zum Essen. Stecke sie niemals in den Mund.",
+      "script_it": "Conserva i pastelli nella loro scatola in modo che non rotolino via. Evitate di lasciarli al sole perché potrebbero sciogliersi. Puoi ancora usare un pastello rotto, oppure puoi sbucciarlo e disegnare con il lato. I pastelli servono per disegnare, non per mangiare. Non metterli mai in bocca.",
+      "script_fr": "Gardez les crayons dans leur boîte pour qu'ils ne roulent pas. Évitez de les laisser au soleil, car ils pourraient fondre. Un crayon cassé peut toujours être utilisé, ou vous pouvez le décoller et dessiner avec le côté. Les crayons servent à dessiner, pas à manger. Ne les mets jamais dans ta bouche.",
+      "script_es": "Mantenga los crayones en su caja para que no se escapen. Evita dejarlos al sol, porque pueden derretirse. Aún puedes usar un crayón roto o puedes pelarlo y dibujar con el costado. Los crayones son para dibujar, no para comer. Nunca te los metas en la boca.",
+      "script_hr": "Držite bojice u njihovoj kutiji kako se ne bi otkotrljale. Izbjegavajte ih ostavljati na suncu jer se mogu rastopiti. I dalje možete koristiti slomljenu bojicu ili je možete oguliti i crtati stranom. Bojice su za crtanje, a ne za jelo. Nikada ih ne stavljaj u usta.",
+      "script_bs": "Držite bojice u kutiji kako se ne bi otkotrljale. Izbjegavajte da ih ostavljate na suncu jer se mogu istopiti. Još uvijek možete koristiti slomljenu bojicu ili je možete odlijepiti i nacrtati sa strane. Bojice su za crtanje, a ne za jelo. Nikada ih ne stavljaj u usta.",
+      "script_sr": "Držite bojice u kutiji kako se ne bi otkotrljale. Izbegavajte da ih ostavljate na suncu jer se mogu istopiti. Još uvek možete da koristite slomljenu bojicu ili je možete odlepiti i nacrtati sa strane. Bojice su za crtanje, a ne za jelo. Nikada ih ne stavljaj u usta.",
+      "script_cs": "Pastelky mějte v krabici, aby se neodkutálely. Nenechávejte je na slunci, protože se mohou roztavit. Zlomená pastelka se dá ještě použít, nebo ji můžete sloupnout a kreslit stranou. Pastelky jsou na kreslení, ne na jídlo. Nikdy si je nedávej do úst.",
+      "script_pl": "Trzymaj kredki w pudełku, aby się nie potoczyły. Unikaj pozostawiania ich na słońcu, ponieważ mogą się stopić. Złamanej kredki można nadal używać lub można ją obrać i rysować bokiem. Kredki służą do rysowania, a nie do jedzenia. Nigdy nie wkładaj ich do ust.",
+      "script_fi": "Pidä väriliidut laatikossaan, jotta ne eivät rullaa pois. Vältä jättämästä niitä aurinkoon, koska ne voivat sulaa. Rikkoutunutta väriliidua voidaan edelleen käyttää, tai voit kuoria sen ja piirtää sivuilla. Väriliidut ovat piirtämistä varten, eivät syömistä. Älä koskaan laita niitä suuhusi.",
+      "script_sk": "Pastelky majte v krabici, aby sa neodkotúľali. Nenechávajte ich na slnku, pretože sa môžu roztopiť. Zlomená pastelka sa dá ešte použiť, alebo ju môžete ošúpať a kresliť bokom. Pastelky sú na kreslenie, nie na jedenie. Nikdy si ich nedávaj do úst.",
+      "script_da": "Opbevar farveblyanter i deres æske, så de ikke ruller væk. Undgå at efterlade dem i solen, da de kan smelte. En knækket farveblyant kan stadig bruges, eller du kan skrælle den og tegne med siden. Farvekridt er til at tegne med, ikke til at spise. Put dem aldrig i munden.",
       "images": [
         "care.webp",
         "care_2.webp",
         "care_3.webp"
-      ]
+      ],
+      "script_hi": "क्रेयॉन को उनके डिब्बे में रखें ताकि वे लुढ़कें नहीं। इन्हें धूप में छोड़ने से बचें, क्योंकि ये पिघल सकते हैं। टूटे हुए क्रेयॉन का अभी भी उपयोग किया जा सकता है, या आप इसे छीलकर किनारे से खींच सकते हैं। क्रेयॉन चित्र बनाने के लिए हैं, खाने के लिए नहीं। इन्हें कभी मुँह में न डालें।",
+      "script_ru": "Храните мелки в коробке, чтобы они не укатились. Не оставляйте их на солнце, потому что они могут расплавиться. Сломанный мелок все еще можно использовать, а можно очистить и нарисовать боковой стороной. Цветные мелки нужны для рисования, а не для еды. Никогда не бери их в рот.",
+      "script_pt": "Mantenha os lápis de cor na caixa para que não rolem. Evite deixá-los ao sol, pois podem derreter. Pode ainda ser utilizado um lápis de cera partido ou pode descascá-lo e desenhar com a lateral. Os lápis de cera são para desenhar, não para comer. Nunca os ponhas na boca."
     },
     {
       "id": "today",
@@ -120,7 +135,10 @@
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज क्रेयॉन का उपयोग कक्षाओं, कला स्टूडियो और घरों में किया जाता है। वे रचनात्मक होने का एक सुरक्षित और सरल तरीका हैं। किसी मित्र के साथ रंग साझा करने से चित्र बनाना और भी मज़ेदार हो जाता है।",
+      "script_ru": "Сегодня мелки используются в классах, художественных студиях и дома. Это безопасный и простой способ проявить творческий подход. Если вы поделитесь цветами с другом, рисование станет еще увлекательнее.",
+      "script_pt": "Hoje, os lápis de cor são utilizados em salas de aula, estúdios de arte e casas. São uma forma simples e segura de ser criativo. Partilhar cores com um amigo torna o desenho ainda mais divertido."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Wosk i kolor",
           "label_fi": "Vaha ja väri",
           "label_sk": "Vosk a farba",
-          "label_da": "Voks og farve"
+          "label_da": "Voks og farve",
+          "label_hi": "मोम और रंग",
+          "label_ru": "Воск и цвет",
+          "label_pt": "Cera e cor"
         },
         {
           "id": "metal",
@@ -171,7 +192,10 @@
           "label_pl": "Metal",
           "label_fi": "Metalli",
           "label_sk": "Kovové",
-          "label_da": "Metal"
+          "label_da": "Metal",
+          "label_hi": "धातु",
+          "label_ru": "Металл",
+          "label_pt": "Metal"
         },
         {
           "id": "glass",
@@ -187,9 +211,15 @@
           "label_pl": "Szkło",
           "label_fi": "Lasi",
           "label_sk": "sklo",
-          "label_da": "Glas"
+          "label_da": "Glas",
+          "label_hi": "काँच",
+          "label_ru": "Стекло",
+          "label_pt": "Copo"
         }
-      ]
+      ],
+      "question_hi": "क्रेयॉन किससे बने होते हैं?",
+      "question_ru": "Из чего сделаны мелки?",
+      "question_pt": "De que são feitos os lápis de cera?"
     },
     {
       "id": "use",
@@ -222,7 +252,10 @@
           "label_pl": "Rysowanie i kolorowanie",
           "label_fi": "Piirustus ja väritys",
           "label_sk": "Kreslenie a farbenie",
-          "label_da": "Tegning og farvelægning"
+          "label_da": "Tegning og farvelægning",
+          "label_hi": "ड्राइंग और रंग भरना",
+          "label_ru": "Рисование и раскраска",
+          "label_pt": "Desenhar e colorir"
         },
         {
           "id": "eat",
@@ -238,7 +271,10 @@
           "label_pl": "Jedzenie",
           "label_fi": "Syöminen",
           "label_sk": "Stravovanie",
-          "label_da": "At spise"
+          "label_da": "At spise",
+          "label_hi": "खाना",
+          "label_ru": "Еда",
+          "label_pt": "Comer"
         },
         {
           "id": "wash",
@@ -254,9 +290,15 @@
           "label_pl": "Pranie ubrań",
           "label_fi": "Vaatteiden pesu",
           "label_sk": "Pranie bielizne",
-          "label_da": "Vask tøj"
+          "label_da": "Vask tøj",
+          "label_hi": "धोने के कपड़े",
+          "label_ru": "Стирка одежды",
+          "label_pt": "Lavando roupas"
         }
-      ]
+      ],
+      "question_hi": "आप क्रेयॉन का उपयोग किस लिए करते हैं?",
+      "question_ru": "Для чего вы используете цветные карандаши?",
+      "question_pt": "Para que usa os lápis de cera?"
     },
     {
       "id": "care",
@@ -289,7 +331,10 @@
           "label_pl": "W pudełku, z dala od źródeł ciepła",
           "label_fi": "Laatikossa, poissa lämmöltä",
           "label_sk": "V krabici, mimo tepla",
-          "label_da": "I en kasse, væk fra varme"
+          "label_da": "I en kasse, væk fra varme",
+          "label_hi": "एक डिब्बे में, गर्मी से दूर",
+          "label_ru": "В коробке, вдали от тепла",
+          "label_pt": "Numa caixa, longe do calor"
         },
         {
           "id": "sun",
@@ -305,7 +350,10 @@
           "label_pl": "W bezpośrednim świetle słonecznym",
           "label_fi": "Suorassa auringonpaisteessa",
           "label_sk": "Na priamom slnku",
-          "label_da": "I direkte sollys"
+          "label_da": "I direkte sollys",
+          "label_hi": "सीधी धूप में",
+          "label_ru": "Под прямыми солнечными лучами",
+          "label_pt": "Sob luz solar direta"
         },
         {
           "id": "water",
@@ -321,9 +369,17 @@
           "label_pl": "W wodzie",
           "label_fi": "Vedessä",
           "label_sk": "Vo vode",
-          "label_da": "I vand"
+          "label_da": "I vand",
+          "label_hi": "पानी में",
+          "label_ru": "В воде",
+          "label_pt": "Na água"
         }
-      ]
+      ],
+      "question_hi": "क्रेयॉन को कहाँ संग्रहित किया जाना चाहिए?",
+      "question_ru": "Где следует хранить мелки?",
+      "question_pt": "Onde devem ser armazenados os lápis de cor?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

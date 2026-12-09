@@ -16,6 +16,9 @@
   "title_fi": "Delfiinit",
   "title_sk": "Delfíny",
   "title_da": "Delfiner",
+  "title_hi": "डॉल्फ़िन",
+  "title_ru": "Дельфины",
+  "title_pt": "Golfinhos",
   "scenes": [
     {
       "id": "intro",
@@ -24,9 +27,9 @@
       "script_it": "Oggi impareremo qualcosa sui delfini. I delfini sono mammiferi marini intelligenti e giocherelloni che amano saltare e schizzare tra le onde. Respirano aria proprio come noi, attraverso un piccolo foro sopra la testa chiamato sfiatatoio.",
       "script_fr": "Aujourd’hui, nous allons apprendre à connaître les dauphins. Les dauphins sont des mammifères marins intelligents et joueurs qui adorent sauter et éclabousser dans les vagues. Ils respirent de l’air comme nous, par un petit trou sur le dessus de la tête appelé évent.",
       "script_es": "Hoy vamos a aprender sobre los delfines. Los delfines son mamíferos marinos inteligentes y juguetones a los que les encanta saltar y chapotear entre las olas. Respiran aire igual que nosotros, a través de un pequeño orificio en la parte superior de la cabeza llamado espiráculo.",
-      "script_hr": "Danas ćemo učiti o dupinima. Dupini su pametni i razigrani morski sisavci koji vole skakati i pljuskati po valovima. Dišu zrak baš kao i mi, kroz malenu rupicu na vrhu glave koja se zove dušnik.",
-      "script_bs": "Danas ćemo učiti o delfinima. Delfini su pametni i razigrani morski sisari koji vole da skaču i prskaju po talasima. Oni udišu vazduh baš kao i mi, kroz malu rupu na vrhu glave koja se zove dušnik.",
-      "script_sr": "Danas ćemo naučiti o delfinima. Delfini su pametni i razigrani morski sisari koji vole da skaču i prskaju po talasima. Oni udišu vazduh baš kao i mi, kroz malu rupu na vrhu glave koja se zove dušnik.",
+      "script_hr": "Danas ćemo učiti o dupinima. Dupini su pametni i razigrani morski sisavci koji vole skakati i pljuskati po valovima. Dišu zrak baš kao i mi, kroz mali otvor za disanje na vrhu glave.",
+      "script_bs": "Danas ćemo učiti o delfinima. Delfini su pametni i razigrani morski sisari koji vole da skaču i prskaju po talasima. Oni udišu vazduh baš kao i mi, kroz mali otvor za disanje na vrhu glave.",
+      "script_sr": "Danas ćemo naučiti o delfinima. Delfini su pametni i razigrani morski sisari koji vole da skaču i prskaju po talasima. Oni udišu vazduh baš kao i mi, kroz mali otvor za disanje na vrhu glave.",
       "script_cs": "Dnes se budeme učit o delfínech. Delfíni jsou chytří a hraví mořští savci, kteří milují skákání a šplouchání ve vlnách. Dýchají vzduch stejně jako my, malým otvorem na temeni hlavy, kterému se říká dýchací otvor.",
       "script_pl": "Dzisiaj poznamy delfiny. Delfiny to mądre i figlarne ssaki morskie, które uwielbiają wyskakiwać z fal i chlapać wodą. Oddychają powietrzem tak jak my, przez maleńki otwór na czubku głowy zwany nozdrzem.",
       "script_fi": "Tänään opimme delfiineistä. Delfiinit ovat fiksuja ja leikkisiä merinisäkkäitä, jotka rakastavat hyppimistä ja roiskimista aalloissa. Ne hengittävät ilmaa aivan kuten me, pään päällä olevasta pienestä reiästä, jota kutsutaan puhallusaukoksi.",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम डॉल्फ़िन के बारे में जानने जा रहे हैं। डॉल्फ़िन चतुर और चंचल समुद्री स्तनधारी हैं जिन्हें लहरों में उछलना और उछलना पसंद है। वे ठीक वैसे ही हवा में सांस लेते हैं जैसे हम लेते हैं, उनके सिर के ऊपर एक छोटे से छेद के माध्यम से जिसे ब्लोहोल कहा जाता है।",
+      "script_ru": "Сегодня мы познакомимся с дельфинами. Дельфины — умные и игривые морские млекопитающие, которые любят прыгать и плескаться в волнах. Они дышат воздухом так же, как и мы, через небольшое отверстие на макушке, называемое дыхало.",
+      "script_pt": "Hoje vamos aprender sobre os golfinhos. Os golfinhos são mamíferos marinhos inteligentes e brincalhões que adoram saltar e mergulhar nas ondas. Respiram ar tal como nós, através de um pequeno orifício no topo das suas cabeças chamado respiradouro."
     },
     {
       "id": "habitat",
@@ -44,7 +50,7 @@
       "script_de": "Delfine leben in den Ozeanen auf der ganzen Welt. Manche Arten bevorzugen warme tropische Meere, andere fühlen sich in kühleren Gewässern vor kälteren Küsten wohl. Einige besondere Delfinarten leben gar nicht im Meer, sondern in großen Flüssen.",
       "script_it": "I delfini vivono negli oceani di tutto il mondo. Alcuni tipi preferiscono i mari tropicali caldi, mentre altri si trovano bene nelle acque più fresche delle coste fredde. Alcuni delfini speciali non vivono affatto nel mare, ma nei grandi fiumi.",
       "script_fr": "Les dauphins vivent dans les océans du monde entier. Certaines espèces préfèrent les mers tropicales chaudes, tandis que d’autres aiment les eaux plus froides près des côtes fraîches. Quelques espèces particulières ne vivent pas du tout dans la mer, mais dans de grands fleuves.",
-      "script_es": "Los delfines viven en los océanos de todo el mundo. Algunos tipos prefieren los mares tropicales cálidos, mientras que otros disfrutan de aguas más frías cerca de costas frías. Unos pocos delfines especiales no viven en el mar, sino en grandes ríos.",
+      "script_es": "Los delfines viven en los océanos de todo el mundo. Algunos tipos prefieren los mares tropicales cálidos, mientras que otros disfrutan de aguas más frías cerca de costas más frías. Unos pocos delfines especiales no viven en el mar, sino en grandes ríos.",
       "script_hr": "Dupini žive u oceanima diljem svijeta. Neke vrste više vole topla tropska mora, dok druge uživaju u hladnijim vodama uz hladnije obale. Nekoliko posebnih vrsta dupina uopće ne živi u moru, nego u velikim rijekama.",
       "script_bs": "Delfini žive u okeanima širom svijeta. Neke vrste preferiraju topla tropska mora, dok druge uživaju u hladnijim vodama uz hladnije obale. Nekoliko posebnih vrsta delfina uopće ne živi u moru, već u velikim rijekama.",
       "script_sr": "Delfini žive u okeanima širom sveta. Neke vrste preferiraju topla tropska mora, dok druge uživaju u hladnijim vodama duž hladnijih obala. Nekoliko posebnih vrsta delfina uopšte ne živi u moru, već u velikim rekama.",
@@ -57,7 +63,10 @@
         "habitat.webp",
         "habitat_2.webp",
         "habitat_3.webp"
-      ]
+      ],
+      "script_hi": "डॉल्फ़िन दुनिया भर के महासागरों में रहती हैं। कुछ प्रकार गर्म उष्णकटिबंधीय समुद्र पसंद करते हैं, जबकि अन्य ठंडे तटों के पास ठंडे पानी का आनंद लेते हैं। कुछ विशेष प्रकार की डॉल्फ़िन समुद्र में नहीं बल्कि बड़ी नदियों में रहती हैं।",
+      "script_ru": "Дельфины живут в океанах по всему миру. Некоторые виды предпочитают теплые тропические моря, а другие предпочитают более прохладные воды у более холодных побережий. Некоторые виды дельфинов живут вообще не в море, а в больших реках.",
+      "script_pt": "Os golfinhos vivem nos oceanos de todo o mundo. Alguns tipos preferem mares tropicais quentes, enquanto outros desfrutam de águas mais frias perto de costas mais frias. Alguns tipos especiais de golfinhos não vivem no mar, mas sim em grandes rios."
     },
     {
       "id": "body",
@@ -78,49 +87,58 @@
         "body.webp",
         "body_2.webp",
         "body_3.webp"
-      ]
+      ],
+      "script_hi": "डॉल्फ़िन का शरीर चिकनी भूरे रंग की त्वचा के साथ चिकना, सुव्यवस्थित होता है। इसकी पीठ पर एक घुमावदार पंख है, और किनारों पर दो फ्लिपर्स हैं जो इसे चलाने में मदद करते हैं। इसके शरीर के अंत में एक शक्तिशाली पूंछ होती है जो इसे पानी में बहुत तेज़ी से धकेलती है।",
+      "script_ru": "У дельфина гладкое, обтекаемое тело с серой кожей.",
+      "script_pt": "Um golfinho tem um corpo elegante e aerodinâmico com uma pele lisa e cinzenta. Nas costas existe uma barbatana curva e nas laterais duas barbatanas que o auxiliam na direção. No final do seu corpo existe uma cauda poderosa que o empurra através da água muito rapidamente."
     },
     {
       "id": "calf",
       "script_en": "A baby dolphin is called a calf. From the very moment it is born, the little calf swims close beside its mother and almost never leaves her side. It drinks her warm milk underwater and learns from her how to dive, play, and find food.",
-      "script_de": "Ein Babydelfin nennt man Kalb. Schon im Augenblick seiner Geburt schwimmt das kleine Kalb dicht neben seiner Mutter und weicht ihr fast nie von der Seite. Es trinkt unter Wasser ihre warme Milch und lernt von ihr, wie man taucht, spielt und Futter findet.",
-      "script_it": "Un cucciolo di delfino si chiama piccolo. Fin dal momento in cui nasce, il piccolo nuota accanto alla madre e quasi non si allontana mai da lei. Beve il suo latte caldo sott’acqua e impara da lei a tuffarsi, a giocare e a trovare il cibo.",
-      "script_fr": "Un bébé dauphin s’appelle un delphineau. Dès l’instant de sa naissance, le petit delphineau nage tout près de sa mère et ne la quitte presque jamais. Il boit son lait chaud sous l’eau et apprend d’elle à plonger, à jouer et à trouver à manger.",
-      "script_es": "Una cría de delfín se llama ballenato. Desde el momento mismo en que nace, la pequeña cría nada muy cerca de su madre y casi nunca se aleja de ella. Bebe su leche caliente bajo el agua y aprende de ella a bucear, a jugar y a buscar comida.",
-      "script_hr": "Mladunče dupina zove se mladunac. Već od trenutka kad se rodi, mali mladunac pliva tik uz svoju majku i gotovo nikada se ne odvaja od nje. Pod vodom pije njezino toplo mlijeko i od nje uči kako roniti, igrati se i pronaći hranu.",
-      "script_bs": "Beba delfina se zove mladunče. Od trenutka kada se rodi, mladunče pliva tik uz svoju majku i gotovo se nikada ne odvaja od nje. Pod vodom pije njeno toplo mlijeko i od nje uči kako da roni, igra se i nađe hranu.",
-      "script_sr": "Beba delfina se zove mladunče. Od trenutka kada se rodi, mladunče pliva tik uz svoju majku i gotovo se nikada ne odvaja od nje. Pod vodom pije njeno toplo mleko i od nje uči kako da roni, igra se i nađe hranu.",
-      "script_cs": "Delfíní mládě se nazývá mládě delfína. Hned od chvíle, kdy se narodí, plave maličké mládě těsně vedle své matky a téměř se od ní nevzdaluje. Pod vodou pije její teplé mléko a od ní se učí, jak se potápět, hrát si a hledat potravu.",
-      "script_pl": "Małe delfina nazywa się cielęciem. Od pierwszej chwili po urodzeniu maluch płynie tuż obok matki i prawie nigdy się od niej nie oddala. Pod wodą pije jej ciepłe mleko i uczy się od niej nurkować, bawić i szukać pożywienia.",
-      "script_fi": "Delfiinin poikasta sanotaan vasaksi. Aivan syntymähetkestään lähtien pieni vasa ui aivan emonsa rinnalla eikä juuri koskaan poistu sen luota. Veden alla se juo emon lämmintä maitoa ja oppii siltä, miten sukelletaan, leikitään ja etsitään ruokaa.",
-      "script_sk": "Mláďa delfína sa volá mláďa. Od samotnej chvíle, keď sa narodí, malé mláďa pláva tesne pri svojej matke a takmer sa od nej nevzďaľuje. Pod vodou pije jej teplé mlieko a od nej sa učí, ako sa potápať, hrať a hľadať potravu.",
-      "script_da": "En babydelfin kaldes en kalv. Lige fra det øjeblik den bliver født, svømmer den lille kalv tæt ved sin mor og forlader hende næsten aldrig. Under vandet drikker den hendes varme mælk og lærer af hende at dykke, lege og finde mad.",
+      "script_de": "Ein Delfinbaby heißt Delfinjunges. Schon im Augenblick seiner Geburt schwimmt das kleine Delfinjunges dicht neben seiner Mutter und weicht ihr fast nie von der Seite. Es trinkt unter Wasser ihre warme Milch und lernt von ihr, wie man taucht, spielt und Futter findet.",
+      "script_it": "I piccoli di delfino si chiamano delfinetti. Fin dal momento in cui nasce, il piccolo nuota accanto alla madre e quasi non si allontana mai da lei. Beve il suo latte caldo sott’acqua e impara da lei a tuffarsi, a giocare e a trovare il cibo.",
+      "script_fr": "Les bébés dauphins s'appellent des delphineaux. Dès l’instant de sa naissance, le petit delphineau nage tout près de sa mère et ne la quitte presque jamais. Il boit son lait chaud sous l’eau et apprend d’elle à plonger, à jouer et à trouver à manger.",
+      "script_es": "Las crías de delfín se llaman delfines bebé. Desde el momento mismo en que nace, la pequeña cría nada muy cerca de su madre y casi nunca se aleja de ella. Bebe su leche caliente bajo el agua y aprende de ella a bucear, a jugar y a buscar comida.",
+      "script_hr": "Mladunci dupina zovu se dupinčići. Već od trenutka kad se rodi, mali mladunac pliva tik uz svoju majku i gotovo nikada se ne odvaja od nje. Pod vodom pije njezino toplo mlijeko i od nje uči kako roniti, igrati se i pronaći hranu.",
+      "script_bs": "Mladunci delfina zovu se delfinčići. Od trenutka kada se rodi, mladunče pliva tik uz svoju majku i gotovo se nikada ne odvaja od nje. Pod vodom pije njeno toplo mlijeko i od nje uči kako da roni, igra se i nađe hranu.",
+      "script_sr": "Mladunci delfina zovu se delfinčići. Od trenutka kada se rodi, mladunče pliva tik uz svoju majku i gotovo se nikada ne odvaja od nje. Pod vodom pije njeno toplo mleko i od nje uči kako da roni, igra se i nađe hranu.",
+      "script_cs": "Mláďata delfínů se nazývají delfíňata. Hned od chvíle, kdy se narodí, plave maličké mládě těsně vedle své matky a téměř se od ní nevzdaluje. Pod vodou pije její teplé mléko a od ní se učí, jak se potápět, hrát si a hledat potravu.",
+      "script_pl": "Młode delfiny nazywane są delfinkami. Od pierwszej chwili po urodzeniu maluch płynie tuż obok matki i prawie nigdy się od niej nie oddala. Pod wodą pije jej ciepłe mleko i uczy się od niej nurkować, bawić i szukać pożywienia.",
+      "script_fi": "Delfiininpoikasia kutsutaan delfiininvauvoiksi. Aivan syntymähetkestään lähtien pieni delfiininvauva ui aivan emonsa rinnalla eikä juuri koskaan poistu sen luota. Veden alla se juo emon lämmintä maitoa ja oppii siltä, miten sukelletaan, leikitään ja etsitään ruokaa.",
+      "script_sk": "Mláďatá delfínov sa nazývajú delfínčatá. Od samotnej chvíle, keď sa narodí, malé mláďa pláva tesne pri svojej matke a takmer sa od nej nevzďaľuje. Pod vodou pije jej teplé mlieko a od nej sa učí, ako sa potápať, hrať a hľadať potravu.",
+      "script_da": "En delfinbaby kaldes en delfinunge. Lige fra det øjeblik den bliver født, svømmer den lille delfinunge tæt ved sin mor og forlader hende næsten aldrig. Under vandet drikker den hendes varme mælk og lærer af hende at dykke, lege og finde mad.",
       "images": [
         "calf.webp",
         "calf_2.webp",
         "calf_3.webp"
-      ]
+      ],
+      "script_hi": "डॉल्फिन के बच्चों को डॉल्फिन शावक कहा जाता है। जन्म के क्षण से ही, छोटा डॉल्फिन शावक अपनी मां के करीब तैरता है और लगभग कभी उसका साथ नहीं छोड़ता। यह पानी के भीतर उसका गर्म दूध पीता है और उससे गोता लगाना, खेलना और भोजन ढूंढना सीखता है।",
+      "script_ru": "Детёнышей дельфина называют дельфинятами. С самого момента рождения дельфинёнок плавает рядом с матерью и почти никогда не покидает ее. Он пьет ее теплое молоко под водой и учится у нее нырять, играть и находить еду.",
+      "script_pt": "As crias de golfinho chamam-se golfinhos bebés. Desde o momento em que nasce, a cria nada perto da mãe e quase nunca sai do seu lado. Bebe o seu leite quente debaixo de água e aprende com ela como mergulhar, brincar e encontrar comida."
     },
     {
       "id": "smarts",
-      "script_en": "Dolphins are very intelligent animals and they like to live together in family groups called pods. They talk to one another with clicks, whistles, and squeaks, almost like a language of their own. To find fish in the dark water, they use echolocation, sending out sounds and listening to the echoes that come back.",
-      "script_de": "Delfine sind sehr intelligente Tiere und leben gerne in Familiengruppen, die man Schulen nennt. Sie unterhalten sich miteinander mit Klicks, Pfiffen und Quiekslauten, fast wie in einer eigenen Sprache. Um Fische im dunklen Wasser zu finden, nutzen sie die Echoortung: Sie senden Töne aus und lauschen auf das Echo, das zurückkommt.",
-      "script_it": "I delfini sono animali molto intelligenti e amano vivere in gruppi familiari chiamati branchi. Tra loro parlano con clic, fischi e squittii, quasi come una lingua tutta loro. Per trovare i pesci nell’acqua scura usano l’ecolocalizzazione, emettendo suoni e ascoltando l’eco che torna indietro.",
-      "script_fr": "Les dauphins sont des animaux très intelligents et ils aiment vivre en groupes familiaux appelés bancs. Entre eux, ils communiquent avec des clics, des sifflements et des couinements, presque comme une langue à eux. Pour trouver des poissons dans l’eau sombre, ils utilisent l’écholocation : ils envoient des sons et écoutent les échos qui leur reviennent.",
-      "script_es": "Los delfines son animales muy inteligentes y les gusta vivir en grupos familiares llamados manadas. Hablan entre ellos con chasquidos, silbidos y chillidos, casi como si fuera un idioma propio. Para encontrar peces en el agua oscura usan la ecolocalización: emiten sonidos y escuchan los ecos que regresan.",
-      "script_hr": "Dupini su vrlo inteligentne životinje i vole živjeti u obiteljskim skupinama koje se zovu jata. Međusobno razgovaraju klikovima, zvižducima i cijukom, gotovo kao da imaju svoj vlastiti jezik. Da bi pronašli ribu u mračnoj vodi, koriste se ehlokacijom – šalju zvukove i slušaju jeku koja im se vrati.",
-      "script_bs": "Delfini su veoma inteligentne životinje i vole da žive u porodičnim grupama koje se zovu škole. Međusobno razgovaraju škljocanjem, zvižducima i cvrkutom, gotovo kao da imaju svoj jezik. Kako bi pronašli ribu u tamnoj vodi, koriste eholokaciju - šalju zvukove i slušaju eho koji im se vraća.",
-      "script_sr": "Delfini su veoma inteligentne životinje i vole da žive u porodičnim grupama koje se zovu škole. Razgovaraju jedni sa drugima uz škljocanje, zvižduke i cvrkute, gotovo kao da imaju svoj jezik. Da bi pronašli ribu u tamnoj vodi, koriste eholokaciju - šalju zvukove i slušaju eho koji im se vraća.",
-      "script_cs": "Delfíni jsou velmi inteligentní zvířata a rádi žijí v rodinných skupinách, kterým se říká hejna. Mezi sebou si povídají cvakáním, pískáním a kvikáním, skoro jako svým vlastním jazykem. Aby v temné vodě našli ryby, používají echolokaci – vysílají zvuky a poslouchají ozvěnu, která se k nim vrací.",
-      "script_pl": "Delfiny to bardzo inteligentne zwierzęta, które lubią żyć w rodzinnych grupach zwanych stadami. Rozmawiają ze sobą za pomocą klików, gwizdów i piskliwych dźwięków, niemal jak własnym językiem. Aby znaleźć ryby w mrocznej wodzie, używają echolokacji – wysyłają dźwięki i nasłuchują echa, które do nich wraca.",
-      "script_fi": "Delfiinit ovat hyvin älykkäitä eläimiä ja viihtyvät perheryhmissä, joita kutsutaan parveiksi. Ne keskustelevat keskenään naksahduksilla, vihellyksillä ja vinkuvilla äänillä, melkein kuin omalla kielellään. Löytääkseen kaloja pimeästä vedestä ne käyttävät kaikuluotausta: ne lähettävät ääniä ja kuuntelevat takaisin palaavia kaikuja.",
-      "script_sk": "Delfíny sú veľmi inteligentné zvieratá a radi žijú v rodinných skupinách, ktoré sa volajú kŕdle. Medzi sebou sa dorozumievajú cvakaním, pískaním a piskotom, takmer ako vlastným jazykom. Aby v tmavej vode našli ryby, používajú echolokáciu – vysielajú zvuky a počúvajú ozvenu, ktorá sa k nim vráti.",
-      "script_da": "Delfiner er meget intelligente dyr, og de kan godt lide at leve i familiegrupper, der kaldes flokke. De taler sammen med klik, fløjt og pibelyde, næsten som var det deres helt eget sprog. For at finde fisk i det mørke vand bruger de ekkolokalisering: de sender lyde ud og lytter til ekkoet, der kommer tilbage.",
+      "script_en": "Dolphins are very intelligent animals and they like to live together in family groups called pods. They talk to one another with clicks, whistles, and squeaks, almost like a language of their own. To find fish in the dark water, they use echolocation, sending out sounds and listening to the echoes that come back. Remember: wild animals are not pets. Watch them from a safe distance and never touch or feed them.",
+      "script_de": "Delfine sind sehr intelligente Tiere und leben gerne in Familiengruppen, die man Schulen nennt. Sie unterhalten sich miteinander mit Klicks, Pfiffen und Quiekslauten, fast wie in einer eigenen Sprache. Um Fische im dunklen Wasser zu finden, nutzen sie die Echoortung: Sie senden Töne aus und lauschen auf das Echo, das zurückkommt. Denk daran: Wilde Tiere sind keine Haustiere. Beobachte sie aus sicherer Entfernung und berühre oder füttere sie niemals.",
+      "script_it": "I delfini sono animali molto intelligenti e amano vivere in gruppi familiari chiamati branchi. Tra loro parlano con clic, fischi e squittii, quasi come una lingua tutta loro. Per trovare i pesci nell’acqua scura usano l’ecolocalizzazione, emettendo suoni e ascoltando l’eco che torna indietro. Ricorda: gli animali selvatici non sono animali domestici. Osservali da una distanza sicura e non toccarli né nutrirli mai.",
+      "script_fr": "Les dauphins sont des animaux très intelligents et ils aiment vivre en groupes familiaux appelés bancs. Entre eux, ils communiquent avec des clics, des sifflements et des couinements, presque comme une langue à eux. Pour trouver des poissons dans l’eau sombre, ils utilisent l’écholocation : ils envoient des sons et écoutent les échos qui leur reviennent. N'oublie pas : les animaux sauvages ne sont pas des animaux de compagnie. Observe-les à distance et ne les touche jamais et ne les nourris jamais.",
+      "script_es": "Los delfines son animales muy inteligentes y les gusta vivir en grupos familiares llamados manadas. Hablan entre ellos con chasquidos, silbidos y chillidos, casi como si fuera un idioma propio. Para encontrar peces en el agua oscura usan la ecolocalización: emiten sonidos y escuchan los ecos que regresan. Recuerda: los animales salvajes no son mascotas. Obsérvalos desde una distancia segura y nunca los toques ni les des de comer.",
+      "script_hr": "Dupini su vrlo inteligentne životinje i vole živjeti u obiteljskim skupinama koje se zovu jata. Međusobno razgovaraju klikovima, zvižducima i cijukom, gotovo kao da imaju svoj vlastiti jezik. Da bi pronašli ribu u mračnoj vodi, koriste se ehlokacijom – šalju zvukove i slušaju jeku koja im se vrati. Zapamti: divlje životinje nisu kućni ljubimci. Promatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_bs": "Delfini su veoma inteligentne životinje i vole da žive u porodičnim grupama koje se zovu škole. Međusobno razgovaraju škljocanjem, zvižducima i cvrkutom, gotovo kao da imaju svoj jezik. Kako bi pronašli ribu u tamnoj vodi, koriste eholokaciju - šalju zvukove i slušaju eho koji im se vraća. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa sigurne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_sr": "Delfini su veoma inteligentne životinje i vole da žive u porodičnim grupama koje se zovu škole. Razgovaraju jedni sa drugima uz škljocanje, zvižduke i cvrkute, gotovo kao da imaju svoj jezik. Da bi pronašli ribu u tamnoj vodi, koriste eholokaciju - šalju zvukove i slušaju eho koji im se vraća. Zapamti: divlje životinje nisu kućni ljubimci. Posmatraj ih sa bezbedne udaljenosti i nikada ih ne diraj ni ne hrani.",
+      "script_cs": "Delfíni jsou velmi inteligentní zvířata a rádi žijí v rodinných skupinách, kterým se říká hejna. Mezi sebou si povídají cvakáním, pískáním a kvikáním, skoro jako svým vlastním jazykem. Aby v temné vodě našli ryby, používají echolokaci – vysílají zvuky a poslouchají ozvěnu, která se k nim vrací. Pamatuj: divoká zvířata nejsou domácí mazlíčci. Pozoruj je z bezpečné vzdálenosti a nikdy se jich nedotýkej ani je nekrm.",
+      "script_pl": "Delfiny to bardzo inteligentne zwierzęta, które lubią żyć w rodzinnych grupach zwanych stadami. Rozmawiają ze sobą za pomocą klików, gwizdów i piskliwych dźwięków, niemal jak własnym językiem. Aby znaleźć ryby w mrocznej wodzie, używają echolokacji – wysyłają dźwięki i nasłuchują echa, które do nich wraca. Pamiętaj: dzikie zwierzęta nie są zwierzętami domowymi. Obserwuj je z bezpiecznej odległości i nigdy ich nie dotykaj ani nie karm.",
+      "script_fi": "Delfiinit ovat hyvin älykkäitä eläimiä ja viihtyvät perheryhmissä, joita kutsutaan parveiksi. Ne keskustelevat keskenään naksahduksilla, vihellyksillä ja vinkuvilla äänillä, melkein kuin omalla kielellään. Löytääkseen kaloja pimeästä vedestä ne käyttävät kaikuluotausta: ne lähettävät ääniä ja kuuntelevat takaisin palaavia kaikuja. Muista: villieläimet eivät ole lemmikkejä. Tarkkaile niitä turvallisen välimatkan päästä äläkä koskaan koske niihin tai ruoki niitä.",
+      "script_sk": "Delfíny sú veľmi inteligentné zvieratá a radi žijú v rodinných skupinách, ktoré sa volajú kŕdle. Medzi sebou sa dorozumievajú cvakaním, pískaním a piskotom, takmer ako vlastným jazykom. Aby v tmavej vode našli ryby, používajú echolokáciu – vysielajú zvuky a počúvajú ozvenu, ktorá sa k nim vráti. Pamätaj: divé zvieratá nie sú domáce maznáčiky. Pozoruj ich z bezpečnej vzdialenosti a nikdy sa ich nedotýkaj ani ich nekŕm.",
+      "script_da": "Delfiner er meget intelligente dyr, og de kan godt lide at leve i familiegrupper, der kaldes flokke. De taler sammen med klik, fløjt og pibelyde, næsten som var det deres helt eget sprog. For at finde fisk i det mørke vand bruger de ekkolokalisering: de sender lyde ud og lytter til ekkoet, der kommer tilbage. Husk: vilde dyr er ikke kæledyr. Se dem på sikker afstand, og rør aldrig ved dem eller fodr dem.",
       "images": [
         "smarts.webp",
         "smarts_2.webp",
         "smarts_3.webp"
-      ]
+      ],
+      "script_hi": "डॉल्फ़िन बहुत बुद्धिमान जानवर हैं और वे पॉड्स नामक परिवार समूहों में एक साथ रहना पसंद करते हैं। वे एक-दूसरे से क्लिक, सीटियां और चीख-पुकार के साथ बात करते हैं, लगभग उनकी अपनी भाषा की तरह। गहरे पानी में मछली खोजने के लिए, वे इकोलोकेशन का उपयोग करते हैं, आवाज़ भेजते हैं और वापस आने वाली गूँज को सुनते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
+      "script_ru": "Дельфины — очень умные животные, и им нравится жить вместе семейными группами, называемыми стайками. Они разговаривают друг с другом щелчками, свистом и писком, почти как на своем собственном языке. Чтобы найти рыбу в темной воде, они используют эхолокацию, посылая звуки и прислушиваясь к возвращающемуся эху. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
+      "script_pt": "Os golfinhos são animais muito inteligentes e gostam de viver juntos em grupos familiares chamados vagens. Conversam entre si com estalidos, assobios e guinchos, quase como uma linguagem própria. Para encontrar peixes na água escura, utilizam a ecolocalização, emitindo sons e ouvindo os ecos que regressam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -148,14 +166,17 @@
           "label_it": "Attraverso uno sfiatatoio sopra la testa",
           "label_fr": "Par un évent situé sur le dessus de la tête",
           "label_es": "A través de un espiráculo en la parte superior de la cabeza",
-          "label_hr": "Kroz dušnik na vrhu glave",
-          "label_bs": "Kroz dušnik na vrhu glave",
-          "label_sr": "Kroz dušnik na vrhu glave",
+          "label_hr": "Kroz otvor za disanje na vrhu glave",
+          "label_bs": "Kroz otvor za disanje na vrhu glave",
+          "label_sr": "Kroz otvor za disanje na vrhu glave",
           "label_cs": "Dýchacím otvorem na temeni hlavy",
           "label_pl": "Przez nozdrze na czubku głowy",
           "label_fi": "Pään päällä olevasta puhallusaukosta",
           "label_sk": "Cez dýchací otvor na temene hlavy",
-          "label_da": "Gennem et åndehul oven på hovedet"
+          "label_da": "Gennem et åndehul oven på hovedet",
+          "label_hi": "उनके सिर के ऊपर एक ब्लोहोल के माध्यम से",
+          "label_ru": "Через дыхало на макушке головы",
+          "label_pt": "Através de um respiradouro no topo da cabeça"
         },
         {
           "id": "gills",
@@ -171,7 +192,10 @@
           "label_pl": "Przez skrzela jak ryby",
           "label_fi": "Kiduksilla kuten kalat",
           "label_sk": "Cez žiabre ako ryby",
-          "label_da": "Gennem gæller ligesom fisk"
+          "label_da": "Gennem gæller ligesom fisk",
+          "label_hi": "मछली की तरह गलफड़ों के माध्यम से",
+          "label_ru": "Через жабры, как рыбы",
+          "label_pt": "Através de guelras como os peixes"
         },
         {
           "id": "nose",
@@ -187,9 +211,15 @@
           "label_pl": "Przez nos jak pies",
           "label_fi": "Nenällä kuten koira",
           "label_sk": "Nosom ako pes",
-          "label_da": "Gennem en næse ligesom en hund"
+          "label_da": "Gennem en næse ligesom en hund",
+          "label_hi": "कुत्ते जैसी नाक से",
+          "label_ru": "Через нос, как собака",
+          "label_pt": "Pelo nariz como um cão"
         }
-      ]
+      ],
+      "question_hi": "डॉल्फ़िन कैसे सांस लेती हैं?",
+      "question_ru": "Как дышат дельфины?",
+      "question_pt": "Como respiram os golfinhos?"
     },
     {
       "id": "group_name",
@@ -211,18 +241,21 @@
         {
           "id": "pod",
           "label_en": "A pod",
-          "label_de": "Eine Schule",
-          "label_it": "Un branco",
-          "label_fr": "Un banc",
-          "label_es": "Una manada",
-          "label_hr": "Jato",
-          "label_bs": "Jato",
-          "label_sr": "Flock",
-          "label_cs": "Hejno",
-          "label_pl": "Stado",
-          "label_fi": "Parvi",
-          "label_sk": "Kŕdeľ",
-          "label_da": "En flok"
+          "label_de": "Eine Delfinschule",
+          "label_it": "Un branco di delfini",
+          "label_fr": "Un banc de dauphins",
+          "label_es": "Una manada de delfines",
+          "label_hr": "Jato delfina",
+          "label_bs": "Jato delfina",
+          "label_sr": "Jato delfina",
+          "label_cs": "Hejno delfínů",
+          "label_pl": "Stado delfinów",
+          "label_fi": "Delfiiniparvi",
+          "label_sk": "Kŕdeľ delfínov",
+          "label_da": "En delfinflok",
+          "label_hi": "डॉल्फिनों का झुंड",
+          "label_ru": "Стая дельфинов",
+          "label_pt": "Um grupo de golfinhos"
         },
         {
           "id": "herd",
@@ -238,7 +271,10 @@
           "label_pl": "Stado (bydła)",
           "label_fi": "Lauma",
           "label_sk": "Stádo",
-          "label_da": "En hjord"
+          "label_da": "En hjord",
+          "label_hi": "मवेशियों का झुंड",
+          "label_ru": "Стадо",
+          "label_pt": "Um rebanho"
         },
         {
           "id": "flock",
@@ -248,15 +284,21 @@
           "label_fr": "Une volée",
           "label_es": "Una bandada",
           "label_hr": "Jato (ptica)",
-          "label_bs": "Jato",
-          "label_sr": "Stado",
+          "label_bs": "Jato (ptica)",
+          "label_sr": "Jato (ptica)",
           "label_cs": "Hejno (ptáků)",
           "label_pl": "Stado (ptaków)",
           "label_fi": "Parvi (lintujen)",
           "label_sk": "Kŕdeľ (vtákov)",
-          "label_da": "En flok (fugle)"
+          "label_da": "En flok (fugle)",
+          "label_hi": "पक्षियों का झुंड",
+          "label_ru": "Стая",
+          "label_pt": "Um bando"
         }
-      ]
+      ],
+      "question_hi": "डॉल्फ़िन के समूह को क्या कहा जाता है?",
+      "question_ru": "Как называется группа дельфинов?",
+      "question_pt": "Como se designa um grupo de golfinhos?"
     },
     {
       "id": "find_food",
@@ -289,7 +331,10 @@
           "label_pl": "Wydając kliknięcia i wsłuchując się w echo",
           "label_fi": "Tekemällä naksahduksia ja kuuntelemalla kaikua",
           "label_sk": "Vydávajú cvakavé zvuky a počúvajú ozvenu",
-          "label_da": "Ved at lave klik og lytte til ekkoet"
+          "label_da": "Ved at lave klik og lytte til ekkoet",
+          "label_hi": "क्लिक करके और प्रतिध्वनि सुनकर",
+          "label_ru": "Делая клики и слушая эхо",
+          "label_pt": "Fazendo cliques e ouvindo o eco"
         },
         {
           "id": "smell",
@@ -305,7 +350,10 @@
           "label_pl": "Wąchając je",
           "label_fi": "Haistamalla ne",
           "label_sk": "Čuchom",
-          "label_da": "Ved at lugte dem"
+          "label_da": "Ved at lugte dem",
+          "label_hi": "उन्हें सूंघकर",
+          "label_ru": "Понюхав их",
+          "label_pt": "Ao cheirá-los"
         },
         {
           "id": "sight_only",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko wzrokiem",
           "label_fi": "Vain näkemällä",
           "label_sk": "Iba zrakom",
-          "label_da": "Kun ved synet"
+          "label_da": "Kun ved synet",
+          "label_hi": "केवल दृष्टि से",
+          "label_ru": "Только на вид",
+          "label_pt": "Somente à vista"
         }
-      ]
+      ],
+      "question_hi": "डॉल्फ़िन गहरे पानी में मछलियाँ कैसे ढूंढती हैं?",
+      "question_ru": "Как дельфины находят рыбу в темной воде?",
+      "question_pt": "Como é que os golfinhos encontram peixes em águas escuras?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

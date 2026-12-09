@@ -7,7 +7,7 @@
   "title_de": "Flüsse",
   "title_it": "Fiumi",
   "title_fr": "Rivières",
-  "title_es": "ríos",
+  "title_es": "Ríos",
   "title_hr": "Rijeke",
   "title_bs": "Rijeke",
   "title_sr": "Reke",
@@ -16,6 +16,9 @@
   "title_fi": "Joet",
   "title_sk": "Rieky",
   "title_da": "Floder",
+  "title_hi": "नदियों",
+  "title_ru": "Реки",
+  "title_pt": "Rios",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम नदियों के बारे में जानने जा रहे हैं। नदी ताजे पानी की एक लंबी धारा है जो भूमि पर बहती है। नदियाँ पहाड़ियों और पर्वतों से पानी झीलों और समुद्र तक ले जाती हैं।",
+      "script_ru": "Сегодня мы будем изучать реки. Река – это длинный поток пресной воды, текущий по земле. Реки несут воду с холмов и гор вниз к озерам и морю.",
+      "script_pt": "Hoje vamos aprender sobre os rios. Um rio é um longo riacho de água doce que corre pela terra. Os rios transportam a água das colinas e montanhas até aos lagos e ao mar."
     },
     {
       "id": "source",
@@ -57,7 +63,10 @@
         "source.webp",
         "source_2.webp",
         "source_3.webp"
-      ]
+      ],
+      "script_hi": "कई नदियाँ झरनों, बारिश या पहाड़ों में बर्फ पिघलने के रूप में शुरू होती हैं। छोटी-छोटी नदियाँ मिलकर एक बड़ी नदी बनाती हैं। पानी सदैव नीचे की ओर बहता है।",
+      "script_ru": "Многие реки начинаются с родников, дождя или таяния снега высоко в горах. Маленькие ручьи сливаются в одну большую реку. Вода всегда течет вниз.",
+      "script_pt": "Muitos rios começam como nascentes, chuva ou neve derretida no cimo das colinas. Pequenos riachos unem-se para formar um rio maior. A água flui sempre colina abaixo."
     },
     {
       "id": "life",
@@ -78,7 +87,10 @@
         "life.webp",
         "life_2.webp",
         "life_3.webp"
-      ]
+      ],
+      "script_hi": "नदियाँ जीवन से भरपूर हैं। मछलियाँ पानी में तैरती हैं, कीड़े उसके ऊपर मंडराते हैं, और पक्षी किनारे पर घोंसला बनाते हैं। पौधे और पेड़ पानी को साफ़ और ठंडा रखने में मदद करते हैं।",
+      "script_ru": "Реки полны жизни. В воде плавают рыбы, над ней вьются насекомые, а по берегам гнездятся птицы. Растения и деревья помогают сохранять воду чистой и прохладной.",
+      "script_pt": "Os rios estão cheios de vida. Os peixes nadam na água, os insetos pairam sobre ela e as aves fazem ninhos ao longo das margens. As plantas e as árvores ajudam a manter a água limpa e fresca."
     },
     {
       "id": "people",
@@ -99,28 +111,34 @@
         "people.webp",
         "people_2.webp",
         "people_3.webp"
-      ]
+      ],
+      "script_hi": "लोग पीने के पानी, खेती, यात्रा और ऊर्जा के लिए नदियों का उपयोग करते हैं। शहर अक्सर नदियों के किनारे विकसित होते हैं। बहुत अधिक बारिश से नदियों में बाढ़ आ सकती है, इसलिए बैंकों को देखभाल की ज़रूरत है।",
+      "script_ru": "Люди используют реки для питьевой воды, ведения сельского хозяйства, путешествий и получения энергии. Города часто растут вдоль рек. Слишком сильный дождь может привести к разливу рек, поэтому берега требуют ухода.",
+      "script_pt": "As pessoas utilizam os rios para beber água, cultivar, viajar e obter energia. As cidades crescem geralmente junto dos rios. Muita chuva pode inundar os rios, por isso os bancos precisam de cuidados."
     },
     {
       "id": "care",
-      "script_en": "Rivers need our help. Litter and chemicals can harm fish and plants. Saving water and disposing of rubbish properly keeps rivers healthy for everyone.",
-      "script_de": "Flüsse brauchen unsere Hilfe. Abfall und Chemikalien können Fischen und Pflanzen schaden. Wassersparen und ordnungsgemäße Müllentsorgung sorgen dafür, dass Flüsse für alle gesund bleiben.",
-      "script_it": "I fiumi hanno bisogno del nostro aiuto. I rifiuti e i prodotti chimici possono danneggiare i pesci e le piante. Risparmiare acqua e smaltire adeguatamente i rifiuti mantiene i fiumi sani per tutti.",
-      "script_fr": "Les rivières ont besoin de notre aide. Les déchets et les produits chimiques peuvent nuire aux poissons et aux plantes. Économiser l’eau et éliminer correctement les déchets préserve la santé des rivières pour tous.",
-      "script_es": "Los ríos necesitan nuestra ayuda. La basura y los productos químicos pueden dañar a los peces y las plantas. Ahorrar agua y eliminar adecuadamente la basura mantiene los ríos sanos para todos.",
-      "script_hr": "Rijeke trebaju našu pomoć. Otpad i kemikalije mogu naškoditi ribama i biljkama. Štednja vode i pravilno odlaganje smeća održava rijeke zdravima za sve.",
-      "script_bs": "Rijekama je potrebna naša pomoć. Stelja i hemikalije mogu naštetiti ribama i biljkama. Štednja vode i pravilno odlaganje smeća održavaju rijeke zdravim za sve.",
-      "script_sr": "Rekama je potrebna naša pomoć. Otpad i hemikalije mogu naštetiti ribama i biljkama. Štednja vode i pravilno odlaganje smeća održavaju reke zdravim za sve.",
-      "script_cs": "Řeky potřebují naši pomoc. Stelivo a chemikálie mohou poškodit ryby a rostliny. Úspora vody a správná likvidace odpadků udržuje řeky zdravé pro všechny.",
-      "script_pl": "Rzeki potrzebują naszej pomocy. Śmieci i chemikalia mogą zaszkodzić rybom i roślinom. Oszczędzanie wody i prawidłowe usuwanie śmieci zapewnia wszystkim zdrowie rzek.",
-      "script_fi": "Rivers tarvitsee apuamme. Kuivikkeet ja kemikaalit voivat vahingoittaa kaloja ja kasveja. Veden säästäminen ja roskien oikea hävittäminen pitävät joet terveinä kaikille.",
-      "script_sk": "Rieky potrebujú našu pomoc. Podstielka a chemikálie môžu poškodiť ryby a rastliny. Šetrenie vodou a správna likvidácia odpadu udržuje rieky zdravé pre všetkých.",
-      "script_da": "Floder har brug for vores hjælp. Affald og kemikalier kan skade fisk og planter. Vandbesparelse og korrekt bortskaffelse af affald holder floder sunde for alle.",
+      "script_en": "Rivers need our help. Litter and chemicals can harm fish and plants. Saving water and disposing of rubbish properly keeps rivers healthy for everyone. Never go near a river alone, because fast water can sweep you away.",
+      "script_de": "Flüsse brauchen unsere Hilfe. Müll und Chemikalien können Fischen und Pflanzen schaden. Wasser sparen und Abfall richtig entsorgen hält Flüsse für alle gesund. Geh niemals allein an einen Fluss, denn schnelles Wasser kann dich mitreißen.",
+      "script_it": "I fiumi hanno bisogno del nostro aiuto. I rifiuti e le sostanze chimiche possono danneggiare pesci e piante. Risparmiare acqua e smaltire correttamente i rifiuti mantiene i fiumi sani per tutti. Non avvicinarti mai a un fiume da solo, perché l'acqua veloce può trascinarti via.",
+      "script_fr": "Les rivières ont besoin de notre aide. Les déchets et les produits chimiques peuvent nuire aux poissons et aux plantes. Économiser l'eau et jeter les déchets correctement garde les rivières saines pour tous. Ne t'approche jamais d'une rivière seul, car l'eau rapide peut t'emporter.",
+      "script_es": "Los ríos necesitan nuestra ayuda. La basura y los productos químicos pueden dañar a los peces y las plantas. Ahorrar agua y desechar la basura correctamente mantiene los ríos sanos para todos. Nunca te acerques solo a un río, porque el agua rápida puede arrastrarte.",
+      "script_hr": "Rijeke trebaju našu pomoć. Otpad i kemikalije mogu naškoditi ribama i biljkama. Štednja vode i pravilno odlaganje smeća održava rijeke zdravima za sve. Nikada ne idi sam do rijeke jer te brza voda može odnijeti.",
+      "script_bs": "Rijeke trebaju našu pomoć. Otpad i hemikalije mogu naškoditi ribama i biljkama. Štednja vode i pravilno odlaganje smeća održava rijeke zdravim za sve. Nikada ne idi sam do rijeke jer te brza voda može odnijeti.",
+      "script_sr": "Reke trebaju našu pomoć. Otpad i hemikalije mogu naškoditi ribama i biljkama. Štednja vode i pravilno odlaganje smeća održava reke zdravim za sve. Nikada ne idi sam do reke jer te brza voda može odneti.",
+      "script_cs": "Řeky potřebují naši pomoc. Odpadky a chemikálie mohou škodit rybám a rostlinám. Šetření vodou a správné vyhazování odpadu udržuje řeky zdravé pro všechny. Nikdy k řece nechoď sám, protože rychlá voda tě může strhnout.",
+      "script_pl": "Rzeki potrzebują naszej pomocy. Śmieci i chemikalia mogą szkodzić rybom i roślinom. Oszczędzanie wody i prawidłowe wyrzucanie odpadów utrzymuje rzeki zdrowymi dla wszystkich. Nigdy nie podchodź do rzeki sam, bo szybka woda może cię porwać.",
+      "script_fi": "Joet tarvitsevat apuamme. Roskat ja kemikaalit voivat vahingoittaa kaloja ja kasveja. Veden säästäminen ja roskien oikein laittaminen pitävät joet terveinä kaikille. Älä koskaan mene joen lähelle yksin, sillä nopea vesi voi viedä sinut mukanaan.",
+      "script_sk": "Rieky potrebujú našu pomoc. Odpadky a chemikálie môžu škodiť rybám a rastlinám. Šetrenie vodou a správne vyhadzovanie odpadu udržuje rieky zdravé pre všetkých. Nikdy k rieke nechoď sám, pretože rýchla voda ťa môže strhnúť.",
+      "script_da": "Floder har brug for vores hjælp. Skrald og kemikalier kan skade fisk og planter. At spare på vandet og smide affald ordentligt ud holder floderne sunde for alle. Gå aldrig alene hen til en flod, for hurtigt vand kan føre dig med sig.",
       "images": [
         "care.webp",
         "care_2.webp",
         "care_3.webp"
-      ]
+      ],
+      "script_hi": "नदियों को हमारी मदद चाहिए। कचरा और रसायन मछलियों और पौधों को नुकसान पहुँचा सकते हैं। पानी बचाना और कचरा सही तरीके से फेंकना नदियों को सबके लिए स्वस्थ रखता है। कभी अकेले नदी के पास न जाएँ, क्योंकि तेज़ पानी आपको बहा सकता है।",
+      "script_ru": "Реки нуждаются в нашей помощи. Мусор и химикаты вредят рыбам и растениям. Экономия воды и правильная утилизация отходов сохраняют реки здоровыми для всех. Никогда не подходи к реке один, потому что быстрое течение может унести тебя.",
+      "script_pt": "Os rios precisam da nossa ajuda. O lixo e os produtos químicos podem prejudicar peixes e plantas. Poupar água e deitar o lixo fora corretamente mantém os rios saudáveis para todos. Nunca te aproximes de um rio sozinho, porque a água rápida pode levar-te."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Świeża woda",
           "label_fi": "Tuore vesi",
           "label_sk": "Čerstvá voda",
-          "label_da": "Frisk vand"
+          "label_da": "Frisk vand",
+          "label_hi": "ताज़ा पानी",
+          "label_ru": "Пресная вода",
+          "label_pt": "Água doce"
         },
         {
           "id": "salt",
@@ -171,7 +192,10 @@
           "label_pl": "Słona woda",
           "label_fi": "Suolavesi",
           "label_sk": "Slaná voda",
-          "label_da": "Saltvand"
+          "label_da": "Saltvand",
+          "label_hi": "नमक का पानी",
+          "label_ru": "Соленая вода",
+          "label_pt": "Água salgada"
         },
         {
           "id": "ice",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko lód",
           "label_fi": "Vain jäätä",
           "label_sk": "Iba ľad",
-          "label_da": "Kun is"
+          "label_da": "Kun is",
+          "label_hi": "केवल बर्फ",
+          "label_ru": "Только лед",
+          "label_pt": "Apenas gelo"
         }
-      ]
+      ],
+      "question_hi": "नदी में किस प्रकार का पानी होता है?",
+      "question_ru": "Какая вода в реке?",
+      "question_pt": "Que tipo de água existe num rio?"
     },
     {
       "id": "flow",
@@ -222,7 +252,10 @@
           "label_pl": "Spadek",
           "label_fi": "Alamäkeen",
           "label_sk": "Z kopca",
-          "label_da": "Ned ad bakke"
+          "label_da": "Ned ad bakke",
+          "label_hi": "ढलान",
+          "label_ru": "скоростной спуск",
+          "label_pt": "Descida"
         },
         {
           "id": "up",
@@ -238,7 +271,10 @@
           "label_pl": "Pod górę",
           "label_fi": "Ylösmäkeen",
           "label_sk": "Do kopca",
-          "label_da": "Op ad bakke"
+          "label_da": "Op ad bakke",
+          "label_hi": "ऊपर की ओर",
+          "label_ru": "В гору",
+          "label_pt": "Subindo"
         },
         {
           "id": "sideways",
@@ -254,9 +290,15 @@
           "label_pl": "Tylko na boki",
           "label_fi": "Vain sivuttain",
           "label_sk": "Iba zboku",
-          "label_da": "Kun sidelæns"
+          "label_da": "Kun sidelæns",
+          "label_hi": "केवल बग़ल में",
+          "label_ru": "Только сбоку",
+          "label_pt": "Apenas lateralmente"
         }
-      ]
+      ],
+      "question_hi": "नदी किस ओर बहती है?",
+      "question_ru": "В какую сторону течет река?",
+      "question_pt": "Para que lado corre um rio?"
     },
     {
       "id": "care",
@@ -289,7 +331,10 @@
           "label_pl": "Zbieraj śmieci i oszczędzaj wodę",
           "label_fi": "Kerää roskia ja säästä vettä",
           "label_sk": "Zbierajte odpadky a šetrite vodou",
-          "label_da": "Saml affald op og spar vandet"
+          "label_da": "Saml affald op og spar vandet",
+          "label_hi": "कूड़ा उठाओ और पानी बचाओ",
+          "label_ru": "Собирайте мусор и экономьте воду",
+          "label_pt": "Recolha o lixo e poupe água"
         },
         {
           "id": "pollute",
@@ -305,7 +350,10 @@
           "label_pl": "Wlej do niego środki chemiczne",
           "label_fi": "Kaada siihen kemikaaleja",
           "label_sk": "Nalejte do nej chemikálie",
-          "label_da": "Hæld kemikalier i det"
+          "label_da": "Hæld kemikalier i det",
+          "label_hi": "इसमें रसायन डालें",
+          "label_ru": "Налейте в него химикаты",
+          "label_pt": "Deite produtos químicos nele"
         },
         {
           "id": "fill",
@@ -321,9 +369,17 @@
           "label_pl": "Wypełnij go kamieniami",
           "label_fi": "Täytä se kivillä",
           "label_sk": "Naplňte ju kameňmi",
-          "label_da": "Fyld den med sten"
+          "label_da": "Fyld den med sten",
+          "label_hi": "इसे चट्टानों से भर दो",
+          "label_ru": "Заполните его камнями",
+          "label_pt": "Encha-o com pedras"
         }
-      ]
+      ],
+      "question_hi": "आप किसी नदी की मदद कैसे कर सकते हैं?",
+      "question_ru": "Как помочь реке?",
+      "question_pt": "Como pode ajudar um rio?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

@@ -16,6 +16,9 @@
   "title_fi": "Rypäleet",
   "title_sk": "Hrozno",
   "title_da": "Druer",
+  "title_hi": "अंगूर",
+  "title_ru": "Виноград",
+  "title_pt": "Uvas",
   "scenes": [
     {
       "id": "intro",
@@ -24,9 +27,9 @@
       "script_it": "Oggi parleremo dell'uva. L'uva è un frutto piccolo e succoso che cresce in grappoli su viti rampicanti. Possono essere verdi, rossi o viola e vengono consumati freschi o trasformati in succhi, gelatine e uvetta.",
       "script_fr": "Aujourd'hui, nous allons en apprendre davantage sur le raisin. Les raisins sont de petits fruits juteux qui poussent en grappes sur des vignes grimpantes. Ils peuvent être verts, rouges ou violets et sont consommés frais ou transformés en jus, gelée et raisins secs.",
       "script_es": "Hoy vamos a aprender sobre las uvas. Las uvas son frutas pequeñas y jugosas que crecen en racimos en enredaderas. Pueden ser verdes, rojos o morados y se comen frescos o en forma de jugo, gelatina y pasas.",
-      "script_hr": "Danas ćemo učiti o grožđu. Grožđe je malo, sočno voće koje raste u grozdovima na penjačkoj lozi. Mogu biti zelene, crvene ili ljubičaste, a jedu se svježe ili se od njih prave sokovi, želei i grožđice.",
-      "script_bs": "Danas ćemo učiti o grožđu. Grožđe su mali, sočni plodovi koji rastu u grozdovima na penjačici. Mogu biti zelene, crvene ili ljubičaste, a jedu se svježe ili se prave od sokova, želea i grožđica.",
-      "script_sr": "Danas ćemo naučiti o grožđu. Grožđe su mali, sočni plodovi koji rastu u grozdovima na penjačici. Mogu biti zelene, crvene ili ljubičaste, a jedu se sveže ili se prave od sokova, želea i suvog grožđa.",
+      "script_hr": "Danas ćemo učiti o grožđu. Grožđe je malo, sočno voće koje raste u grozdovima na penjačkoj lozi. Grožđe može biti zeleno, crveno ili ljubičasto, a jede se svježe ili se od njega prave sokovi, žele i grožđice.",
+      "script_bs": "Danas ćemo učiti o grožđu. Grožđe su mali, sočni plodovi koji rastu u grozdovima na penjačici. Grožđe može biti zeleno, crveno ili ljubičasto, a jede se svježe ili se od njega prave sokovi, žele i grožđice.",
+      "script_sr": "Danas ćemo naučiti o grožđu. Grožđe su mali, sočni plodovi koji rastu u grozdovima na penjačici. Grožđe može biti zeleno, crveno ili ljubičasto, a jede se sveže ili se od njega prave sokovi, žele i grožđice.",
       "script_cs": "Dnes se budeme učit o hroznech. Hrozny jsou malé, šťavnaté plody, které rostou ve svazcích na popínavé révě. Mohou být zelené, červené nebo fialové a jedí se čerstvé nebo se z nich vyrábí šťáva, želé a rozinky.",
       "script_pl": "Dzisiaj będziemy uczyć się o winogronach. Winogrona to małe, soczyste owoce, które rosną w pęczkach na pnączach. Mogą być zielone, czerwone lub fioletowe i są spożywane na świeżo lub przetwarzane na sok, galaretkę i rodzynki.",
       "script_fi": "Tänään opimme rypäleistä. Rypäleet ovat pieniä, mehukkaita hedelmiä, jotka kasvavat rypäleissä kiipeilyköynnöksissä. Ne voivat olla vihreitä, punaisia ​​tai violetteja, ja ne syödään tuoreina tai niistä tehdään mehua, hyytelöä ja rusinoita.",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम अंगूर के बारे में जानने जा रहे हैं। अंगूर छोटे, रसीले फल हैं जो चढ़ाई वाली बेलों पर गुच्छों में उगते हैं। वे हरे, लाल या बैंगनी हो सकते हैं, और उन्हें ताज़ा खाया जाता है या जूस, जेली और किशमिश बनाया जाता है।",
+      "script_ru": "Сегодня мы будем изучать виноград. Виноград – это маленькие сочные плоды, которые растут гроздьями на вьющихся лозах. Они могут быть зелеными, красными или фиолетовыми, их едят свежими или готовят из них сок, желе и изюм.",
+      "script_pt": "Hoje vamos aprender sobre as uvas. As uvas são frutos pequenos e suculentos que crescem em cachos nas trepadeiras. Podem ser verdes, vermelhos ou roxos e são consumidos frescos ou transformados em sumo, geleia e passas."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "अंगूर हजारों वर्षों से उगाये जाते रहे हैं। मध्य पूर्व और भूमध्य सागर के आसपास के लोगों ने लकड़ी के सहारे बेलों को प्रशिक्षित करना और गर्मियों के अंत में फलों की कटाई करना सीखा। वहां से अंगूर यूरोप और अंततः दुनिया के कई अन्य हिस्सों में फैल गया।",
+      "script_ru": "Виноград выращивают уже тысячи лет. Люди на Ближнем Востоке и в странах Средиземноморья научились выращивать лозы на деревянных опорах и собирать плоды в конце лета. Оттуда виноград распространился в Европу, а затем и во многие другие части мира.",
+      "script_pt": "As uvas são cultivadas há milhares de anos. As pessoas do Médio Oriente e de todo o Mediterrâneo aprenderam a cultivar as vinhas em suportes de madeira e a colher os frutos no final do verão. A partir daí, as uvas espalharam-se pela Europa e, eventualmente, por muitas outras partes do mundo."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "एक अंगूर की लता घुंघराले टेंड्रिल का उपयोग करके चढ़ती है जो समर्थन के चारों ओर लपेटती है। वसंत ऋतु में इसमें पत्तियाँ और छोटे फूल उगते हैं, और गर्मियों तक फूल छोटे हरे अंगूर बन जाते हैं। धूप में पकने पर अंगूर फूल जाते हैं और रंग बदल लेते हैं।",
+      "script_ru": "Виноградная лоза поднимается с помощью вьющихся усиков, обвивающих опоры. Весной на нем вырастают листья и крошечные цветки, а к лету цветы превращаются в маленькие зеленые виноградинки. Виноград набухает и меняет цвет по мере созревания на солнце.",
+      "script_pt": "Uma trepadeira trepa usando gavinhas encaracoladas que envolvem suportes. Na primavera crescem folhas e pequenas flores, e no verão as flores transformam-se em pequenas uvas verdes. As uvas incham e mudam de cor à medida que amadurecem ao sol."
     },
     {
       "id": "varieties",
@@ -92,35 +104,41 @@
       "script_sr": "Postoji mnogo vrsta grožđa. Neki su bez semena i slatki za jelo sveže, dok se drugi koriste za sok ili vino. Suvo grožđe su grožđice koje su sušene na suncu ili u toploj rerni dok većina vode ne nestane.",
       "script_cs": "Existuje mnoho druhů hroznů. Některé jsou bez pecek a sladké ke konzumaci čerstvé, zatímco jiné se používají na šťávu nebo víno. Rozinky jsou hrozny, které byly vysušeny na slunci nebo v teplé peci, dokud z nich nezmizela většina vody.",
       "script_pl": "Istnieje wiele rodzajów winogron. Niektóre są bezpestkowe i słodkie do spożycia na świeżo, inne natomiast wykorzystuje się do produkcji soku lub wina. Rodzynki to winogrona suszone na słońcu lub w ciepłym piekarniku, aż do wyczerpania się większości wody.",
-      "script_fi": "There are many kinds of grapes. Jotkut ovat siemenettömiä ja makeita tuoreena syömiseen, kun taas toisia käytetään mehuun tai viiniin. Rusinat ovat rypäleitä, joita on kuivattu auringossa tai lämpimässä uunissa, kunnes suurin osa vedestä on haihtunut.",
+      "script_fi": "Rypäleitä on monenlaisia. Jotkut ovat siemenettömiä ja makeita tuoreena syötäväksi, kun taas toisia käytetään mehuun tai viiniin. Rusinat ovat rypäleitä, joita on kuivattu auringossa tai lämpimässä uunissa, kunnes suurin osa vedestä on haihtunut.",
       "script_sk": "Existuje veľa druhov hrozna. Niektoré sú bez semien a sladké na konzumáciu čerstvé, zatiaľ čo iné sa používajú na džús alebo víno. Hrozienka je hrozno, ktoré sa suší na slnku alebo v teplej peci, kým sa z neho neminie väčšina vody.",
       "script_da": "Der findes mange slags druer. Nogle er frøfri og søde til at spise frisk, mens andre bruges til juice eller vin. Rosiner er druer, der er blevet tørret i solen eller i en varm ovn, indtil det meste af deres vand er væk.",
       "images": [
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "अंगूर कई प्रकार के होते हैं. कुछ बीजरहित और मीठे होते हैं जिनका उपयोग ताजा खाने के लिए किया जाता है, जबकि अन्य का उपयोग जूस या वाइन के लिए किया जाता है। किशमिश वे अंगूर हैं जिन्हें धूप में या गर्म ओवन में तब तक सुखाया जाता है जब तक कि उनका अधिकांश पानी खत्म न हो जाए।",
+      "script_ru": "Существует много сортов винограда. Некоторые из них не содержат косточек и сладкие, их можно есть в свежем виде, а другие используют для приготовления сока или вина. Изюм — это виноград, высушенный на солнце или в теплой духовке до тех пор, пока из него не выпарится большая часть воды.",
+      "script_pt": "Existem muitos tipos de uvas. Alguns não têm sementes e são doces para serem consumidos frescos, enquanto outros são utilizados para fazer sumo ou vinho. As passas são uvas que foram secas ao sol ou num forno quente até que a maior parte da água tenha acabado."
     },
     {
       "id": "kitchen",
-      "script_en": "In the kitchen, grapes are eaten fresh or added to fruit salads and cheese boards. They can be pressed into juice, cooked into jelly, or dried into raisins. A bunch of cool grapes is a simple and refreshing snack.",
-      "script_de": "In der Küche werden Weintrauben frisch gegessen oder zu Obstsalaten und Käseplatten hinzugefügt. Sie können zu Saft gepresst, zu Gelee gekocht oder zu Rosinen getrocknet werden. Ein Bund kühler Weintrauben ist ein einfacher und erfrischender Snack.",
-      "script_it": "In cucina l'uva viene consumata fresca o aggiunta a macedonie e taglieri di formaggi. Possono essere spremuti in succo, cotti in gelatina o essiccati in uvetta. Un grappolo d'uva fresca è uno spuntino semplice e rinfrescante.",
-      "script_fr": "En cuisine, les raisins sont consommés frais ou ajoutés aux salades de fruits et aux plateaux de fromages. Ils peuvent être pressés en jus, cuits en gelée ou séchés en raisins secs. Une grappe de raisin frais est une collation simple et rafraîchissante.",
-      "script_es": "En la cocina, las uvas se comen frescas o se añaden a ensaladas de frutas y tablas de quesos. Se pueden exprimir para convertirlos en jugo, cocinarlos para hacer gelatina o secarlos para convertirlos en pasas. Un racimo de uvas frescas es un refrigerio sencillo y refrescante.",
-      "script_hr": "U kuhinji se grožđe jede svježe ili se dodaje u voćne salate i sirne ploče. Mogu se prešati u sok, kuhati u žele ili sušiti u grožđice. Grozd hladnog grožđa jednostavan je i osvježavajući međuobrok.",
-      "script_bs": "U kuhinji se grožđe jede svježe ili dodaje u voćne salate i sirne daske. Mogu se iscijediti u sok, skuvati u žele ili osušiti u grožđice. Grozd hladnog grožđa jednostavan je i osvježavajući zalogaj.",
-      "script_sr": "U kuhinji se grožđe jede sveže ili dodaje u voćne salate i daske za sir. Mogu se iscediti u sok, kuvati u žele ili osušiti u suvo grožđe. Gomila hladnog grožđa je jednostavna i osvežavajuća užina.",
-      "script_cs": "V kuchyni se hrozny konzumují čerstvé nebo se přidávají do ovocných salátů a sýrových prkýnek. Lze je lisovat do šťávy, vařit do želé nebo sušit na rozinky. Banda chladných hroznů je jednoduchá a osvěžující svačina.",
-      "script_pl": "W kuchni winogrona spożywa się na świeżo lub dodaje do sałatek owocowych i desek serów. Można je wyciskać na sok, gotować na galaretkę lub suszyć na rodzynki. Kiść fajnych winogron to prosta i orzeźwiająca przekąska.",
-      "script_fi": "Keittiössä rypäleitä syödään tuoreena tai lisätään hedelmäsalaatteihin ja juustolevyihin. Ne voidaan puristaa mehuksi, keittää hyytelöksi tai kuivata rusinoksi. Viileä viinirypäleterppu on yksinkertainen ja virkistävä välipala.",
-      "script_sk": "V kuchyni sa hrozno konzumuje čerstvé alebo sa pridáva do ovocných šalátov a syrových dosiek. Môžu sa lisovať na šťavu, variť do želé alebo sušiť na hrozienka. Strapka chladivého hrozna je jednoduché a osviežujúce občerstvenie.",
-      "script_da": "I køkkenet spises druer friske eller tilsættes frugtsalater og osteborde. De kan presses til juice, koges til gelé eller tørres til rosiner. En klase kølige druer er en enkel og forfriskende snack.",
+      "script_en": "In the kitchen, grapes are eaten fresh or added to fruit salads and cheese boards. They can be pressed into juice, cooked into jelly, or dried into raisins. A bunch of cool grapes is a simple and refreshing snack. Cut grapes into small pieces for young children, because a whole grape can be a choking hazard.",
+      "script_de": "In der Küche werden Weintrauben frisch gegessen oder zu Obstsalaten und Käseplatten gegeben. Man kann sie zu Saft pressen, zu Gelee kochen oder zu Rosinen trocknen. Eine Traube kühler Weintrauben ist ein einfacher und erfrischender Snack. Schneide Weintrauben für kleine Kinder in kleine Stücke, denn eine ganze Traube kann zum Ersticken führen.",
+      "script_it": "In cucina l'uva si mangia fresca o si aggiunge a macedonie e taglieri di formaggio. Si può spremere in succo, cuocere in gelatina o essiccare in uvetta. Un grappolo d'uva fresco è uno spuntino semplice e rinfrescante. Taglia l'uva in piccoli pezzi per i bambini piccoli, perché un acino intero può causare soffocamento.",
+      "script_fr": "En cuisine, le raisin se mange frais ou s'ajoute aux salades de fruits et aux plateaux de fromage. On peut le presser en jus, le cuire en gelée ou le sécher en raisins secs. Une grappe de raisin frais est une collation simple et rafraîchissante. Coupe les raisins en petits morceaux pour les jeunes enfants, car un grain entier peut provoquer un étouffement.",
+      "script_es": "En la cocina, las uvas se comen frescas o se añaden a ensaladas de frutas y tablas de queso. Se pueden prensar para hacer zumo, cocinar para hacer gelatina o secar para hacer pasas. Un racimo de uvas frescas es un tentempié sencillo y refrescante. Corta las uvas en trozos pequeños para los niños pequeños, porque una uva entera puede provocar asfixia.",
+      "script_hr": "U kuhinji se grožđe jede svježe ili se dodaje voćnim salatama i pločama sa sirom. Može se prešati u sok, kuhati u žele ili sušiti u grožđice. Grozd hladnog grožđa jednostavan je i osvježavajući međuobrok. Grožđe za malu djecu nareži na male komadiće jer cijelo zrno grožđa može izazvati gušenje.",
+      "script_bs": "U kuhinji se grožđe jede svježe ili se dodaje voćnim salatama i pločama sa sirom. Može se prešati u sok, kuvati u žele ili sušiti u grožđice. Grozd hladnog grožđa jednostavan je i osvježavajući međuobrok. Grožđe za malu djecu nareži na male komadiće jer cijelo zrno grožđa može izazvati gušenje.",
+      "script_sr": "U kuhinji se grožđe jede sveže ili se dodaje voćnim salatama i pločama sa sirom. Može se presovati u sok, kuvati u žele ili sušiti u grožđice. Grozd hladnog grožđa jednostavan je i osvežavajući međuobrok. Grožđe za malu decu iseci na male komadiće jer celo zrno grožđa može izazvati gušenje.",
+      "script_cs": "V kuchyni se hroznové víno jí čerstvé nebo se přidává do ovocných salátů a sýrových talířů. Lze z něj lisovat šťávu, vařit želé nebo sušit rozinky. Hrozen chladného vína je jednoduchá a osvěžující svačina. Hroznové víno pro malé děti nakrájej na malé kousky, protože celý hrozen může způsobit dušení.",
+      "script_pl": "W kuchni winogrona je się świeże lub dodaje do sałatek owocowych i desek serowych. Można z nich wyciskać sok, gotować galaretkę lub suszyć rodzynki. Kiść chłodnych winogron to prosta i orzeźwiająca przekąska. Winogrona dla małych dzieci pokrój na małe kawałki, ponieważ całe winogrono może spowodować zadławienie.",
+      "script_fi": "Keittiössä viinirypäleet syödään tuoreina tai lisätään hedelmäsalaatteihin ja juustotarjottimille. Niistä voidaan puristaa mehua, keittää hyytelöä tai kuivata rusinoiksi. Kylmä viinirypäleterttu on yksinkertainen ja virkistävä välipala. Leikkaa viinirypäleet pienille lapsille pieniksi paloiksi, sillä kokonainen viinirypäle voi aiheuttaa tukehtumisvaaran.",
+      "script_sk": "V kuchyni sa hrozno je čerstvé alebo sa pridáva do ovocných šalátov a syrových dosiek. Môže sa lisovať na šťavu, variť na želé alebo sušiť na hrozienka. Strapec chladného hrozna je jednoduchá a osviežujúca desiata. Hrozno pre malé deti nakrájaj na malé kúsky, pretože celé hrozno môže spôsobiť dusenie.",
+      "script_da": "I køkkenet spises druer friske eller tilsættes frugtsalater og ostebrætter. De kan presses til juice, koges til gelé eller tørres til rosiner. En klase kølige druer er en enkel og forfriskende snack. Skær druer i små stykker til små børn, fordi en hel drue kan være en kvælningsfare.",
       "images": [
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में अंगूर को ताज़ा खाया जाता है या फलों के सलाद और चीज़ बोर्ड में डाला जाता है। इन्हें दबाकर जूस बनाया जा सकता है, जेली में पकाया जा सकता है या किशमिश बनाने के लिए सुखाया जा सकता है। ठंडे अंगूर का एक गुच्छा एक सरल और ताज़ा नाश्ता है। छोटे बच्चों के लिए अंगूर को छोटे टुकड़ों में काटें, क्योंकि पूरा अंगूर दम घुटने का कारण बन सकता है।",
+      "script_ru": "На кухне виноград едят свежим или добавляют во фруктовые салаты и сырные тарелки. Из него делают сок, варят желе или сушат изюм. Гроздь прохладного винограда — простой и освежающий перекус. Для маленьких детей разрезай виноград на мелкие кусочки, потому что целая виноградина может стать причиной удушья.",
+      "script_pt": "Na cozinha, as uvas comem-se frescas ou juntam-se a saladas de fruta e tábuas de queijo. Podem ser prensadas para sumo, cozinhadas para gelatina ou secas para passas. Um cacho de uvas frescas é um lanche simples e refrescante. Corta as uvas em pedaços pequenos para crianças pequenas, porque uma uva inteira pode provocar asfixia."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "W pęczkach na winorośli",
           "label_fi": "Kimppuissa viiniköynnöksessä",
           "label_sk": "V trsoch na viniči",
-          "label_da": "I klaser på en vinstok"
+          "label_da": "I klaser på en vinstok",
+          "label_hi": "बेल पर गुच्छों में",
+          "label_ru": "В пучках на лозе",
+          "label_pt": "Em cachos numa videira"
         },
         {
           "id": "root",
@@ -171,7 +192,10 @@
           "label_pl": "Pod ziemią jak ziemniaki",
           "label_fi": "Maan alla kuin perunat",
           "label_sk": "Pod zemou ako zemiaky",
-          "label_da": "Under jorden som kartofler"
+          "label_da": "Under jorden som kartofler",
+          "label_hi": "आलू की तरह भूमिगत",
+          "label_ru": "Под землей, как картошка",
+          "label_pt": "Subterrâneo como as batatas"
         },
         {
           "id": "tree",
@@ -187,9 +211,15 @@
           "label_pl": "Na wysokiej sośnie",
           "label_fi": "Korkealla männyllä",
           "label_sk": "Na vysokej borovici",
-          "label_da": "På et højt fyrretræ"
+          "label_da": "På et højt fyrretræ",
+          "label_hi": "एक ऊँचे देवदार के पेड़ पर",
+          "label_ru": "На высокой сосне",
+          "label_pt": "Num pinheiro alto"
         }
-      ]
+      ],
+      "question_hi": "अंगूर कैसे उगते हैं?",
+      "question_ru": "Как растет виноград?",
+      "question_pt": "Como crescem as uvas?"
     },
     {
       "id": "raisin",
@@ -222,7 +252,10 @@
           "label_pl": "Wysuszone winogrono",
           "label_fi": "Kuivattu rypäle",
           "label_sk": "Sušené hrozno",
-          "label_da": "En tørret drue"
+          "label_da": "En tørret drue",
+          "label_hi": "एक सूखा हुआ अंगूर",
+          "label_ru": "Сушеный виноград",
+          "label_pt": "Uma uva seca"
         },
         {
           "id": "nut",
@@ -238,7 +271,10 @@
           "label_pl": "Rodzaj orzecha",
           "label_fi": "Eräänlainen pähkinä",
           "label_sk": "Akýsi oriešok",
-          "label_da": "En slags nød"
+          "label_da": "En slags nød",
+          "label_hi": "एक प्रकार का अखरोट",
+          "label_ru": "Что-то вроде ореха",
+          "label_pt": "Uma espécie de noz"
         },
         {
           "id": "seed",
@@ -254,9 +290,15 @@
           "label_pl": "Nasiona winogron",
           "label_fi": "Rypäleen siemen",
           "label_sk": "Hroznové semienko",
-          "label_da": "Et vindruekerne"
+          "label_da": "Et vindruekerne",
+          "label_hi": "एक अंगूर का बीज",
+          "label_ru": "Виноградное семя",
+          "label_pt": "Uma semente de uva"
         }
-      ]
+      ],
+      "question_hi": "किशमिश क्या है?",
+      "question_ru": "Что такое изюм?",
+      "question_pt": "O que é uma passa?"
     },
     {
       "id": "color",
@@ -289,7 +331,10 @@
           "label_pl": "Zielony, czerwony lub fioletowy",
           "label_fi": "Vihreä, punainen tai violetti",
           "label_sk": "Zelená, červená alebo fialová",
-          "label_da": "Grøn, rød eller lilla"
+          "label_da": "Grøn, rød eller lilla",
+          "label_hi": "हरा, लाल या बैंगनी",
+          "label_ru": "Зеленый, красный или фиолетовый",
+          "label_pt": "Verde, vermelho ou roxo"
         },
         {
           "id": "blue",
@@ -305,7 +350,10 @@
           "label_pl": "Tylko niebieski",
           "label_fi": "Vain sininen",
           "label_sk": "Iba modrá",
-          "label_da": "Kun blå"
+          "label_da": "Kun blå",
+          "label_hi": "केवल नीला",
+          "label_ru": "Только синий",
+          "label_pt": "Apenas azul"
         },
         {
           "id": "black_white",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko czarno-białe",
           "label_fi": "Vain musta ja valkoinen",
           "label_sk": "Len čierno-biele",
-          "label_da": "Kun sort/hvid"
+          "label_da": "Kun sort/hvid",
+          "label_hi": "केवल काले और सफेद",
+          "label_ru": "Только черно-белое",
+          "label_pt": "Apenas preto e branco"
         }
-      ]
+      ],
+      "question_hi": "अंगूर किस रंग के हो सकते हैं?",
+      "question_ru": "Какого цвета может быть виноград?",
+      "question_pt": "Que cores podem ser as uvas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

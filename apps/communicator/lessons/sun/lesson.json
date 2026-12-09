@@ -16,6 +16,9 @@
   "title_fi": "Aurinko",
   "title_sk": "Slnko",
   "title_da": "Solen",
+  "title_hi": "सूरज",
+  "title_ru": "Солнце",
+  "title_pt": "O Sol",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम सूर्य के बारे में जानने जा रहे हैं। सूर्य हमारे सौरमंडल के केंद्र में स्थित तारा है। यह पृथ्वी को प्रकाश और गर्मी देता है जिसकी पौधों, जानवरों और लोगों को रहने के लिए आवश्यकता होती है।",
+      "script_ru": "Сегодня мы будем изучать Солнце. Солнце – звезда в центре нашей солнечной системы. Он дает Земле свет и тепло, необходимые для жизни растений, животных и людей.",
+      "script_pt": "Hoje vamos aprender sobre o Sol. O Sol é a estrela no centro do nosso sistema solar. Dá à Terra a luz e o calor de que as plantas, os animais e as pessoas necessitam para viver."
     },
     {
       "id": "star",
@@ -57,7 +63,10 @@
         "star.webp",
         "star_2.webp",
         "star_3.webp"
-      ]
+      ],
+      "script_hi": "सूर्य गर्म गैस का एक विशाल गोला है, जिसमें अधिकतर हाइड्रोजन और हीलियम हैं। यह इतना बड़ा है कि इसके अंदर दस लाख से अधिक पृथ्वियां समा सकती हैं। यह सिर्फ इसलिए छोटा दिखता है क्योंकि यह बहुत दूर है।",
+      "script_ru": "Солнце представляет собой огромный шар горячего газа, состоящего в основном из водорода и гелия. Он настолько велик, что внутри него могло бы поместиться более миллиона Земель. Он кажется маленьким только потому, что находится очень далеко.",
+      "script_pt": "O Sol é uma enorme bola de gás quente, principalmente hidrogénio e hélio. É tão grande que caberiam mais de um milhão de Terras dentro dele. Parece pequeno apenas porque está muito longe."
     },
     {
       "id": "energy",
@@ -78,7 +87,10 @@
         "energy.webp",
         "energy_2.webp",
         "energy_3.webp"
-      ]
+      ],
+      "script_hi": "सूर्य की ऊर्जा जल चक्र को शक्ति प्रदान करती है और पौधों को बढ़ने में मदद करती है। बिजली बनाने के लिए लोग सौर पैनलों से सूरज की रोशनी भी इकट्ठा करते हैं। सूर्य के बिना, पृथ्वी ठंडी और अंधेरी होगी।",
+      "script_ru": "Энергия Солнца обеспечивает круговорот воды и помогает растениям расти. Люди также собирают солнечный свет с помощью солнечных батарей для производства электроэнергии. Без Солнца Земля была бы холодной и темной.",
+      "script_pt": "A energia do Sol alimenta o ciclo da água e ajuda as plantas a crescer. As pessoas também recolhem luz solar com painéis solares para produzir eletricidade. Sem o Sol, a Terra seria fria e escura."
     },
     {
       "id": "space_weather",
@@ -88,8 +100,8 @@
       "script_fr": "Parfois, le Soleil émet des bouffées d'énergie appelées éruptions solaires. Elles peuvent créer de magnifiques aurores près des pôles terrestres. Elles peuvent aussi perturber les satellites et les signaux radio, c'est pourquoi les scientifiques surveillent le Soleil de près.",
       "script_es": "A veces el Sol emite ráfagas de energía llamadas erupciones solares. Pueden crear hermosas auroras cerca de los polos de la Tierra. También pueden alterar satélites y señales de radio, por eso los científicos observan el Sol de cerca.",
       "script_hr": "Ponekad Sunce šalje izboje energije zvane sunčeve erupcije. Mogu stvoriti prekrasne polarne svjetlosti blizu Zemljinih polova. Mogu i ometati satelite i radijske signale, pa znanstvenici pažljivo promatraju Sunce.",
-      "script_bs": "Ponekad Sunce šalje erupcije energije koje se nazivaju solarne erupcije. Oni mogu stvoriti prekrasne aurore u blizini Zemljinih polova. Oni takođe mogu ometati satelite i radio signale, pa naučnici pažljivo posmatraju Sunce.",
-      "script_sr": "Ponekad Sunce šalje erupcije energije koje se nazivaju solarne erupcije. Oni mogu stvoriti prelepe aurore u blizini Zemljinih polova. Oni takođe mogu da ometaju satelite i radio signale, pa naučnici pažljivo posmatraju Sunce.",
+      "script_bs": "Ponekad Sunce izbacuje snažne nalete energije koji se nazivaju solarne erupcije. Oni mogu stvoriti prekrasne aurore u blizini Zemljinih polova. Takođe mogu ometati satelite i radio signale, pa naučnici pažljivo posmatraju Sunce.",
+      "script_sr": "Ponekad Sunce izbacuje snažne nalete energije koji se nazivaju solarne erupcije. Oni mogu stvoriti prelepe aurore u blizini Zemljinih polova. Takođe mogu da ometaju satelite i radio signale, pa naučnici pažljivo posmatraju Sunce.",
       "script_cs": "Někdy Slunce vysílá záblesky energie zvané sluneční erupce. Mohou vytvářet krásné polární záře poblíž zemských pólů. Mohou také rušit satelity a rádiové signály, a proto vědci Slunce pečlivě sledují.",
       "script_pl": "Czasami Słońce wysyła wybuchy energii zwane rozbłyskami słonecznymi. Mogą tworzyć piękne zorze polarne w pobliżu biegunów Ziemi. Mogą też zakłócać satelity i sygnały radiowe, dlatego naukowcy uważnie obserwują Słońce.",
       "script_fi": "Joskus Aurinko lähettää energiapurkauksia, joita kutsutaan auringonpurkauksiksi. Ne voivat luoda kauniita revontulia lähelle Maan napoja. Ne voivat myös häiritä satelliitteja ja radiosignaaleja, joten tutkijat seuraavat Aurinkoa tarkasti.",
@@ -99,7 +111,10 @@
         "space_weather.webp",
         "space_weather_2.webp",
         "space_weather_3.webp"
-      ]
+      ],
+      "script_hi": "कभी-कभी सूर्य ऊर्जा का विस्फोट भेजता है जिसे सौर ज्वालाएँ कहा जाता है। वे पृथ्वी के ध्रुवों के निकट सुंदर ध्रुवीय ध्रुवों का निर्माण कर सकते हैं। वे उपग्रहों और रेडियो संकेतों को भी परेशान कर सकते हैं, इसलिए वैज्ञानिक सूर्य पर करीब से नज़र रखते हैं।",
+      "script_ru": "Иногда Солнце излучает всплески энергии, называемые солнечными вспышками. Они могут создавать красивые полярные сияния вблизи полюсов Земли. Они также могут нарушать работу спутников и радиосигналов, поэтому ученые внимательно наблюдают за Солнцем.",
+      "script_pt": "Por vezes, o Sol envia rajadas de energia chamadas erupções solares. Podem criar belas auroras perto dos pólos da Terra. Podem também perturbar satélites e sinais de rádio, por isso os cientistas observam o Sol de perto."
     },
     {
       "id": "safe",
@@ -120,7 +135,10 @@
         "safe.webp",
         "safe_2.webp",
         "safe_3.webp"
-      ]
+      ],
+      "script_hi": "सूर्य शक्तिशाली है इसलिए हमें सावधान रहने की जरूरत है। सनस्क्रीन, टोपी और छाया उज्ज्वल दिनों में हमारी त्वचा की रक्षा करते हैं। कभी भी सीधे सूर्य की ओर न देखें, क्योंकि इससे आपकी आंखों को नुकसान पहुंच सकता है।",
+      "script_ru": "Солнце могущественно, поэтому нам нужно быть осторожными. Солнцезащитный крем, шляпа и тень защищают нашу кожу в яркие дни. Никогда не смотрите прямо на Солнце, потому что это может повредить глаза.",
+      "script_pt": "O Sol é poderoso, por isso é preciso ter cuidado. O protetor solar, o chapéu e a sombra protegem a nossa pele em dias de céu limpo. Nunca olhe diretamente para o Sol, pois pode magoar os olhos."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Gwiazdą",
           "label_fi": "Tähti",
           "label_sk": "Hviezda",
-          "label_da": "En stjerne"
+          "label_da": "En stjerne",
+          "label_hi": "एक सितारा",
+          "label_ru": "Звезда",
+          "label_pt": "Uma estrela"
         },
         {
           "id": "planet",
@@ -171,7 +192,10 @@
           "label_pl": "Planetą",
           "label_fi": "Planeetta",
           "label_sk": "Planéta",
-          "label_da": "En planet"
+          "label_da": "En planet",
+          "label_hi": "एक ग्रह",
+          "label_ru": "Планета",
+          "label_pt": "Um planeta"
         },
         {
           "id": "moon",
@@ -187,9 +211,15 @@
           "label_pl": "Księżycem",
           "label_fi": "Kuu",
           "label_sk": "Mesiac",
-          "label_da": "En måne"
+          "label_da": "En måne",
+          "label_hi": "एक चाँद",
+          "label_ru": "Луна",
+          "label_pt": "Uma lua"
         }
-      ]
+      ],
+      "question_hi": "सूर्य क्या है?",
+      "question_ru": "Что такое Солнце?",
+      "question_pt": "O que é o Sol?"
     },
     {
       "id": "energy",
@@ -222,7 +252,10 @@
           "label_pl": "Światło i ciepło",
           "label_fi": "Valoa ja lämpöä",
           "label_sk": "Svetlo a teplo",
-          "label_da": "Lys og varme"
+          "label_da": "Lys og varme",
+          "label_hi": "रोशनी और गर्मी",
+          "label_ru": "Свет и тепло",
+          "label_pt": "Luz e calor"
         },
         {
           "id": "water",
@@ -238,7 +271,10 @@
           "label_pl": "Tylko wodę",
           "label_fi": "Vain vettä",
           "label_sk": "Len vodu",
-          "label_da": "Kun vand"
+          "label_da": "Kun vand",
+          "label_hi": "केवल पानी",
+          "label_ru": "Только вода",
+          "label_pt": "Somente água"
         },
         {
           "id": "rock",
@@ -249,14 +285,20 @@
           "label_es": "Rocas",
           "label_hr": "Kamenje",
           "label_bs": "Kamenje",
-          "label_sr": "Stones",
+          "label_sr": "Stene",
           "label_cs": "Kameny",
           "label_pl": "Skały",
           "label_fi": "Kiviä",
           "label_sk": "Kamene",
-          "label_da": "Sten"
+          "label_da": "Sten",
+          "label_hi": "चट्टानों",
+          "label_ru": "Скалы",
+          "label_pt": "Rochas"
         }
-      ]
+      ],
+      "question_hi": "सूर्य पृथ्वी को क्या देता है?",
+      "question_ru": "Что Солнце дает Земле?",
+      "question_pt": "O que dá o Sol à Terra?"
     },
     {
       "id": "safe",
@@ -289,7 +331,10 @@
           "label_pl": "Nosić krem z filtrem i kapelusz",
           "label_fi": "Käytä aurinkovoidetta ja hattua",
           "label_sk": "Nosiť opakový krém a klobúk",
-          "label_da": "Bruge solcreme og en hat"
+          "label_da": "Bruge solcreme og en hat",
+          "label_hi": "सनस्क्रीन और टोपी पहनें",
+          "label_ru": "Носите солнцезащитный крем и шляпу",
+          "label_pt": "Use protetor solar e chapéu"
         },
         {
           "id": "coat",
@@ -305,7 +350,10 @@
           "label_pl": "Nosić zimowy płaszcz",
           "label_fi": "Käytä talvitakkia",
           "label_sk": "Nosiť zimný kabát",
-          "label_da": "Tage en vinterfrakke på"
+          "label_da": "Tage en vinterfrakke på",
+          "label_hi": "शीतकालीन कोट पहनें",
+          "label_ru": "Носите зимнее пальто",
+          "label_pt": "Use um casaco de inverno"
         },
         {
           "id": "run",
@@ -321,9 +369,17 @@
           "label_pl": "Biegać bardzo szybko",
           "label_fi": "Juokse hyvin nopeasti",
           "label_sk": "Bežať veľmi rýchlo",
-          "label_da": "Løbe meget hurtigt"
+          "label_da": "Løbe meget hurtigt",
+          "label_hi": "बहुत तेज़ी से चला",
+          "label_ru": "Беги очень быстро",
+          "label_pt": "Corra muito depressa"
         }
-      ]
+      ],
+      "question_hi": "आप धूप में अपनी त्वचा की सुरक्षा कैसे कर सकते हैं?",
+      "question_ru": "Как защитить кожу от солнца?",
+      "question_pt": "Como pode proteger a sua pele do sol?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

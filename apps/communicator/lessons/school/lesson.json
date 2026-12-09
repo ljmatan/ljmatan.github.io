@@ -16,13 +16,16 @@
   "title_fi": "Koulu",
   "title_sk": "Škola",
   "title_da": "Skole",
+  "title_hi": "विद्यालय",
+  "title_ru": "Школа",
+  "title_pt": "Escola",
   "scenes": [
     {
       "id": "intro",
       "script_en": "Today we are going to learn about school. School is a place where children and adults go to learn new things. They read, write, solve problems, make friends, and discover the world.",
       "script_de": "Heute lernen wir etwas über die Schule. Die Schule ist ein Ort, an den Kinder und Erwachsene gehen, um Neues zu lernen. Sie lesen, schreiben, lösen Probleme, schließen Freundschaften und entdecken die Welt.",
       "script_it": "Oggi parleremo della scuola. La scuola è un luogo dove bambini e adulti vanno per imparare cose nuove. Leggono, scrivono, risolvono problemi, fanno amicizia e scoprono il mondo.",
-      "script_fr": "Aujourd'hui, nous allons en apprendre davantage sur l'école. School is a place where children and adults go to learn new things. They read, write, solve problems, make friends, and discover the world.",
+      "script_fr": "Aujourd'hui, nous allons en apprendre davantage sur l'école. L'école est un lieu où les enfants et les adultes vont apprendre de nouvelles choses. Ils lisent, écrivent, résolvent des problèmes, se font des amis et découvrent le monde.",
       "script_es": "Hoy vamos a aprender sobre la escuela. La escuela es un lugar donde niños y adultos van a aprender cosas nuevas. Leen, escriben, resuelven problemas, hacen amigos y descubren el mundo.",
       "script_hr": "Danas ćemo učiti o školi. Škola je mjesto gdje djeca i odrasli odlaze učiti nove stvari. Čitaju, pišu, rješavaju probleme, sklapaju prijateljstva i otkrivaju svijet.",
       "script_bs": "Danas ćemo učiti o školi. Škola je mjesto gdje djeca i odrasli idu da uče nove stvari. Čitaju, pišu, rješavaju probleme, sklapaju prijateljstva i otkrivaju svijet.",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम स्कूल के बारे में जानने जा रहे हैं। स्कूल एक ऐसी जगह है जहां बच्चे और वयस्क नई चीजें सीखने जाते हैं। वे पढ़ते हैं, लिखते हैं, समस्याएं सुलझाते हैं, दोस्त बनाते हैं और दुनिया की खोज करते हैं।",
+      "script_ru": "Сегодня мы будем изучать школу. Школа – это место, куда дети и взрослые приходят, чтобы узнать что-то новое. Они читают, пишут, решают проблемы, заводят друзей и познают мир.",
+      "script_pt": "Hoje vamos aprender sobre a escola. A escola é um lugar onde crianças e adultos vão para aprender coisas novas. Leem, escrevem, resolvem problemas, fazem amigos e descobrem o mundo."
     },
     {
       "id": "people",
@@ -57,7 +63,10 @@
         "people.webp",
         "people_2.webp",
         "people_3.webp"
-      ]
+      ],
+      "script_hi": "स्कूल में कई लोग एक साथ काम करते हैं। शिक्षक पाठों की योजना बनाते हैं और छात्रों को सीखने में मदद करते हैं। छात्र सुनते हैं, प्रश्न पूछते हैं और नए कौशल का अभ्यास करते हैं। सफाईकर्मी, रसोइया और सहायक स्कूल को सुरक्षित और स्वागतयोग्य बनाए रखते हैं।",
+      "script_ru": "Многие люди работают вместе в школе. Учителя планируют уроки и помогают ученикам учиться. Учащиеся слушают, задают вопросы и отрабатывают новые навыки. Уборщики, повара и помощники обеспечивают безопасность и гостеприимство в школе.",
+      "script_pt": "Muitas pessoas trabalham juntas na escola. Os professores planeiam as aulas e ajudam os alunos a aprender. Os alunos ouvem, fazem perguntas e praticam novas competências. Os empregados de limpeza, cozinheiros e ajudantes mantêm a escola segura e acolhedora."
     },
     {
       "id": "day",
@@ -78,7 +87,10 @@
         "day.webp",
         "day_2.webp",
         "day_3.webp"
-      ]
+      ],
+      "script_hi": "स्कूल के दिन में पाठ, अवकाश, दोपहर का भोजन और खेलने का समय होता है। अवकाश बच्चों को कक्षाओं के बीच दौड़ने, बात करने और आराम करने का मौका देता है। एक नियमित दिनचर्या हर किसी को शांत महसूस करने और सीखने के लिए तैयार रहने में मदद करती है।",
+      "script_ru": "Школьный день включает в себя уроки, перемены, обед и игры. Перемены дают детям возможность побегать, поговорить и отдохнуть между занятиями. Регулярный распорядок дня помогает каждому чувствовать себя спокойно и быть готовым к обучению.",
+      "script_pt": "Um dia escolar tem aulas, intervalos, almoço e jogos. O recreio dá às crianças a oportunidade de correr, conversar e descansar entre as aulas. Uma rotina regular ajuda todos a sentirem-se calmos e prontos para aprender."
     },
     {
       "id": "subjects",
@@ -99,7 +111,10 @@
         "subjects.webp",
         "subjects_2.webp",
         "subjects_3.webp"
-      ]
+      ],
+      "script_hi": "विद्यालय अनेक विषय पढ़ाते हैं। पढ़ने और लिखने से हमें विचार साझा करने में मदद मिलती है। गणित हमें समस्याओं को मापने और हल करने में मदद करता है। विज्ञान प्रकृति की व्याख्या करता है, और कला और संगीत हमें रचनात्मक बनाते हैं।",
+      "script_ru": "В школах преподают множество предметов. Чтение и письмо помогают нам обмениваться идеями. Математика помогает нам измерять и решать проблемы. Наука объясняет природу, а искусство и музыка позволяют нам проявлять творческий подход.",
+      "script_pt": "As escolas ensinam muitas disciplinas. Ler e escrever ajudam-nos a partilhar ideias. A matemática ajuda-nos a medir e a resolver problemas. A ciência explica a natureza, e a arte e a música permitem-nos ser criativos."
     },
     {
       "id": "today",
@@ -113,14 +128,17 @@
       "script_sr": "Danas deca uče u učionicama, kod kuće i na internetu. Neke škole su male, a neke veoma velike. Gde god neko uči, radoznalost i dobrota ga čine boljim.",
       "script_cs": "Dnes se děti učí ve třídách, doma a online. Některé školy jsou malé a některé velmi velké. Všude, kde se učení děje, je zvídavost a laskavost lepší.",
       "script_pl": "Obecnie dzieci uczą się w klasach, w domu i w Internecie. Niektóre szkoły są małe, inne bardzo duże. Gdziekolwiek odbywa się nauka, ciekawość i życzliwość czynią ją lepszą.",
-      "script_fi": "Today children learn in classrooms, at home, and online. Jotkut koulut ovat pieniä ja jotkut erittäin suuria. Wherever learning happens, curiosity and kindness make it better.",
+      "script_fi": "Nykyään lapset oppivat luokkahuoneissa, kotona ja verkossa. Jotkut koulut ovat pieniä ja jotkut erittäin suuria. Missä tahansa oppimista tapahtuukin, uteliaisuus ja ystävällisyys tekevät siitä parempaa.",
       "script_sk": "Dnes sa deti učia v triedach, doma a online. Niektoré školy sú malé a niektoré veľmi veľké. Kdekoľvek sa učenie deje, zvedavosť a láskavosť ho zlepšujú.",
       "script_da": "I dag lærer børn i klasseværelser, derhjemme og online. Nogle skoler er små, og nogle er meget store. Hvor end læring sker, gør nysgerrighed og venlighed det bedre.",
       "images": [
         "today.webp",
         "today_2.webp",
         "today_3.webp"
-      ]
+      ],
+      "script_hi": "आज बच्चे कक्षाओं में, घर पर और ऑनलाइन सीखते हैं। कुछ स्कूल छोटे हैं, और कुछ बहुत बड़े हैं। जहां भी सीखना होता है, जिज्ञासा और दयालुता उसे बेहतर बनाती है।",
+      "script_ru": "Сегодня дети учатся в классах, дома и онлайн. Некоторые школы маленькие, а некоторые очень большие. Где бы ни происходило обучение, любопытство и доброта делают его лучше.",
+      "script_pt": "Hoje as crianças aprendem nas salas de aula, em casa e online. Algumas escolas são pequenas e outras muito grandes. Onde quer que a aprendizagem aconteça, a curiosidade e a bondade tornam-no melhor."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Nauczyciel",
           "label_fi": "Opettaja",
           "label_sk": "Učiteľ",
-          "label_da": "En lærer"
+          "label_da": "En lærer",
+          "label_hi": "एक अध्यापक",
+          "label_ru": "Учитель",
+          "label_pt": "Um professor"
         },
         {
           "id": "driver",
@@ -171,7 +192,10 @@
           "label_pl": "Kierowca autobusu",
           "label_fi": "Linja-auton kuljettaja",
           "label_sk": "Vodič autobusu",
-          "label_da": "En buschauffør"
+          "label_da": "En buschauffør",
+          "label_hi": "बस ड्राइवर",
+          "label_ru": "Водитель автобуса",
+          "label_pt": "Um motorista de autocarro"
         },
         {
           "id": "pilot",
@@ -187,9 +211,15 @@
           "label_pl": "Pilot",
           "label_fi": "Lentäjä",
           "label_sk": "Pilot",
-          "label_da": "En pilot"
+          "label_da": "En pilot",
+          "label_hi": "एक पायलट",
+          "label_ru": "Пилот",
+          "label_pt": "Um piloto"
         }
-      ]
+      ],
+      "question_hi": "कौन पाठों की योजना बनाता है और छात्रों को सीखने में मदद करता है?",
+      "question_ru": "Кто планирует уроки и помогает ученикам учиться?",
+      "question_pt": "Quem planeia as aulas e ajuda os alunos a aprender?"
     },
     {
       "id": "recess",
@@ -222,7 +252,10 @@
           "label_pl": "Wgłębienie",
           "label_fi": "Syvennys",
           "label_sk": "Prehĺbenie",
-          "label_da": "Fordybning"
+          "label_da": "Fordybning",
+          "label_hi": "अवकाश",
+          "label_ru": "Перерыв",
+          "label_pt": "Recesso"
         },
         {
           "id": "homework",
@@ -238,7 +271,10 @@
           "label_pl": "Praca domowa",
           "label_fi": "Kotitehtävä",
           "label_sk": "Domáce úlohy",
-          "label_da": "Lektier"
+          "label_da": "Lektier",
+          "label_hi": "गृहकार्य",
+          "label_ru": "Домашнее задание",
+          "label_pt": "Trabalho de casa"
         },
         {
           "id": "assembly",
@@ -254,9 +290,15 @@
           "label_pl": "Montaż",
           "label_fi": "Kokoonpano",
           "label_sk": "Montáž",
-          "label_da": "Forsamling"
+          "label_da": "Forsamling",
+          "label_hi": "विधानसभा",
+          "label_ru": "Сборка",
+          "label_pt": "Assembleia"
         }
-      ]
+      ],
+      "question_hi": "खेल के लिए स्कूल की छुट्टी को क्या कहते हैं?",
+      "question_ru": "Как называются школьные каникулы для игр?",
+      "question_pt": "Como se designa o intervalo escolar para brincar?"
     },
     {
       "id": "purpose",
@@ -289,7 +331,10 @@
           "label_pl": "Nauka",
           "label_fi": "Oppiminen",
           "label_sk": "Učenie",
-          "label_da": "Læring"
+          "label_da": "Læring",
+          "label_hi": "सीखना",
+          "label_ru": "Обучение",
+          "label_pt": "Aprendizagem"
         },
         {
           "id": "sleeping",
@@ -305,13 +350,16 @@
           "label_pl": "Spanie",
           "label_fi": "Nukkuminen",
           "label_sk": "Spanie",
-          "label_da": "Sovende"
+          "label_da": "Sovende",
+          "label_hi": "सोना",
+          "label_ru": "Спать",
+          "label_pt": "Dormir"
         },
         {
           "id": "shopping",
           "label_en": "Shopping",
           "label_de": "Einkaufen",
-          "label_it": "Shopping",
+          "label_it": "Fare shopping",
           "label_fr": "Achats",
           "label_es": "Compras",
           "label_hr": "Kupovina",
@@ -321,9 +369,17 @@
           "label_pl": "Zakupy",
           "label_fi": "Ostokset",
           "label_sk": "Nakupovanie",
-          "label_da": "Shopping"
+          "label_da": "Shopping",
+          "label_hi": "खरीदारी",
+          "label_ru": "Шоппинг",
+          "label_pt": "Compras"
         }
-      ]
+      ],
+      "question_hi": "स्कूल मुख्य रूप से किसके लिए है?",
+      "question_ru": "Для чего в первую очередь нужна школа?",
+      "question_pt": "Para que serve principalmente a escola?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

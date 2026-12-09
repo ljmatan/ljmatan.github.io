@@ -7,7 +7,7 @@
   "title_de": "Birnen",
   "title_it": "Pere",
   "title_fr": "Poires",
-  "title_es": "peras",
+  "title_es": "Peras",
   "title_hr": "Kruške",
   "title_bs": "Kruške",
   "title_sr": "Kruške",
@@ -16,6 +16,9 @@
   "title_fi": "Päärynät",
   "title_sk": "Hrušky",
   "title_da": "Pærer",
+  "title_hi": "नाशपाती",
+  "title_ru": "Груши",
+  "title_pt": "Peras",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम नाशपाती के बारे में जानने जा रहे हैं। नाशपाती मीठे, रसीले फल होते हैं जिनका गूदा मुलायम, दानेदार होता है और आकार ऊपर की तुलना में नीचे से चौड़ा होता है। वे कई रंगों और किस्मों में आते हैं।",
+      "script_ru": "Сегодня мы познакомимся с грушами. Груши — сладкие, сочные плоды с мягкой зернистой мякотью и формой, более широкой внизу, чем вверху. Они бывают разных цветов и разновидностей.",
+      "script_pt": "Hoje vamos aprender sobre as peras. As peras são frutos doces e suculentos, com uma polpa macia e granulada e uma forma mais larga na parte inferior do que na parte superior. Existem em muitas cores e variedades."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "नाशपाती हजारों वर्षों से यूरोप और एशिया में उगाई जाती रही है। किसानों ने उनके स्वाद, आकार और कठोरता के लिए अलग-अलग पेड़ों का चयन किया और आज नाशपाती दुनिया के कई समशीतोष्ण भागों में उगाई जाती है।",
+      "script_ru": "Груши выращивают в Европе и Азии на протяжении тысячелетий. Фермеры отбирали разные деревья по вкусу, размеру и выносливости, и сегодня груши выращивают во многих частях мира с умеренным климатом.",
+      "script_pt": "As peras são cultivadas na Europa e na Ásia há milhares de anos. Os agricultores selecionaram diferentes árvores pelo seu sabor, tamanho e robustez, e hoje as peras são cultivadas em muitas partes temperadas do mundo."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "नाशपाती के पेड़ वसंत ऋतु में सफेद फूलों के साथ खिलते हैं। मधुमक्खियाँ और अन्य कीड़े फूलों को परागित करते हैं, और छोटे हरे नाशपाती बनने लगते हैं। फल गर्मियों में उगता है और आम तौर पर ठोस अवस्था में ही तोड़ लिया जाता है, फिर घर के अंदर पक जाता है।",
+      "script_ru": "Грушевые деревья цветут весной белыми цветами. Пчелы и другие насекомые опыляют цветки, и начинают формироваться маленькие зеленые груши. Плоды растут в течение лета, их обычно собирают еще твердыми, а затем созревают в помещении.",
+      "script_pt": "As pereiras florescem na primavera com flores brancas. As abelhas e outros insetos polinizam as flores e começam a formar-se pequenas peras verdes. A fruta cresce durante o verão e é geralmente colhida ainda firme e depois amadurece dentro de casa."
     },
     {
       "id": "varieties",
@@ -99,7 +111,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "नाशपाती कई प्रकार की होती है. कुछ हरे हैं, कुछ पीले हैं, और कुछ की त्वचा खुरदरी भूरी है। उनका मांस नरम और मीठा या कुरकुरा और थोड़ा तीखा हो सकता है। प्रत्येक किस्म अलग-अलग जलवायु और उपयोग के लिए उपयुक्त है।",
+      "script_ru": "Существует много видов груш. Некоторые из них зеленые, некоторые желтые, а у некоторых грубая коричневая кожа. Их мякоть может быть мягкой и сладкой или хрустящей и слегка терпкой. Каждый сорт подходит для разных климатических условий и использования.",
+      "script_pt": "Existem muitos tipos de pera. Alguns são verdes, outros são amarelos e outros têm a pele castanha áspera. A sua polpa pode ser macia e doce ou crocante e ligeiramente ácida. Cada variedade é adequada para diferentes climas e utilizações."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में, नाशपाती को ताज़ा खाया जाता है या सलाद और चीज़ बोर्ड में मिलाया जाता है। इन्हें चाशनी में पकाया जा सकता है, टार्ट में पकाया जा सकता है, या रस में दबाया जा सकता है। पका हुआ नाशपाती सुगंधित और मुलायम होता है, और यह एक सरल, संतोषजनक नाश्ता बनता है।",
+      "script_ru": "На кухне груши едят свежими или добавляют в салаты и сырные тарелки. Их можно варить в сиропе, запекать в пирогах или выжимать из них сок. Спелая груша ароматная и мягкая, из нее можно приготовить простую и сытную закуску.",
+      "script_pt": "Na cozinha, as peras são consumidas frescas ou adicionadas a saladas e tábuas de queijos. Podem ser escalfados em calda, assados ​​em tartes ou transformados em sumo. Uma pera madura é perfumada e macia e é um snack simples e saciante."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Dzwonkowaty, szerszy u dołu",
           "label_fi": "Kellomainen, pohjasta leveämpi",
           "label_sk": "Zvončekový, v spodnej časti širší",
-          "label_da": "Klokkeformet, bredere forneden"
+          "label_da": "Klokkeformet, bredere forneden",
+          "label_hi": "बेल के आकार का, नीचे से चौड़ा",
+          "label_ru": "Колоколообразная форма, более широкая внизу.",
+          "label_pt": "Em forma de sino, mais largo na parte inferior"
         },
         {
           "id": "round",
@@ -171,7 +192,10 @@
           "label_pl": "Idealnie okrągła jak kula",
           "label_fi": "Täysin pyöreä kuin pallo",
           "label_sk": "Dokonale guľatá ako guľa",
-          "label_da": "Perfekt rund som en bold"
+          "label_da": "Perfekt rund som en bold",
+          "label_hi": "एकदम गेंद की तरह गोल",
+          "label_ru": "Идеально круглый, как мяч.",
+          "label_pt": "Perfeitamente redondo como uma bola"
         },
         {
           "id": "long",
@@ -187,9 +211,15 @@
           "label_pl": "Długie jak banan",
           "label_fi": "Pitkä kuin banaani",
           "label_sk": "Dlhý ako banán",
-          "label_da": "Længe som en banan"
+          "label_da": "Længe som en banan",
+          "label_hi": "केले की तरह लम्बा",
+          "label_ru": "Длинный, как банан",
+          "label_pt": "Longo como uma banana"
         }
-      ]
+      ],
+      "question_hi": "नाशपाती आमतौर पर किस आकार की होती है?",
+      "question_ru": "Какую форму обычно имеет груша?",
+      "question_pt": "Qual é o formato normal de uma pera?"
     },
     {
       "id": "tree",
@@ -222,7 +252,10 @@
           "label_pl": "Drzewo",
           "label_fi": "Puu",
           "label_sk": "Strom",
-          "label_da": "Et træ"
+          "label_da": "Et træ",
+          "label_hi": "एक वृक्ष",
+          "label_ru": "Дерево",
+          "label_pt": "Uma árvore"
         },
         {
           "id": "vine",
@@ -238,7 +271,10 @@
           "label_pl": "Winorośl",
           "label_fi": "Viiniköynnös",
           "label_sk": "Vinič",
-          "label_da": "En vinstok"
+          "label_da": "En vinstok",
+          "label_hi": "एक लता",
+          "label_ru": "виноградная лоза",
+          "label_pt": "Uma videira"
         },
         {
           "id": "reed",
@@ -254,9 +290,15 @@
           "label_pl": "Trzcina",
           "label_fi": "Ruoko",
           "label_sk": "Trstina",
-          "label_da": "Et siv"
+          "label_da": "Et siv",
+          "label_hi": "एक ईख",
+          "label_ru": "Трость",
+          "label_pt": "Uma cana"
         }
-      ]
+      ],
+      "question_hi": "नाशपाती किस प्रकार के पौधे पर उगती है?",
+      "question_ru": "На каком растении растут груши?",
+      "question_pt": "Em que tipo de planta crescem as peras?"
     },
     {
       "id": "colours",
@@ -289,7 +331,10 @@
           "label_pl": "Zielony, żółty lub brązowy",
           "label_fi": "Vihreä, keltainen tai ruskea",
           "label_sk": "Zelená, žltá alebo hnedá",
-          "label_da": "Grøn, gul eller brun"
+          "label_da": "Grøn, gul eller brun",
+          "label_hi": "हरा, पीला या भूरा",
+          "label_ru": "Зеленый, желтый или коричневый",
+          "label_pt": "Verde, amarelo ou castanho"
         },
         {
           "id": "blue",
@@ -305,7 +350,10 @@
           "label_pl": "Tylko niebieski",
           "label_fi": "Vain sininen",
           "label_sk": "Iba modrá",
-          "label_da": "Kun blå"
+          "label_da": "Kun blå",
+          "label_hi": "केवल नीला",
+          "label_ru": "Только синий",
+          "label_pt": "Apenas azul"
         },
         {
           "id": "purple",
@@ -321,9 +369,17 @@
           "label_pl": "Tylko fioletowy",
           "label_fi": "Vain violetti",
           "label_sk": "Iba fialová",
-          "label_da": "Kun lilla"
+          "label_da": "Kun lilla",
+          "label_hi": "केवल बैंगनी",
+          "label_ru": "Только фиолетовый",
+          "label_pt": "Apenas roxo"
         }
-      ]
+      ],
+      "question_hi": "नाशपाती किस रंग की हो सकती है?",
+      "question_ru": "Какого цвета могут быть груши?",
+      "question_pt": "Que cores podem ser as peras?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

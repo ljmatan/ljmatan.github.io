@@ -7,7 +7,7 @@
   "title_de": "Orangen",
   "title_it": "Arance",
   "title_fr": "Oranges",
-  "title_es": "naranjas",
+  "title_es": "Naranjas",
   "title_hr": "Naranče",
   "title_bs": "Narandže",
   "title_sr": "Pomorandže",
@@ -16,6 +16,9 @@
   "title_fi": "Appelsiinit",
   "title_sk": "Pomaranče",
   "title_da": "Appelsiner",
+  "title_hi": "संतरे",
+  "title_ru": "Апельсины",
+  "title_pt": "Laranjas",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम संतरे के बारे में जानने जा रहे हैं। संतरे चमकीले रंग और मीठे, थोड़े तीखे स्वाद वाले गोल खट्टे फल हैं। वे रस से भरपूर हैं और दुनिया में सबसे लोकप्रिय फलों में से एक हैं।",
+      "script_ru": "Сегодня мы будем изучать апельсины. Апельсины – округлые цитрусовые, яркого цвета и сладкого, слегка острого вкуса. Они полны сока и являются одними из самых популярных фруктов в мире.",
+      "script_pt": "Hoje vamos aprender sobre as laranjas. As laranjas são citrinos redondos, de cor viva e sabor doce e ligeiramente ácido. Estão cheias de sumo e são uma das frutas mais populares do mundo."
     },
     {
       "id": "origin",
@@ -57,7 +63,10 @@
         "origin.webp",
         "origin_2.webp",
         "origin_3.webp"
-      ]
+      ],
+      "script_hi": "संतरे सबसे पहले एशिया में उगाए गए और लोग उन्हें व्यापार मार्गों से यूरोप और उससे आगे तक ले गए। आज वे स्पेन, इटली, फ्लोरिडा और ब्राजील जैसे गर्म, धूप वाले स्थानों में उगते हैं। एक संतरे का पेड़ पूरे साल हरा रह सकता है और कई मौसमों तक फल दे सकता है।",
+      "script_ru": "Апельсины впервые выросли в Азии, и люди везли их по торговым путям в Европу и за ее пределы. Сегодня они растут в теплых и солнечных местах, таких как Испания, Италия, Флорида и Бразилия. Апельсиновое дерево может оставаться зеленым круглый год и приносить плоды в течение многих сезонов.",
+      "script_pt": "As laranjas cresceram pela primeira vez na Ásia e as pessoas transportavam-nas através das rotas comerciais para a Europa e para além dela. Hoje crescem em locais quentes e ensolarados como Espanha, Itália, Flórida e Brasil. Uma laranjeira pode permanecer verde durante todo o ano e produzir frutos durante muitas estações."
     },
     {
       "id": "growth",
@@ -78,7 +87,10 @@
         "growth.webp",
         "growth_2.webp",
         "growth_3.webp"
-      ]
+      ],
+      "script_hi": "संतरे के पेड़ों में चमकदार हरी पत्तियाँ और छोटे सफेद फूल होते हैं जिनकी खुशबू अद्भुत होती है। फूल हरे फल में बदल जाते हैं, जो पकने पर धीरे-धीरे नारंगी रंग के हो जाते हैं। संतरे को मीठा और खाने के लिए तैयार होने में कई महीने लग सकते हैं।",
+      "script_ru": "У апельсиновых деревьев блестящие зеленые листья и маленькие белые цветы, которые чудесно пахнут. Цветы превращаются в зеленые плоды, которые по мере созревания постепенно становятся оранжевыми. Прежде чем апельсин станет сладким и готовым к употреблению, может пройти много месяцев.",
+      "script_pt": "As laranjeiras têm folhas verdes brilhantes e pequenas flores brancas que cheiram maravilhosamente. As flores transformam-se em frutos verdes, que lentamente se tornam laranja à medida que amadurecem. Pode demorar muitos meses para que uma laranja fique doce e pronta a comer."
     },
     {
       "id": "nutrition",
@@ -99,7 +111,10 @@
         "nutrition.webp",
         "nutrition_2.webp",
         "nutrition_3.webp"
-      ]
+      ],
+      "script_hi": "संतरे में विटामिन सी प्रचुर मात्रा में होता है और इसमें बहुत सारा पानी होता है, जो इसे तरोताजा बनाता है। लोग इन्हें ताज़ा खाते हैं, रस के लिए निचोड़ते हैं और स्वाद के लिए छिलके का उपयोग करते हैं। छिलके में खाना पकाने और बेकिंग में उपयोग किए जाने वाले सुगंधित तेल भी होते हैं।",
+      "script_ru": "Апельсины богаты витамином С и содержат много воды, что делает их освежающими. Люди едят их свежими, выжимают из них сок и используют кожуру для аромата. В кожуре также содержатся ароматные масла, используемые в кулинарии и выпечке.",
+      "script_pt": "As laranjas são ricas em vitamina C e contêm muita água, o que as torna refrescantes. As pessoas comem-nos frescos, espremem-nos para fazer sumo e usam a casca para lhes dar sabor. A casca contém também óleos aromáticos utilizados na culinária e na panificação."
     },
     {
       "id": "kitchen",
@@ -120,7 +135,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "रसोई में संतरे जूस, मुरब्बा, केक और सॉस बन जाते हैं। एक गिलास ताज़ा संतरे का रस एक परिचित नाश्ता पेय है, और संतरे का छिलका मीठे और नमकीन व्यंजनों में समान रूप से एक उज्ज्वल स्वाद जोड़ता है। कुछ ही फल इतने उपयोगी या उतने ही आनंददायक होते हैं।",
+      "script_ru": "На кухне апельсины превращаются в соки, мармелад, пирожные и соусы. Стакан свежевыжатого апельсинового сока — привычный напиток для завтрака, а апельсиновая цедра придает яркий вкус как сладким, так и соленым блюдам. Немногие фрукты столь же полезны и веселы.",
+      "script_pt": "Na cozinha, as laranjas transformam-se em sumos, marmeladas, bolos e molhos. Um copo de sumo de laranja fresco é uma bebida familiar ao pequeno-almoço, e a casca de laranja acrescenta um sabor brilhante a pratos doces e salgados. Poucas frutas são tão úteis ou tão alegres."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Witamina C",
           "label_fi": "C-vitamiini",
           "label_sk": "vitamín C",
-          "label_da": "C-vitamin"
+          "label_da": "C-vitamin",
+          "label_hi": "विटामिन सी",
+          "label_ru": "Витамин С",
+          "label_pt": "Vitamina C"
         },
         {
           "id": "a",
@@ -171,7 +192,10 @@
           "label_pl": "Tylko witamina A",
           "label_fi": "Vain A-vitamiini",
           "label_sk": "Len vitamín A",
-          "label_da": "Kun A-vitamin"
+          "label_da": "Kun A-vitamin",
+          "label_hi": "केवल विटामिन ए",
+          "label_ru": "Только витамин А",
+          "label_pt": "Apenas vitamina A"
         },
         {
           "id": "k",
@@ -187,9 +211,15 @@
           "label_pl": "Tylko witamina K",
           "label_fi": "Vain K-vitamiini",
           "label_sk": "Len vitamín K",
-          "label_da": "Kun K-vitamin"
+          "label_da": "Kun K-vitamin",
+          "label_hi": "केवल विटामिन K",
+          "label_ru": "Только витамин К",
+          "label_pt": "Apenas vitamina K"
         }
-      ]
+      ],
+      "question_hi": "संतरा किस विटामिन के लिए प्रसिद्ध है?",
+      "question_ru": "Каким витамином славятся апельсины?",
+      "question_pt": "Por que vitamina são famosas as laranjas?"
     },
     {
       "id": "tree",
@@ -222,7 +252,10 @@
           "label_pl": "Wiecznie zielone drzewo cytrusowe",
           "label_fi": "Ikivihreä sitruspuu",
           "label_sk": "Vždyzelený citrusový strom",
-          "label_da": "Et stedsegrønt citrustræ"
+          "label_da": "Et stedsegrønt citrustræ",
+          "label_hi": "एक सदाबहार नींबू का पेड़",
+          "label_ru": "Вечнозеленое цитрусовое дерево",
+          "label_pt": "Uma árvore de citrinos perene"
         },
         {
           "id": "pine",
@@ -238,7 +271,10 @@
           "label_pl": "Sosna",
           "label_fi": "Mänty",
           "label_sk": "Borovica",
-          "label_da": "Et fyrretræ"
+          "label_da": "Et fyrretræ",
+          "label_hi": "एक देवदार का पेड़",
+          "label_ru": "Сосна",
+          "label_pt": "Um pinheiro"
         },
         {
           "id": "palm",
@@ -254,9 +290,15 @@
           "label_pl": "Palma",
           "label_fi": "Palmu",
           "label_sk": "Palma",
-          "label_da": "Et palmetræ"
+          "label_da": "Et palmetræ",
+          "label_hi": "एक ताड़ का पेड़",
+          "label_ru": "Пальма",
+          "label_pt": "Uma palmeira"
         }
-      ]
+      ],
+      "question_hi": "संतरे किस प्रकार के पेड़ पर उगते हैं?",
+      "question_ru": "На каком дереве растут апельсины?",
+      "question_pt": "Em que tipo de árvore crescem as laranjas?"
     },
     {
       "id": "origin",
@@ -289,7 +331,10 @@
           "label_pl": "W Azji",
           "label_fi": "Aasiassa",
           "label_sk": "V Ázii",
-          "label_da": "I Asien"
+          "label_da": "I Asien",
+          "label_hi": "एशिया में",
+          "label_ru": "В Азии",
+          "label_pt": "Na Ásia"
         },
         {
           "id": "europe",
@@ -305,7 +350,10 @@
           "label_pl": "W północnej Europie",
           "label_fi": "Pohjois-Euroopassa",
           "label_sk": "V severnej Európe",
-          "label_da": "I det nordlige Europa"
+          "label_da": "I det nordlige Europa",
+          "label_hi": "उत्तरी यूरोप में",
+          "label_ru": "В северной Европе",
+          "label_pt": "No norte da Europa"
         },
         {
           "id": "antarctica",
@@ -321,9 +369,17 @@
           "label_pl": "Na Antarktydzie",
           "label_fi": "Etelämantereella",
           "label_sk": "V Antarktíde",
-          "label_da": "I Antarktis"
+          "label_da": "I Antarktis",
+          "label_hi": "अंटार्कटिका में",
+          "label_ru": "В Антарктиде",
+          "label_pt": "Na Antártida"
         }
-      ]
+      ],
+      "question_hi": "संतरे सबसे पहले कहाँ उगे थे?",
+      "question_ru": "Где впервые выросли апельсины?",
+      "question_pt": "Onde cresceram primeiro as laranjas?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

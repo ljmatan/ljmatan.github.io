@@ -16,6 +16,9 @@
   "title_fi": "Omenat",
   "title_sk": "Jablká",
   "title_da": "Æbler",
+  "title_hi": "सेब",
+  "title_ru": "Яблоки",
+  "title_pt": "Maçãs",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम सेब के बारे में जानने जा रहे हैं। सेब कुरकुरे, मीठे और रसीले फल हैं जो दुनिया के लगभग हर हिस्से में उगते हैं। वे कई रंगों में आते हैं - लाल, हरा, पीला और यहां तक ​​कि गुलाबी भी।",
+      "script_ru": "Сегодня мы будем изучать яблоки. Яблоки — хрустящие, сладкие и сочные фрукты, которые растут практически во всех частях света. Они бывают разных цветов — красного, зеленого, желтого и даже розового.",
+      "script_pt": "Hoje vamos aprender sobre as maçãs. As maçãs são frutos crocantes, doces e suculentos que crescem em quase todas as partes do mundo. Existem em várias cores – vermelho, verde, amarelo e até rosa."
     },
     {
       "id": "tree",
@@ -45,9 +51,9 @@
       "script_it": "Le mele crescono su alti meli. In primavera l’albero si riempie di morbidi fiori rosa e bianchi, che durante l’estate diventano piano piano piccole mele verdi. In autunno le mele sono grandi, mature e pronte da raccogliere.",
       "script_fr": "Les pommes poussent sur de grands pommiers. Au printemps, l’arbre se couvre de douces fleurs roses et blanches, qui se transforment lentement en petites pommes vertes pendant l’été. À l’automne, les pommes sont grosses, mûres et prêtes à être cueillies.",
       "script_es": "Las manzanas crecen en altos manzanos. En primavera el árbol se llena de suaves flores rosadas y blancas, que poco a poco se convierten en pequeñas manzanas verdes durante el verano. En otoño las manzanas están grandes, maduras y listas para recoger.",
-      "script_hr": "Jabuke rastu na visokim jabukama. U proljeće stablo se napuni nježno ružičastim i bijelim cvjetovima, koji se tijekom ljeta polako pretvaraju u sitne zelene jabučice. U jesen su jabuke velike, zrele i spremne za branje.",
-      "script_bs": "Jabuke rastu na visokim stablima jabuke. U proleće je drvo ispunjeno mekim ružičastim i bijelim cvjetovima, koji se tokom leta polako pretvaraju u male zelene jabuke. U jesen su jabuke velike, zrele i spremne za branje.",
-      "script_sr": "Jabuke rastu na visokim stablima jabuke. U proleće je drvo ispunjeno mekim ružičastim i belim cvetovima, koji se tokom leta polako pretvaraju u male zelene jabuke. U jesen su jabuke krupne, zrele i spremne za berbu.",
+      "script_hr": "Jabuke rastu na visokim stablima jabuke. U proljeće se stablo napuni nježno ružičastim i bijelim cvjetovima, koji se tijekom ljeta polako pretvaraju u sitne zelene jabučice. U jesen su jabuke velike, zrele i spremne za branje.",
+      "script_bs": "Jabuke rastu na visokim stablima jabuka. U proljeće je drvo ispunjeno mekim ružičastim i bijelim cvjetovima, koji se tokom ljeta polako pretvaraju u male zelene jabuke. U jesen su jabuke velike, zrele i spremne za branje.",
+      "script_sr": "Jabuke rastu na visokim stablima jabuka. U proleće je drvo ispunjeno mekim ružičastim i belim cvetovima, koji se tokom leta polako pretvaraju u male zelene jabuke. U jesen su jabuke krupne, zrele i spremne za berbu.",
       "script_cs": "Jablka rostou na vysokých jabloních. Na jaře se strom pokryje jemně růžovými a bílými květy, které se během léta pomalu mění v drobná zelená jablíčka. Na podzim jsou jablka velká, zralá a připravená ke sklizni.",
       "script_pl": "Jabłka rosną na wysokich jabłoniach. Wiosną drzewo pokrywa się delikatnymi, różowymi i białymi kwiatami, które w ciągu lata powoli zmieniają się w małe zielone jabłuszka. Jesienią jabłka są duże, dojrzałe i gotowe do zerwania.",
       "script_fi": "Omenat kasvavat korkeissa omenapuissa. Keväällä puu peittyy hennon vaaleanpunaisiin ja valkoisiin kukkiin, joista kesän aikana kasvaa hitaasti pieniä vihreitä omenoita. Syksyllä omenat ovat suuria, kypsiä ja valmiita poimittaviksi.",
@@ -57,7 +63,10 @@
         "tree.webp",
         "tree_2.webp",
         "tree_3.webp"
-      ]
+      ],
+      "script_hi": "सेब ऊँचे सेब के पेड़ों पर उगते हैं। वसंत ऋतु में पेड़ नरम गुलाबी और सफेद फूलों से भर जाता है, जो गर्मियों में धीरे-धीरे छोटे हरे सेब में बदल जाते हैं। शरद ऋतु तक सेब बड़े, पक जाते हैं और तोड़ने के लिए तैयार हो जाते हैं।",
+      "script_ru": "Яблоки растут на высоких яблонях. Весной дерево покрывается нежно-розовыми и белыми цветами, которые летом медленно превращаются в крошечные зеленые яблоки. К осени яблоки становятся большими, созревшими и готовыми к сбору.",
+      "script_pt": "As maçãs crescem em macieiras altas. Na primavera, a árvore se enche de flores brancas e rosa suaves, que lentamente se transformam em pequenas maçãs verdes durante o verão. No outono, as maçãs estão grandes, maduras e prontas para serem colhidas."
     },
     {
       "id": "history",
@@ -78,7 +87,10 @@
         "history.webp",
         "history_2.webp",
         "history_3.webp"
-      ]
+      ],
+      "script_hi": "सेब हजारों वर्षों से मानव जीवन का हिस्सा रहा है। वे सबसे पहले मध्य एशिया के जंगली जंगलों में, कजाकिस्तान नामक देश के पास उगे थे। यात्री पुराने व्यापार मार्गों पर सेब के बीज ले गए, और इस प्रकार सेब दुनिया के लगभग हर कोने में फैल गया।",
+      "script_ru": "Яблоки были частью жизни человека на протяжении тысячелетий. Впервые они выросли в диких лесах Средней Азии, недалеко от страны под названием Казахстан. Путешественники везли семена яблонь по старым торговым дорогам, и так яблоки распространились почти во все уголки мира.",
+      "script_pt": "As maçãs fazem parte da vida humana há milhares de anos. Cresceram primeiro nas florestas selvagens da Ásia Central, perto de um país chamado Cazaquistão. Os viajantes transportavam sementes de maçã pelas antigas estradas comerciais, e assim as maçãs espalharam-se por quase todos os cantos do mundo."
     },
     {
       "id": "varieties",
@@ -87,9 +99,9 @@
       "script_it": "Esistono più di settemila varietà di mele. Alcune sono dolci e di un rosso brillante, perfette da mangiare fresche. Altre sono aspre e giallo-verdi, perfette per torte e crumble.",
       "script_fr": "Il existe plus de sept mille variétés de pommes. Certaines sont sucrées et d’un rouge éclatant, parfaites à manger crues. D’autres sont acidulées et jaune-vert, parfaites pour les tartes et les crumbles.",
       "script_es": "Hay más de siete mil variedades de manzanas. Algunas son dulces y de un rojo intenso, perfectas para comer al natural. Otras son ácidas y amarillo-verdosas, ideales para preparar pasteles y crumbles.",
-      "script_hr": "Postoji više od sedam tisuća vrsta jabuka. Neke su slatke i jarko crvene, savršene za jelo svježe. Druge su kiselkaste i žuto-zelene, savršene za pite i mrvice.",
-      "script_bs": "Postoji više od sedam hiljada sorti jabuka. Neki su slatki i jarkocrveni, savršeni za jelo svježe. Drugi su kiseli i žuto-zeleni, savršeni za pite i mrvice.",
-      "script_sr": "Postoji više od sedam hiljada sorti jabuka. Neke su slatke i jarko crvene, savršene za jelo sveže. Drugi su kiseli i žutozeleni, savršeni za pite i mrvice.",
+      "script_hr": "Postoji više od sedam tisuća vrsta jabuka. Neke su slatke i jarko crvene i najbolje ih je jesti svježe. Druge su kiselkaste i žutozelene, savršene za pite i mrvljene deserte.",
+      "script_bs": "Postoji više od sedam hiljada sorti jabuka. Neke su slatke i jarkocrvene i najbolje ih je jesti svježe. Druge su kisele i žutozelene, savršene za pite i mrvljene deserte.",
+      "script_sr": "Postoji više od sedam hiljada sorti jabuka. Neke su slatke i jarko crvene i najbolje ih je jesti sveže. Druge su kisele i žutozelene, savršene za pite i mrvljene deserte.",
       "script_cs": "Existuje více než sedm tisíc odrůd jablek. Některé jsou sladké a zářivě červené, ideální k přímé konzumaci. Jiné jsou nakyslé a žlutozelené, ideální na pečení koláčů a drobenkových moučníků.",
       "script_pl": "Istnieje ponad siedem tysięcy odmian jabłek. Niektóre są słodkie i jaskrawoczerwone, idealne do jedzenia na surowo. Inne są kwaśne i żółtozielone, świetne do ciast i kruszonki.",
       "script_fi": "Omenoita on yli seitsemän tuhatta lajiketta. Osa on makeita ja kirkkaanpunaisia, juuri sopivia syötäväksi sellaisenaan. Toiset ovat kirpeitä ja keltavihreitä, ihanteellisia piirakoihin ja murupaistoksiin.",
@@ -99,7 +111,10 @@
         "varieties.webp",
         "varieties_2.webp",
         "varieties_3.webp"
-      ]
+      ],
+      "script_hi": "सेब की सात हजार से भी अधिक प्रजातियाँ हैं। कुछ मीठे और चमकीले लाल रंग के होते हैं, जो ताज़ा खाने के लिए बिल्कुल उपयुक्त हैं। अन्य खट्टे और पीले-हरे रंग के होते हैं, जो पाई और क्रम्बल पकाने के लिए बिल्कुल उपयुक्त होते हैं।",
+      "script_ru": "Существует более семи тысяч сортов яблок. Некоторые из них сладкие и ярко-красные, идеально подходящие для употребления в свежем виде. Другие кислые и желто-зеленые, идеально подходящие для выпечки пирогов и крамблов.",
+      "script_pt": "Existem mais de sete mil tipos de maçãs. Algumas são doces e de um vermelho vivo, perfeitas para comer frescas. Outras são ácidas e verde-amareladas, perfeitas para tartes e crumble."
     },
     {
       "id": "nutrition",
@@ -108,7 +123,7 @@
       "script_it": "Le mele fanno molto bene. Sono ricche di fibre che aiutano la pancia e contengono un po’ di vitamina C che aiuta il corpo a restare forte. C’è un vecchio detto: una mela al giorno toglie il medico di torno.",
       "script_fr": "Les pommes sont très bonnes pour la santé. Elles sont pleines de fibres qui aident le ventre, et d’un peu de vitamine C qui aide le corps à rester fort. Un vieux proverbe dit : une pomme par jour éloigne le médecin.",
       "script_es": "Las manzanas son muy buenas para la salud. Están llenas de fibra que ayuda al estómago, y de un poco de vitamina C que ayuda al cuerpo a mantenerse fuerte. Hay un viejo dicho: una manzana al día mantiene alejado al médico.",
-      "script_hr": "Jabuke su jako zdrave. Pune su vlakana koja pomažu trbuhu i sadrže nešto vitamina C koji pomaže tijelu da ostane snažno. Postoji stara izreka: jabuka na dan tjera doktora van.",
+      "script_hr": "Jabuke su jako zdrave. Pune su vlakana koja pomažu trbuhu i sadrže nešto vitamina C koji pomaže tijelu da ostane snažno. Postoji stara izreka: jabuka na dan drži doktora podalje.",
       "script_bs": "Jabuke su veoma zdrave. Pune su vlakana koja pomažu stomaku i sadrže malo vitamina C koji pomaže tijelu da ostane snažno. Stara izreka kaže: jabuka na dan drži doktora podalje.",
       "script_sr": "Jabuke su veoma zdrave. Pune su vlakana koja pomažu stomaku i sadrže malo vitamina C koji pomaže telu da ostane snažno. Postoji stara izreka: jabuka na dan odvraća doktora.",
       "script_cs": "Jablka jsou velmi zdravá. Jsou plná vlákniny, která prospívá bříšku, a obsahují trochu vitaminu C, který pomáhá tělu zůstat silné. Říká se: jablko denně, lékař v dáli.",
@@ -120,7 +135,10 @@
         "nutrition.webp",
         "nutrition_2.webp",
         "nutrition_3.webp"
-      ]
+      ],
+      "script_hi": "सेब आपके लिए बहुत अच्छे हैं. वे फाइबर से भरपूर होते हैं जो आपके पेट को मदद करते हैं, और विटामिन सी के छोटे टुकड़े होते हैं जो आपके शरीर को मजबूत रहने में मदद करते हैं। एक पुरानी कहावत है: प्रतिदिन एक सेब डॉक्टर को दूर रखता है।",
+      "script_ru": "Яблоки очень полезны. Они полны клетчатки, которая помогает вашему животу, и небольшого количества витамина С, который помогает вашему телу оставаться сильным. Есть старая поговорка: яблоко в день избавит от врача.",
+      "script_pt": "As maçãs são muito boas para si. Estão cheias de fibras que ajudam a barriga e de um pouco de vitamina C que ajuda o corpo a manter-se forte. Há um velho ditado que diz: uma maçã por dia mantém o médico longe."
     },
     {
       "id": "harvest",
@@ -141,7 +159,10 @@
         "harvest.webp",
         "harvest_2.webp",
         "harvest_3.webp"
-      ]
+      ],
+      "script_hi": "जब सेब तैयार हो जाते हैं, तो लोग उन्हें शाखा से धीरे से मोड़कर तोड़ लेते हैं। परिवार और दोस्त अक्सर सेब से भरी टोकरियाँ इकट्ठा करने और उन्हें घर पर साझा करने के लिए एक साथ बगीचों में जाते हैं।",
+      "script_ru": "Когда яблоки готовы, люди собирают их, осторожно скручивая с ветки. Семьи и друзья часто вместе ходят в сады, чтобы собрать корзины с яблоками и поделиться ими дома.",
+      "script_pt": "Quando as maçãs estão prontas, as pessoas colhem-nas torcendo-as suavemente para fora do ramo. As famílias e os amigos costumam ir juntos aos pomares recolher cestos cheios de maçãs e partilhá-los em casa."
     },
     {
       "id": "kitchen",
@@ -150,7 +171,7 @@
       "script_it": "Possiamo gustare le mele in tanti modi. Le mordiamo fresche, le tagliamo nel pranzo al sacco, le spremiamo per il succo o le cuociamo in torte calde che riempiono la cucina di un dolce profumo accogliente.",
       "script_fr": "On peut savourer les pommes de bien des façons. On croque dedans fraîches, on les coupe dans la boîte à goûter, on les presse en jus, ou on les fait cuire en tartes chaudes qui remplissent la cuisine d’une douce odeur réconfortante.",
       "script_es": "Podemos disfrutar las manzanas de muchas formas. Las mordemos frescas, las cortamos en la fiambrera, las exprimimos en zumo o las horneamos en tartas calientes que llenan la cocina de un olor dulce y acogedor.",
-      "script_hr": "Jabuke možemo uživati na razne načine. Grickamo ih svježe, narežemo u kutiju za užinu, iscijedimo u sok ili pečemo u toplim pitama koje kuhinju ispune slatkim, ugodnim mirisom.",
+      "script_hr": "Jabuke možemo jesti na razne načine. Grickamo ih svježe, narežemo u kutiju za užinu, iscijedimo u sok ili pečemo u toplim pitama koje kuhinju ispune slatkim, ugodnim mirisom.",
       "script_bs": "U jabukama možemo uživati ​​na razne načine. Grickamo ih svježe, isječemo u kutiju za grickalice, cijedimo u sok ili pečemo u toplim pitama koje ispunjavaju kuhinju slatkim, ugodnim mirisom.",
       "script_sr": "U jabukama možemo uživati na razne načine. Zagrizemo ih sveže, isečemo u kutiju za užinu, iscedimo u sok ili ispečemo u toplim pitama koje ispunjavaju kuhinju slatkim, prijatnim mirisom.",
       "script_cs": "Jablka můžeme mít rádi mnoha způsoby. Ukousneme do nich čerstvá, nakrájíme do svačiny, lisujeme z nich šťávu nebo z nich pečeme teplé koláče, které kuchyň naplní sladkou, útulnou vůní.",
@@ -162,7 +183,10 @@
         "kitchen.webp",
         "kitchen_2.webp",
         "kitchen_3.webp"
-      ]
+      ],
+      "script_hi": "सेब का आनंद हम कई तरह से ले सकते हैं. हम उन्हें ताज़ा काटते हैं, उन्हें लंचबॉक्स में काटते हैं, उन्हें जूस में दबाते हैं, या उन्हें गर्म पाई में पकाते हैं जो कि रसोई को एक मीठी, आरामदायक गंध से भर देते हैं।",
+      "script_ru": "Мы можем наслаждаться яблоками разными способами. Мы кусаем их свежими, нарезаем в коробку для завтрака, выжимаем из них сок или запекаем теплые пироги, которые наполняют кухню сладким, уютным запахом.",
+      "script_pt": "Podemos saborear maçãs de várias formas. Mordemo-las frescas, cortamo-las numa lancheira, transformamo-las em sumo ou assamos em tartes quentes que enchem a cozinha com um cheiro doce e aconchegante."
     }
   ],
   "quiz": [
@@ -197,7 +221,10 @@
           "label_pl": "Azja Środkowa",
           "label_fi": "Keski-Aasia",
           "label_sk": "Stredná Ázia",
-          "label_da": "Centralasien"
+          "label_da": "Centralasien",
+          "label_hi": "मध्य एशिया",
+          "label_ru": "Центральная Азия",
+          "label_pt": "Ásia Central"
         },
         {
           "id": "antarctica",
@@ -213,7 +240,10 @@
           "label_pl": "Antarktyda",
           "label_fi": "Etelämanner",
           "label_sk": "Antarktída",
-          "label_da": "Antarktis"
+          "label_da": "Antarktis",
+          "label_hi": "अंटार्कटिका",
+          "label_ru": "Антарктида",
+          "label_pt": "Antártica"
         },
         {
           "id": "amazon",
@@ -229,9 +259,15 @@
           "label_pl": "Las amazoński",
           "label_fi": "Amazonin sademetsä",
           "label_sk": "Amazonský prales",
-          "label_da": "Amazonas-regnskoven"
+          "label_da": "Amazonas-regnskoven",
+          "label_hi": "अमेज़न वर्षावन",
+          "label_ru": "Тропический лес Амазонки",
+          "label_pt": "A floresta amazónica"
         }
-      ]
+      ],
+      "question_hi": "सेब सबसे पहले जंगल में कहाँ उगे थे?",
+      "question_ru": "Где впервые выросли яблоки в дикой природе?",
+      "question_pt": "Onde cresceram as maçãs pela primeira vez na natureza?"
     },
     {
       "id": "varieties",
@@ -264,7 +300,10 @@
           "label_pl": "Ponad 7 000",
           "label_fi": "Yli 7 000",
           "label_sk": "Viac ako 7 000",
-          "label_da": "Mere end 7.000"
+          "label_da": "Mere end 7.000",
+          "label_hi": "7,000 से अधिक",
+          "label_ru": "Более 7000",
+          "label_pt": "Mais de 7.000"
         },
         {
           "id": "three",
@@ -280,7 +319,10 @@
           "label_pl": "Tylko 3",
           "label_fi": "Vain 3",
           "label_sk": "Iba 3",
-          "label_da": "Kun 3"
+          "label_da": "Kun 3",
+          "label_hi": "केवल 3",
+          "label_ru": "Только 3",
+          "label_pt": "Apenas 3"
         },
         {
           "id": "fifty",
@@ -296,9 +338,15 @@
           "label_pl": "Około 50",
           "label_fi": "Noin 50",
           "label_sk": "Približne 50",
-          "label_da": "Omkring 50"
+          "label_da": "Omkring 50",
+          "label_hi": "लगभग पचास",
+          "label_ru": "Около 50",
+          "label_pt": "Cerca de 50"
         }
-      ]
+      ],
+      "question_hi": "सेब लगभग कितने प्रकार के होते हैं?",
+      "question_ru": "Сколько примерно видов яблок существует?",
+      "question_pt": "Quantos tipos de maçã existem?"
     },
     {
       "id": "season",
@@ -331,7 +379,10 @@
           "label_pl": "Jesień",
           "label_fi": "Syksy",
           "label_sk": "Jeseň",
-          "label_da": "Efterår"
+          "label_da": "Efterår",
+          "label_hi": "शरद ऋतु",
+          "label_ru": "Осень",
+          "label_pt": "Outono"
         },
         {
           "id": "spring",
@@ -347,7 +398,10 @@
           "label_pl": "Wiosna",
           "label_fi": "Kevät",
           "label_sk": "Jar",
-          "label_da": "Forår"
+          "label_da": "Forår",
+          "label_hi": "वसंत",
+          "label_ru": "Весна",
+          "label_pt": "Primavera"
         },
         {
           "id": "winter",
@@ -363,9 +417,15 @@
           "label_pl": "Zima",
           "label_fi": "Talvi",
           "label_sk": "Zima",
-          "label_da": "Vinter"
+          "label_da": "Vinter",
+          "label_hi": "सर्दी",
+          "label_ru": "Зима",
+          "label_pt": "Inverno"
         }
-      ]
+      ],
+      "question_hi": "अधिकांश सेब किस मौसम में तोड़ने के लिए तैयार होते हैं?",
+      "question_ru": "В какое время года больше всего яблок можно собирать?",
+      "question_pt": "Em que estação está a maioria das maçãs pronta para ser colhida?"
     },
     {
       "id": "saying",
@@ -391,14 +451,17 @@
           "label_it": "Una mela al giorno toglie il medico di torno",
           "label_fr": "Une pomme par jour éloigne le médecin",
           "label_es": "Una manzana al día mantiene alejado al médico",
-          "label_hr": "Jabuka na dan tjera doktora van",
-          "label_bs": "Jabuka dnevno otjera doktora",
-          "label_sr": "Jabuka dnevno otera doktora",
+          "label_hr": "Jabuka na dan drži doktora podalje",
+          "label_bs": "Jabuka na dan drži doktora podalje",
+          "label_sr": "Jabuka na dan odvraća doktora",
           "label_cs": "Jablko denně, lékař v dáli",
           "label_pl": "Jedno jabłko dziennie trzyma lekarza z dala",
           "label_fi": "Omena päivässä pitää lääkärin loitolla",
           "label_sk": "Jablko denne odoženie lekára",
-          "label_da": "Et æble om dagen holder lægen væk"
+          "label_da": "Et æble om dagen holder lægen væk",
+          "label_hi": "प्रतिदिन एक सेब डॉक्टर से दूर रखता है",
+          "label_ru": "Яблоко в день отпугивает врача",
+          "label_pt": "Uma maçã por dia mantém o médico longe"
         },
         {
           "id": "fly_away",
@@ -407,14 +470,17 @@
           "label_it": "Le mele ti fanno volare",
           "label_fr": "Les pommes te font voler",
           "label_es": "Las manzanas te hacen volar",
-          "label_hr": "Jabuke te mogu naučiti letjeti",
-          "label_bs": "Jabuke vas mogu naučiti letjeti",
-          "label_sr": "Jabuke vas mogu naučiti da letite",
+          "label_hr": "Jabuke te mogu natjerati da letiš.",
+          "label_bs": "Jabuke vas mogu natjerati da letite.",
+          "label_sr": "Jabuke vas mogu naterati da letite.",
           "label_cs": "S jablky umíš létat",
           "label_pl": "Jabłka pozwalają latać",
           "label_fi": "Omenat saavat sinut lentämään",
           "label_sk": "Jablká ťa naučia lietať",
-          "label_da": "Æbler kan få dig til at flyve"
+          "label_da": "Æbler kan få dig til at flyve",
+          "label_hi": "सेब आपको उड़ने पर मजबूर कर सकते हैं",
+          "label_ru": "Яблоки могут заставить вас летать",
+          "label_pt": "As maçãs podem fazer voar"
         },
         {
           "id": "are_sour",
@@ -430,9 +496,17 @@
           "label_pl": "Wszystkie jabłka są kwaśne",
           "label_fi": "Kaikki omenat ovat happamia",
           "label_sk": "Všetky jablká sú kyslé",
-          "label_da": "Alle æbler er sure"
+          "label_da": "Alle æbler er sure",
+          "label_hi": "सभी सेब खट्टे हैं",
+          "label_ru": "Все яблоки кислые",
+          "label_pt": "Todas as maçãs estão azedas"
         }
-      ]
+      ],
+      "question_hi": "सेब के बारे में पुरानी कहावत हमें क्या बताती है?",
+      "question_ru": "О чем говорит нам старая поговорка о яблоках?",
+      "question_pt": "O que nos diz o velho ditado sobre as maçãs?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }

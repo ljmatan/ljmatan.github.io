@@ -16,6 +16,9 @@
   "title_fi": "Mars",
   "title_sk": "Mars",
   "title_da": "Mars",
+  "title_hi": "मंगल ग्रह",
+  "title_ru": "Марс",
+  "title_pt": "Marte",
   "scenes": [
     {
       "id": "intro",
@@ -36,7 +39,10 @@
         "intro.webp",
         "intro_2.webp",
         "intro_3.webp"
-      ]
+      ],
+      "script_hi": "आज हम मंगल ग्रह के बारे में जानने जा रहे हैं। मंगल सूर्य से चौथा ग्रह है और इसे अक्सर लाल ग्रह कहा जाता है। इसका रंग जंग लगी लोहे की धूल से आता है जो इसकी सतह को ढक लेती है।",
+      "script_ru": "Сегодня мы будем изучать Марс. Марс — четвертая планета от Солнца, его часто называют Красной планетой. Его цвет обусловлен ржавой железной пылью, покрывающей его поверхность.",
+      "script_pt": "Hoje vamos aprender sobre Marte. Marte é o quarto planeta a contar do Sol e é frequentemente chamado de Planeta Vermelho. A sua cor vem do pó de ferro enferrujado que cobre a sua superfície."
     },
     {
       "id": "surface",
@@ -57,7 +63,10 @@
         "surface.webp",
         "surface_2.webp",
         "surface_3.webp"
-      ]
+      ],
+      "script_hi": "मंगल ग्रह एक ठंडी, चट्टानी दुनिया है जिसमें रेगिस्तान, पहाड़ और विशाल घाटियाँ हैं। यहां सौरमंडल का सबसे ऊंचा ज्वालामुखी ओलंपस मॉन्स है। हवा बहुत पतली है और अधिकतर कार्बन डाइऑक्साइड से बनी है।",
+      "script_ru": "Марс — холодный скалистый мир с пустынями, горами и огромными каньонами. Здесь находится самый высокий вулкан в Солнечной системе – гора Олимп. Воздух очень разрежен и состоит в основном из углекислого газа.",
+      "script_pt": "Marte é um mundo frio e rochoso com desertos, montanhas e enormes desfiladeiros. Possui o vulcão mais alto do sistema solar, o Olympus Mons. O ar é muito rarefeito e composto principalmente por dióxido de carbono."
     },
     {
       "id": "rovers",
@@ -78,7 +87,10 @@
         "rovers.webp",
         "rovers_2.webp",
         "rovers_3.webp"
-      ]
+      ],
+      "script_hi": "लोगों ने मंगल ग्रह पर कई रोबोट भेजे हैं। रोवर्स सतह पर ड्राइव करते हैं, चट्टानों का परीक्षण करते हैं और प्राचीन पानी के संकेतों की खोज करते हैं। उनकी तस्वीरें वैज्ञानिकों को यह जानने में मदद करती हैं कि बहुत पहले मंगल ग्रह कैसा था।",
+      "script_ru": "Люди отправили на Марс множество роботов. Роверы движутся по поверхности, исследуя камни и ища признаки древней воды. Их фотографии помогают ученым узнать, каким был Марс давным-давно.",
+      "script_pt": "As pessoas enviaram muitos robôs para Marte. Os rovers percorrem a superfície, testando rochas e procurando sinais de água antiga. As suas fotografias ajudam os cientistas a aprender como era Marte há muito tempo."
     },
     {
       "id": "moons",
@@ -99,7 +111,10 @@
         "moons.webp",
         "moons_2.webp",
         "moons_3.webp"
-      ]
+      ],
+      "script_hi": "मंगल के दो छोटे चंद्रमा हैं, फोबोस और डेमोस। वे गांठदार हैं और गोल गेंदों के बजाय आलू की तरह दिखते हैं। वे किसी समय क्षुद्रग्रह रहे होंगे जो मंगल के गुरुत्वाकर्षण द्वारा पकड़ लिए गए थे।",
+      "script_ru": "У Марса есть два крошечных спутника: Фобос и Деймос. Они комковатые и похожи скорее на картофель, чем на круглые шарики. Возможно, когда-то это были астероиды, захваченные гравитацией Марса.",
+      "script_pt": "Marte tem duas pequenas luas, Fobos e Deimos. São grumosos e parecem batatas em vez de bolas redondas. Podem ter sido asteróides capturados pela gravidade de Marte."
     },
     {
       "id": "future",
@@ -120,7 +135,10 @@
         "future.webp",
         "future_2.webp",
         "future_3.webp"
-      ]
+      ],
+      "script_hi": "आज वैज्ञानिक इस बात का अध्ययन कर रहे हैं कि क्या लोग एक दिन मंगल ग्रह पर जा सकेंगे। वहां की यात्रा लंबी और कठिन होगी, लेकिन लाल ग्रह अन्वेषण के लिए सबसे रोमांचक स्थानों में से एक है।",
+      "script_ru": "Сегодня ученые изучают, смогут ли люди однажды посетить Марс. Путешествие туда будет долгим и трудным, но Красная планета остается одним из самых захватывающих мест для исследования.",
+      "script_pt": "Hoje os cientistas estão a estudar se um dia as pessoas poderão visitar Marte. Uma viagem até lá seria longa e difícil, mas o planeta vermelho continua a ser um dos locais mais interessantes para explorar."
     }
   ],
   "quiz": [
@@ -155,7 +173,10 @@
           "label_pl": "Czwarta planeta",
           "label_fi": "Neljäs planeetta",
           "label_sk": "Štvrtá planéta",
-          "label_da": "Den fjerde planet"
+          "label_da": "Den fjerde planet",
+          "label_hi": "चौथा ग्रह",
+          "label_ru": "Четвертая планета",
+          "label_pt": "O quarto planeta"
         },
         {
           "id": "second",
@@ -171,7 +192,10 @@
           "label_pl": "Druga planeta",
           "label_fi": "Toinen planeetta",
           "label_sk": "Druhá planéta",
-          "label_da": "Den anden planet"
+          "label_da": "Den anden planet",
+          "label_hi": "दूसरा ग्रह",
+          "label_ru": "Вторая планета",
+          "label_pt": "O segundo planeta"
         },
         {
           "id": "seventh",
@@ -187,9 +211,15 @@
           "label_pl": "Siódma planeta",
           "label_fi": "Seitsemäs planeetta",
           "label_sk": "Siedma planéta",
-          "label_da": "Den syvende planet"
+          "label_da": "Den syvende planet",
+          "label_hi": "सातवाँ ग्रह",
+          "label_ru": "Седьмая планета",
+          "label_pt": "O sétimo planeta"
         }
-      ]
+      ],
+      "question_hi": "मंगल ग्रह सूर्य से कौन सा ग्रह है?",
+      "question_ru": "Какая планета Марс от Солнца?",
+      "question_pt": "Que planeta é Marte do Sol?"
     },
     {
       "id": "colour",
@@ -222,7 +252,10 @@
           "label_pl": "Zardzewiały żelazny pył na jego powierzchni",
           "label_fi": "Ruosteinen rautapöly sen pinnalla",
           "label_sk": "Na jeho povrchu hrdzavý železný prach",
-          "label_da": "Rustent jernstøv på overfladen"
+          "label_da": "Rustent jernstøv på overfladen",
+          "label_hi": "इसकी सतह पर जंग लगी लोहे की धूल",
+          "label_ru": "Ржавая железная пыль на поверхности",
+          "label_pt": "Pó de ferro enferrujado na sua superfície"
         },
         {
           "id": "red",
@@ -238,7 +271,10 @@
           "label_pl": "Czerwone rośliny",
           "label_fi": "Punaiset kasvit",
           "label_sk": "Červené rastliny",
-          "label_da": "Røde planter"
+          "label_da": "Røde planter",
+          "label_hi": "लाल पौधे",
+          "label_ru": "Красные растения",
+          "label_pt": "Plantas vermelhas"
         },
         {
           "id": "paint",
@@ -254,9 +290,15 @@
           "label_pl": "Czerwona farba",
           "label_fi": "Punainen maali",
           "label_sk": "Červený náter",
-          "label_da": "Rød maling"
+          "label_da": "Rød maling",
+          "label_hi": "लाल रंग",
+          "label_ru": "Красная краска",
+          "label_pt": "Tinta vermelha"
         }
-      ]
+      ],
+      "question_hi": "मंगल ग्रह लाल क्यों दिखता है?",
+      "question_ru": "Почему Марс выглядит красным?",
+      "question_pt": "Porque é que Marte parece vermelho?"
     },
     {
       "id": "moons",
@@ -289,7 +331,10 @@
           "label_pl": "Dwa",
           "label_fi": "Kaksi",
           "label_sk": "Dvaja",
-          "label_da": "To"
+          "label_da": "To",
+          "label_hi": "दो",
+          "label_ru": "Два",
+          "label_pt": "Dois"
         },
         {
           "id": "one",
@@ -305,7 +350,10 @@
           "label_pl": "Jeden",
           "label_fi": "Yksi",
           "label_sk": "Jeden",
-          "label_da": "En"
+          "label_da": "En",
+          "label_hi": "एक",
+          "label_ru": "Один",
+          "label_pt": "Um"
         },
         {
           "id": "ten",
@@ -321,9 +369,17 @@
           "label_pl": "Dziesięć",
           "label_fi": "Kymmenen",
           "label_sk": "Desať",
-          "label_da": "Ti"
+          "label_da": "Ti",
+          "label_hi": "दस",
+          "label_ru": "Десять",
+          "label_pt": "Dez"
         }
-      ]
+      ],
+      "question_hi": "मंगल ग्रह के कितने चंद्रमा हैं?",
+      "question_ru": "Сколько спутников у Марса?",
+      "question_pt": "Quantas luas tem Marte?"
     }
-  ]
+  ],
+  "content_version": 20261209,
+  "version": 20261209
 }
