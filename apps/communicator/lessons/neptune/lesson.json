@@ -11,7 +11,7 @@
   "title_hr": "Neptun",
   "title_bs": "Neptun",
   "title_sr": "Neptun",
-  "title_cs": "Neptune",
+  "title_cs": "Neptun",
   "title_pl": "Neptun",
   "title_fi": "Neptunus",
   "title_sk": "Neptún",
@@ -380,6 +380,6 @@
       "question_pt": "Como é que Neptuno foi descoberto pela primeira vez?"
     }
   ],
-  "content_version": 20261209,
-  "version": 20261209
+  "content_version": 20261210,
+  "version": 20261210
 }
