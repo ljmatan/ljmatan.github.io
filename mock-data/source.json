@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "baseUrl": "https://ljmatan.github.io/mock-data",
+  "stores": {
+    "woocommerce": {
+      "storeName": "Atelier North",
+      "categories": [
+        {
+          "id": "home",
+          "name": "Home",
+          "description": "Objects for the table, the shelf and the quiet corners."
+        },
+        {
+          "id": "kitchen",
+          "name": "Kitchen",
+          "description": "Small-batch tools for everyday cooking."
+        },
+        {
+          "id": "textiles",
+          "name": "Textiles",
+          "description": "Washed linen and wool, made to be used."
+        }
+      ],
+      "products": [
+        {
+          "id": 10,
+          "sku": "AN-MUG-01",
+          "name": "Stoneware Mug",
+          "category": "Kitchen",
+          "price": 1800,
+          "short": "A thick-walled mug for the first coffee and the last one.",
+          "description": "Wheel-thrown stoneware with a matte glaze. Holds 320 ml. Dishwasher safe, though it prefers a hand wash.",
+          "slug": "stoneware-mug",
+          "art": "mug",
+          "image": "mug",
+          "stock": 24
+        },
+        {
+          "id": 11,
+          "sku": "AN-THR-01",
+          "name": "Linen Throw",
+          "category": "Textiles",
+          "price": 8600,
+          "short": "Washed linen with a soft, weighty drape.",
+          "description": "European flax, stone-washed for softness. 130 × 180 cm. The colour is a warm undyed oat.",
+          "slug": "linen-throw",
+          "art": "throw",
+          "image": "throw",
+          "stock": 18
+        },
+        {
+          "id": 12,
+          "sku": "AN-BRD-01",
+          "name": "Olive Wood Board",
+          "category": "Kitchen",
+          "price": 4200,
+          "short": "An everyday board with a deep, open grain.",
+          "description": "Cut from a single piece of olive wood. 38 × 22 cm. Treat with food-safe oil every few weeks.",
+          "slug": "olive-wood-board",
+          "art": "board",
+          "image": "board",
+          "stock": 12
+        },
+        {
+          "id": 13,
+          "sku": "AN-CND-01",
+          "name": "Cedar Candle",
+          "category": "Home",
+          "price": 2400,
+          "short": "Cedar, dry grass and a little smoke.",
+          "description": "Hand-poured soy wax in a reusable amber glass. Around forty hours of burn time.",
+          "slug": "cedar-candle",
+          "art": "candle",
+          "image": "candle",
+          "stock": 30
+        },
+        {
+          "id": 14,
+          "sku": "AN-BWL-01",
+          "name": "Fluted Bowl",
+          "category": "Kitchen",
+          "price": 3200,
+          "short": "A shallow bowl for fruit, keys or nothing at all.",
+          "description": "Pressed stoneware with a fluted wall. 22 cm across. Each one is glazed by hand, so the surface varies.",
+          "slug": "fluted-bowl",
+          "art": "bowl",
+          "image": "bowl",
+          "stock": 20
+        },
+        {
+          "id": 15,
+          "sku": "AN-CSH-01",
+          "name": "Wool Cushion",
+          "category": "Textiles",
+          "price": 5400,
+          "short": "A firm, plain cushion in a heavy wool weave.",
+          "description": "Woven in a small mill in the north. 45 × 45 cm, with a feather insert and a concealed zip.",
+          "slug": "wool-cushion",
+          "art": "cushion",
+          "image": "cushion",
+          "stock": 16
+        }
+      ],
+      "slug": "woocommerce",
+      "templates": [
+        "gallery",
+        "market"
+      ],
+      "orders": [],
+      "store": {
+        "name": "Atelier North",
+        "tagline": "Objects for the quiet home.",
+        "currency": "EUR",
+        "currencySymbol": "€"
+      }
+    },
+    "shopify": {
+      "store": {
+        "name": "Juniper & Co.",
+        "tagline": "Everyday objects, made to be carried.",
+        "currency": "EUR",
+        "currencySymbol": "€"
+      },
+      "categories": [
+        {
+          "id": "carry",
+          "name": "Carry"
+        },
+        {
+          "id": "wear",
+          "name": "Wear"
+        },
+        {
+          "id": "small",
+          "name": "Small goods"
+        }
+      ],
+      "products": [
+        {
+          "id": 101,
+          "sku": "JC-TOTE-01",
+          "slug": "canvas-tote",
+          "name": "Heavy Canvas Tote",
+          "category": "Carry",
+          "price": 3800,
+          "short": "A wide, unlined tote in a heavy natural canvas.",
+          "description": "Cut from 18 oz cotton canvas with a reinforced base and long handles. It stands up on its own and gets better with use.",
+          "art": "tote",
+          "stock": 24
+        },
+        {
+          "id": 102,
+          "sku": "JC-SCF-01",
+          "slug": "wool-scarf",
+          "name": "Woven Wool Scarf",
+          "category": "Wear",
+          "price": 6400,
+          "short": "A soft, wide scarf in a muted green check.",
+          "description": "Woven from fine lambswool in a small mill. 200 × 70 cm, with hand-twisted fringe.",
+          "art": "scarf",
+          "stock": 12
+        },
+        {
+          "id": 103,
+          "sku": "JC-CAP-01",
+          "slug": "field-cap",
+          "name": "Field Cap",
+          "category": "Wear",
+          "price": 3200,
+          "short": "A six-panel cap in brushed cotton.",
+          "description": "Low profile, soft brim and a brass adjuster. Made for long walks and short errands.",
+          "art": "cap",
+          "stock": 30
+        },
+        {
+          "id": 104,
+          "sku": "JC-WLT-01",
+          "slug": "fold-wallet",
+          "name": "Fold Wallet",
+          "category": "Small goods",
+          "price": 5400,
+          "short": "Vegetable-tanned leather that folds flat.",
+          "description": "Two card slots, a note sleeve and a coin pocket. The leather darkens with handling.",
+          "art": "wallet",
+          "stock": 18
+        },
+        {
+          "id": 105,
+          "sku": "JC-SCK-01",
+          "slug": "rib-socks",
+          "name": "Rib Socks",
+          "category": "Wear",
+          "price": 1600,
+          "short": "A thick rib sock in undyed wool.",
+          "description": "A everyday sock with a cushioned foot and a soft rib. One size, EU 39–46.",
+          "art": "socks",
+          "stock": 40
+        },
+        {
+          "id": 106,
+          "sku": "JC-BLT-01",
+          "slug": "web-belt",
+          "name": "Web Belt",
+          "category": "Small goods",
+          "price": 2900,
+          "short": "A simple cotton web belt with a brass buckle.",
+          "description": "Cut to length, with a low-profile brass buckle and a leather tip.",
+          "art": "belt",
+          "stock": 22
+        }
+      ],
+      "slug": "shopify",
+      "templates": [
+        "field",
+        "city"
+      ],
+      "orders": [
+        {
+          "id": 1001,
+          "name": "#JC1001",
+          "created_at": "2026-12-09T11:42:14.046Z",
+          "currency": "EUR",
+          "customer": {
+            "name": "Demo customer",
+            "email": "demo@example.com"
+          },
+          "line_items": [
+            {
+              "product_id": 101,
+              "sku": "JC-TOTE-01",
+              "title": "Heavy Canvas Tote",
+              "quantity": 1,
+              "price": 3800,
+              "total": 3800
+            }
+          ],
+          "subtotal": 3800,
+          "status": "paid",
+          "source_name": "gsa-demo-storefront"
+        }
+      ]
+    },
+    "magento": {
+      "store": {
+        "name": "Forge Supply",
+        "tagline": "Tools that stay in the family.",
+        "currency": "EUR",
+        "currencySymbol": "€"
+      },
+      "categories": [
+        {
+          "id": "striking",
+          "name": "Striking"
+        },
+        {
+          "id": "measuring",
+          "name": "Measuring"
+        },
+        {
+          "id": "workshop",
+          "name": "Workshop"
+        }
+      ],
+      "products": [
+        {
+          "id": 201,
+          "sku": "FS-HAM-01",
+          "slug": "ash-handle-hammer",
+          "name": "Ash Handle Hammer",
+          "category": "Striking",
+          "price": 4600,
+          "short": "A balanced cross-peen hammer with an ash handle.",
+          "description": "Drop-forged steel head, hand-finished and fitted to a straight-grain ash handle. 450 g.",
+          "art": "hammer",
+          "stock": 16
+        },
+        {
+          "id": 202,
+          "sku": "FS-WRN-01",
+          "slug": "adjustable-wrench",
+          "name": "Adjustable Wrench",
+          "category": "Workshop",
+          "price": 3400,
+          "short": "A compact wrench with a smooth, precise adjuster.",
+          "description": "Chrome-vanadium steel, 200 mm, with a hardened jaw and a comfortable grip.",
+          "art": "wrench",
+          "stock": 28
+        },
+        {
+          "id": 203,
+          "sku": "FS-LVL-01",
+          "slug": "spirit-level",
+          "name": "Spirit Level",
+          "category": "Measuring",
+          "price": 5200,
+          "short": "A machined level that reads quickly.",
+          "description": "Aluminium body, 600 mm, with three vials and a milled base. Accurate to 0.5 mm/m.",
+          "art": "level",
+          "stock": 14
+        },
+        {
+          "id": 204,
+          "sku": "FS-TAP-01",
+          "slug": "tape-measure",
+          "name": "Tape Measure",
+          "category": "Measuring",
+          "price": 1800,
+          "short": "A five-metre tape with a strong return.",
+          "description": "Nylon-coated blade, metric and imperial, with a belt clip and a magnetic tip.",
+          "art": "tape",
+          "stock": 36
+        },
+        {
+          "id": 205,
+          "sku": "FS-KNF-01",
+          "slug": "utility-knife",
+          "name": "Utility Knife",
+          "category": "Workshop",
+          "price": 2400,
+          "short": "A solid folding knife for boxes and cable.",
+          "description": "Stainless body, replaceable blade and a liner lock. Pocket clip included.",
+          "art": "knife",
+          "stock": 32
+        },
+        {
+          "id": 206,
+          "sku": "FS-GLV-01",
+          "slug": "workshop-gloves",
+          "name": "Workshop Gloves",
+          "category": "Workshop",
+          "price": 2200,
+          "short": "Close-fitting gloves with a leather palm.",
+          "description": "Breathable canvas back, suede palm and reinforced fingertips. Size L.",
+          "art": "gloves",
+          "stock": 26
+        }
+      ],
+      "slug": "magento",
+      "templates": [
+        "workshop",
+        "catalog"
+      ],
+      "orders": [
+        {
+          "entity_id": 2001,
+          "increment_id": "FS1001",
+          "created_at": "2026-12-09T11:42:16.712Z",
+          "status": "processing",
+          "customer_name": "Demo customer",
+          "customer_email": "demo@example.com",
+          "items": [
+            {
+              "product_id": 201,
+              "sku": "FS-HAM-01",
+              "name": "Ash Handle Hammer",
+              "qty": 1,
+              "price": 4600,
+              "row_total": 4600
+            }
+          ],
+          "grand_total": 4600,
+          "currency": "EUR",
+          "source": "gsa-demo-storefront"
+        }
+      ]
+    }
+  }
+}

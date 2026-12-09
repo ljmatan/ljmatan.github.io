@@ -1,0 +1,73 @@
+{
+  "storeName": "Atelier North",
+  "categories": [
+    {
+      "id": "home",
+      "name": "Home"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen"
+    },
+    {
+      "id": "textiles",
+      "name": "Textiles"
+    }
+  ],
+  "products": [
+    {
+      "id": 10,
+      "sku": "AN-MUG-01",
+      "name": "Stoneware Mug",
+      "category": "Kitchen",
+      "price": 1800,
+      "short": "A thick-walled mug for the first coffee and the last one.",
+      "description": "Wheel-thrown stoneware with a matte glaze. Holds 320 ml. Dishwasher safe, though it prefers a hand wash."
+    },
+    {
+      "id": 11,
+      "sku": "AN-THR-01",
+      "name": "Linen Throw",
+      "category": "Textiles",
+      "price": 8600,
+      "short": "Washed linen with a soft, weighty drape.",
+      "description": "European flax, stone-washed for softness. 130 × 180 cm. The colour is a warm undyed oat."
+    },
+    {
+      "id": 12,
+      "sku": "AN-BRD-01",
+      "name": "Olive Wood Board",
+      "category": "Kitchen",
+      "price": 4200,
+      "short": "An everyday board with a deep, open grain.",
+      "description": "Cut from a single piece of olive wood. 38 × 22 cm. Treat with food-safe oil every few weeks."
+    },
+    {
+      "id": 13,
+      "sku": "AN-CND-01",
+      "name": "Cedar Candle",
+      "category": "Home",
+      "price": 2400,
+      "short": "Cedar, dry grass and a little smoke.",
+      "description": "Hand-poured soy wax in a reusable amber glass. Around forty hours of burn time."
+    },
+    {
+      "id": 14,
+      "sku": "AN-BWL-01",
+      "name": "Fluted Bowl",
+      "category": "Kitchen",
+      "price": 3200,
+      "short": "A shallow bowl for fruit, keys or nothing at all.",
+      "description": "Pressed stoneware with a fluted wall. 22 cm across. Each one is glazed by hand, so the surface varies."
+    },
+    {
+      "id": 15,
+      "sku": "AN-CSH-01",
+      "name": "Wool Cushion",
+      "category": "Textiles",
+      "price": 5400,
+      "short": "A firm, plain cushion in a heavy wool weave.",
+      "description": "Woven in a small mill in the north. 45 × 45 cm, with a feather insert and a concealed zip."
+    }
+  ]
+}

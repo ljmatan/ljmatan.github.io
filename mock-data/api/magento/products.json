@@ -1,0 +1,96 @@
+{
+  "store": {
+    "name": "Forge Supply",
+    "tagline": "Tools that stay in the family.",
+    "currency": "EUR",
+    "currencySymbol": "€"
+  },
+  "categories": [
+    {
+      "id": "striking",
+      "name": "Striking"
+    },
+    {
+      "id": "measuring",
+      "name": "Measuring"
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop"
+    }
+  ],
+  "products": [
+    {
+      "id": 201,
+      "sku": "FS-HAM-01",
+      "slug": "ash-handle-hammer",
+      "name": "Ash Handle Hammer",
+      "category": "Striking",
+      "price": 4600,
+      "short": "A balanced cross-peen hammer with an ash handle.",
+      "description": "Drop-forged steel head, hand-finished and fitted to a straight-grain ash handle. 450 g.",
+      "art": "hammer",
+      "stock": 16
+    },
+    {
+      "id": 202,
+      "sku": "FS-WRN-01",
+      "slug": "adjustable-wrench",
+      "name": "Adjustable Wrench",
+      "category": "Workshop",
+      "price": 3400,
+      "short": "A compact wrench with a smooth, precise adjuster.",
+      "description": "Chrome-vanadium steel, 200 mm, with a hardened jaw and a comfortable grip.",
+      "art": "wrench",
+      "stock": 28
+    },
+    {
+      "id": 203,
+      "sku": "FS-LVL-01",
+      "slug": "spirit-level",
+      "name": "Spirit Level",
+      "category": "Measuring",
+      "price": 5200,
+      "short": "A machined level that reads quickly.",
+      "description": "Aluminium body, 600 mm, with three vials and a milled base. Accurate to 0.5 mm/m.",
+      "art": "level",
+      "stock": 14
+    },
+    {
+      "id": 204,
+      "sku": "FS-TAP-01",
+      "slug": "tape-measure",
+      "name": "Tape Measure",
+      "category": "Measuring",
+      "price": 1800,
+      "short": "A five-metre tape with a strong return.",
+      "description": "Nylon-coated blade, metric and imperial, with a belt clip and a magnetic tip.",
+      "art": "tape",
+      "stock": 36
+    },
+    {
+      "id": 205,
+      "sku": "FS-KNF-01",
+      "slug": "utility-knife",
+      "name": "Utility Knife",
+      "category": "Workshop",
+      "price": 2400,
+      "short": "A solid folding knife for boxes and cable.",
+      "description": "Stainless body, replaceable blade and a liner lock. Pocket clip included.",
+      "art": "knife",
+      "stock": 32
+    },
+    {
+      "id": 206,
+      "sku": "FS-GLV-01",
+      "slug": "workshop-gloves",
+      "name": "Workshop Gloves",
+      "category": "Workshop",
+      "price": 2200,
+      "short": "Close-fitting gloves with a leather palm.",
+      "description": "Breathable canvas back, suede palm and reinforced fingertips. Size L.",
+      "art": "gloves",
+      "stock": 26
+    }
+  ]
+}

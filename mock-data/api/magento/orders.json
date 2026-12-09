@@ -1,0 +1,25 @@
+{
+  "orders": [
+    {
+      "entity_id": 2001,
+      "increment_id": "FS1001",
+      "created_at": "2026-12-09T11:42:16.712Z",
+      "status": "processing",
+      "customer_name": "Demo customer",
+      "customer_email": "demo@example.com",
+      "items": [
+        {
+          "product_id": 201,
+          "sku": "FS-HAM-01",
+          "name": "Ash Handle Hammer",
+          "qty": 1,
+          "price": 4600,
+          "row_total": 4600
+        }
+      ],
+      "grand_total": 4600,
+      "currency": "EUR",
+      "source": "gsa-demo-storefront"
+    }
+  ]
+}

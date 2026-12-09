@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "baseUrl": "https://ljmatan.github.io/mock-data",
+  "generatedBy": "scripts/generate-mock-data.mjs",
+  "stores": {
+    "woocommerce": {
+      "name": "Atelier North",
+      "templates": [
+        "gallery",
+        "market"
+      ],
+      "productCount": 6,
+      "catalog": "catalog/woocommerce.json",
+      "products": "api/woocommerce/products.json",
+      "orders": "api/woocommerce/orders.json"
+    },
+    "shopify": {
+      "name": "Juniper & Co.",
+      "templates": [
+        "field",
+        "city"
+      ],
+      "productCount": 6,
+      "catalog": "catalog/shopify.json",
+      "products": "api/shopify/products.json",
+      "orders": "api/shopify/orders.json"
+    },
+    "magento": {
+      "name": "Forge Supply",
+      "templates": [
+        "workshop",
+        "catalog"
+      ],
+      "productCount": 6,
+      "catalog": "catalog/magento.json",
+      "products": "api/magento/products.json",
+      "orders": "api/magento/orders.json"
+    }
+  }
+}

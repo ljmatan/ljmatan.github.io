@@ -1,0 +1,27 @@
+{
+  "orders": [
+    {
+      "id": 1001,
+      "name": "#JC1001",
+      "created_at": "2026-12-09T11:42:14.046Z",
+      "currency": "EUR",
+      "customer": {
+        "name": "Demo customer",
+        "email": "demo@example.com"
+      },
+      "line_items": [
+        {
+          "product_id": 101,
+          "sku": "JC-TOTE-01",
+          "title": "Heavy Canvas Tote",
+          "quantity": 1,
+          "price": 3800,
+          "total": 3800
+        }
+      ],
+      "subtotal": 3800,
+      "status": "paid",
+      "source_name": "gsa-demo-storefront"
+    }
+  ]
+}
