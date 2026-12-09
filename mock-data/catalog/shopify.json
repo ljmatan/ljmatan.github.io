@@ -22,7 +22,8 @@
       "category": "Carry",
       "price": 3800,
       "short": "A wide, unlined tote in a heavy natural canvas.",
-      "description": "Cut from 18 oz cotton canvas with a reinforced base and long handles. It stands up on its own and gets better with use."
+      "description": "Cut from 18 oz cotton canvas with a reinforced base and long handles. It stands up on its own and gets better with use.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/tote.svg"
     },
     {
       "id": 102,
@@ -31,7 +32,8 @@
       "category": "Wear",
       "price": 6400,
       "short": "A soft, wide scarf in a muted green check.",
-      "description": "Woven from fine lambswool in a small mill. 200 × 70 cm, with hand-twisted fringe."
+      "description": "Woven from fine lambswool in a small mill. 200 × 70 cm, with hand-twisted fringe.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/scarf.svg"
     },
     {
       "id": 103,
@@ -40,7 +42,8 @@
       "category": "Wear",
       "price": 3200,
       "short": "A six-panel cap in brushed cotton.",
-      "description": "Low profile, soft brim and a brass adjuster. Made for long walks and short errands."
+      "description": "Low profile, soft brim and a brass adjuster. Made for long walks and short errands.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/cap.svg"
     },
     {
       "id": 104,
@@ -49,7 +52,8 @@
       "category": "Small goods",
       "price": 5400,
       "short": "Vegetable-tanned leather that folds flat.",
-      "description": "Two card slots, a note sleeve and a coin pocket. The leather darkens with handling."
+      "description": "Two card slots, a note sleeve and a coin pocket. The leather darkens with handling.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/wallet.svg"
     },
     {
       "id": 105,
@@ -58,7 +62,8 @@
       "category": "Wear",
       "price": 1600,
       "short": "A thick rib sock in undyed wool.",
-      "description": "A everyday sock with a cushioned foot and a soft rib. One size, EU 39–46."
+      "description": "A everyday sock with a cushioned foot and a soft rib. One size, EU 39–46.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/socks.svg"
     },
     {
       "id": 106,
@@ -67,7 +72,8 @@
       "category": "Small goods",
       "price": 2900,
       "short": "A simple cotton web belt with a brass buckle.",
-      "description": "Cut to length, with a low-profile brass buckle and a leather tip."
+      "description": "Cut to length, with a low-profile brass buckle and a leather tip.",
+      "image": "https://ljmatan.github.io/mock-data/images/shopify/belt.svg"
     }
   ]
 }

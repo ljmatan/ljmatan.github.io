@@ -22,7 +22,8 @@
       "category": "Striking",
       "price": 4600,
       "short": "A balanced cross-peen hammer with an ash handle.",
-      "description": "Drop-forged steel head, hand-finished and fitted to a straight-grain ash handle. 450 g."
+      "description": "Drop-forged steel head, hand-finished and fitted to a straight-grain ash handle. 450 g.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/hammer.svg"
     },
     {
       "id": 202,
@@ -31,7 +32,8 @@
       "category": "Workshop",
       "price": 3400,
       "short": "A compact wrench with a smooth, precise adjuster.",
-      "description": "Chrome-vanadium steel, 200 mm, with a hardened jaw and a comfortable grip."
+      "description": "Chrome-vanadium steel, 200 mm, with a hardened jaw and a comfortable grip.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/wrench.svg"
     },
     {
       "id": 203,
@@ -40,7 +42,8 @@
       "category": "Measuring",
       "price": 5200,
       "short": "A machined level that reads quickly.",
-      "description": "Aluminium body, 600 mm, with three vials and a milled base. Accurate to 0.5 mm/m."
+      "description": "Aluminium body, 600 mm, with three vials and a milled base. Accurate to 0.5 mm/m.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/level.svg"
     },
     {
       "id": 204,
@@ -49,7 +52,8 @@
       "category": "Measuring",
       "price": 1800,
       "short": "A five-metre tape with a strong return.",
-      "description": "Nylon-coated blade, metric and imperial, with a belt clip and a magnetic tip."
+      "description": "Nylon-coated blade, metric and imperial, with a belt clip and a magnetic tip.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/tape.svg"
     },
     {
       "id": 205,
@@ -58,7 +62,8 @@
       "category": "Workshop",
       "price": 2400,
       "short": "A solid folding knife for boxes and cable.",
-      "description": "Stainless body, replaceable blade and a liner lock. Pocket clip included."
+      "description": "Stainless body, replaceable blade and a liner lock. Pocket clip included.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/knife.svg"
     },
     {
       "id": 206,
@@ -67,7 +72,8 @@
       "category": "Workshop",
       "price": 2200,
       "short": "Close-fitting gloves with a leather palm.",
-      "description": "Breathable canvas back, suede palm and reinforced fingertips. Size L."
+      "description": "Breathable canvas back, suede palm and reinforced fingertips. Size L.",
+      "image": "https://ljmatan.github.io/mock-data/images/magento/gloves.svg"
     }
   ]
 }

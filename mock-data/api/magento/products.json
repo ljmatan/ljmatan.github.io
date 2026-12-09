@@ -30,6 +30,7 @@
       "short": "A balanced cross-peen hammer with an ash handle.",
       "description": "Drop-forged steel head, hand-finished and fitted to a straight-grain ash handle. 450 g.",
       "art": "hammer",
+      "image": "images/magento/hammer.svg",
       "stock": 16
     },
     {
@@ -42,6 +43,7 @@
       "short": "A compact wrench with a smooth, precise adjuster.",
       "description": "Chrome-vanadium steel, 200 mm, with a hardened jaw and a comfortable grip.",
       "art": "wrench",
+      "image": "images/magento/wrench.svg",
       "stock": 28
     },
     {
@@ -54,6 +56,7 @@
       "short": "A machined level that reads quickly.",
       "description": "Aluminium body, 600 mm, with three vials and a milled base. Accurate to 0.5 mm/m.",
       "art": "level",
+      "image": "images/magento/level.svg",
       "stock": 14
     },
     {
@@ -66,6 +69,7 @@
       "short": "A five-metre tape with a strong return.",
       "description": "Nylon-coated blade, metric and imperial, with a belt clip and a magnetic tip.",
       "art": "tape",
+      "image": "images/magento/tape.svg",
       "stock": 36
     },
     {
@@ -78,6 +82,7 @@
       "short": "A solid folding knife for boxes and cable.",
       "description": "Stainless body, replaceable blade and a liner lock. Pocket clip included.",
       "art": "knife",
+      "image": "images/magento/knife.svg",
       "stock": 32
     },
     {
@@ -90,6 +95,7 @@
       "short": "Close-fitting gloves with a leather palm.",
       "description": "Breathable canvas back, suede palm and reinforced fingertips. Size L.",
       "art": "gloves",
+      "image": "images/magento/gloves.svg",
       "stock": 26
     }
   ]

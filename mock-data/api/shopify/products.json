@@ -30,6 +30,7 @@
       "short": "A wide, unlined tote in a heavy natural canvas.",
       "description": "Cut from 18 oz cotton canvas with a reinforced base and long handles. It stands up on its own and gets better with use.",
       "art": "tote",
+      "image": "images/shopify/tote.svg",
       "stock": 24
     },
     {
@@ -42,6 +43,7 @@
       "short": "A soft, wide scarf in a muted green check.",
       "description": "Woven from fine lambswool in a small mill. 200 × 70 cm, with hand-twisted fringe.",
       "art": "scarf",
+      "image": "images/shopify/scarf.svg",
       "stock": 12
     },
     {
@@ -54,6 +56,7 @@
       "short": "A six-panel cap in brushed cotton.",
       "description": "Low profile, soft brim and a brass adjuster. Made for long walks and short errands.",
       "art": "cap",
+      "image": "images/shopify/cap.svg",
       "stock": 30
     },
     {
@@ -66,6 +69,7 @@
       "short": "Vegetable-tanned leather that folds flat.",
       "description": "Two card slots, a note sleeve and a coin pocket. The leather darkens with handling.",
       "art": "wallet",
+      "image": "images/shopify/wallet.svg",
       "stock": 18
     },
     {
@@ -78,6 +82,7 @@
       "short": "A thick rib sock in undyed wool.",
       "description": "A everyday sock with a cushioned foot and a soft rib. One size, EU 39–46.",
       "art": "socks",
+      "image": "images/shopify/socks.svg",
       "stock": 40
     },
     {
@@ -90,6 +95,7 @@
       "short": "A simple cotton web belt with a brass buckle.",
       "description": "Cut to length, with a low-profile brass buckle and a leather tip.",
       "art": "belt",
+      "image": "images/shopify/belt.svg",
       "stock": 22
     }
   ]
