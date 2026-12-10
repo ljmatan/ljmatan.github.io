@@ -154,6 +154,48 @@
       "licence": "CC0",
       "credit": "Språkbanken, National Library of Norway",
       "about": "https://huggingface.co/rhasspy/piper-voices/blob/main/da/da_DK/talesyntese/medium/MODEL_CARD"
+    },
+    {
+      "id": "piper-pt_BR-faber-medium",
+      "language": "pt_BR",
+      "engine": "piper",
+      "name": "Faber",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium.tar.bz2",
+      "bytes": 67183065,
+      "sha256": "7add3f923ad6bc25ca8a192805fd1a64d1b3893e4611c4a9719545a825039a83",
+      "dir": "vits-piper-pt_BR-faber-medium",
+      "model": "pt_BR-faber-medium.onnx",
+      "licence": "CC0",
+      "credit": "Faber; OHF-Voice/voice-datasets (CC0)",
+      "about": "https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_BR/faber/medium/MODEL_CARD"
+    },
+    {
+      "id": "piper-pt_PT-tugao-medium",
+      "language": "pt_PT",
+      "engine": "piper",
+      "name": "Tugão",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_PT-tugao-medium.tar.bz2",
+      "bytes": 67195014,
+      "sha256": "6b4f0a7bfc957bef26d6ac0703a8fa1ba659c8ab2df8b294f20206551859070c",
+      "dir": "vits-piper-pt_PT-tugao-medium",
+      "model": "pt_PT-tugao-medium.onnx",
+      "licence": "CC0",
+      "credit": "Tugão; OHF-Voice/voice-datasets (CC0)",
+      "about": "https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_PT/tug%C3%A3o/medium/MODEL_CARD"
+    },
+    {
+      "id": "piper-ru_RU-dmitri-medium",
+      "language": "ru_RU",
+      "engine": "piper",
+      "name": "Dmitri",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ru_RU-dmitri-medium.tar.bz2",
+      "bytes": 67188551,
+      "sha256": "c86d0803737de13d441923ff3b3f309482fab8d7af3ec85949942809eb9a3660",
+      "dir": "vits-piper-ru_RU-dmitri-medium",
+      "model": "ru_RU-dmitri-medium.onnx",
+      "licence": "CC0",
+      "credit": "Dmitri; OHF-Voice/voice-datasets (CC0)",
+      "about": "https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/dmitri/medium/MODEL_CARD"
     }
   ]
 }
