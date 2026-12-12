@@ -19,6 +19,7 @@
   "title_hi": "अनानास",
   "title_ru": "Ананасы",
   "title_pt": "Abacaxi",
+  "title_pt_pt": "Ananás",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम अनानास के बारे में जानने जा रहे हैं। अनानास खुरदरी, सुनहरी त्वचा और कांटेदार हरी पत्तियों वाला उष्णकटिबंधीय फल है। उनका मीठा, तीखा मांस रस से भरा होता है।",
       "script_ru": "Сегодня мы познакомимся с ананасами. Ананасы — тропические фрукты с грубой золотистой кожицей и короной из колючих зелёных листьев. Их сладкая, сочная мякоть с приятной кислинкой полна сока.",
-      "script_pt": "Hoje vamos aprender sobre o ananás. O ananás é um fruto tropical com casca áspera e dourada e uma coroa de folhas verdes pontiagudas. A sua polpa doce e picante está cheia de sumo."
+      "script_pt": "Hoje vamos aprender sobre o ananás. O ananás é um fruto tropical com casca áspera e dourada e uma coroa de folhas verdes pontiagudas. A sua polpa doce e picante está cheia de sumo.",
+      "script_pt_pt": "Hoje vamos aprender sobre o ananás. O ananás é um fruto tropical com casca áspera e dourada e uma coroa de folhas verdes pontiagudas. A sua polpa doce e picante está cheia de sumo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "अनानास सबसे पहले दक्षिण अमेरिका में उगा। नाविक उन्हें समुद्र के पार ले गए, और आज वे कोस्टा रिका, फिलीपींस और हवाई जैसे गर्म स्थानों में उगाए जाते हैं। अनानास को बढ़ने और पकने में कई महीने लगते हैं।",
       "script_ru": "Ананасы впервые выросли в Южной Америке. Моряки перевезли их через океан, и сегодня их выращивают в теплых местах, таких как Коста-Рика, Филиппины и Гавайи. Ананасу требуется много месяцев, чтобы вырасти и созреть.",
-      "script_pt": "O ananás cresceu pela primeira vez na América do Sul. Os marinheiros transportaram-nos através do oceano e hoje são cultivados em locais quentes como a Costa Rica, as Filipinas e o Havai. Um ananás demora muitos meses a crescer e a amadurecer."
+      "script_pt": "O ananás cresceu pela primeira vez na América do Sul. Os marinheiros transportaram-nos através do oceano e hoje são cultivados em locais quentes como a Costa Rica, as Filipinas e o Havai. Um ananás demora muitos meses a crescer e a amadurecer.",
+      "script_pt_pt": "O ananás cresceu pela primeira vez na América do Sul. Os marinheiros transportaram-nos através do oceano e hoje são cultivados em locais quentes como a Costa Rica, as Filipinas e o Havai. Um ananás demora muitos meses a crescer e a amadurecer."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "अनानास किसी पेड़ पर नहीं उगता. यह लंबे, तलवार के आकार के पत्तों वाले निचले पौधे पर उगता है। केंद्र से एक फूल उगता है, और उसके चारों ओर फल बनता है, जो धीरे-धीरे परिचित सुनहरे आकार में फूल जाता है।",
       "script_ru": "Ананас не растет на дереве. Растет на невысоком растении с длинными мечевидными листьями. Из центра поднимается единственный цветок, а вокруг него формируются плоды, медленно приобретающие знакомую золотую форму.",
-      "script_pt": "Um ananás não cresce numa árvore. Cresce numa planta baixa com folhas longas em forma de espada. Uma única flor surge do centro e o fruto forma-se à sua volta, inchando lentamente até adquirir a familiar forma dourada."
+      "script_pt": "Um ananás não cresce numa árvore. Cresce numa planta baixa com folhas longas em forma de espada. Uma única flor surge do centro e o fruto forma-se à sua volta, inchando lentamente até adquirir a familiar forma dourada.",
+      "script_pt_pt": "Um ananás não cresce numa árvore. Cresce numa planta baixa com folhas longas em forma de espada. Uma única flor surge do centro e o fruto forma-se à sua volta, inchando lentamente até adquirir a familiar forma dourada."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "अनानास की कई किस्में होती हैं, जिनमें अलग-अलग आकार, मिठास और रंग होते हैं। कुछ को ताजा खाया जाता है, जबकि अन्य का उपयोग जूस या डिब्बाबंदी के लिए किया जाता है। पके अनानास की खुशबू मीठी होती है और इसमें चमकीले हरे पत्ते होते हैं।",
       "script_ru": "Существует множество сортов ананасов разного размера, сладости и цвета. Некоторые лучше всего есть свежими, а другие использовать для сока или консервирования. Спелый ананас имеет сладкий запах и ярко-зеленые листья.",
-      "script_pt": "Existem muitas variedades de ananás, com diferentes tamanhos, doçura e cores. Alguns são melhor consumidos frescos, enquanto outros são utilizados para fazer sumo ou enlatados. Um ananás maduro tem um cheiro doce e folhas verdes brilhantes."
+      "script_pt": "Existem muitas variedades de ananás, com diferentes tamanhos, doçura e cores. Alguns são melhor consumidos frescos, enquanto outros são utilizados para fazer sumo ou enlatados. Um ananás maduro tem um cheiro doce e folhas verdes brilhantes.",
+      "script_pt_pt": "Existem muitas variedades de ananás, com diferentes tamanhos, doçura e cores. Alguns são melhor consumidos frescos, enquanto outros são utilizados para fazer sumo ou enlatados. Um ananás maduro tem um cheiro doce e folhas verdes brilhantes."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में, अनानास को ताजा, ग्रिल किया हुआ या जूस और स्मूदी में मिलाकर खाया जाता है। इसे फलों के सलाद, दही या नमकीन व्यंजनों में मिलाया जा सकता है। इसका मीठा और खट्टा स्वाद इसे कई उष्णकटिबंधीय व्यंजनों में पसंदीदा बनाता है।",
       "script_ru": "На кухне ананас едят свежим, жарят на гриле или добавляют в сок и смузи. Его можно добавлять во фруктовый салат, йогурт или пикантные блюда. Его кисло-сладкий вкус делает его фаворитом во многих тропических кухнях.",
-      "script_pt": "Na cozinha, o ananás é consumido fresco, gradedo ou misturado com sumos e batidos. Pode ser adicionado em saladas de fruta, iogurtes ou pratos salgados. O seu sabor agridoce torna-o um favorito em muitas cozinhas tropicais."
+      "script_pt": "Na cozinha, o ananás é consumido fresco, gradedo ou misturado com sumos e batidos. Pode ser adicionado em saladas de fruta, iogurtes ou pratos salgados. O seu sabor agridoce torna-o um favorito em muitas cozinhas tropicais.",
+      "script_pt_pt": "Na cozinha, o ananás é consumido fresco, gradedo ou misturado com sumos e batidos. Pode ser adicionado em saladas de fruta, iogurtes ou pratos salgados. O seu sabor agridoce torna-o um favorito em muitas cozinhas tropicais."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "På en lav plante med spidse blade",
           "label_hi": "कांटेदार पत्तियों वाले एक निचले पौधे पर",
           "label_ru": "На невысоком растении с колючими листьями.",
-          "label_pt": "Numa planta baixa com folhas pontiagudas"
+          "label_pt": "Numa planta baixa com folhas pontiagudas",
+          "label_pt_pt": "Numa planta baixa com folhas pontiagudas"
         },
         {
           "id": "tall_tree",
@@ -195,7 +202,8 @@
           "label_da": "På et højt træ",
           "label_hi": "एक ऊँचे पेड़ पर",
           "label_ru": "На высоком дереве",
-          "label_pt": "Numa árvore alta"
+          "label_pt": "Numa árvore alta",
+          "label_pt_pt": "Numa árvore alta"
         },
         {
           "id": "underwater",
@@ -214,12 +222,14 @@
           "label_da": "Undervands",
           "label_hi": "पानी के नीचे",
           "label_ru": "Подводный",
-          "label_pt": "Subaquático"
+          "label_pt": "Subaquático",
+          "label_pt_pt": "Subaquático"
         }
       ],
       "question_hi": "अनानास कैसे बढ़ता है?",
       "question_ru": "Как растет ананас?",
-      "question_pt": "Como cresce um ananás?"
+      "question_pt": "Como cresce um ananás?",
+      "question_pt_pt": "Como cresce um ananás?"
     },
     {
       "id": "crown",
@@ -255,7 +265,8 @@
           "label_da": "En krone",
           "label_hi": "एक ताज",
           "label_ru": "Корона",
-          "label_pt": "Uma coroa"
+          "label_pt": "Uma coroa",
+          "label_pt_pt": "Uma coroa"
         },
         {
           "id": "tail",
@@ -274,7 +285,8 @@
           "label_da": "En hale",
           "label_hi": "एक पूँछ",
           "label_ru": "хвост",
-          "label_pt": "Uma cauda"
+          "label_pt": "Uma cauda",
+          "label_pt_pt": "Uma cauda"
         },
         {
           "id": "shell",
@@ -293,12 +305,14 @@
           "label_da": "En skal",
           "label_hi": "छिलका",
           "label_ru": "Раковина",
-          "label_pt": "Uma concha"
+          "label_pt": "Uma concha",
+          "label_pt_pt": "Uma concha"
         }
       ],
       "question_hi": "अनानास के पत्तेदार शीर्ष को क्या कहते हैं?",
       "question_ru": "Как называется листовая верхушка ананаса?",
-      "question_pt": "Como se chama a parte superior frondosa de um ananás?"
+      "question_pt": "Como se chama a parte superior frondosa de um ananás?",
+      "question_pt_pt": "Como se chama a parte superior frondosa de um ananás?"
     },
     {
       "id": "climate",
@@ -334,7 +348,8 @@
           "label_da": "Et varmt tropisk klima",
           "label_hi": "एक गर्म उष्णकटिबंधीय जलवायु",
           "label_ru": "Теплый тропический климат",
-          "label_pt": "Um clima tropical quente"
+          "label_pt": "Um clima tropical quente",
+          "label_pt_pt": "Um clima tropical quente"
         },
         {
           "id": "arctic",
@@ -353,7 +368,8 @@
           "label_da": "Et iskaldt arktisk klima",
           "label_hi": "बर्फ़ीली आर्कटिक जलवायु",
           "label_ru": "Холодный арктический климат",
-          "label_pt": "Um clima ártico gelado"
+          "label_pt": "Um clima ártico gelado",
+          "label_pt_pt": "Um clima ártico gelado"
         },
         {
           "id": "dry",
@@ -372,14 +388,16 @@
           "label_da": "En tør ørken",
           "label_hi": "एक सूखा रेगिस्तान",
           "label_ru": "Сухая пустыня",
-          "label_pt": "Um deserto seco"
+          "label_pt": "Um deserto seco",
+          "label_pt_pt": "Um deserto seco"
         }
       ],
       "question_hi": "अनानास को किस प्रकार की जलवायु की आवश्यकता होती है?",
       "question_ru": "Какой климат нужен ананасам?",
-      "question_pt": "De que tipo de clima necessitam os ananases?"
+      "question_pt": "De que tipo de clima necessitam os ananases?",
+      "question_pt_pt": "De que tipo de clima necessitam os ananases?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

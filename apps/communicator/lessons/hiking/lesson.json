@@ -19,6 +19,7 @@
   "title_hi": "लंबी पैदल यात्रा",
   "title_ru": "Пеший туризм",
   "title_pt": "Pedestrianismo",
+  "title_pt_pt": "Pedestrianismo",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पैदल यात्रा के बारे में जानने जा रहे हैं। मौज-मस्ती और व्यायाम के लिए प्रकृति की पगडंडियों पर चलना ही लंबी पैदल यात्रा है। पैदल यात्री जंगलों, पहाड़ियों और पर्वतों का अन्वेषण करते हैं।",
       "script_ru": "Сегодня мы будем изучать походы. Поход – это прогулка по природным тропам для развлечения и физических упражнений. Путешественники исследуют леса, холмы и горы.",
-      "script_pt": "Caminhar é percorrer trilhos na natureza para se divertir e fazer exercício."
+      "script_pt": "Caminhar é percorrer trilhos na natureza para se divertir e fazer exercício.",
+      "script_pt_pt": "Caminhar é percorrer trilhos na natureza para se divertir e fazer exercício."
     },
     {
       "id": "gear",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पैदल यात्री आरामदायक जूते पहनते हैं और पानी, नाश्ता और एक नक्शा ले जाते हैं। मौसम बदलने पर वाटरप्रूफ जैकेट उपयोगी होती है। किसी को बताएं कि आप कहां जा रहे हैं और कब लौटने की योजना बना रहे हैं।",
       "script_ru": "Путешественники носят удобную обувь и берут с собой воду, закуски и карту. Водонепроницаемая куртка пригодится, если погода изменится. Сообщите кому-нибудь, куда вы собираетесь и когда планируете вернуться.",
-      "script_pt": "Os caminhantes usam botas confortáveis ​​e levam água, snacks e um mapa. Um casaco impermeável é útil se o tempo mudar. Diga a alguém para onde vai e quando planeia voltar."
+      "script_pt": "Os caminhantes usam botas confortáveis ​​e levam água, snacks e um mapa. Um casaco impermeável é útil se o tempo mudar. Diga a alguém para onde vai e quando planeia voltar.",
+      "script_pt_pt": "Os caminhantes usam botas confortáveis ​​e levam água, snacks e um mapa. Um casaco impermeável é útil se o tempo mudar. Diga a alguém para onde vai e quando planeia voltar."
     },
     {
       "id": "trail",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पगडंडियों को अक्सर रंगीन चिह्नों या पेंट से चिह्नित किया जाता है। पौधों की सुरक्षा के मार्ग पर बने रहें और खोने से बचें। अपना कूड़ा-कचरा घर ले जाएं और प्रकृति को वैसे ही छोड़ दें जैसे आपने उसे पाया था।",
       "script_ru": "Тропы часто отмечены цветными знаками или краской. Оставайтесь на пути, чтобы защитить растения и не заблудиться. Заберите свой мусор домой и оставьте природу такой, какой вы ее нашли.",
-      "script_pt": "Os trilhos costumam ser marcados com sinais coloridos ou pintados. Mantenha-se no caminho para proteger as plantas e evitar perder-se. Leve o seu lixo para casa e deixe a natureza como a encontrou."
+      "script_pt": "Os trilhos costumam ser marcados com sinais coloridos ou pintados. Mantenha-se no caminho para proteger as plantas e evitar perder-se. Leve o seu lixo para casa e deixe a natureza como a encontrou.",
+      "script_pt_pt": "Os trilhos costumam ser marcados com sinais coloridos ou pintados. Mantenha-se no caminho para proteger as plantas e evitar perder-se. Leve o seu lixo para casa e deixe a natureza como a encontrou."
     },
     {
       "id": "pace",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लंबी पैदल यात्रा थका देने वाली हो सकती है, इसलिए स्थिर गति से चलें और ब्रेक लें। प्यास लगने से पहले पानी पियें। अगर मौसम खराब हो जाए या कोई अस्वस्थ महसूस करे तो वापस लौट आएं।",
       "script_ru": "Поход может быть утомительным, поэтому ходите в устойчивом темпе и делайте перерывы. Пейте воду до того, как почувствуете жажду. Возвращайтесь, если погода испортится или кто-то почувствует себя плохо.",
-      "script_pt": "Caminhar pode ser cansativo, por isso caminhe a um ritmo constante e faça pausas. Beba água antes de sentir sede. Volte atrás se o tempo piorar ou se alguém se sentir mal."
+      "script_pt": "Caminhar pode ser cansativo, por isso caminhe a um ritmo constante e faça pausas. Beba água antes de sentir sede. Volte atrás se o tempo piorar ou se alguém se sentir mal.",
+      "script_pt_pt": "Caminhar pode ser cansativo, por isso caminhe a um ritmo constante e faça pausas. Beba água antes de sentir sede. Volte atrás se o tempo piorar ou se alguém se sentir mal."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लंबी पैदल यात्रा प्रकृति का आनंद लेने और स्वस्थ रहने का एक लोकप्रिय तरीका है। कुछ लोग कुछ घंटों के लिए पदयात्रा करते हैं, और अन्य लोग लंबी यात्रा पर जाते हैं। प्रत्येक पदयात्रा कुछ नया देखने का मौका है।",
       "script_ru": "Сегодня пеший туризм – популярный способ насладиться природой и сохранить здоровье. Некоторые люди отправляются в поход на несколько часов, а другие отправляются в дальние путешествия. Каждый поход – это шанс увидеть что-то новое.",
-      "script_pt": "Hoje, caminhar é uma forma popular de desfrutar da natureza e manter-se saudável. Algumas pessoas caminham durante algumas horas e outras fazem viagens longas. Cada caminhada é uma oportunidade de ver algo novo."
+      "script_pt": "Hoje, caminhar é uma forma popular de desfrutar da natureza e manter-se saudável. Algumas pessoas caminham durante algumas horas e outras fazem viagens longas. Cada caminhada é uma oportunidade de ver algo novo.",
+      "script_pt_pt": "Hoje, caminhar é uma forma popular de desfrutar da natureza e manter-se saudável. Algumas pessoas caminham durante algumas horas e outras fazem viagens longas. Cada caminhada é uma oportunidade de ver algo novo."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Gå på stier i naturen",
           "label_hi": "प्रकृति में पगडंडियों पर चलना",
           "label_ru": "Прогулка по тропам на природе",
-          "label_pt": "Caminhar em trilhos na natureza"
+          "label_pt": "Caminhar em trilhos na natureza",
+          "label_pt_pt": "Caminhar em trilhos na natureza"
         },
         {
           "id": "swim",
@@ -195,7 +202,8 @@
           "label_da": "Svømning",
           "label_hi": "तैरना",
           "label_ru": "Плавание",
-          "label_pt": "Natação"
+          "label_pt": "Natação",
+          "label_pt_pt": "Natação"
         },
         {
           "id": "fly",
@@ -214,12 +222,14 @@
           "label_da": "Flyvende",
           "label_hi": "फ्लाइंग",
           "label_ru": "Летающий",
-          "label_pt": "Vôo"
+          "label_pt": "Vôo",
+          "label_pt_pt": "Vôo"
         }
       ],
       "question_hi": "पदयात्रा क्या है?",
       "question_ru": "Что такое походы?",
-      "question_pt": "O que é a caminhada?"
+      "question_pt": "O que é a caminhada?",
+      "question_pt_pt": "O que é a caminhada?"
     },
     {
       "id": "gear",
@@ -255,7 +265,8 @@
           "label_da": "Vand og et kort",
           "label_hi": "पानी और एक नक्शा",
           "label_ru": "Вода и карта",
-          "label_pt": "Água e um mapa"
+          "label_pt": "Água e um mapa",
+          "label_pt_pt": "Água e um mapa"
         },
         {
           "id": "tv",
@@ -274,7 +285,8 @@
           "label_da": "Et fjernsyn",
           "label_hi": "एक टेलीविजन",
           "label_ru": "Телевизор",
-          "label_pt": "Uma televisão"
+          "label_pt": "Uma televisão",
+          "label_pt_pt": "Uma televisão"
         },
         {
           "id": "pillow",
@@ -293,12 +305,14 @@
           "label_da": "En pude",
           "label_hi": "एक तकिया",
           "label_ru": "Подушка",
-          "label_pt": "Um travesseiro"
+          "label_pt": "Um travesseiro",
+          "label_pt_pt": "Um travesseiro"
         }
       ],
       "question_hi": "पदयात्रियों को क्या ले जाना चाहिए?",
       "question_ru": "Что следует взять с собой туристам?",
-      "question_pt": "O que devem os caminhantes transportar?"
+      "question_pt": "O que devem os caminhantes transportar?",
+      "question_pt_pt": "O que devem os caminhantes transportar?"
     },
     {
       "id": "trail",
@@ -334,7 +348,8 @@
           "label_da": "For at være sikker og beskytte planter",
           "label_hi": "सुरक्षित रहने और पौधों की रक्षा करने के लिए",
           "label_ru": "Чтобы оставаться в безопасности и защитить растения",
-          "label_pt": "Para se manter seguro e proteger as plantas"
+          "label_pt": "Para se manter seguro e proteger as plantas",
+          "label_pt_pt": "Para se manter seguro e proteger as plantas"
         },
         {
           "id": "mud",
@@ -353,7 +368,8 @@
           "label_da": "At blive mudret",
           "label_hi": "मैला हो जाना",
           "label_ru": "Чтобы испачкаться",
-          "label_pt": "Para ficar enlameado"
+          "label_pt": "Para ficar enlameado",
+          "label_pt_pt": "Para ficar enlameado"
         },
         {
           "id": "lost",
@@ -372,14 +388,16 @@
           "label_da": "At fare vild",
           "label_hi": "खो जाना",
           "label_ru": "Заблудиться",
-          "label_pt": "Para se perder"
+          "label_pt": "Para se perder",
+          "label_pt_pt": "Para se perder"
         }
       ],
       "question_hi": "पदयात्रियों को मार्ग पर क्यों रहना चाहिए?",
       "question_ru": "Почему туристам следует оставаться на тропе?",
-      "question_pt": "Por que razão os caminhantes devem permanecer no trilho?"
+      "question_pt": "Por que razão os caminhantes devem permanecer no trilho?",
+      "question_pt_pt": "Por que razão os caminhantes devem permanecer no trilho?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

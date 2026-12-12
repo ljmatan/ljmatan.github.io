@@ -19,6 +19,7 @@
   "title_hi": "लोमड़ी",
   "title_ru": "Лисы",
   "title_pt": "Raposas",
+  "title_pt_pt": "Raposas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम लोमड़ियों के बारे में जानने जा रहे हैं। लोमड़ी चमकीले नारंगी फर, नुकीले कान और लंबी झाड़ीदार पूंछ वाले छोटे, चतुर जानवर हैं। वे दुनिया के कई हिस्सों में रहते हैं और त्वरित, जिज्ञासु और समस्याओं को सुलझाने में बहुत अच्छे होने के लिए प्रसिद्ध हैं।",
       "script_ru": "Сегодня мы познакомимся с лисами. Лисы — маленькие умные животные с ярко-оранжевым мехом, заостренными ушами и длинным пушистым хвостом. Они живут во многих частях света и известны своей быстротой, любопытством и умением решать проблемы.",
-      "script_pt": "Hoje vamos aprender sobre as raposas. As raposas são animais pequenos e inteligentes, com pelo laranja brilhante, orelhas pontiagudas e cauda longa e espessa. Vivem em muitas partes do mundo e são famosos por serem rápidos, curiosos e muito bons a resolver problemas."
+      "script_pt": "Hoje vamos aprender sobre as raposas. As raposas são animais pequenos e inteligentes, com pelo laranja brilhante, orelhas pontiagudas e cauda longa e espessa. Vivem em muitas partes do mundo e são famosos por serem rápidos, curiosos e muito bons a resolver problemas.",
+      "script_pt_pt": "Hoje vamos aprender sobre as raposas. As raposas são animais pequenos e inteligentes, com pelo laranja brilhante, orelhas pontiagudas e cauda longa e espessa. Vivem em muitas partes do mundo e são famosos por serem rápidos, curiosos e muito bons a resolver problemas."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "लोमड़ियाँ कई अलग-अलग जगहों पर अपना घर बना सकती हैं। वे जंगलों, घास के मैदानों, खेतों और यहां तक ​​कि कस्बों और शहरों के पास भी रहते हैं। लोमड़ी अक्सर जमीन के नीचे मांद खोदती है, या पेड़ की जड़ों के बीच एक शांत छेद ढूंढती है, जहां वह आराम कर सके और अपने बच्चों को सुरक्षित रख सके।",
       "script_ru": "Лисы могут строить свои дома в самых разных местах. Они живут в лесах, лугах, сельскохозяйственных угодьях и даже вблизи городов. Лиса часто роет берлогу под землей или находит тихую нору среди корней деревьев, где она может отдохнуть и защитить своих детенышей.",
-      "script_pt": "As raposas podem construir as suas casas em muitos locais diferentes. Vivem em florestas, prados, terras agrícolas e até mesmo perto de vilas e cidades. Uma raposa escava frequentemente uma toca no subsolo ou encontra um buraco tranquilo entre as raízes das árvores, onde pode descansar e manter as suas crias em segurança."
+      "script_pt": "As raposas podem construir as suas casas em muitos locais diferentes. Vivem em florestas, prados, terras agrícolas e até mesmo perto de vilas e cidades. Uma raposa escava frequentemente uma toca no subsolo ou encontra um buraco tranquilo entre as raízes das árvores, onde pode descansar e manter as suas crias em segurança.",
+      "script_pt_pt": "As raposas podem construir as suas casas em muitos locais diferentes. Vivem em florestas, prados, terras agrícolas e até mesmo perto de vilas e cidades. Uma raposa escava frequentemente uma toca no subsolo ou encontra um buraco tranquilo entre as raízes das árvores, onde pode descansar e manter as suas crias em segurança."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "लोमड़ी का शरीर शिकार और खोजबीन के लिए बना होता है। इसके बड़े नुकीले कान छोटी-छोटी आवाज़ें सुन सकते हैं, और इसकी संकीर्ण थूथन दूर से भोजन की गंध सूंघ सकती है। जब वह दौड़ता है तो उसकी लंबी पूंछ उसे संतुलन बनाने में मदद करती है और जब वह सोने के लिए मुड़ता है तो उसे गर्म रखती है।",
       "script_ru": "Тело лисы создано для охоты и исследований. Его большие заостренные уши слышат малейшие звуки, а узкая морда издалека чует запах еды. Его длинный хвост помогает ему сохранять равновесие во время бега и согревает его, когда он сворачивается калачиком во время сна.",
-      "script_pt": "A raposa tem um corpo construído para caçar e explorar. As suas grandes orelhas pontiagudas conseguem ouvir os mais pequenos sons e o seu focinho estreito consegue sentir o cheiro de comida de longe. A sua longa cauda ajuda-o a equilibrar-se quando corre e mantém-no quente quando se enrola para dormir."
+      "script_pt": "A raposa tem um corpo construído para caçar e explorar. As suas grandes orelhas pontiagudas conseguem ouvir os mais pequenos sons e o seu focinho estreito consegue sentir o cheiro de comida de longe. A sua longa cauda ajuda-o a equilibrar-se quando corre e mantém-no quente quando se enrola para dormir.",
+      "script_pt_pt": "A raposa tem um corpo construído para caçar e explorar. As suas grandes orelhas pontiagudas conseguem ouvir os mais pequenos sons e o seu focinho estreito consegue sentir o cheiro de comida de longe. A sua longa cauda ajuda-o a equilibrar-se quando corre e mantém-no quente quando se enrola para dormir."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लोमड़ियों के बच्चे को शावक कहा जाता है। वे वसंत ऋतु में एक गर्म मांद के अंदर पैदा होते हैं। उनकी माँ पास ही रहती है और उन्हें दूध पिलाती है, जबकि उनके पिता माँद में खाना लाते हैं। शावक एक साथ खेलते हैं और कुश्ती करते हैं, जिससे उन्हें शिकार करने के लिए आवश्यक कौशल सीखने में मदद मिलती है।",
       "script_ru": "Детёнышей лисицы называют лисятами. Они рождаются весной в теплом логове. Их мать остается рядом и кормит их молоком, а отец приносит еду в логово. Детеныши вместе играют и борются, что помогает им освоить навыки, необходимые для охоты.",
-      "script_pt": "As crias de raposa chamam-se raposinhos. Nascem na primavera dentro de uma toca quente. A mãe fica por perto e alimenta-os com leite, enquanto o pai leva comida para a toca. As crias brincam e lutam juntas, o que as ajuda a aprender as habilidades necessárias para caçar."
+      "script_pt": "As crias de raposa chamam-se raposinhos. Nascem na primavera dentro de uma toca quente. A mãe fica por perto e alimenta-os com leite, enquanto o pai leva comida para a toca. As crias brincam e lutam juntas, o que as ajuda a aprender as habilidades necessárias para caçar.",
+      "script_pt_pt": "As crias de raposa chamam-se raposinhos. Nascem na primavera dentro de uma toca quente. A mãe fica por perto e alimenta-os com leite, enquanto o pai leva comida para a toca. As crias brincam e lutam juntas, o que as ajuda a aprender as habilidades necessárias para caçar."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लोमड़ियाँ पूरी दुनिया में रहती हैं, जंगली जंगलों से लेकर व्यस्त शहरों तक। वे सुबह और शाम के समय सबसे अधिक सक्रिय होते हैं, जब वे चुपचाप भोजन की तलाश करते हैं। लोग हजारों वर्षों से चतुर लोमड़ियों के बारे में कहानियाँ सुनाते आए हैं, और ये खूबसूरत जानवर आज भी हमें आश्चर्यचकित करते हैं कि वे कितनी अच्छी तरह अनुकूलन करते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня лисы обитают по всему миру: от диких лесов до оживленных городов. Они наиболее активны на рассвете и в сумерках, когда спокойно ищут пищу. Люди рассказывали истории об умных лисах на протяжении тысячелетий, и эти красивые животные до сих пор удивляют нас тем, насколько хорошо они адаптируются. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje as raposas vivem em todo o mundo, desde florestas selvagens a cidades movimentadas. São mais ativos ao amanhecer e ao anoitecer, quando procuram alimento silenciosamente. As pessoas contam histórias sobre raposas inteligentes há milhares de anos, e estes belos animais ainda nos surpreendem com a forma como se adaptam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje as raposas vivem em todo o mundo, desde florestas selvagens a cidades movimentadas. São mais ativos ao amanhecer e ao anoitecer, quando procuram alimento silenciosamente. As pessoas contam histórias sobre raposas inteligentes há milhares de anos, e estes belos animais ainda nos surpreendem com a forma como se adaptam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje as raposas vivem em todo o mundo, desde florestas selvagens a cidades movimentadas. São mais ativos ao amanhecer e ao anoitecer, quando procuram alimento silenciosamente. As pessoas contam histórias sobre raposas inteligentes há milhares de anos, e estes belos animais ainda nos surpreendem com a forma como se adaptam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "I en underjordisk hule",
           "label_hi": "एक भूमिगत मांद में",
           "label_ru": "В подземном логове",
-          "label_pt": "Num covil subterrâneo"
+          "label_pt": "Num covil subterrâneo",
+          "label_pt_pt": "Num covil subterrâneo"
         },
         {
           "id": "tree_nest",
@@ -195,7 +202,8 @@
           "label_da": "I en rede højt i et træ",
           "label_hi": "एक पेड़ के ऊंचे घोंसले में",
           "label_ru": "В гнезде высоко на дереве",
-          "label_pt": "Num ninho no alto de uma árvore"
+          "label_pt": "Num ninho no alto de uma árvore",
+          "label_pt_pt": "Num ninho no alto de uma árvore"
         },
         {
           "id": "ocean_cave",
@@ -214,12 +222,14 @@
           "label_da": "I en hule under havet",
           "label_hi": "समुद्र के नीचे एक गुफा में",
           "label_ru": "В пещере под морем",
-          "label_pt": "Numa caverna no fundo do mar"
+          "label_pt": "Numa caverna no fundo do mar",
+          "label_pt_pt": "Numa caverna no fundo do mar"
         }
       ],
       "question_hi": "लोमड़ी अक्सर अपना घर कहाँ बनाती है?",
       "question_ru": "Где часто обитает лиса?",
-      "question_pt": "Onde costuma viver uma raposa?"
+      "question_pt": "Onde costuma viver uma raposa?",
+      "question_pt_pt": "Onde costuma viver uma raposa?"
     },
     {
       "id": "baby",
@@ -255,7 +265,8 @@
           "label_da": "En unge",
           "label_hi": "एक शावक",
           "label_ru": "детеныш",
-          "label_pt": "Um filhote"
+          "label_pt": "Um filhote",
+          "label_pt_pt": "Um filhote"
         },
         {
           "id": "kitten",
@@ -274,7 +285,8 @@
           "label_da": "En killing",
           "label_hi": "एक बिल्ली का बच्चा",
           "label_ru": "Котёнок",
-          "label_pt": "Um gatinho"
+          "label_pt": "Um gatinho",
+          "label_pt_pt": "Um gatinho"
         },
         {
           "id": "chick",
@@ -293,12 +305,14 @@
           "label_da": "En kylling",
           "label_hi": "एक चूजा",
           "label_ru": "Цыпленок",
-          "label_pt": "Um pintinho"
+          "label_pt": "Um pintinho",
+          "label_pt_pt": "Um pintinho"
         }
       ],
       "question_hi": "लोमड़ी के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут лисёнка?",
-      "question_pt": "Como se chama um bebé raposa?"
+      "question_pt": "Como se chama um bebé raposa?",
+      "question_pt_pt": "Como se chama um bebé raposa?"
     },
     {
       "id": "active",
@@ -334,7 +348,8 @@
           "label_da": "Ved daggry og skumringstid",
           "label_hi": "सुबह और शाम को",
           "label_ru": "На рассвете и в сумерках",
-          "label_pt": "Ao amanhecer e ao anoitecer"
+          "label_pt": "Ao amanhecer e ao anoitecer",
+          "label_pt_pt": "Ao amanhecer e ao anoitecer"
         },
         {
           "id": "noon",
@@ -353,7 +368,8 @@
           "label_da": "Ved høj middag",
           "label_hi": "भरी दोपहरी में",
           "label_ru": "В полдень",
-          "label_pt": "Ao meio-dia"
+          "label_pt": "Ao meio-dia",
+          "label_pt_pt": "Ao meio-dia"
         },
         {
           "id": "winter",
@@ -372,14 +388,16 @@
           "label_da": "Kun i dyb vinter",
           "label_hi": "केवल गहरी सर्दी में",
           "label_ru": "Только глубокой зимой",
-          "label_pt": "Só no inverno intenso"
+          "label_pt": "Só no inverno intenso",
+          "label_pt_pt": "Só no inverno intenso"
         }
       ],
       "question_hi": "लोमड़ियाँ सबसे अधिक सक्रिय कब होती हैं?",
       "question_ru": "Когда лисы наиболее активны?",
-      "question_pt": "Quando é que as raposas são mais ativas?"
+      "question_pt": "Quando é que as raposas são mais ativas?",
+      "question_pt_pt": "Quando é que as raposas são mais ativas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

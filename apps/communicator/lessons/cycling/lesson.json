@@ -19,6 +19,7 @@
   "title_hi": "साइकिल चलाना",
   "title_ru": "Велоспорт",
   "title_pt": "Ciclismo",
+  "title_pt_pt": "Ciclismo",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम साइकिलिंग के बारे में जानने जा रहे हैं। यात्रा, व्यायाम या मनोरंजन के लिए साइकिल चलाना साइकिल चलाना है। यह प्रदूषण फैलाए बिना घूमने-फिरने का एक स्वस्थ तरीका है।",
       "script_ru": "Сегодня мы будем учиться кататься на велосипеде. Езда на велосипеде – это езда на велосипеде для путешествий, занятий спортом или развлечения. Это здоровый способ передвижения, не загрязняя окружающую среду.",
-      "script_pt": "Hoje vamos aprender sobre o ciclismo. Andar de bicicleta é andar de bicicleta para viajar, fazer exercício ou divertir-se. É uma forma saudável de se movimentar sem poluir."
+      "script_pt": "Hoje vamos aprender sobre o ciclismo. Andar de bicicleta é andar de bicicleta para viajar, fazer exercício ou divertir-se. É uma forma saudável de se movimentar sem poluir.",
+      "script_pt_pt": "Hoje vamos aprender sobre o ciclismo. Andar de bicicleta é andar de bicicleta para viajar, fazer exercício ou divertir-se. É uma forma saudável de se movimentar sem poluir."
     },
     {
       "id": "gear",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "हेलमेट आपके सिर की रक्षा करता है, और रोशनी दूसरों को आपको देखने में मदद करती है। एक घंटी लोगों को चेतावनी देती है कि आप आ रहे हैं। सवारी करने से पहले अपने ब्रेक और टायरों की जाँच करें। जब भी सवारी करें, हमेशा हेलमेट पहनें।",
       "script_ru": "Шлем защитит вашу голову, а фонари помогут другим увидеть вас. Звонок предупреждает людей о вашем приходе. Перед поездкой проверьте тормоза и шины. Всегда надевай шлем, когда едешь.",
-      "script_pt": "Um capacete protege a sua cabeça e as luzes ajudam os outros a vê-lo. Um sino avisa as pessoas que está a chegar. Verifique os seus travões e pneus antes de andar. Usa sempre um capacete quando andares."
+      "script_pt": "Um capacete protege a sua cabeça e as luzes ajudam os outros a vê-lo. Um sino avisa as pessoas que está a chegar. Verifique os seus travões e pneus antes de andar. Usa sempre um capacete quando andares.",
+      "script_pt_pt": "Um capacete protege a sua cabeça e as luzes ajudam os outros a vê-lo. Um sino avisa as pessoas que está a chegar. Verifique os seus travões e pneus antes de andar. Usa sempre um capacete quando andares."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "सड़क नियमों का पालन करें और सही दिशा में चलें। मुड़ने से पहले हाथ के संकेतों का उपयोग करें और कार के दरवाजे खुलने पर ध्यान दें। दृश्यमान रहें और कभी भी बहुत तेज़ सवारी न करें।",
       "script_ru": "Соблюдайте правила дорожного движения и ездите по правильной стороне. Перед поворотом подавайте сигналы рукой и следите за открытием дверей автомобиля. Оставайтесь на виду и никогда не ездите слишком быстро.",
-      "script_pt": "Siga as regras de trânsito e conduza no lado correto. Utilize sinais manuais antes de virar e observe a abertura das portas do carro. Mantenha-se visível e nunca ande demasiado rápido."
+      "script_pt": "Siga as regras de trânsito e conduza no lado correto. Utilize sinais manuais antes de virar e observe a abertura das portas do carro. Mantenha-se visível e nunca ande demasiado rápido.",
+      "script_pt_pt": "Siga as regras de trânsito e conduza no lado correto. Utilize sinais manuais antes de virar e observe a abertura das portas do carro. Mantenha-se visível e nunca ande demasiado rápido."
     },
     {
       "id": "fitness",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "साइकिल चलाने से आपके पैर और दिल मजबूत होते हैं और आपको ताजी हवा मिलती है। छोटी यात्राओं से शुरुआत करें और पानी के लिए ब्रेक लें। नियमित अभ्यास आपको अधिक आत्मविश्वासी बनाता है।",
       "script_ru": "Езда на велосипеде укрепляет ваши ноги и сердце и дает вам свежий воздух. Начните с коротких поездок и делайте перерывы на воду. Регулярная практика сделает вас более уверенным в себе.",
-      "script_pt": "Andar de bicicleta fortalece as pernas e o coração e dá-lhe ar puro. Comece com passeios curtos e faça pausas para beber água. A prática regular deixa-o mais confiante."
+      "script_pt": "Andar de bicicleta fortalece as pernas e o coração e dá-lhe ar puro. Comece com passeios curtos e faça pausas para beber água. A prática regular deixa-o mais confiante.",
+      "script_pt_pt": "Andar de bicicleta fortalece as pernas e o coração e dá-lhe ar puro. Comece com passeios curtos e faça pausas para beber água. A prática regular deixa-o mais confiante."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई शहरों में सुरक्षित बाइक लेन और साझा साइकिलें हैं। साइकिल छोटी कार यात्राओं की जगह ले सकती है और यातायात को कम कर सकती है। अपनी बाइक हमेशा पार्क करें ताकि रास्ता अवरुद्ध न हो।",
       "script_ru": "Сегодня во многих городах есть безопасные велосипедные дорожки и общие велосипеды. Езда на велосипеде может заменить короткие поездки на автомобиле и сократить дорожное движение. Всегда паркуйте велосипед так, чтобы он не загораживал дорожки.",
-      "script_pt": "Hoje, muitas cidades têm ciclovias seguras e bicicletas partilhadas. O ciclismo pode substituir as viagens curtas de carro e reduzir o trânsito. Estacione sempre a sua bicicleta para que não bloqueie os caminhos."
+      "script_pt": "Hoje, muitas cidades têm ciclovias seguras e bicicletas partilhadas. O ciclismo pode substituir as viagens curtas de carro e reduzir o trânsito. Estacione sempre a sua bicicleta para que não bloqueie os caminhos.",
+      "script_pt_pt": "Hoje, muitas cidades têm ciclovias seguras e bicicletas partilhadas. O ciclismo pode substituir as viagens curtas de carro e reduzir o trânsito. Estacione sempre a sua bicicleta para que não bloqueie os caminhos."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En hjelm",
           "label_hi": "हेलमेट",
           "label_ru": "Шлем",
-          "label_pt": "Um capacete"
+          "label_pt": "Um capacete",
+          "label_pt_pt": "Um capacete"
         },
         {
           "id": "hat",
@@ -195,7 +202,8 @@
           "label_da": "En solhat",
           "label_hi": "एक सूरज टोपी",
           "label_ru": "Шляпа от солнца",
-          "label_pt": "Um chapéu de sol"
+          "label_pt": "Um chapéu de sol",
+          "label_pt_pt": "Um chapéu de sol"
         },
         {
           "id": "scarf",
@@ -214,12 +222,14 @@
           "label_da": "Et tørklæde",
           "label_hi": "एक दुपट्टा",
           "label_ru": "шарф",
-          "label_pt": "Um lenço"
+          "label_pt": "Um lenço",
+          "label_pt_pt": "Um lenço"
         }
       ],
       "question_hi": "साइकिल चालक के सिर की सुरक्षा किससे होती है?",
       "question_ru": "Что защищает голову велосипедиста?",
-      "question_pt": "O que protege a cabeça de um ciclista?"
+      "question_pt": "O que protege a cabeça de um ciclista?",
+      "question_pt_pt": "O que protege a cabeça de um ciclista?"
     },
     {
       "id": "signal",
@@ -255,7 +265,8 @@
           "label_da": "Et håndsignal",
           "label_hi": "एक हाथ का इशारा",
           "label_ru": "Сигнал рукой",
-          "label_pt": "Um sinal de mão"
+          "label_pt": "Um sinal de mão",
+          "label_pt_pt": "Um sinal de mão"
         },
         {
           "id": "horn",
@@ -274,7 +285,8 @@
           "label_da": "Et bilhorn",
           "label_hi": "एक कार का हॉर्न",
           "label_ru": "Автомобильный гудок",
-          "label_pt": "Uma buzina de automóvel"
+          "label_pt": "Uma buzina de automóvel",
+          "label_pt_pt": "Uma buzina de automóvel"
         },
         {
           "id": "whistle",
@@ -293,12 +305,14 @@
           "label_da": "En fløjte",
           "label_hi": "एक सीटी",
           "label_ru": "Свисток",
-          "label_pt": "Um apito"
+          "label_pt": "Um apito",
+          "label_pt_pt": "Um apito"
         }
       ],
       "question_hi": "मुड़ने से पहले आपको क्या उपयोग करना चाहिए?",
       "question_ru": "Что следует использовать перед поворотом?",
-      "question_pt": "O que deve usar antes de virar?"
+      "question_pt": "O que deve usar antes de virar?",
+      "question_pt_pt": "O que deve usar antes de virar?"
     },
     {
       "id": "benefit",
@@ -334,7 +348,8 @@
           "label_da": "Det styrker ben og hjerte",
           "label_hi": "यह पैरों और हृदय को मजबूत बनाता है",
           "label_ru": "Укрепляет ноги и сердце",
-          "label_pt": "Fortalece pernas e coração"
+          "label_pt": "Fortalece pernas e coração",
+          "label_pt_pt": "Fortalece pernas e coração"
         },
         {
           "id": "sleep",
@@ -353,7 +368,8 @@
           "label_da": "Det gør dig søvnig",
           "label_hi": "इससे आपको नींद आने लगती है",
           "label_ru": "Это заставляет тебя спать",
-          "label_pt": "Deixa-te com sono"
+          "label_pt": "Deixa-te com sono",
+          "label_pt_pt": "Deixa-te com sono"
         },
         {
           "id": "cold",
@@ -372,14 +388,16 @@
           "label_da": "Det gør dig kold",
           "label_hi": "यह आपको ठंडा कर देता है",
           "label_ru": "Это делает тебя холодным",
-          "label_pt": "Deixa-te com frio"
+          "label_pt": "Deixa-te com frio",
+          "label_pt_pt": "Deixa-te com frio"
         }
       ],
       "question_hi": "साइकिल चलाना आपके शरीर को कैसे मदद करता है?",
       "question_ru": "Как езда на велосипеде помогает вашему организму?",
-      "question_pt": "Como é que o ciclismo ajuda o seu corpo?"
+      "question_pt": "Como é que o ciclismo ajuda o seu corpo?",
+      "question_pt_pt": "Como é que o ciclismo ajuda o seu corpo?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

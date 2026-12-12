@@ -19,6 +19,7 @@
   "title_hi": "सुअर",
   "title_ru": "Свиньи",
   "title_pt": "Porcos",
+  "title_pt_pt": "Porcos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम सूअरों के बारे में जानने जा रहे हैं। सूअर बुद्धिमान, घुंघराले पूंछ वाले और गंध की बहुत अच्छी समझ वाले सामाजिक जानवर हैं। बहुत से लोग उन्हें खेत का जानवर मानते हैं, लेकिन जंगली सूअर दुनिया भर के जंगलों और घास के मैदानों में भी रहते हैं।",
       "script_ru": "Сегодня мы будем изучать свиней. Свиньи — умные, социальные животные с вьющимися хвостами и очень хорошим обонянием. Многие люди думают о них как о сельскохозяйственных животных, но дикие свиньи также живут в лесах и лугах по всему миру.",
-      "script_pt": "Hoje vamos aprender sobre os porcos. Os porcos são animais inteligentes e sociais, com uma cauda encaracolada e um olfato muito apurado. Muitas pessoas pensam neles como animais de quinta, mas os porcos selvagens também vivem em florestas e pastagens de todo o mundo."
+      "script_pt": "Hoje vamos aprender sobre os porcos. Os porcos são animais inteligentes e sociais, com uma cauda encaracolada e um olfato muito apurado. Muitas pessoas pensam neles como animais de quinta, mas os porcos selvagens também vivem em florestas e pastagens de todo o mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre os porcos. Os porcos são animais inteligentes e sociais, com uma cauda encaracolada e um olfato muito apurado. Muitas pessoas pensam neles como animais de quinta, mas os porcos selvagens também vivem em florestas e pastagens de todo o mundo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "फार्म सूअर जंगली सूअर से आते हैं, जो मोटे बालों और दांतों वाला एक मजबूत जानवर है। लोगों ने हजारों साल पहले सूअर पालना शुरू कर दिया था क्योंकि वे कई प्रकार का भोजन खा सकते थे और गांवों के पास आसानी से बस सकते थे। समय के साथ, जंगली सूअर सुअर की कई नस्लें बन गए जिन्हें हम आज जानते हैं।",
       "script_ru": "Фермерские свиньи происходят от дикого кабана, сильного животного с жесткой шерстью и клыками. Люди начали держать свиней тысячи лет назад, потому что они могли есть множество видов пищи и легко селились вблизи деревень. Со временем дикие кабаны превратились во многие породы свиней, которые мы знаем сегодня.",
-      "script_pt": "Os porcos de quinta provêm do javali, um animal forte com pêlo e presas ásperas. As pessoas começaram a criar porcos há milhares de anos porque podiam comer muitos tipos de alimentos e estabelecer-se facilmente perto das aldeias. Com o tempo, os javalis tornaram-se as muitas raças de porcos que conhecemos hoje."
+      "script_pt": "Os porcos de quinta provêm do javali, um animal forte com pêlo e presas ásperas. As pessoas começaram a criar porcos há milhares de anos porque podiam comer muitos tipos de alimentos e estabelecer-se facilmente perto das aldeias. Com o tempo, os javalis tornaram-se as muitas raças de porcos que conhecemos hoje.",
+      "script_pt_pt": "Os porcos de quinta provêm do javali, um animal forte com pêlo e presas ásperas. As pessoas começaram a criar porcos há milhares de anos porque podiam comer muitos tipos de alimentos e estabelecer-se facilmente perto das aldeias. Com o tempo, os javalis tornaram-se as muitas raças de porcos que conhecemos hoje."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "सुअर का थूथन एक शक्तिशाली उपकरण है। यह मिट्टी और जड़ों में घुस सकता है, और यह गंध रिसेप्टर्स से भरा होता है, इसलिए एक सुअर भूमिगत छिपा हुआ भोजन ढूंढ सकता है। जंगली प्रजातियों में सूअरों के मजबूत जबड़े, नुकीले दांत और वसा की एक मोटी परत होती है जो उन्हें गर्म रखती है।",
       "script_ru": "Свиная морда — мощный инструмент. Он может проникать сквозь почву и корни и оснащен обонятельными рецепторами, поэтому свинья может найти пищу, спрятанную под землей. У свиней сильные челюсти, острые клыки у диких видов и толстый слой жира, который сохраняет тепло.",
-      "script_pt": "O focinho de um porco é uma ferramenta poderosa. Pode penetrar no solo e nas raízes e está repleto de recetores de cheiro, para que um porco possa encontrar comida escondida no subsolo. Os porcos têm mandíbulas fortes, presas afiadas nas espécies selvagens e uma espessa camada de gordura que os mantém quentes."
+      "script_pt": "O focinho de um porco é uma ferramenta poderosa. Pode penetrar no solo e nas raízes e está repleto de recetores de cheiro, para que um porco possa encontrar comida escondida no subsolo. Os porcos têm mandíbulas fortes, presas afiadas nas espécies selvagens e uma espessa camada de gordura que os mantém quentes.",
+      "script_pt_pt": "O focinho de um porco é uma ferramenta poderosa. Pode penetrar no solo e nas raízes e está repleto de recetores de cheiro, para que um porco possa encontrar comida escondida no subsolo. Os porcos têm mandíbulas fortes, presas afiadas nas espécies selvagens e uma espessa camada de gordura que os mantém quentes."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "सूअर के बच्चों को पिगलेट कहा जाता है। माँ सुअर के पास एक बार में बहुत सारे सुअर के बच्चे हो सकते हैं। सूअर के बच्चे दूध पीते हैं और गर्माहट के लिए उसके करीब रहते हैं, जबकि समूह में बड़े सूअर निगरानी रखने में मदद करते हैं और बच्चों को सिखाते हैं कि भोजन कहाँ से ढूँढना है।",
       "script_ru": "Детёнышей свиньи называют поросятами. Свинья-мать, называемая свиноматкой, может родить сразу большой помет поросят. Поросята пьют молоко и держатся рядом с ней, чтобы согреться, а старшие свиньи в группе помогают следить и учат молодняк, где найти еду.",
-      "script_pt": "As crias de porco chamam-se leitões. A porca-mãe pode ter uma grande ninhada de leitões de uma só vez. Os leitões bebem leite e ficam perto dela para se aquecerem, enquanto os porcos mais velhos do grupo ajudam a vigiar e ensinam aos mais novos onde encontrar comida."
+      "script_pt": "As crias de porco chamam-se leitões. A porca-mãe pode ter uma grande ninhada de leitões de uma só vez. Os leitões bebem leite e ficam perto dela para se aquecerem, enquanto os porcos mais velhos do grupo ajudam a vigiar e ensinam aos mais novos onde encontrar comida.",
+      "script_pt_pt": "As crias de porco chamam-se leitões. A porca-mãe pode ter uma grande ninhada de leitões de uma só vez. Os leitões bebem leite e ficam perto dela para se aquecerem, enquanto os porcos mais velhos do grupo ajudam a vigiar e ensinam aos mais novos onde encontrar comida."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज सूअर खेतों और जंगलों में रहते हैं। गर्म दिनों में वे ठंडक पाने और अपनी त्वचा को धूप से बचाने के लिए कीचड़ में लोटते हैं। सूअर नाम जानने, सरल पहेलियां सुलझाने और उनकी देखभाल करने वाले लोगों को पहचानने में काफी चतुर होते हैं।",
       "script_ru": "Сегодня свиньи живут на фермах и в дикой природе. В жаркие дни они валяются в грязи, чтобы охладиться и защитить кожу от солнца. Свиньи достаточно умны, чтобы запоминать имена, решать простые головоломки и узнавать людей, которые о них заботятся.",
-      "script_pt": "Hoje os porcos vivem em quintas e na natureza. Nos dias quentes rebolam na lama para se refrescarem e protegerem a pele do sol. Os porcos são suficientemente inteligentes para aprender nomes, resolver puzzles simples e reconhecer as pessoas que cuidam deles."
+      "script_pt": "Hoje os porcos vivem em quintas e na natureza. Nos dias quentes rebolam na lama para se refrescarem e protegerem a pele do sol. Os porcos são suficientemente inteligentes para aprender nomes, resolver puzzles simples e reconhecer as pessoas que cuidam deles.",
+      "script_pt_pt": "Hoje os porcos vivem em quintas e na natureza. Nos dias quentes rebolam na lama para se refrescarem e protegerem a pele do sol. Os porcos são suficientemente inteligentes para aprender nomes, resolver puzzles simples e reconhecer as pessoas que cuidam deles."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En pattegrise",
           "label_hi": "एक सूअर का बच्चा",
           "label_ru": "Поросенок",
-          "label_pt": "Um leitão"
+          "label_pt": "Um leitão",
+          "label_pt_pt": "Um leitão"
         },
         {
           "id": "lamb",
@@ -195,7 +202,8 @@
           "label_da": "Et lam",
           "label_hi": "एक भेड़ का बच्चा",
           "label_ru": "Ягненок",
-          "label_pt": "Um cordeiro"
+          "label_pt": "Um cordeiro",
+          "label_pt_pt": "Um cordeiro"
         },
         {
           "id": "calf",
@@ -214,12 +222,14 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "теленок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         }
       ],
       "question_hi": "सुअर के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут поросенка?",
-      "question_pt": "Como se chama um porquinho?"
+      "question_pt": "Como se chama um porquinho?",
+      "question_pt_pt": "Como se chama um porquinho?"
     },
     {
       "id": "ancestor",
@@ -255,7 +265,8 @@
           "label_da": "Vildsvinet",
           "label_hi": "जंगली सूअर",
           "label_ru": "Дикий кабан",
-          "label_pt": "O javali"
+          "label_pt": "O javali",
+          "label_pt_pt": "O javali"
         },
         {
           "id": "wolf",
@@ -274,7 +285,8 @@
           "label_da": "Ulven",
           "label_hi": "भेड़िया",
           "label_ru": "Волк",
-          "label_pt": "O lobo"
+          "label_pt": "O lobo",
+          "label_pt_pt": "O lobo"
         },
         {
           "id": "bear",
@@ -293,12 +305,14 @@
           "label_da": "Bjørnen",
           "label_hi": "भालू",
           "label_ru": "Медведь",
-          "label_pt": "O urso"
+          "label_pt": "O urso",
+          "label_pt_pt": "O urso"
         }
       ],
       "question_hi": "फार्म सूअर किस जंगली जानवर के वंशज हैं?",
       "question_ru": "От какого дикого животного произошли сельскохозяйственные свиньи?",
-      "question_pt": "De que animal selvagem descendem os porcos da quinta?"
+      "question_pt": "De que animal selvagem descendem os porcos da quinta?",
+      "question_pt_pt": "De que animal selvagem descendem os porcos da quinta?"
     },
     {
       "id": "mud",
@@ -334,7 +348,8 @@
           "label_da": "For at køle ned og beskytte deres hud",
           "label_hi": "उनकी त्वचा को ठंडा करने और सुरक्षित रखने के लिए",
           "label_ru": "Чтобы охладить и защитить кожу",
-          "label_pt": "Para refrescar e proteger a pele"
+          "label_pt": "Para refrescar e proteger a pele",
+          "label_pt_pt": "Para refrescar e proteger a pele"
         },
         {
           "id": "sleep",
@@ -353,7 +368,8 @@
           "label_da": "At falde i søvn hurtigere",
           "label_hi": "जल्दी सो जाना",
           "label_ru": "Чтобы быстрее заснуть",
-          "label_pt": "Para adormecer mais rapidamente"
+          "label_pt": "Para adormecer mais rapidamente",
+          "label_pt_pt": "Para adormecer mais rapidamente"
         },
         {
           "id": "fly",
@@ -372,14 +388,16 @@
           "label_da": "For at hjælpe dem med at flyve",
           "label_hi": "उन्हें उड़ने में मदद करने के लिए",
           "label_ru": "Чтобы помочь им летать",
-          "label_pt": "Para os ajudar a voar"
+          "label_pt": "Para os ajudar a voar",
+          "label_pt_pt": "Para os ajudar a voar"
         }
       ],
       "question_hi": "सूअर कीचड़ में क्यों लोटते हैं?",
       "question_ru": "Почему свиньи валяются в грязи?",
-      "question_pt": "Porque é que os porcos rolam na lama?"
+      "question_pt": "Porque é que os porcos rolam na lama?",
+      "question_pt_pt": "Porque é que os porcos rolam na lama?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

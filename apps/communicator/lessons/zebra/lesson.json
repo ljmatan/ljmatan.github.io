@@ -19,6 +19,7 @@
   "title_hi": "ज़ेब्रा",
   "title_ru": "Зебры",
   "title_pt": "Zebras",
+  "title_pt_pt": "Zebras",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम जेब्रा के बारे में जानने जा रहे हैं। ज़ेबरा घोड़ा परिवार के जंगली सदस्य हैं, जो अपनी काली और सफेद धारियों के लिए प्रसिद्ध हैं। वे अफ्रीका में रहते हैं और घास के मैदानों और सवाना में झुंड में यात्रा करते हैं।",
       "script_ru": "Сегодня мы будем изучать зебр. Зебры — дикие представители семейства лошадей, известные своими черно-белыми полосами. Они живут в Африке и путешествуют стадами по лугам и саваннам.",
-      "script_pt": "Hoje vamos aprender sobre as zebras. As zebras são membros selvagens da família dos cavalos, famosas pelas suas riscas pretas e brancas. Vivem em África e viajam em rebanhos por pastagens e savanas."
+      "script_pt": "Hoje vamos aprender sobre as zebras. As zebras são membros selvagens da família dos cavalos, famosas pelas suas riscas pretas e brancas. Vivem em África e viajam em rebanhos por pastagens e savanas.",
+      "script_pt_pt": "Hoje vamos aprender sobre as zebras. As zebras são membros selvagens da família dos cavalos, famosas pelas suas riscas pretas e brancas. Vivem em África e viajam em rebanhos por pastagens e savanas."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "ज़ेबरा पूर्वी और दक्षिणी अफ़्रीका के घास के मैदानों और सवाना में रहते हैं। वे अपना घर जंगली जानवर, जिराफ और कई अन्य जानवरों के साथ साझा करते हैं। शुष्क मौसम के दौरान, ज़ेबरा झुंड घास और पानी खोजने के लिए लंबी दूरी तय करते हैं।",
       "script_ru": "Зебры обитают на лугах и в саваннах восточной и южной Африки. Они делят свой дом с антилопами гну, жирафами и многими другими животными. В засушливый сезон стада зебр преодолевают большие расстояния в поисках травы и воды.",
-      "script_pt": "As zebras vivem nas pastagens e savanas do leste e sul de África. Partilham o seu habitat com gnus, girafas e muitos outros animais. Durante a estação seca, os rebanhos de zebras percorrem longas distâncias à procura de erva e água."
+      "script_pt": "As zebras vivem nas pastagens e savanas do leste e sul de África. Partilham o seu habitat com gnus, girafas e muitos outros animais. Durante a estação seca, os rebanhos de zebras percorrem longas distâncias à procura de erva e água.",
+      "script_pt_pt": "As zebras vivem nas pastagens e savanas do leste e sul de África. Partilham o seu habitat com gnus, girafas e muitos outros animais. Durante a estação seca, os rebanhos de zebras percorrem longas distâncias à procura de erva e água."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "फिंगरप्रिंट की तरह, प्रत्येक ज़ेबरा का अपना धारी पैटर्न होता है। धारियाँ काटने वाली मक्खियों को भ्रमित करने में मदद कर सकती हैं या शिकारियों के लिए चलते झुंड में से एक जानवर को चुनना कठिन बना सकती हैं। ज़ेब्रा के खुर मजबूत, गहरी आंखें और छोटे सीधे अयाल भी होते हैं।",
       "script_ru": "У каждой зебры есть свой рисунок полос, как отпечаток пальца. Полосы могут сбить с толку кусающих мух или затруднить хищникам различение одного животного в движущемся стаде. У зебр также сильные копыта, зоркие глаза и короткая вертикальная грива.",
-      "script_pt": "Cada zebra tem o seu próprio padrão de riscas, como uma impressão digital. As riscas podem ajudar a confundir as moscas que picam ou dificultar a identificação de um animal numa manada em movimento. As zebras têm também cascos fortes, olhos apurados e uma juba curta e ereta."
+      "script_pt": "Cada zebra tem o seu próprio padrão de riscas, como uma impressão digital. As riscas podem ajudar a confundir as moscas que picam ou dificultar a identificação de um animal numa manada em movimento. As zebras têm também cascos fortes, olhos apurados e uma juba curta e ereta.",
+      "script_pt_pt": "Cada zebra tem o seu próprio padrão de riscas, como uma impressão digital. As riscas podem ajudar a confundir as moscas que picam ou dificultar a identificação de um animal numa manada em movimento. As zebras têm também cascos fortes, olhos apurados e uma juba curta e ereta."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "ज़ेबरा के बच्चों को बछेड़ा कहा जाता है। एक नवजात बछेड़ा एक घंटे के भीतर खड़ा हो सकता है और दौड़ सकता है, जिससे उसे झुंड के साथ बने रहने में मदद मिलती है। यह अपनी माँ के करीब रहता है और उसका दूध पीता है, सीखता है कि कौन सी घास खानी है और समूह का पालन कैसे करना है।",
       "script_ru": "Детенышей зебры называют жеребятами. Новорожденный жеребенок уже через час может стоять и бегать, что помогает ему не отставать от стада. Он остается рядом со своей матерью и пьет ее молоко, изучая, какие травы есть и как следовать за группой.",
-      "script_pt": "As zebras bebés são chamadas de potros. Um poldro recém-nascido pode ficar de pé e correr numa hora, o que o ajuda a acompanhar a manada. Mantém-se perto da mãe e bebe o seu leite, aprendendo que ervas comer e como acompanhar o grupo."
+      "script_pt": "As zebras bebés são chamadas de potros. Um poldro recém-nascido pode ficar de pé e correr numa hora, o que o ajuda a acompanhar a manada. Mantém-se perto da mãe e bebe o seu leite, aprendendo que ervas comer e como acompanhar o grupo.",
+      "script_pt_pt": "As zebras bebés são chamadas de potros. Um poldro recém-nascido pode ficar de pé e correr numa hora, o que o ajuda a acompanhar a manada. Mantém-se perto da mãe e bebe o seu leite, aprendendo que ervas comer e como acompanhar o grupo."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज जेब्रा को अपने घास के मैदान वाले घरों को खेतों और सड़कों के कारण खोने का सामना करना पड़ रहा है। राष्ट्रीय उद्यान और वन्यजीव अभ्यारण्य उनकी सुरक्षा में मदद करते हैं, और सावधानीपूर्वक पर्यटन उस काम का समर्थन करता है। ज़ेब्रा का झुंड सवाना में एक साथ घूमता हुआ अफ्रीका के सबसे खूबसूरत दृश्यों में से एक है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня зебрам грозит потеря своих домов на лугах из-за ферм и дорог. Национальные парки и заповедники помогают защитить их, а заботливый туризм поддерживает эту работу. Стадо зебр, движущихся вместе по саванне, — одно из самых красивых зрелищ Африки. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, as zebras enfrentam a perda das suas casas nas pastagens para as quintas e estradas. Os parques nacionais e as reservas de vida selvagem ajudam a protegê-los, e o turismo cuidadoso apoia este trabalho. Uma manada de zebras que se movem juntas pela savana é uma das mais belas paisagens de África. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, as zebras enfrentam a perda das suas casas nas pastagens para as quintas e estradas. Os parques nacionais e as reservas de vida selvagem ajudam a protegê-los, e o turismo cuidadoso apoia este trabalho. Uma manada de zebras que se movem juntas pela savana é uma das mais belas paisagens de África. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, as zebras enfrentam a perda das suas casas nas pastagens para as quintas e estradas. Os parques nacionais e as reservas de vida selvagem ajudam a protegê-los, e o turismo cuidadoso apoia este trabalho. Uma manada de zebras que se movem juntas pela savana é uma das mais belas paisagens de África. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Hver zebras mønster er forskelligt",
           "label_hi": "हर ज़ेबरा का पैटर्न अलग होता है",
           "label_ru": "Узор у каждой зебры разный",
-          "label_pt": "O padrão de cada zebra é diferente"
+          "label_pt": "O padrão de cada zebra é diferente",
+          "label_pt_pt": "O padrão de cada zebra é diferente"
         },
         {
           "id": "same",
@@ -195,7 +202,8 @@
           "label_da": "Alle zebraer deler ét mønster",
           "label_hi": "सभी ज़ेबरा एक पैटर्न साझा करते हैं",
           "label_ru": "Все зебры имеют один рисунок",
-          "label_pt": "Todas as zebras partilham um padrão"
+          "label_pt": "Todas as zebras partilham um padrão",
+          "label_pt_pt": "Todas as zebras partilham um padrão"
         },
         {
           "id": "glow",
@@ -214,12 +222,14 @@
           "label_da": "De lyser om natten",
           "label_hi": "वे रात में चमकते हैं",
           "label_ru": "Они светятся ночью",
-          "label_pt": "Eles brilham à noite"
+          "label_pt": "Eles brilham à noite",
+          "label_pt_pt": "Eles brilham à noite"
         }
       ],
       "question_hi": "ज़ेबरा की धारियों में क्या खास है?",
       "question_ru": "Что особенного в полосках зебры?",
-      "question_pt": "O que há de especial nas riscas de uma zebra?"
+      "question_pt": "O que há de especial nas riscas de uma zebra?",
+      "question_pt_pt": "O que há de especial nas riscas de uma zebra?"
     },
     {
       "id": "baby",
@@ -255,7 +265,8 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "Жеребёнок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         },
         {
           "id": "cub",
@@ -274,7 +285,8 @@
           "label_da": "En unge",
           "label_hi": "एक शावक",
           "label_ru": "детеныш",
-          "label_pt": "Um filhote"
+          "label_pt": "Um filhote",
+          "label_pt_pt": "Um filhote"
         },
         {
           "id": "lamb",
@@ -293,12 +305,14 @@
           "label_da": "Et lam",
           "label_hi": "एक भेड़ का बच्चा",
           "label_ru": "Ягнёнок",
-          "label_pt": "Um cordeiro"
+          "label_pt": "Um cordeiro",
+          "label_pt_pt": "Um cordeiro"
         }
       ],
       "question_hi": "ज़ेबरा के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут детеныша зебры?",
-      "question_pt": "Como se chama uma zebra bebé?"
+      "question_pt": "Como se chama uma zebra bebé?",
+      "question_pt_pt": "Como se chama uma zebra bebé?"
     },
     {
       "id": "home",
@@ -334,7 +348,8 @@
           "label_da": "Afrika",
           "label_hi": "अफ़्रीका",
           "label_ru": "Африка",
-          "label_pt": "África"
+          "label_pt": "África",
+          "label_pt_pt": "África"
         },
         {
           "id": "asia",
@@ -353,7 +368,8 @@
           "label_da": "Asien",
           "label_hi": "एशिया",
           "label_ru": "Азия",
-          "label_pt": "Ásia"
+          "label_pt": "Ásia",
+          "label_pt_pt": "Ásia"
         },
         {
           "id": "australia",
@@ -372,14 +388,16 @@
           "label_da": "Australien",
           "label_hi": "ऑस्ट्रेलिया",
           "label_ru": "Австралия",
-          "label_pt": "Austrália"
+          "label_pt": "Austrália",
+          "label_pt_pt": "Austrália"
         }
       ],
       "question_hi": "ज़ेबरा किस महाद्वीप के जंगल में रहते हैं?",
       "question_ru": "На каком континенте живут зебры в дикой природе?",
-      "question_pt": "Em que continente vivem as zebras em estado selvagem?"
+      "question_pt": "Em que continente vivem as zebras em estado selvagem?",
+      "question_pt_pt": "Em que continente vivem as zebras em estado selvagem?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

@@ -19,6 +19,7 @@
   "title_hi": "टेबल",
   "title_ru": "Таблицы",
   "title_pt": "Tabelas",
+  "title_pt_pt": "Tabelas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम टेबल के बारे में जानने जा रहे हैं। मेज़ एक सपाट सतह होती है जिसे पैरों द्वारा ऊपर उठाया जाता है। लोग खाने, लिखने, चित्र बनाने, खेल खेलने और सामान रखने के लिए टेबल का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем изучать таблицы. Стол – это плоская поверхность, поддерживаемая ножками. Люди используют столы, чтобы есть, писать, рисовать, играть в игры и раскладывать вещи.",
-      "script_pt": "Hoje vamos aprender sobre tabelas. Uma mesa é uma superfície plana suportada por pernas. As pessoas utilizam as mesas para comer, escrever, desenhar, jogar e salvar coisas."
+      "script_pt": "Hoje vamos aprender sobre tabelas. Uma mesa é uma superfície plana suportada por pernas. As pessoas utilizam as mesas para comer, escrever, desenhar, jogar e salvar coisas.",
+      "script_pt_pt": "Hoje vamos aprender sobre tabelas. Uma mesa é uma superfície plana suportada por pernas. As pessoas utilizam as mesas para comer, escrever, desenhar, jogar e guardar coisas."
     },
     {
       "id": "history",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "तालिकाओं का उपयोग हजारों वर्षों से किया जा रहा है। शुरुआती टेबल पत्थरों या पैरों पर लगे साधारण बोर्ड होते थे। महलों और फार्महाउसों में, लंबी मेजें कई लोगों को भोजन के लिए एक साथ लाती थीं।",
       "script_ru": "Таблицы использовались на протяжении тысячелетий. Ранние столы представляли собой простые доски на камнях или ножках. В замках и фермерских домах за длинными столами собиралось множество людей.",
-      "script_pt": "As tabelas são utilizadas há milhares de anos. As primeiras mesas eram tábuas simples sobre pedras ou pernas. Nos castelos e nas quintas, mesas compridas reuniam muitas pessoas para as refeições."
+      "script_pt": "As tabelas são utilizadas há milhares de anos. As primeiras mesas eram tábuas simples sobre pedras ou pernas. Nos castelos e nas quintas, mesas compridas reuniam muitas pessoas para as refeições.",
+      "script_pt_pt": "As tabelas são utilizadas há milhares de anos. As primeiras mesas eram tábuas simples sobre pedras ou pernas. Nos castelos e nas quintas, mesas compridas reuniam muitas pessoas para as refeições."
     },
     {
       "id": "parts",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक मेज का शीर्ष सपाट और मजबूत पैर या केंद्रीय आधार होता है। कुछ टेबलों के नीचे दराज या अलमारियाँ होती हैं। एक अच्छी मेज स्थिर होती है, जिसमें हर किसी के लिए आराम से उपयोग करने के लिए पर्याप्त जगह होती है।",
       "script_ru": "Стол имеет плоскую верхнюю часть и прочные ножки или центральное основание. Под некоторыми столами есть ящики или полки. Хороший стол устойчив, на нем достаточно места, чтобы каждый мог с комфортом им пользоваться.",
-      "script_pt": "Uma mesa tem um tampo plano e pernas fortes ou base central. Algumas mesas possuem gavetas ou prateleiras por baixo. Uma boa mesa é estável, com espaço suficiente para que todos a possam utilizar com conforto."
+      "script_pt": "Uma mesa tem um tampo plano e pernas fortes ou base central. Algumas mesas possuem gavetas ou prateleiras por baixo. Uma boa mesa é estável, com espaço suficiente para que todos a possam utilizar com conforto.",
+      "script_pt_pt": "Uma mesa tem um tampo plano e pernas fortes ou base central. Algumas mesas possuem gavetas ou prateleiras por baixo. Uma boa mesa é estável, com espaço suficiente para que todos a possam utilizar com conforto."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "टेबल वे स्थान हैं जहां लोग एक साथ आते हैं। परिवार खाना खाते हैं, बच्चे होमवर्क करते हैं और दोस्त उनके आसपास बोर्ड गेम खेलते हैं। टेबल साफ़ रखने से सभी को काम करने और साझा करने का मौका मिलता है।",
       "script_ru": "Столы — это место, где люди собираются вместе. Семьи едят, дети делают уроки, а друзья играют рядом с ними в настольные игры. Если стол будет чистым, у каждого будет место для работы и обмена информацией.",
-      "script_pt": "As mesas são locais onde as pessoas se reúnem. As famílias tomam as refeições, as crianças fazem os trabalhos de casa e os amigos jogam jogos de tabuleiro à sua volta. Manter a secretária limpa dá a todos espaço para trabalhar e partilhar."
+      "script_pt": "As mesas são locais onde as pessoas se reúnem. As famílias tomam as refeições, as crianças fazem os trabalhos de casa e os amigos jogam jogos de tabuleiro à sua volta. Manter a secretária limpa dá a todos espaço para trabalhar e partilhar.",
+      "script_pt_pt": "As mesas são locais onde as pessoas se reúnem. As famílias tomam as refeições, as crianças fazem os trabalhos de casa e os amigos jogam jogos de tabuleiro à sua volta. Manter a secretária limpa dá a todos espaço para trabalhar e partilhar."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज टेबल कई डिज़ाइनों में आती हैं, छोटी साइड टेबल से लेकर बड़ी कॉन्फ़्रेंस टेबल तक। एडजस्टेबल डेस्क लोगों को आरामदायक ऊंचाई पर काम करने में मदद करते हैं। इसका आकार चाहे जो भी हो, एक तालिका साझा गतिविधियों के लिए जगह बनाती है।",
       "script_ru": "Сегодня столы бывают самых разных конструкций: от крошечных приставных столиков до больших столов для переговоров. Регулируемые столы помогают людям работать на удобной высоте. Какой бы формы ни был стол, он создает пространство для совместных занятий.",
-      "script_pt": "Hoje, as mesas vêm em vários designs, desde pequenas mesas laterais a grandes mesas de conferência. As mesas ajustáveis ​​ajudam as pessoas a trabalhar a uma altura confortável. Seja qual for o seu formato, uma secretária abre espaço para atividades partilhadas."
+      "script_pt": "Hoje, as mesas vêm em vários designs, desde pequenas mesas laterais a grandes mesas de conferência. As mesas ajustáveis ​​ajudam as pessoas a trabalhar a uma altura confortável. Seja qual for o seu formato, uma secretária abre espaço para atividades partilhadas.",
+      "script_pt_pt": "Hoje, as mesas vêm em vários designs, desde pequenas mesas laterais a grandes mesas de conferência. As mesas ajustáveis ​​ajudam as pessoas a trabalhar a uma altura confortável. Seja qual for o seu formato, uma secretária abre espaço para atividades partilhadas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Bordpladen",
           "label_hi": "टेबलटॉप",
           "label_ru": "Столешница",
-          "label_pt": "A mesa"
+          "label_pt": "A mesa",
+          "label_pt_pt": "A mesa"
         },
         {
           "id": "leg",
@@ -195,7 +202,8 @@
           "label_da": "Et ben",
           "label_hi": "एक पांव",
           "label_ru": "Нога",
-          "label_pt": "Uma perna"
+          "label_pt": "Uma perna",
+          "label_pt_pt": "Uma perna"
         },
         {
           "id": "drawer",
@@ -214,12 +222,14 @@
           "label_da": "En skuffe",
           "label_hi": "एक दराज",
           "label_ru": "Ящик",
-          "label_pt": "Uma gaveta"
+          "label_pt": "Uma gaveta",
+          "label_pt_pt": "Uma gaveta"
         }
       ],
       "question_hi": "मेज के समतल भाग को क्या कहते हैं?",
       "question_ru": "Как называется плоская часть стола?",
-      "question_pt": "Como se designa a parte plana de uma mesa?"
+      "question_pt": "Como se designa a parte plana de uma mesa?",
+      "question_pt_pt": "Como se designa a parte plana de uma mesa?"
     },
     {
       "id": "support",
@@ -255,7 +265,8 @@
           "label_da": "Ben eller en base",
           "label_hi": "पैर या आधार",
           "label_ru": "Ножки или основа",
-          "label_pt": "Pernas ou base"
+          "label_pt": "Pernas ou base",
+          "label_pt_pt": "Pernas ou base"
         },
         {
           "id": "chair",
@@ -274,7 +285,8 @@
           "label_da": "En stol",
           "label_hi": "कुर्सी",
           "label_ru": "Стул",
-          "label_pt": "Uma cadeira"
+          "label_pt": "Uma cadeira",
+          "label_pt_pt": "Uma cadeira"
         },
         {
           "id": "lamp",
@@ -293,12 +305,14 @@
           "label_da": "En lampe",
           "label_hi": "एक दीपक",
           "label_ru": "Лампа",
-          "label_pt": "Uma lâmpada"
+          "label_pt": "Uma lâmpada",
+          "label_pt_pt": "Uma lâmpada"
         }
       ],
       "question_hi": "टेबलटॉप को कौन ऊपर रखता है?",
       "question_ru": "Что держит столешницу?",
-      "question_pt": "O que sustenta a mesa?"
+      "question_pt": "O que sustenta a mesa?",
+      "question_pt_pt": "O que sustenta a mesa?"
     },
     {
       "id": "use",
@@ -334,7 +348,8 @@
           "label_da": "Spis måltider sammen",
           "label_hi": "एक साथ खाना खाएं",
           "label_ru": "Ешьте вместе",
-          "label_pt": "Façam as refeições juntos"
+          "label_pt": "Façam as refeições juntos",
+          "label_pt_pt": "Façam as refeições juntos"
         },
         {
           "id": "sleep",
@@ -353,7 +368,8 @@
           "label_da": "Sove",
           "label_hi": "नींद",
           "label_ru": "Спать",
-          "label_pt": "Dormir"
+          "label_pt": "Dormir",
+          "label_pt_pt": "Dormir"
         },
         {
           "id": "swim",
@@ -372,14 +388,16 @@
           "label_da": "Svømme",
           "label_hi": "तैरना",
           "label_ru": "Плавать",
-          "label_pt": "Nadar"
+          "label_pt": "Nadar",
+          "label_pt_pt": "Nadar"
         }
       ],
       "question_hi": "परिवार अक्सर मेज़ के आसपास क्या करते हैं?",
       "question_ru": "Что семьи часто делают за столом?",
-      "question_pt": "O que costumam as famílias fazer à volta de uma mesa?"
+      "question_pt": "O que costumam as famílias fazer à volta de uma mesa?",
+      "question_pt_pt": "O que costumam as famílias fazer à volta de uma mesa?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

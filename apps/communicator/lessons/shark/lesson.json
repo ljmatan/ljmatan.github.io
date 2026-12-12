@@ -19,6 +19,7 @@
   "title_hi": "शार्क",
   "title_ru": "Акулы",
   "title_pt": "Tubarões",
+  "title_pt_pt": "Tubarões",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम शार्क के बारे में जानने जा रहे हैं। शार्क ऐसी मछलियाँ हैं जो करोड़ों वर्षों से समुद्र में रहती हैं। वे कई आकृतियों और आकारों में आते हैं, छोटे रीफ शार्क से लेकर विशाल व्हेल शार्क तक।",
       "script_ru": "Сегодня мы собираемся узнать об акулах. Акулы – это рыбы, живущие в океане сотни миллионов лет. Они бывают разных форм и размеров: от крошечных рифовых акул до огромных китовых акул.",
-      "script_pt": "Hoje vamos aprender sobre os tubarões. Os tubarões são peixes que vivem no oceano há centenas de milhões de anos. Existem em vários formatos e tamanhos, desde pequenos tubarões de recife até ao enorme tubarão-baleia."
+      "script_pt": "Hoje vamos aprender sobre os tubarões. Os tubarões são peixes que vivem no oceano há centenas de milhões de anos. Existem em vários formatos e tamanhos, desde pequenos tubarões de recife até ao enorme tubarão-baleia.",
+      "script_pt_pt": "Hoje vamos aprender sobre os tubarões. Os tubarões são peixes que vivem no oceano há centenas de milhões de anos. Existem em vários formatos e tamanhos, desde pequenos tubarões de recife até ao enorme tubarão-baleia."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "शार्क विश्व के सभी महासागरों में रहती हैं। कुछ लोग गर्म, उथली चट्टानें पसंद करते हैं, जबकि अन्य ठंडे, गहरे गहरे समुद्र में तैरना पसंद करते हैं। कुछ तो नदियों की यात्रा भी करते हैं। शार्क चाहे कहीं भी रहती हों, महत्वपूर्ण शिकारी होती हैं जो समुद्री जीवन को संतुलन में रखने में मदद करती हैं।",
       "script_ru": "Акулы обитают во всех океанах мира. Некоторые предпочитают теплые мелководные рифы, а другие плавают в холодном темном глубоком море. Некоторые даже путешествуют вверх по рекам. Где бы они ни жили, акулы являются важными охотниками, которые помогают поддерживать баланс жизни в океане.",
-      "script_pt": "Os tubarões vivem em todos os oceanos do mundo. Alguns preferem recifes quentes e pouco profundos, enquanto outros nadam no mar frio e escuro. Alguns até viajam rio acima. Onde quer que vivam, os tubarões são caçadores importantes que ajudam a manter o equilíbrio da vida oceânica."
+      "script_pt": "Os tubarões vivem em todos os oceanos do mundo. Alguns preferem recifes quentes e pouco profundos, enquanto outros nadam no mar frio e escuro. Alguns até viajam rio acima. Onde quer que vivam, os tubarões são caçadores importantes que ajudam a manter o equilíbrio da vida oceânica.",
+      "script_pt_pt": "Os tubarões vivem em todos os oceanos do mundo. Alguns preferem recifes quentes e pouco profundos, enquanto outros nadam no mar frio e escuro. Alguns até viajam rio acima. Onde quer que vivam, os tubarões são caçadores importantes que ajudam a manter o equilíbrio da vida oceânica."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "शार्क का कंकाल कठोर हड्डी के बजाय लचीली उपास्थि से बना होता है। इसकी त्वचा छोटे दांतों जैसी शल्कों से ढकी होती है और यह अपने सिर के किनारों पर मौजूद गलफड़ों से सांस लेती है। शार्क के दांतों की कतारें होती हैं जो जीवन भर बदलती रहती हैं।",
       "script_ru": "Скелет акулы состоит из гибкого хряща, а не из твердой кости. Его кожа покрыта крошечными чешуйками, похожими на зубы, и он дышит через жабры по бокам головы. У акул есть ряды зубов, которые сменяются на протяжении всей жизни.",
-      "script_pt": "O esqueleto de um tubarão é feito de cartilagem flexível em vez de osso duro. A sua pele está coberta por pequenas escamas semelhantes a dentes e respira através das guelras dos lados da cabeça. Os tubarões têm fileiras de dentes que são substituídos ao longo da vida."
+      "script_pt": "O esqueleto de um tubarão é feito de cartilagem flexível em vez de osso duro. A sua pele está coberta por pequenas escamas semelhantes a dentes e respira através das guelras dos lados da cabeça. Os tubarões têm fileiras de dentes que são substituídos ao longo da vida.",
+      "script_pt_pt": "O esqueleto de um tubarão é feito de cartilagem flexível em vez de osso duro. A sua pele está coberta por pequenas escamas semelhantes a dentes e respira através das guelras dos lados da cabeça. Os tubarões têm fileiras de dentes que são substituídos ao longo da vida."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "शार्क के बच्चों को शार्क का शावक कहा जाता है। कुछ शार्क सुरक्षात्मक मामलों में अंडे देती हैं, जबकि अन्य जीवित बच्चों को जन्म देती हैं। शार्क का शावक शुरू से ही स्वतंत्र होता है, लेकिन बढ़ते समय वह सुरक्षित, उथले नर्सरी क्षेत्रों में रहता है।",
       "script_ru": "Детёнышей акулы называют акулятами. Некоторые акулы откладывают яйца в защитные чехлы, а другие рождают живых детенышей. Акулёнок с самого начала независим, но пока растет, он остается в безопасных неглубоких питомниках.",
-      "script_pt": "As crias de tubarão chamam-se tubarõezinhos. Alguns tubarões põem ovos em caixas protetoras, enquanto outros dão à luz crias vivas. Uma cria é independente desde o início, mas permanece em áreas rasas e seguras do berçário enquanto cresce."
+      "script_pt": "As crias de tubarão chamam-se tubarõezinhos. Alguns tubarões põem ovos em caixas protetoras, enquanto outros dão à luz crias vivas. Uma cria é independente desde o início, mas permanece em áreas rasas e seguras do berçário enquanto cresce.",
+      "script_pt_pt": "As crias de tubarão chamam-se tubarõezinhos. Alguns tubarões põem ovos em caixas protetoras, enquanto outros dão à luz crias vivas. Uma cria é independente desde o início, mas permanece em áreas rasas e seguras do berçário enquanto cresce."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई शार्क अत्यधिक मछली पकड़ने और निवास स्थान के नष्ट होने के कारण खतरे में हैं। वे धीरे-धीरे बढ़ते हैं और उनके कुछ ही बच्चे होते हैं, इसलिए उनकी संख्या धीरे-धीरे ठीक हो जाती है। शार्क की रक्षा करने से प्रवाल भित्तियों और समुद्री खाद्य जालों को स्वस्थ रखने में मदद मिलती है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня многим акулам угрожает чрезмерный вылов рыбы и потеря среды обитания. Они растут медленно, у них мало молодняка, поэтому их численность медленно восстанавливается. Защита акул помогает сохранить здоровье коралловых рифов и пищевых сетей океана. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, muitos tubarões estão ameaçados pela pesca excessiva e pela perda de habitat. Crescem lentamente e têm poucos filhotes, pelo que o seu número recupera lentamente. Proteger os tubarões ajuda a manter saudáveis ​​os recifes de coral e as cadeias alimentares oceânicas. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, muitos tubarões estão ameaçados pela pesca excessiva e pela perda de habitat. Crescem lentamente e têm poucos filhotes, pelo que o seu número recupera lentamente. Proteger os tubarões ajuda a manter saudáveis ​​os recifes de coral e as cadeias alimentares oceânicas. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, muitos tubarões estão ameaçados pela pesca excessiva e pela perda de habitat. Crescem lentamente e têm poucos filhotes, pelo que o seu número recupera lentamente. Proteger os tubarões ajuda a manter saudáveis ​​os recifes de coral e as cadeias alimentares oceânicas. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En fisk",
           "label_hi": "एक मछली",
           "label_ru": "Рыба",
-          "label_pt": "Um peixe"
+          "label_pt": "Um peixe",
+          "label_pt_pt": "Um peixe"
         },
         {
           "id": "mammal",
@@ -195,7 +202,8 @@
           "label_da": "Et pattedyr",
           "label_hi": "एक स्तनपायी",
           "label_ru": "млекопитающее",
-          "label_pt": "Um mamífero"
+          "label_pt": "Um mamífero",
+          "label_pt_pt": "Um mamífero"
         },
         {
           "id": "reptile",
@@ -214,12 +222,14 @@
           "label_da": "Et krybdyr",
           "label_hi": "एक सरीसृप",
           "label_ru": "Рептилия",
-          "label_pt": "Um réptil"
+          "label_pt": "Um réptil",
+          "label_pt_pt": "Um réptil"
         }
       ],
       "question_hi": "शार्क किस प्रकार का जानवर है?",
       "question_ru": "Что за животное такое акула?",
-      "question_pt": "Que tipo de animal é um tubarão?"
+      "question_pt": "Que tipo de animal é um tubarão?",
+      "question_pt_pt": "Que tipo de animal é um tubarão?"
     },
     {
       "id": "skeleton",
@@ -255,7 +265,8 @@
           "label_da": "Fleksibel brusk",
           "label_hi": "लचीला उपास्थि",
           "label_ru": "Гибкий хрящ",
-          "label_pt": "Cartilagem flexível"
+          "label_pt": "Cartilagem flexível",
+          "label_pt_pt": "Cartilagem flexível"
         },
         {
           "id": "wood",
@@ -274,7 +285,8 @@
           "label_da": "Træ",
           "label_hi": "लकड़ी",
           "label_ru": "Древесина",
-          "label_pt": "Madeira"
+          "label_pt": "Madeira",
+          "label_pt_pt": "Madeira"
         },
         {
           "id": "shell",
@@ -293,12 +305,14 @@
           "label_da": "Hård skal",
           "label_hi": "कठिन खोल",
           "label_ru": "Твердая оболочка",
-          "label_pt": "Casca dura"
+          "label_pt": "Casca dura",
+          "label_pt_pt": "Casca dura"
         }
       ],
       "question_hi": "शार्क का कंकाल किससे बना होता है?",
       "question_ru": "Из чего состоит скелет акулы?",
-      "question_pt": "De que é constituído o esqueleto de um tubarão?"
+      "question_pt": "De que é constituído o esqueleto de um tubarão?",
+      "question_pt_pt": "De que é constituído o esqueleto de um tubarão?"
     },
     {
       "id": "baby",
@@ -334,7 +348,8 @@
           "label_da": "En hajunge",
           "label_hi": "शार्क का बच्चा",
           "label_ru": "Акулёнок",
-          "label_pt": "Uma cria de tubarão"
+          "label_pt": "Uma cria de tubarão",
+          "label_pt_pt": "Uma cria de tubarão"
         },
         {
           "id": "calf",
@@ -353,7 +368,8 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "теленок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         },
         {
           "id": "foal",
@@ -372,14 +388,16 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "жеребенок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         }
       ],
       "question_hi": "बेबी शार्क को क्या कहा जाता है?",
       "question_ru": "Как зовут детеныша акулы?",
-      "question_pt": "Como se chama um bebé tubarão?"
+      "question_pt": "Como se chama um bebé tubarão?",
+      "question_pt_pt": "Como se chama um bebé tubarão?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

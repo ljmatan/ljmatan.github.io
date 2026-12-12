@@ -19,6 +19,7 @@
   "title_hi": "इंद्रधनुष",
   "title_ru": "Радуги",
   "title_pt": "Arco-íris",
+  "title_pt_pt": "Arco-íris",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम इंद्रधनुष के बारे में जानने जा रहे हैं। इंद्रधनुष रंगों का एक घुमावदार बैंड है जो आकाश में तब दिखाई देता है जब सूरज की रोशनी पानी की बूंदों के माध्यम से चमकती है।",
       "script_ru": "Сегодня мы будем изучать радугу. Радуга — это изогнутая полоса цветов, которая появляется на небе, когда солнечный свет проникает сквозь капли воды.",
-      "script_pt": "Hoje vamos aprender sobre o arco-íris. Um arco-íris é uma faixa curva de cores que aparece no céu quando a luz solar brilha através de gotas de água."
+      "script_pt": "Hoje vamos aprender sobre o arco-íris. Um arco-íris é uma faixa curva de cores que aparece no céu quando a luz solar brilha através de gotas de água.",
+      "script_pt_pt": "Hoje vamos aprender sobre o arco-íris. Um arco-íris é uma faixa curva de cores que aparece no céu quando a luz solar brilha através de gotas de água."
     },
     {
       "id": "how",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "जब सूरज की रोशनी बारिश की बूंद में प्रवेश करती है, तो वह मुड़ जाती है और विभिन्न रंगों में विभाजित हो जाती है। प्रकाश बूँद के अंदर उछलकर रंगों के पंखे के रूप में बाहर आता है। लाखों बूँदें मिलकर एक चाप बनाती हैं जिसे हम देखते हैं।",
       "script_ru": "Когда солнечный свет попадает в каплю дождя, она изгибается и распадается на разные цвета. Свет отражается внутри капли и рассыпается веером цветов. Миллионы капель вместе образуют дугу, которую мы видим.",
-      "script_pt": "Quando a luz solar entra numa gota de chuva, curva-se e divide-se em cores diferentes. A luz salta dentro da gota e sai num leque de cores. Milhões de gotas juntas formam o arco que vemos."
+      "script_pt": "Quando a luz solar entra numa gota de chuva, curva-se e divide-se em cores diferentes. A luz salta dentro da gota e sai num leque de cores. Milhões de gotas juntas formam o arco que vemos.",
+      "script_pt_pt": "Quando a luz solar entra numa gota de chuva, curva-se e divide-se em cores diferentes. A luz salta dentro da gota e sai num leque de cores. Milhões de gotas juntas formam o arco que vemos."
     },
     {
       "id": "colours",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "इंद्रधनुष में आमतौर पर लाल, नारंगी, पीला, हरा, नीला, नीला और बैंगनी रंग दिखाई देता है। लाल चाप के बाहर है और बैंगनी अंदर है। कभी-कभी रंग एक-दूसरे के इतने करीब होते हैं कि कुछ को देखना मुश्किल हो जाता है।",
       "script_ru": "Радуга обычно изображает красный, оранжевый, желтый, зеленый, синий, индиго и фиолетовый цвета. Красный находится снаружи дуги, а фиолетовый — внутри. Иногда цвета расположены так близко друг к другу, что некоторые из них трудно увидеть.",
-      "script_pt": "Um arco-íris mostra geralmente vermelho, laranja, amarelo, verde, azul, anil e violeta. O vermelho está na parte exterior do arco e o violeta na parte interior. Por vezes, as cores estão tão próximas que algumas são difíceis de ver."
+      "script_pt": "Um arco-íris mostra geralmente vermelho, laranja, amarelo, verde, azul, anil e violeta. O vermelho está na parte exterior do arco e o violeta na parte interior. Por vezes, as cores estão tão próximas que algumas são difíceis de ver.",
+      "script_pt_pt": "Um arco-íris mostra geralmente vermelho, laranja, amarelo, verde, azul, anil e violeta. O vermelho está na parte exterior do arco e o violeta na parte interior. Por vezes, as cores estão tão próximas que algumas são difíceis de ver."
     },
     {
       "id": "types",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कुछ इंद्रधनुषों में पहले वाले के बाहर एक दूसरा, हल्का चाप होता है। रात में, चाँदनी एक दुर्लभ चन्द्रमा का निर्माण कर सकती है। इंद्रधनुष झरनों और बगीचे की नली की फुहारों में भी दिखाई दे सकता है।",
       "script_ru": "Некоторые радуги имеют вторую, более слабую дугу за пределами первой. Ночью лунный свет может создать редкий лунный лук. Радуги также могут появляться в брызгах водопадов и садовых шлангах.",
-      "script_pt": "Alguns arco-íris têm um segundo arco mais fraco fora do primeiro. À noite, o luar pode criar um arco lunar raro. Os arco-íris também podem aparecer em cascatas e mangueiras de jardim."
+      "script_pt": "Alguns arco-íris têm um segundo arco mais fraco fora do primeiro. À noite, o luar pode criar um arco lunar raro. Os arco-íris também podem aparecer em cascatas e mangueiras de jardim.",
+      "script_pt_pt": "Alguns arco-íris têm um segundo arco mais fraco fora do primeiro. À noite, o luar pode criar um arco lunar raro. Os arco-íris também podem aparecer em cascatas e mangueiras de jardim."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज इंद्रधनुष फोटोग्राफरों और कलाकारों का पसंदीदा विषय है। वे हमें याद दिलाते हैं कि प्रकाश और पानी सुंदर चीज़ें बनाते हैं। इंद्रधनुष हमेशा इस बात का संकेत होता है कि बारिश बीत रही है।",
       "script_ru": "Сегодня радуга — любимый объект фотографов и художников. Они напоминают нам, что свет и вода создают прекрасные вещи. Радуга всегда является признаком того, что дождь пройдет.",
-      "script_pt": "Hoje o arco-íris é o tema preferido dos fotógrafos e artistas. Lembram-nos que a luz e a água criam coisas belas. Um arco-íris é sempre um sinal de que a chuva está a passar."
+      "script_pt": "Hoje o arco-íris é o tema preferido dos fotógrafos e artistas. Lembram-nos que a luz e a água criam coisas belas. Um arco-íris é sempre um sinal de que a chuva está a passar.",
+      "script_pt_pt": "Hoje o arco-íris é o tema preferido dos fotógrafos e artistas. Lembram-nos que a luz e a água criam coisas belas. Um arco-íris é sempre um sinal de que a chuva está a passar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Efter regn, når solen skinner",
           "label_hi": "बारिश के बाद जब सूरज चमकता है",
           "label_ru": "После дождя, когда светит солнце",
-          "label_pt": "Depois da chuva, quando o sol brilha"
+          "label_pt": "Depois da chuva, quando o sol brilha",
+          "label_pt_pt": "Depois da chuva, quando o sol brilha"
         },
         {
           "id": "night",
@@ -195,7 +202,8 @@
           "label_da": "Midt om natten",
           "label_hi": "रात के बीच में",
           "label_ru": "Посреди ночи",
-          "label_pt": "A meio da noite"
+          "label_pt": "A meio da noite",
+          "label_pt_pt": "A meio da noite"
         },
         {
           "id": "snow",
@@ -214,12 +222,14 @@
           "label_da": "Kun når det sner",
           "label_hi": "केवल जब बर्फबारी होती है",
           "label_ru": "Только когда идет снег",
-          "label_pt": "Só quando neva"
+          "label_pt": "Só quando neva",
+          "label_pt_pt": "Só quando neva"
         }
       ],
       "question_hi": "इंद्रधनुष आमतौर पर कब दिखाई देता है?",
       "question_ru": "Когда обычно появляется радуга?",
-      "question_pt": "Quando costuma aparecer um arco-íris?"
+      "question_pt": "Quando costuma aparecer um arco-íris?",
+      "question_pt_pt": "Quando costuma aparecer um arco-íris?"
     },
     {
       "id": "order",
@@ -255,7 +265,8 @@
           "label_da": "Rød",
           "label_hi": "लाल",
           "label_ru": "Красный",
-          "label_pt": "Vermelho"
+          "label_pt": "Vermelho",
+          "label_pt_pt": "Vermelho"
         },
         {
           "id": "violet",
@@ -274,7 +285,8 @@
           "label_da": "Violet",
           "label_hi": "बैंगनी",
           "label_ru": "Фиолетовый",
-          "label_pt": "Violeta"
+          "label_pt": "Violeta",
+          "label_pt_pt": "Violeta"
         },
         {
           "id": "green",
@@ -293,12 +305,14 @@
           "label_da": "Grøn",
           "label_hi": "हरा",
           "label_ru": "Зеленый",
-          "label_pt": "Verde"
+          "label_pt": "Verde",
+          "label_pt_pt": "Verde"
         }
       ],
       "question_hi": "इंद्रधनुष के बाहर कौन सा रंग होता है?",
       "question_ru": "Какой цвет находится на внешней стороне радуги?",
-      "question_pt": "Qual a cor que está do lado de fora de um arco-íris?"
+      "question_pt": "Qual a cor que está do lado de fora de um arco-íris?",
+      "question_pt_pt": "Qual a cor que está do lado de fora de um arco-íris?"
     },
     {
       "id": "cause",
@@ -334,7 +348,8 @@
           "label_da": "Sollys og vanddråber",
           "label_hi": "सूरज की रोशनी और पानी की बूंदें",
           "label_ru": "Солнечный свет и капли воды",
-          "label_pt": "Luz solar e gotas de água"
+          "label_pt": "Luz solar e gotas de água",
+          "label_pt_pt": "Luz solar e gotas de água"
         },
         {
           "id": "wind",
@@ -353,7 +368,8 @@
           "label_da": "Vind og støv",
           "label_hi": "हवा और धूल",
           "label_ru": "Ветер и пыль",
-          "label_pt": "Vento e poeira"
+          "label_pt": "Vento e poeira",
+          "label_pt_pt": "Vento e poeira"
         },
         {
           "id": "cloud",
@@ -372,14 +388,16 @@
           "label_da": "Skyer alene",
           "label_hi": "अकेले बादल",
           "label_ru": "Одни облака",
-          "label_pt": "Nuvens sozinhas"
+          "label_pt": "Nuvens sozinhas",
+          "label_pt_pt": "Nuvens sozinhas"
         }
       ],
       "question_hi": "इंद्रधनुष किससे बनता है?",
       "question_ru": "Что создает радугу?",
-      "question_pt": "O que cria um arco-íris?"
+      "question_pt": "O que cria um arco-íris?",
+      "question_pt_pt": "O que cria um arco-íris?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

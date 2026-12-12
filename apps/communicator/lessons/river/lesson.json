@@ -19,6 +19,7 @@
   "title_hi": "नदियों",
   "title_ru": "Реки",
   "title_pt": "Rios",
+  "title_pt_pt": "Rios",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नदियों के बारे में जानने जा रहे हैं। नदी ताजे पानी की एक लंबी धारा है जो भूमि पर बहती है। नदियाँ पहाड़ियों और पर्वतों से पानी झीलों और समुद्र तक ले जाती हैं।",
       "script_ru": "Сегодня мы будем изучать реки. Река – это длинный поток пресной воды, текущий по земле. Реки несут воду с холмов и гор вниз к озерам и морю.",
-      "script_pt": "Hoje vamos aprender sobre os rios. Um rio é um longo riacho de água doce que corre pela terra. Os rios transportam a água das colinas e montanhas até aos lagos e ao mar."
+      "script_pt": "Hoje vamos aprender sobre os rios. Um rio é um longo riacho de água doce que corre pela terra. Os rios transportam a água das colinas e montanhas até aos lagos e ao mar.",
+      "script_pt_pt": "Hoje vamos aprender sobre os rios. Um rio é um longo riacho de água doce que corre pela terra. Os rios transportam a água das colinas e montanhas até aos lagos e ao mar."
     },
     {
       "id": "source",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "कई नदियाँ झरनों, बारिश या पहाड़ों में बर्फ पिघलने के रूप में शुरू होती हैं। छोटी-छोटी नदियाँ मिलकर एक बड़ी नदी बनाती हैं। पानी सदैव नीचे की ओर बहता है।",
       "script_ru": "Многие реки начинаются с родников, дождя или таяния снега высоко в горах. Маленькие ручьи сливаются в одну большую реку. Вода всегда течет вниз.",
-      "script_pt": "Muitos rios começam como nascentes, chuva ou neve derretida no cimo das colinas. Pequenos riachos unem-se para formar um rio maior. A água flui sempre colina abaixo."
+      "script_pt": "Muitos rios começam como nascentes, chuva ou neve derretida no cimo das colinas. Pequenos riachos unem-se para formar um rio maior. A água flui sempre colina abaixo.",
+      "script_pt_pt": "Muitos rios começam como nascentes, chuva ou neve derretida no cimo das colinas. Pequenos riachos unem-se para formar um rio maior. A água flui sempre colina abaixo."
     },
     {
       "id": "life",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नदियाँ जीवन से भरपूर हैं। मछलियाँ पानी में तैरती हैं, कीड़े उसके ऊपर मंडराते हैं, और पक्षी किनारे पर घोंसला बनाते हैं। पौधे और पेड़ पानी को साफ़ और ठंडा रखने में मदद करते हैं।",
       "script_ru": "Реки полны жизни. В воде плавают рыбы, над ней вьются насекомые, а по берегам гнездятся птицы. Растения и деревья помогают сохранять воду чистой и прохладной.",
-      "script_pt": "Os rios estão cheios de vida. Os peixes nadam na água, os insetos pairam sobre ela e as aves fazem ninhos ao longo das margens. As plantas e as árvores ajudam a manter a água limpa e fresca."
+      "script_pt": "Os rios estão cheios de vida. Os peixes nadam na água, os insetos pairam sobre ela e as aves fazem ninhos ao longo das margens. As plantas e as árvores ajudam a manter a água limpa e fresca.",
+      "script_pt_pt": "Os rios estão cheios de vida. Os peixes nadam na água, os insetos pairam sobre ela e as aves fazem ninhos ao longo das margens. As plantas e as árvores ajudam a manter a água limpa e fresca."
     },
     {
       "id": "people",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लोग पीने के पानी, खेती, यात्रा और ऊर्जा के लिए नदियों का उपयोग करते हैं। शहर अक्सर नदियों के किनारे विकसित होते हैं। बहुत अधिक बारिश से नदियों में बाढ़ आ सकती है, इसलिए बैंकों को देखभाल की ज़रूरत है।",
       "script_ru": "Люди используют реки для питьевой воды, ведения сельского хозяйства, путешествий и получения энергии. Города часто растут вдоль рек. Слишком сильный дождь может привести к разливу рек, поэтому берега требуют ухода.",
-      "script_pt": "As pessoas utilizam os rios para beber água, cultivar, viajar e obter energia. As cidades crescem geralmente junto dos rios. Muita chuva pode inundar os rios, por isso os bancos precisam de cuidados."
+      "script_pt": "As pessoas utilizam os rios para beber água, cultivar, viajar e obter energia. As cidades crescem geralmente junto dos rios. Muita chuva pode inundar os rios, por isso os bancos precisam de cuidados.",
+      "script_pt_pt": "As pessoas utilizam os rios para beber água, cultivar, viajar e obter energia. As cidades crescem geralmente junto dos rios. Muita chuva pode inundar os rios, por isso os bancos precisam de cuidados."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "नदियों को हमारी मदद चाहिए। कचरा और रसायन मछलियों और पौधों को नुकसान पहुँचा सकते हैं। पानी बचाना और कचरा सही तरीके से फेंकना नदियों को सबके लिए स्वस्थ रखता है। कभी अकेले नदी के पास न जाएँ, क्योंकि तेज़ पानी आपको बहा सकता है।",
       "script_ru": "Реки нуждаются в нашей помощи. Мусор и химикаты вредят рыбам и растениям. Экономия воды и правильная утилизация отходов сохраняют реки здоровыми для всех. Никогда не подходи к реке один, потому что быстрое течение может унести тебя.",
-      "script_pt": "Os rios precisam da nossa ajuda. O lixo e os produtos químicos podem prejudicar peixes e plantas. Poupar água e deitar o lixo fora corretamente mantém os rios saudáveis para todos. Nunca te aproximes de um rio sozinho, porque a água rápida pode levar-te."
+      "script_pt": "Os rios precisam da nossa ajuda. O lixo e os produtos químicos podem prejudicar peixes e plantas. Poupar água e deitar o lixo fora corretamente mantém os rios saudáveis para todos. Nunca te aproximes de um rio sozinho, porque a água rápida pode levar-te.",
+      "script_pt_pt": "Os rios precisam da nossa ajuda. O lixo e os produtos químicos podem prejudicar peixes e plantas. Poupar água e deitar o lixo fora corretamente mantém os rios saudáveis para todos. Nunca te aproximes de um rio sozinho, porque a água rápida pode levar-te."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Frisk vand",
           "label_hi": "ताज़ा पानी",
           "label_ru": "Пресная вода",
-          "label_pt": "Água doce"
+          "label_pt": "Água doce",
+          "label_pt_pt": "Água doce"
         },
         {
           "id": "salt",
@@ -195,7 +202,8 @@
           "label_da": "Saltvand",
           "label_hi": "नमक का पानी",
           "label_ru": "Соленая вода",
-          "label_pt": "Água salgada"
+          "label_pt": "Água salgada",
+          "label_pt_pt": "Água salgada"
         },
         {
           "id": "ice",
@@ -214,12 +222,14 @@
           "label_da": "Kun is",
           "label_hi": "केवल बर्फ",
           "label_ru": "Только лед",
-          "label_pt": "Apenas gelo"
+          "label_pt": "Apenas gelo",
+          "label_pt_pt": "Apenas gelo"
         }
       ],
       "question_hi": "नदी में किस प्रकार का पानी होता है?",
       "question_ru": "Какая вода в реке?",
-      "question_pt": "Que tipo de água existe num rio?"
+      "question_pt": "Que tipo de água existe num rio?",
+      "question_pt_pt": "Que tipo de água existe num rio?"
     },
     {
       "id": "flow",
@@ -255,7 +265,8 @@
           "label_da": "Ned ad bakke",
           "label_hi": "ढलान",
           "label_ru": "скоростной спуск",
-          "label_pt": "Descida"
+          "label_pt": "Descida",
+          "label_pt_pt": "Descida"
         },
         {
           "id": "up",
@@ -274,7 +285,8 @@
           "label_da": "Op ad bakke",
           "label_hi": "ऊपर की ओर",
           "label_ru": "В гору",
-          "label_pt": "Subindo"
+          "label_pt": "Subindo",
+          "label_pt_pt": "Subindo"
         },
         {
           "id": "sideways",
@@ -293,12 +305,14 @@
           "label_da": "Kun sidelæns",
           "label_hi": "केवल बग़ल में",
           "label_ru": "Только сбоку",
-          "label_pt": "Apenas lateralmente"
+          "label_pt": "Apenas lateralmente",
+          "label_pt_pt": "Apenas lateralmente"
         }
       ],
       "question_hi": "नदी किस ओर बहती है?",
       "question_ru": "В какую сторону течет река?",
-      "question_pt": "Para que lado corre um rio?"
+      "question_pt": "Para que lado corre um rio?",
+      "question_pt_pt": "Para que lado corre um rio?"
     },
     {
       "id": "care",
@@ -334,7 +348,8 @@
           "label_da": "Saml affald op og spar vandet",
           "label_hi": "कूड़ा उठाओ और पानी बचाओ",
           "label_ru": "Собирайте мусор и экономьте воду",
-          "label_pt": "Recolha o lixo e poupe água"
+          "label_pt": "Recolha o lixo e poupe água",
+          "label_pt_pt": "Recolha o lixo e poupe água"
         },
         {
           "id": "pollute",
@@ -353,7 +368,8 @@
           "label_da": "Hæld kemikalier i det",
           "label_hi": "इसमें रसायन डालें",
           "label_ru": "Налейте в него химикаты",
-          "label_pt": "Deite produtos químicos nele"
+          "label_pt": "Deite produtos químicos nele",
+          "label_pt_pt": "Deite produtos químicos nele"
         },
         {
           "id": "fill",
@@ -372,14 +388,16 @@
           "label_da": "Fyld den med sten",
           "label_hi": "इसे चट्टानों से भर दो",
           "label_ru": "Заполните его камнями",
-          "label_pt": "Encha-o com pedras"
+          "label_pt": "Encha-o com pedras",
+          "label_pt_pt": "Encha-o com pedras"
         }
       ],
       "question_hi": "आप किसी नदी की मदद कैसे कर सकते हैं?",
       "question_ru": "Как помочь реке?",
-      "question_pt": "Como pode ajudar um rio?"
+      "question_pt": "Como pode ajudar um rio?",
+      "question_pt_pt": "Como pode ajudar um rio?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

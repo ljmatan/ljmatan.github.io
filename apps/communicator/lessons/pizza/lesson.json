@@ -19,6 +19,7 @@
   "title_hi": "पिज़्ज़ा",
   "title_ru": "Пицца",
   "title_pt": "Pizza",
+  "title_pt_pt": "Pizza",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पिज़्ज़ा के बारे में जानने जा रहे हैं। पिज़्ज़ा एक चपटी ब्रेड है जिसे टमाटर, पनीर और कई संभावित टॉपिंग के साथ पकाया जाता है। इसकी शुरुआत इटली में हुई और यह दुनिया में सबसे पसंदीदा खाद्य पदार्थों में से एक बन गया है।",
       "script_ru": "Сегодня мы будем изучать пиццу. Пицца — это лепешка, запеченная с помидорами, сыром и множеством возможных начинок. Оно началось в Италии и стало одним из самых любимых блюд в мире.",
-      "script_pt": "Hoje vamos aprender sobre a pizza. A pizza é um pão achatado assado com tomate, queijo e muitos toppings possíveis. Começou em Itália e tornou-se uma das comidas mais apreciadas do mundo."
+      "script_pt": "Hoje vamos aprender sobre a pizza. A pizza é um pão achatado assado com tomate, queijo e muitos toppings possíveis. Começou em Itália e tornou-se uma das comidas mais apreciadas do mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre a pizza. A pizza é um pão achatado assado com tomate, queijo e muitos toppings possíveis. Começou em Itália e tornou-se uma das comidas mais apreciadas do mundo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पिज़्ज़ा दक्षिणी इटली के नेपल्स से आता है। बहुत समय पहले, बेकर्स चपटी ब्रेड बनाते थे और उसके ऊपर जो कुछ भी उपलब्ध होता था, डालते थे। 1800 के दशक के अंत में, टमाटर, मोत्ज़ारेला और तुलसी के साथ एक साधारण पिज़्ज़ा प्रसिद्ध हो गया, और इसे आज भी मार्गेरिटा कहा जाता है।",
       "script_ru": "Пицца родом из Неаполя, на юге Италии. Давным-давно пекари пекли лепешки и покрывали их всем, что было под рукой. В конце 1800-х годов стала знаменитой простая пицца с помидорами, моцареллой и базиликом, которую до сих пор называют Маргаритой.",
-      "script_pt": "A pizza vem de Nápoles, no sul de Itália. Há muito tempo, os padeiros faziam pães achatados e cobriam-nos com o que estava disponível. No final de 1800, uma pizza simples com tomate, mozzarella e manjericão tornou-se famosa e ainda hoje se chama Margherita."
+      "script_pt": "A pizza vem de Nápoles, no sul de Itália. Há muito tempo, os padeiros faziam pães achatados e cobriam-nos com o que estava disponível. No final de 1800, uma pizza simples com tomate, mozzarella e manjericão tornou-se famosa e ainda hoje se chama Margherita.",
+      "script_pt_pt": "A pizza vem de Nápoles, no sul de Itália. Há muito tempo, os padeiros faziam pães achatados e cobriam-nos com o que estava disponível. No final de 1800, uma pizza simples com tomate, mozzarella e manjericão tornou-se famosa e ainda hoje se chama Margherita."
     },
     {
       "id": "dough",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पिज़्ज़ा की शुरुआत आटे, पानी, खमीर और नमक से बने आटे से होती है। आटा नरम और हवा से भरा होने तक आराम करता है और ऊपर उठता है। फिर इसे गोल आकार में फैलाया जाता है, शीर्ष पर रखा जाता है, और बहुत गर्म ओवन में पकाया जाता है जब तक कि परत कुरकुरा न हो जाए और पनीर बुलबुले न बन जाए।",
       "script_ru": "Пицца начинается с теста из муки, воды, дрожжей и соли. Тесто отдыхает и поднимается, пока не станет мягким и наполненным воздухом. Затем его растягивают в круглую форму, накрывают сверху и запекают в очень горячей духовке, пока корочка не станет хрустящей, а сыр не начнет пузыриться.",
-      "script_pt": "A pizza começa com uma massa feita de farinha, água, fermento e sal. A massa repousa e leveda até ficar macia e cheia de ar. Em seguida, é esticado num formato redondo, coberto e assado num forno bem quente até que a crosta fique crocante e o queijo borbulhe."
+      "script_pt": "A pizza começa com uma massa feita de farinha, água, fermento e sal. A massa repousa e leveda até ficar macia e cheia de ar. Em seguida, é esticado num formato redondo, coberto e assado num forno bem quente até que a crosta fique crocante e o queijo borbulhe.",
+      "script_pt_pt": "A pizza começa com uma massa feita de farinha, água, fermento e sal. A massa repousa e leveda até ficar macia e cheia de ar. Em seguida, é esticado num formato redondo, coberto e assado num forno bem quente até que a crosta fique crocante e o queijo borbulhe."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "पिज़्ज़ा अनगिनत प्रकार के होते हैं। कुछ में केवल टमाटर और पनीर होता है, जबकि अन्य सब्जियों, मशरूम, जैतून या मांस से ढके होते हैं। हर क्षेत्र का अपना पसंदीदा व्यंजन होता है, और परिवारों के पास अक्सर अपना विशेष नुस्खा होता है।",
       "script_ru": "Существует бесчисленное множество видов пиццы. В некоторых есть только помидоры и сыр, а другие покрыты овощами, грибами, оливками или мясом. В каждом регионе есть свои любимые блюда, а в семьях часто есть свой особенный рецепт.",
-      "script_pt": "Existem inúmeros tipos de pizza. Alguns comem apenas tomate e queijo, enquanto outros são cobertos com legumes, cogumelos, azeitonas ou carne. Cada região tem o seu preferido e as famílias têm muitas vezes a sua receita especial."
+      "script_pt": "Existem inúmeros tipos de pizza. Alguns comem apenas tomate e queijo, enquanto outros são cobertos com legumes, cogumelos, azeitonas ou carne. Cada região tem o seu preferido e as famílias têm muitas vezes a sua receita especial.",
+      "script_pt_pt": "Existem inúmeros tipos de pizza. Alguns comem apenas tomate e queijo, enquanto outros são cobertos com legumes, cogumelos, azeitonas ou carne. Cada região tem o seu preferido e as famílias têm muitas vezes a sua receita especial."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज पिज़्ज़ा लगभग हर देश में खाया जाता है। लोग इसे रात के खाने के लिए ऑर्डर करते हैं, घर पर बनाते हैं और दोस्तों के साथ साझा करते हैं। ओवन से निकला ताज़ा पिज़्ज़ा एक साधारण भोजन है जो लोगों को एक साथ लाता है।",
       "script_ru": "Сегодня пиццу едят практически во всех странах. Люди заказывают его на ужин, готовят дома и делятся с друзьями. Пицца, только что вынутая из духовки, — это простая еда, которая объединяет людей.",
-      "script_pt": "Hoje a pizza é consumida em quase todos os países. As pessoas pedem para o jantar, fazem em casa e partilham com os amigos. Uma pizza acabada de sair do forno é um alimento simples que une as pessoas."
+      "script_pt": "Hoje a pizza é consumida em quase todos os países. As pessoas pedem para o jantar, fazem em casa e partilham com os amigos. Uma pizza acabada de sair do forno é um alimento simples que une as pessoas.",
+      "script_pt_pt": "Hoje a pizza é consumida em quase todos os países. As pessoas pedem para o jantar, fazem em casa e partilham com os amigos. Uma pizza acabada de sair do forno é um alimento simples que une as pessoas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Napoli, Italien",
           "label_hi": "नेपल्स, इटली",
           "label_ru": "Неаполь, Италия",
-          "label_pt": "Nápoles, Itália"
+          "label_pt": "Nápoles, Itália",
+          "label_pt_pt": "Nápoles, Itália"
         },
         {
           "id": "paris",
@@ -195,7 +202,8 @@
           "label_da": "Paris, Frankrig",
           "label_hi": "पेरिस, फ़्रांस",
           "label_ru": "Париж, Франция",
-          "label_pt": "Paris, França"
+          "label_pt": "Paris, França",
+          "label_pt_pt": "Paris, França"
         },
         {
           "id": "tokyo",
@@ -214,12 +222,14 @@
           "label_da": "Tokyo, Japan",
           "label_hi": "टोक्यो, जापान",
           "label_ru": "Токио, Япония",
-          "label_pt": "Tóquio, Japão"
+          "label_pt": "Tóquio, Japão",
+          "label_pt_pt": "Tóquio, Japão"
         }
       ],
       "question_hi": "पिज़्ज़ा के घर के नाम से कौन सा शहर प्रसिद्ध है?",
       "question_ru": "Какой город известен как родина пиццы?",
-      "question_pt": "Qual a cidade famosa como lar da pizza?"
+      "question_pt": "Qual a cidade famosa como lar da pizza?",
+      "question_pt_pt": "Qual a cidade famosa como lar da pizza?"
     },
     {
       "id": "margherita",
@@ -255,7 +265,8 @@
           "label_da": "Margherita",
           "label_hi": "मार्गेरिटा",
           "label_ru": "Маргарита",
-          "label_pt": "A Marguerita"
+          "label_pt": "A Marguerita",
+          "label_pt_pt": "A Marguerita"
         },
         {
           "id": "pepperoni",
@@ -274,7 +285,8 @@
           "label_da": "Pepperonien",
           "label_hi": "पेपरोनी",
           "label_ru": "пепперони",
-          "label_pt": "O calabresa"
+          "label_pt": "O calabresa",
+          "label_pt_pt": "O calabresa"
         },
         {
           "id": "hawaiian",
@@ -293,12 +305,14 @@
           "label_da": "Hawaiianeren",
           "label_hi": "हवाईयन",
           "label_ru": "Гавайский",
-          "label_pt": "O havaiano"
+          "label_pt": "O havaiano",
+          "label_pt_pt": "O havaiano"
         }
       ],
       "question_hi": "किस पिज़्ज़ा के ऊपर टमाटर, मोज़ेरेला और तुलसी डाली जाती है?",
       "question_ru": "Какая пицца покрыта помидорами, моцареллой и базиликом?",
-      "question_pt": "Qual a pizza que é coberta com tomate, mozarela e manjericão?"
+      "question_pt": "Qual a pizza que é coberta com tomate, mozarela e manjericão?",
+      "question_pt_pt": "Qual a pizza que é coberta com tomate, mozarela e manjericão?"
     },
     {
       "id": "dough",
@@ -334,7 +348,8 @@
           "label_da": "Gær",
           "label_hi": "यीस्ट",
           "label_ru": "Дрожжи",
-          "label_pt": "Levedura"
+          "label_pt": "Levedura",
+          "label_pt_pt": "Levedura"
         },
         {
           "id": "cheese",
@@ -353,7 +368,8 @@
           "label_da": "Ost",
           "label_hi": "पनीर",
           "label_ru": "Сыр",
-          "label_pt": "Queijo"
+          "label_pt": "Queijo",
+          "label_pt_pt": "Queijo"
         },
         {
           "id": "tomato",
@@ -372,14 +388,16 @@
           "label_da": "Tomat",
           "label_hi": "टमाटर",
           "label_ru": "Помидор",
-          "label_pt": "Tomate"
+          "label_pt": "Tomate",
+          "label_pt_pt": "Tomate"
         }
       ],
       "question_hi": "पिज़्ज़ा का आटा किस कारण से फूलता है?",
       "question_ru": "Что заставляет тесто для пиццы подниматься?",
-      "question_pt": "O que faz crescer a massa da pizza?"
+      "question_pt": "O que faz crescer a massa da pizza?",
+      "question_pt_pt": "O que faz crescer a massa da pizza?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

@@ -19,6 +19,7 @@
   "title_hi": "बाथटब",
   "title_ru": "Ванны",
   "title_pt": "Banheiras",
+  "title_pt_pt": "Banheiras",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बाथटब के बारे में जानने जा रहे हैं। बाथटब पानी में धोने के लिए एक बड़ा कंटेनर है। लोग नहाने, आराम करने और बच्चों और पालतू जानवरों को धोने के लिए बाथटब का उपयोग करते हैं।",
       "script_ru": "Сегодня мы познакомимся с ваннами. Ванна – это большая емкость для мытья в воде. Люди используют ванны, чтобы купаться, расслабляться и мыть детей и домашних животных.",
-      "script_pt": "Hoje vamos aprender sobre as banheiras. Uma banheira é um recipiente grande para lavar com água. As pessoas utilizam as banheiras para tomar banho, relaxar e lavar crianças e animais de estimação."
+      "script_pt": "Hoje vamos aprender sobre as banheiras. Uma banheira é um recipiente grande para lavar com água. As pessoas utilizam as banheiras para tomar banho, relaxar e lavar crianças e animais de estimação.",
+      "script_pt_pt": "Hoje vamos aprender sobre as banheiras. Uma banheira é um recipiente grande para lavar com água. As pessoas utilizam as banheiras para tomar banho, relaxar e lavar crianças e animais de estimação."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बाथटब में गर्म और ठंडे पानी के लिए एक नल होता है और नीचे एक नाली होती है। अतिप्रवाह छेद पानी को किनारे पर बहने से रोकता है। नहाने का समय समाप्त होने तक एक प्लग पानी को अंदर रखता है।",
       "script_ru": "Ванна имеет кран для горячей и холодной воды и слив внизу. Переливное отверстие предотвращает перетекание воды через край. Пробка удерживает воду до тех пор, пока время купания не закончится.",
-      "script_pt": "A banheira possui torneira para água quente e fria e ralo no fundo. O orifício de transbordo impede que a água escorra pela borda. Um tampão mantém a água no interior até ao final do banho."
+      "script_pt": "A banheira possui torneira para água quente e fria e ralo no fundo. O orifício de transbordo impede que a água escorra pela borda. Um tampão mantém a água no interior até ao final do banho.",
+      "script_pt_pt": "A banheira possui torneira para água quente e fria e ralo no fundo. O orifício de transbordo impede que a água escorra pela borda. Um tampão mantém a água no interior até ao final do banho."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "किसी वयस्क के पास होने के बिना कभी बाथटब में न उतरें। पहले अपनी कोहनी से पानी की जाँच करें और छोटे बच्चे को कभी भी, एक पल के लिए भी, बाथटब में अकेला न छोड़ें। फिसलन रोकने के लिए एक नॉन-स्लिप मैट मदद करता है।",
       "script_ru": "Никогда не садись в ванну без взрослого рядом. Сначала проверь воду локтем и никогда не оставляй маленького ребёнка одного в ванне, даже на мгновение. Нескользящий коврик помогает не поскользнуться.",
-      "script_pt": "Nunca entres na banheira sem um adulto por perto. Testa primeiro a água com o cotovelo e nunca deixes uma criança pequena sozinha na banheira, nem por um momento. Um tapete antiderrapante ajuda a evitar escorregões."
+      "script_pt": "Nunca entres na banheira sem um adulto por perto. Testa primeiro a água com o cotovelo e nunca deixes uma criança pequena sozinha na banheira, nem por um momento. Um tapete antiderrapante ajuda a evitar escorregões.",
+      "script_pt_pt": "Nunca entres na banheira sem um adulto por perto. Testa primeiro a água com o cotovelo e nunca deixes uma criança pequena sozinha na banheira, nem por um momento. Um tapete antiderrapante ajuda a evitar escorregões."
     },
     {
       "id": "history",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लोग हजारों वर्षों से स्नान करते आ रहे हैं। प्राचीन स्नानागार साझा सार्वजनिक स्थान थे। आधुनिक घरों में पाइप से गर्म पानी की व्यवस्था होती है, जिससे गर्म पानी से स्नान करना आसान और निजी हो जाता है।",
       "script_ru": "Люди купались на протяжении тысячелетий. Древние бани были общими общественными местами. В современных домах есть горячая вода, что делает принятие теплой ванны легким и приватным.",
-      "script_pt": "As pessoas tomam banho há milhares de anos. Os antigos banhos eram locais públicos partilhados. As casas modernas dispõem de água quente canalizada, tornando o banho quente fácil e privado."
+      "script_pt": "As pessoas tomam banho há milhares de anos. Os antigos banhos eram locais públicos partilhados. As casas modernas dispõem de água quente canalizada, tornando o banho quente fácil e privado.",
+      "script_pt_pt": "As pessoas tomam banho há milhares de anos. Os antigos banhos eram locais públicos partilhados. As casas modernas dispõem de água quente canalizada, tornando o banho quente fácil e privado."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "उपयोग के बाद बाथटब को साफ करें और सूखने दें। नल को कसकर बंद कर दें और केवल उतना ही पानी उपयोग करें जितनी आपको आवश्यकता हो। एक छोटा शॉवर और भी अधिक पानी बचा सकता है।",
       "script_ru": "Очистите ванну после использования и дайте ей высохнуть. Плотно закройте кран и используйте столько воды, сколько вам нужно. Короткий душ может сэкономить еще больше воды.",
-      "script_pt": "Limpe a banheira após a utilização e deixe secar. Feche bem a torneira e utilize apenas a quantidade de água necessária. Um banho curto pode poupar ainda mais água."
+      "script_pt": "Limpe a banheira após a utilização e deixe secar. Feche bem a torneira e utilize apenas a quantidade de água necessária. Um banho curto pode poupar ainda mais água.",
+      "script_pt_pt": "Limpe a banheira após a utilização e deixe secar. Feche bem a torneira e utilize apenas a quantidade de água necessária. Um banho curto pode poupar ainda mais água."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Vask og bad",
           "label_hi": "धोना और नहाना",
           "label_ru": "Мытье и купание",
-          "label_pt": "Lavar e tomar banho"
+          "label_pt": "Lavar e tomar banho",
+          "label_pt_pt": "Lavar e tomar banho"
         },
         {
           "id": "cooking",
@@ -195,7 +202,8 @@
           "label_da": "Madlavning",
           "label_hi": "खाना बनाना",
           "label_ru": "Кулинария",
-          "label_pt": "Cozinhar"
+          "label_pt": "Cozinhar",
+          "label_pt_pt": "Cozinhar"
         },
         {
           "id": "sleeping",
@@ -214,12 +222,14 @@
           "label_da": "Sovende",
           "label_hi": "सोना",
           "label_ru": "Спящий",
-          "label_pt": "Sonolento"
+          "label_pt": "Sonolento",
+          "label_pt_pt": "Sonolento"
         }
       ],
       "question_hi": "बाथटब का उपयोग किस लिए किया जाता है?",
       "question_ru": "Для чего нужна ванна?",
-      "question_pt": "Para que serve uma banheira?"
+      "question_pt": "Para que serve uma banheira?",
+      "question_pt_pt": "Para que serve uma banheira?"
     },
     {
       "id": "safe",
@@ -255,7 +265,8 @@
           "label_da": "En voksen",
           "label_hi": "एक वयस्क",
           "label_ru": "взрослый",
-          "label_pt": "Um adulto"
+          "label_pt": "Um adulto",
+          "label_pt_pt": "Um adulto"
         },
         {
           "id": "nobody",
@@ -274,7 +285,8 @@
           "label_da": "Ingen",
           "label_hi": "कोई नहीं",
           "label_ru": "Никто",
-          "label_pt": "Ninguém"
+          "label_pt": "Ninguém",
+          "label_pt_pt": "Ninguém"
         },
         {
           "id": "pet",
@@ -293,12 +305,14 @@
           "label_da": "Et kæledyr",
           "label_hi": "एक पालतू जानवर",
           "label_ru": "Домашнее животное",
-          "label_pt": "Um animal de estimação"
+          "label_pt": "Um animal de estimação",
+          "label_pt_pt": "Um animal de estimação"
         }
       ],
       "question_hi": "स्नान में छोटे बच्चे के साथ किसे रहना चाहिए?",
       "question_ru": "Кому стоит оставаться с маленьким ребенком в бане?",
-      "question_pt": "Quem deve ficar com uma criança pequena no banho?"
+      "question_pt": "Quem deve ficar com uma criança pequena no banho?",
+      "question_pt_pt": "Quem deve ficar com uma criança pequena no banho?"
     },
     {
       "id": "drain",
@@ -334,7 +348,8 @@
           "label_da": "Afløbet",
           "label_hi": "निकास नली",
           "label_ru": "Слив",
-          "label_pt": "O dreno"
+          "label_pt": "O dreno",
+          "label_pt_pt": "O dreno"
         },
         {
           "id": "faucet",
@@ -353,7 +368,8 @@
           "label_da": "Vandhanen",
           "label_hi": "नल",
           "label_ru": "Кран",
-          "label_pt": "A torneira"
+          "label_pt": "A torneira",
+          "label_pt_pt": "A torneira"
         },
         {
           "id": "plug",
@@ -372,14 +388,16 @@
           "label_da": "Stikket",
           "label_hi": "प्लग",
           "label_ru": "Вилка",
-          "label_pt": "O plugue"
+          "label_pt": "O plugue",
+          "label_pt_pt": "O plugue"
         }
       ],
       "question_hi": "बाथटब से पानी किससे बाहर निकलता है?",
       "question_ru": "Что позволяет сливать воду из ванны?",
-      "question_pt": "O que deixa a água sair da banheira?"
+      "question_pt": "O que deixa a água sair da banheira?",
+      "question_pt_pt": "O que deixa a água sair da banheira?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

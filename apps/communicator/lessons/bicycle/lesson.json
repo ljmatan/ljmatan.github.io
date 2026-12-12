@@ -19,6 +19,7 @@
   "title_hi": "साइकिलें",
   "title_ru": "Велосипеды",
   "title_pt": "Bicicletas",
+  "title_pt_pt": "Bicicletas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम साइकिल के बारे में जानने जा रहे हैं। साइकिल में दो पहिये, एक फ्रेम और पैडल होते हैं। लोग यात्रा करने, व्यायाम करने और मौज-मस्ती करने के लिए साइकिल चलाते हैं।",
       "script_ru": "Сегодня мы будем изучать велосипеды. Велосипед имеет два колеса, раму и педали. Люди ездят на велосипедах, чтобы путешествовать, заниматься спортом и развлекаться.",
-      "script_pt": "Hoje vamos aprender sobre as bicicletas. Uma bicicleta tem duas rodas, um quadro e pedais. As pessoas andam de bicicleta para viajar, fazer exercício e divertir-se."
+      "script_pt": "Hoje vamos aprender sobre as bicicletas. Uma bicicleta tem duas rodas, um quadro e pedais. As pessoas andam de bicicleta para viajar, fazer exercício e divertir-se.",
+      "script_pt_pt": "Hoje vamos aprender sobre as bicicletas. Uma bicicleta tem duas rodas, um quadro e pedais. As pessoas andam de bicicleta para viajar, fazer exercício e divertir-se."
     },
     {
       "id": "history",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "शुरुआती साइकिलें आज की बाइकों से बहुत अलग दिखती थीं। कुछ में एक बड़ा अगला पहिया और एक छोटा पिछला पहिया था। बाद में, दो बराबर पहियों और एक चेन वाली सुरक्षा साइकिल लोकप्रिय हो गई।",
       "script_ru": "Ранние велосипеды сильно отличались от сегодняшних. У некоторых было одно огромное переднее колесо и крошечное заднее. Позже стал популярен безопасный велосипед с двумя равными колесами и цепью.",
-      "script_pt": "As primeiras bicicletas pareciam muito diferentes das bicicletas de hoje. Alguns tinham uma roda dianteira enorme e uma roda traseira minúscula. Mais tarde, popularizou-se a bicicleta de segurança com duas rodas iguais e corrente."
+      "script_pt": "As primeiras bicicletas pareciam muito diferentes das bicicletas de hoje. Alguns tinham uma roda dianteira enorme e uma roda traseira minúscula. Mais tarde, popularizou-se a bicicleta de segurança com duas rodas iguais e corrente.",
+      "script_pt_pt": "As primeiras bicicletas pareciam muito diferentes das bicicletas de hoje. Alguns tinham uma roda dianteira enorme e uma roda traseira minúscula. Mais tarde, popularizou-se a bicicleta de segurança com duas rodas iguais e corrente."
     },
     {
       "id": "parts",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "जब आप पैडल दबाते हैं, तो एक चेन पिछले पहिये को घुमाती है। साइकिल की गति धीमी करने के लिए हैंड ब्रेक पहिए के रिम को दबाते हैं। हेलमेट सवार के सिर की रक्षा करता है, और रोशनी रात में दूसरों को बाइक देखने में मदद करती है। जब भी सवारी करें, हमेशा हेलमेट पहनें।",
       "script_ru": "Когда вы нажимаете на педали, цепь поворачивает заднее колесо. Ручные тормоза сжимают обода колес, замедляя велосипед. Шлем защищает голову гонщика, а фонари помогают другим видеть мотоцикл ночью. Всегда надевай шлем, когда едешь.",
-      "script_pt": "Quando pressiona os pedais, uma corrente faz girar a roda traseira. Os travões de mão apertam os aros das rodas para abrandar a bicicleta. Um capacete protege a cabeça do condutor e as luzes ajudam outras pessoas a ver a bicicleta à noite. Usa sempre um capacete quando andares."
+      "script_pt": "Quando pressiona os pedais, uma corrente faz girar a roda traseira. Os travões de mão apertam os aros das rodas para abrandar a bicicleta. Um capacete protege a cabeça do condutor e as luzes ajudam outras pessoas a ver a bicicleta à noite. Usa sempre um capacete quando andares.",
+      "script_pt_pt": "Quando pressiona os pedais, uma corrente faz girar a roda traseira. Os travões de mão apertam os aros das rodas para abrandar a bicicleta. Um capacete protege a cabeça do condutor e as luzes ajudam outras pessoas a ver a bicicleta à noite. Usa sempre um capacete quando andares."
     },
     {
       "id": "learn",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "साइकिल चलाना सीखने के लिए अभ्यास की आवश्यकता होती है। सबसे पहले, सवार प्रशिक्षण पहियों या बैलेंस बाइक का उपयोग करते हैं। धैर्य और एक सुरक्षित शांत जगह के साथ, अधिकांश लोग संतुलन बनाना और चलाना सीखते हैं।",
       "script_ru": "Обучение езде на велосипеде требует практики. Сначала гонщики используют тренировочные колеса или беговел. При наличии терпения и безопасного тихого места большинство людей учатся балансировать и управлять автомобилем.",
-      "script_pt": "Aprender a andar de bicicleta requer prática. No início, os ciclistas utilizam rodinhas ou uma bicicleta de equilíbrio. Com paciência e um lugar seguro e tranquilo, a maioria das pessoas aprende a equilibrar-se e a conduzir."
+      "script_pt": "Aprender a andar de bicicleta requer prática. No início, os ciclistas utilizam rodinhas ou uma bicicleta de equilíbrio. Com paciência e um lugar seguro e tranquilo, a maioria das pessoas aprende a equilibrar-se e a conduzir.",
+      "script_pt_pt": "Aprender a andar de bicicleta requer prática. No início, os ciclistas utilizam rodinhas ou uma bicicleta de equilíbrio. Com paciência e um lugar seguro e tranquilo, a maioria das pessoas aprende a equilibrar-se e a conduzir."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज साइकिलें घूमने-फिरने का एक स्वस्थ, कम लागत वाला तरीका है। वे कम जगह लेते हैं और उन्हें ईंधन की आवश्यकता नहीं होती है। कई शहर सुरक्षित बाइक लेन जोड़ रहे हैं ताकि अधिक लोग सवारी कर सकें।",
       "script_ru": "Сегодня велосипеды — это здоровый и недорогой способ передвижения. Они занимают мало места и не нуждаются в топливе. Во многих городах добавляют безопасные велосипедные дорожки, чтобы больше людей могли ездить.",
-      "script_pt": "Hoje as bicicletas são uma forma saudável e de baixo custo de se deslocar. Ocupam pouco espaço e não necessitam de combustível. Muitas cidades estão a adicionar ciclovias seguras para que mais pessoas possam pedalar."
+      "script_pt": "Hoje as bicicletas são uma forma saudável e de baixo custo de se deslocar. Ocupam pouco espaço e não necessitam de combustível. Muitas cidades estão a adicionar ciclovias seguras para que mais pessoas possam pedalar.",
+      "script_pt_pt": "Hoje as bicicletas são uma forma saudável e de baixo custo de se deslocar. Ocupam pouco espaço e não necessitam de combustível. Muitas cidades estão a adicionar ciclovias seguras para que mais pessoas possam pedalar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         },
         {
           "id": "three",
@@ -195,7 +202,8 @@
           "label_da": "Tre",
           "label_hi": "तीन",
           "label_ru": "Три",
-          "label_pt": "Três"
+          "label_pt": "Três",
+          "label_pt_pt": "Três"
         },
         {
           "id": "four",
@@ -214,12 +222,14 @@
           "label_da": "Fire",
           "label_hi": "चार",
           "label_ru": "Четыре",
-          "label_pt": "Quatro"
+          "label_pt": "Quatro",
+          "label_pt_pt": "Quatro"
         }
       ],
       "question_hi": "साइकिल में कितने पहिये होते हैं?",
       "question_ru": "Сколько колес у велосипеда?",
-      "question_pt": "Quantas rodas tem uma bicicleta?"
+      "question_pt": "Quantas rodas tem uma bicicleta?",
+      "question_pt_pt": "Quantas rodas tem uma bicicleta?"
     },
     {
       "id": "power",
@@ -255,7 +265,8 @@
           "label_da": "Pedalerne",
           "label_hi": "पैडल",
           "label_ru": "Педали",
-          "label_pt": "Os pedais"
+          "label_pt": "Os pedais",
+          "label_pt_pt": "Os pedais"
         },
         {
           "id": "horn",
@@ -274,7 +285,8 @@
           "label_da": "Hornet",
           "label_hi": "सींग",
           "label_ru": "Рог",
-          "label_pt": "A buzina"
+          "label_pt": "A buzina",
+          "label_pt_pt": "A buzina"
         },
         {
           "id": "seat",
@@ -293,12 +305,14 @@
           "label_da": "Sædet",
           "label_hi": "सीट",
           "label_ru": "Сиденье",
-          "label_pt": "O assento"
+          "label_pt": "O assento",
+          "label_pt_pt": "O assento"
         }
       ],
       "question_hi": "साइकिल चलाने के लिए आप किस चीज़ पर जोर देते हैं?",
       "question_ru": "Что вы подталкиваете, чтобы заставить велосипед двигаться?",
-      "question_pt": "O que pressiona para fazer mover uma bicicleta?"
+      "question_pt": "O que pressiona para fazer mover uma bicicleta?",
+      "question_pt_pt": "O que pressiona para fazer mover uma bicicleta?"
     },
     {
       "id": "safety",
@@ -334,7 +348,8 @@
           "label_da": "En hjelm",
           "label_hi": "हेलमेट",
           "label_ru": "Шлем",
-          "label_pt": "Um capacete"
+          "label_pt": "Um capacete",
+          "label_pt_pt": "Um capacete"
         },
         {
           "id": "gloves",
@@ -353,7 +368,8 @@
           "label_da": "Handsker",
           "label_hi": "दस्ताने",
           "label_ru": "Перчатки",
-          "label_pt": "Luvas"
+          "label_pt": "Luvas",
+          "label_pt_pt": "Luvas"
         },
         {
           "id": "bell",
@@ -372,14 +388,16 @@
           "label_da": "En klokke",
           "label_hi": "एक घंटी",
           "label_ru": "Звонок",
-          "label_pt": "Uma campainha"
+          "label_pt": "Uma campainha",
+          "label_pt_pt": "Uma campainha"
         }
       ],
       "question_hi": "सवार के सिर की सुरक्षा किससे होती है?",
       "question_ru": "Что защищает голову гонщика?",
-      "question_pt": "O que protege a cabeça de um piloto?"
+      "question_pt": "O que protege a cabeça de um piloto?",
+      "question_pt_pt": "O que protege a cabeça de um piloto?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

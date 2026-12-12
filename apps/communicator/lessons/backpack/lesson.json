@@ -19,6 +19,7 @@
   "title_hi": "बैग",
   "title_ru": "Рюкзаки",
   "title_pt": "Mochilas",
+  "title_pt_pt": "Mochilas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बैकपैक के बारे में जानने जा रहे हैं। बैकपैक दो पट्टियों वाला एक बैग है जिसे आप अपनी पीठ पर पहनते हैं। छात्र इनका उपयोग स्कूल में किताबें, पेंसिल और दोपहर का भोजन ले जाने के लिए करते हैं।",
       "script_ru": "Сегодня мы познакомимся с рюкзаками. Рюкзак – это сумка с двумя ремнями, которую можно носить на спине. Учащиеся используют их, чтобы носить в школу книги, карандаши и обед.",
-      "script_pt": "Hoje vamos aprender sobre mochilas. Uma mochila é uma bolsa com duas alças que se usa nas costas. Os alunos utilizam-nos para levar livros, lápis e lanche para a escola."
+      "script_pt": "Hoje vamos aprender sobre mochilas. Uma mochila é uma bolsa com duas alças que se usa nas costas. Os alunos utilizam-nos para levar livros, lápis e lanche para a escola.",
+      "script_pt_pt": "Hoje vamos aprender sobre mochilas. Uma mochila é uma bolsa com duas alças que se usa nas costas. Os alunos utilizam-nos para levar livros, lápis e lanche para a escola."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बैकपैक में एक मुख्य कम्पार्टमेंट और अक्सर कई छोटी जेबें होती हैं। चौड़ी, गद्देदार पट्टियाँ पतली पट्टियों की तुलना में अधिक आरामदायक होती हैं। ज़िपर हर चीज़ को सुरक्षित रूप से अंदर रखते हैं।",
       "script_ru": "Рюкзак имеет основное отделение и часто несколько карманов поменьше. Широкие мягкие лямки удобнее тонких. Молнии надежно сохранят все внутри.",
-      "script_pt": "Uma mochila tem um compartimento principal e, muitas vezes, vários bolsos mais pequenos. As alças largas e acolchoadas são mais confortáveis ​​do que as finas. Os fechos mantêm tudo seguro no interior."
+      "script_pt": "Uma mochila tem um compartimento principal e, muitas vezes, vários bolsos mais pequenos. As alças largas e acolchoadas são mais confortáveis ​​do que as finas. Os fechos mantêm tudo seguro no interior.",
+      "script_pt_pt": "Uma mochila tem um compartimento principal e, muitas vezes, vários bolsos mais pequenos. As alças largas e acolchoadas são mais confortáveis ​​do que as finas. Os fechos mantêm tudo seguro no interior."
     },
     {
       "id": "pack",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "अपनी पीठ के सबसे करीब सबसे बड़ी किताबें पैक करें। दोनों पट्टियों का उपयोग करें ताकि वजन संतुलित रहे। केवल वही ले जाएं जो आपको चाहिए, क्योंकि भारी बैग आपके कंधों को चोट पहुंचा सकता है।",
       "script_ru": "Упакуйте самые большие книги поближе к спине. Используйте оба ремня, чтобы вес был сбалансирован. Носите с собой только то, что вам нужно, потому что тяжелая сумка может повредить плечи.",
-      "script_pt": "Leve os livros maiores para mais perto das suas costas. Utilize as duas pegas para que o peso fique equilibrado. Leve apenas o que for necessário, pois uma mala pesada pode magoar os ombros."
+      "script_pt": "Leve os livros maiores para mais perto das suas costas. Utilize as duas pegas para que o peso fique equilibrado. Leve apenas o que for necessário, pois uma mala pesada pode magoar os ombros.",
+      "script_pt_pt": "Leve os livros maiores para mais perto das suas costas. Utilize as duas pegas para que o peso fique equilibrado. Leve apenas o que for necessário, pois uma mala pesada pode magoar os ombros."
     },
     {
       "id": "school",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "स्कूल में, बैकपैक का आमतौर पर एक विशेष स्थान होता है। अपने बैग को साफ-सुथरा रखने से चीज़ें ढूंढना आसान हो जाता है। हर शाम अपना बैग जांचें ताकि घर पर कुछ भी महत्वपूर्ण न रह जाए।",
       "script_ru": "В школе рюкзакам обычно отводится особое место. Поддержание порядка в сумке облегчает поиск вещей. Проверяйте свою сумку каждый вечер, чтобы дома не осталось ничего важного.",
-      "script_pt": "Na escola, as mochilas têm, muitas vezes, um lugar especial. Manter a sua mala arrumada torna mais fácil encontrar as coisas. Verifique a sua mala todas as noites para que nada de importante fique em casa."
+      "script_pt": "Na escola, as mochilas têm, muitas vezes, um lugar especial. Manter a sua mala arrumada torna mais fácil encontrar as coisas. Verifique a sua mala todas as noites para que nada de importante fique em casa.",
+      "script_pt_pt": "Na escola, as mochilas têm, muitas vezes, um lugar especial. Manter a sua mala arrumada torna mais fácil encontrar as coisas. Verifique a sua mala todas as noites para que nada de importante fique em casa."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "देखभाल करने पर बैकपैक लंबे समय तक टिकते हैं। गंदगी, खाली टुकड़ों को पोंछ लें और गीले बैग को पूरी तरह सूखने दें। यदि कोई पट्टा टूट जाता है, तो किसी वयस्क से उसे ठीक करने में मदद करने के लिए कहें।",
       "script_ru": "Рюкзаки прослужат дольше, если о них позаботятся. Вытрите грязь, высыпьте крошки и дайте мокрому мешку полностью высохнуть. Если ремень порвется, попросите взрослого помочь его починить.",
-      "script_pt": "As mochilas duram mais tempo quando são cuidadas. Limpe a sujidade, esvazie as migalhas e deixe um saco húmido secar completamente. Se uma tira se partir, peça ajuda a um adulto para a reparar."
+      "script_pt": "As mochilas duram mais tempo quando são cuidadas. Limpe a sujidade, esvazie as migalhas e deixe um saco húmido secar completamente. Se uma tira se partir, peça ajuda a um adulto para a reparar.",
+      "script_pt_pt": "As mochilas duram mais tempo quando são cuidadas. Limpe a sujidade, esvazie as migalhas e deixe um saco húmido secar completamente. Se uma tira se partir, peça ajuda a um adulto para a reparar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Din ryg",
           "label_hi": "आपके पीछे",
           "label_ru": "Ваша спина",
-          "label_pt": "As suas costas"
+          "label_pt": "As suas costas",
+          "label_pt_pt": "As suas costas"
         },
         {
           "id": "head",
@@ -195,7 +202,8 @@
           "label_da": "Dit hoved",
           "label_hi": "अपने सिर",
           "label_ru": "Твоя голова",
-          "label_pt": "A sua cabeça"
+          "label_pt": "A sua cabeça",
+          "label_pt_pt": "A sua cabeça"
         },
         {
           "id": "foot",
@@ -214,12 +222,14 @@
           "label_da": "Din fod",
           "label_hi": "आपका पैर",
           "label_ru": "Ваша нога",
-          "label_pt": "O seu pé"
+          "label_pt": "O seu pé",
+          "label_pt_pt": "O seu pé"
         }
       ],
       "question_hi": "बैकपैक किस पर पहना जाता है?",
       "question_ru": "С чем носить рюкзак?",
-      "question_pt": "Em que se usa uma mochila?"
+      "question_pt": "Em que se usa uma mochila?",
+      "question_pt_pt": "Em que se usa uma mochila?"
     },
     {
       "id": "straps",
@@ -255,7 +265,8 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         },
         {
           "id": "one",
@@ -274,7 +285,8 @@
           "label_da": "En",
           "label_hi": "एक",
           "label_ru": "Один",
-          "label_pt": "Um"
+          "label_pt": "Um",
+          "label_pt_pt": "Um"
         },
         {
           "id": "five",
@@ -293,12 +305,14 @@
           "label_da": "Fem",
           "label_hi": "पाँच",
           "label_ru": "Пять",
-          "label_pt": "Cinco"
+          "label_pt": "Cinco",
+          "label_pt_pt": "Cinco"
         }
       ],
       "question_hi": "एक बैकपैक में आमतौर पर कितनी पट्टियाँ होती हैं?",
       "question_ru": "Сколько лямок обычно имеет рюкзак?",
-      "question_pt": "Quantas alças tem normalmente uma mochila?"
+      "question_pt": "Quantas alças tem normalmente uma mochila?",
+      "question_pt_pt": "Quantas alças tem normalmente uma mochila?"
     },
     {
       "id": "heavy",
@@ -334,7 +348,8 @@
           "label_da": "Brug både stropper og paklys",
           "label_hi": "दोनों पट्टियों और पैक लाइट का उपयोग करें",
           "label_ru": "Используйте оба ремня и легкий рюкзак.",
-          "label_pt": "Use as duas alças e leve a mochila"
+          "label_pt": "Use as duas alças e leve a mochila",
+          "label_pt_pt": "Use as duas alças e leve a mochila"
         },
         {
           "id": "one",
@@ -353,7 +368,8 @@
           "label_da": "Brug en rem",
           "label_hi": "एक पट्टा का प्रयोग करें",
           "label_ru": "Используйте один ремешок",
-          "label_pt": "Use uma pega"
+          "label_pt": "Use uma pega",
+          "label_pt_pt": "Use uma pega"
         },
         {
           "id": "run",
@@ -372,14 +388,16 @@
           "label_da": "Fyld den med sten",
           "label_hi": "इसे चट्टानों से भर दो",
           "label_ru": "Заполните его камнями",
-          "label_pt": "Encha-o com pedras"
+          "label_pt": "Encha-o com pedras",
+          "label_pt_pt": "Encha-o com pedras"
         }
       ],
       "question_hi": "आप बैकपैक को आरामदायक कैसे रख सकते हैं?",
       "question_ru": "Как сделать рюкзак удобным?",
-      "question_pt": "Como pode manter uma mochila confortável?"
+      "question_pt": "Como pode manter uma mochila confortável?",
+      "question_pt_pt": "Como pode manter uma mochila confortável?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

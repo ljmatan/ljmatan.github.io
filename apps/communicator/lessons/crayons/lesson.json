@@ -19,6 +19,7 @@
   "title_hi": "क्रेयॉन",
   "title_ru": "Мелки",
   "title_pt": "Giz de cera",
+  "title_pt_pt": "Giz de cera",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम क्रेयॉन के बारे में जानने जा रहे हैं। क्रेयॉन रंगीन मोम की एक छोटी छड़ी है जिसका उपयोग ड्राइंग के लिए किया जाता है। क्रेयॉन को पकड़ना आसान होता है और ये कई चमकीले रंगों में आते हैं।",
       "script_ru": "Сегодня мы будем изучать цветные карандаши. Мелок — это небольшая палочка цветного воска, используемая для рисования. Мелки легко держать в руках, они представлены в различных ярких цветах.",
-      "script_pt": "Hoje vamos aprender sobre os lápis de cera. Um lápis de cera é um pequeno pau de cera colorida utilizado para desenhar. Os lápis de cor são fáceis de segurar e vêm em muitas cores brilhantes."
+      "script_pt": "Hoje vamos aprender sobre os lápis de cera. Um lápis de cera é um pequeno pau de cera colorida utilizado para desenhar. Os lápis de cor são fáceis de segurar e vêm em muitas cores brilhantes.",
+      "script_pt_pt": "Hoje vamos aprender sobre os lápis de cera. Um lápis de cera é um pequeno pau de cera colorida utilizado para desenhar. Os lápis de cor são fáceis de segurar e vêm em muitas cores brilhantes."
     },
     {
       "id": "wax",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "क्रेयॉन रंग के साथ मिश्रित मोम से बनाये जाते हैं। जैसे ही आप चित्र बनाते हैं मोम कागज पर रगड़ता है। नरम क्रेयॉन बोल्ड रेखाएँ बनाते हैं, जबकि सख्त क्रेयॉन विवरण के लिए अच्छे होते हैं।",
       "script_ru": "Мелки изготавливаются из воска, смешанного с краской. Воск стирается с бумаги, пока вы рисуете. Мягкие мелки создают жирные линии, а более твердые — для деталей.",
-      "script_pt": "Os lápis de cera são feitos de cera misturada com cores. A cera passa para o papel à medida que desenha. O lápis de cera macio cria linhas ousadas, enquanto os mais duros são bons para os detalhes."
+      "script_pt": "Os lápis de cera são feitos de cera misturada com cores. A cera passa para o papel à medida que desenha. O lápis de cera macio cria linhas ousadas, enquanto os mais duros são bons para os detalhes.",
+      "script_pt_pt": "Os lápis de cera são feitos de cera misturada com cores. A cera passa para o papel à medida que desenha. O lápis de cera macio cria linhas ousadas, enquanto os mais duros são bons para os detalhes."
     },
     {
       "id": "draw",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "आप रूपरेखा, छायांकन और रंग भरने के लिए क्रेयॉन का उपयोग कर सकते हैं। हल्के से दबाने पर रंग हल्के पड़ जाते हैं और अधिक जोर से दबाने पर गहरे रंग के हो जाते हैं। दो रंगों की परतें बनाकर उन्हें मिलाने का प्रयास करें।",
       "script_ru": "Вы можете использовать мелки для контуров, штриховки и раскрашивания. Легкое нажатие делает цвета бледными, а более сильное нажатие делает их темнее. Попробуйте смешать два цвета, наложив их слоями.",
-      "script_pt": "Pode usar lápis de cera para contornos, sombreado e coloração. Pressionar levemente torna as cores pálidas e pressionar com mais força torna-as mais escuras. Experimente misturar duas cores em camadas."
+      "script_pt": "Pode usar lápis de cera para contornos, sombreado e coloração. Pressionar levemente torna as cores pálidas e pressionar com mais força torna-as mais escuras. Experimente misturar duas cores em camadas.",
+      "script_pt_pt": "Pode usar lápis de cera para contornos, sombreado e coloração. Pressionar levemente torna as cores pálidas e pressionar com mais força torna-as mais escuras. Experimente misturar duas cores em camadas."
     },
     {
       "id": "care",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "क्रेयॉन को उनके डिब्बे में रखें ताकि वे लुढ़कें नहीं। इन्हें धूप में छोड़ने से बचें, क्योंकि ये पिघल सकते हैं। टूटे हुए क्रेयॉन का अभी भी उपयोग किया जा सकता है, या आप इसे छीलकर किनारे से खींच सकते हैं। क्रेयॉन चित्र बनाने के लिए हैं, खाने के लिए नहीं। इन्हें कभी मुँह में न डालें।",
       "script_ru": "Храните мелки в коробке, чтобы они не укатились. Не оставляйте их на солнце, потому что они могут расплавиться. Сломанный мелок все еще можно использовать, а можно очистить и нарисовать боковой стороной. Цветные мелки нужны для рисования, а не для еды. Никогда не бери их в рот.",
-      "script_pt": "Mantenha os lápis de cor na caixa para que não rolem. Evite deixá-los ao sol, pois podem derreter. Pode ainda ser utilizado um lápis de cera partido ou pode descascá-lo e desenhar com a lateral. Os lápis de cera são para desenhar, não para comer. Nunca os ponhas na boca."
+      "script_pt": "Mantenha os lápis de cor na caixa para que não rolem. Evite deixá-los ao sol, pois podem derreter. Pode ainda ser utilizado um lápis de cera partido ou pode descascá-lo e desenhar com a lateral. Os lápis de cera são para desenhar, não para comer. Nunca os ponhas na boca.",
+      "script_pt_pt": "Mantenha os lápis de cor na caixa para que não rolem. Evite deixá-los ao sol, pois podem derreter. Pode ainda ser utilizado um lápis de cera partido ou pode descascá-lo e desenhar com a lateral. Os lápis de cera são para desenhar, não para comer. Nunca os ponhas na boca."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज क्रेयॉन का उपयोग कक्षाओं, कला स्टूडियो और घरों में किया जाता है। वे रचनात्मक होने का एक सुरक्षित और सरल तरीका हैं। किसी मित्र के साथ रंग साझा करने से चित्र बनाना और भी मज़ेदार हो जाता है।",
       "script_ru": "Сегодня мелки используются в классах, художественных студиях и дома. Это безопасный и простой способ проявить творческий подход. Если вы поделитесь цветами с другом, рисование станет еще увлекательнее.",
-      "script_pt": "Hoje, os lápis de cor são utilizados em salas de aula, estúdios de arte e casas. São uma forma simples e segura de ser criativo. Partilhar cores com um amigo torna o desenho ainda mais divertido."
+      "script_pt": "Hoje, os lápis de cor são utilizados em salas de aula, estúdios de arte e casas. São uma forma simples e segura de ser criativo. Partilhar cores com um amigo torna o desenho ainda mais divertido.",
+      "script_pt_pt": "Hoje, os lápis de cor são utilizados em salas de aula, estúdios de arte e casas. São uma forma simples e segura de ser criativo. Partilhar cores com um amigo torna o desenho ainda mais divertido."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Voks og farve",
           "label_hi": "मोम और रंग",
           "label_ru": "Воск и цвет",
-          "label_pt": "Cera e cor"
+          "label_pt": "Cera e cor",
+          "label_pt_pt": "Cera e cor"
         },
         {
           "id": "metal",
@@ -195,7 +202,8 @@
           "label_da": "Metal",
           "label_hi": "धातु",
           "label_ru": "Металл",
-          "label_pt": "Metal"
+          "label_pt": "Metal",
+          "label_pt_pt": "Metal"
         },
         {
           "id": "glass",
@@ -214,12 +222,14 @@
           "label_da": "Glas",
           "label_hi": "काँच",
           "label_ru": "Стекло",
-          "label_pt": "Copo"
+          "label_pt": "Copo",
+          "label_pt_pt": "Copo"
         }
       ],
       "question_hi": "क्रेयॉन किससे बने होते हैं?",
       "question_ru": "Из чего сделаны мелки?",
-      "question_pt": "De que são feitos os lápis de cera?"
+      "question_pt": "De que são feitos os lápis de cera?",
+      "question_pt_pt": "De que são feitos os lápis de cera?"
     },
     {
       "id": "use",
@@ -255,7 +265,8 @@
           "label_da": "Tegning og farvelægning",
           "label_hi": "ड्राइंग और रंग भरना",
           "label_ru": "Рисование и раскраска",
-          "label_pt": "Desenhar e colorir"
+          "label_pt": "Desenhar e colorir",
+          "label_pt_pt": "Desenhar e colorir"
         },
         {
           "id": "eat",
@@ -274,7 +285,8 @@
           "label_da": "At spise",
           "label_hi": "खाना",
           "label_ru": "Еда",
-          "label_pt": "Comer"
+          "label_pt": "Comer",
+          "label_pt_pt": "Comer"
         },
         {
           "id": "wash",
@@ -293,12 +305,14 @@
           "label_da": "Vask tøj",
           "label_hi": "धोने के कपड़े",
           "label_ru": "Стирка одежды",
-          "label_pt": "Lavando roupas"
+          "label_pt": "Lavando roupas",
+          "label_pt_pt": "Lavando roupas"
         }
       ],
       "question_hi": "आप क्रेयॉन का उपयोग किस लिए करते हैं?",
       "question_ru": "Для чего вы используете цветные карандаши?",
-      "question_pt": "Para que usa os lápis de cera?"
+      "question_pt": "Para que usa os lápis de cera?",
+      "question_pt_pt": "Para que usa os lápis de cera?"
     },
     {
       "id": "care",
@@ -334,7 +348,8 @@
           "label_da": "I en kasse, væk fra varme",
           "label_hi": "एक डिब्बे में, गर्मी से दूर",
           "label_ru": "В коробке, вдали от тепла",
-          "label_pt": "Numa caixa, longe do calor"
+          "label_pt": "Numa caixa, longe do calor",
+          "label_pt_pt": "Numa caixa, longe do calor"
         },
         {
           "id": "sun",
@@ -353,7 +368,8 @@
           "label_da": "I direkte sollys",
           "label_hi": "सीधी धूप में",
           "label_ru": "Под прямыми солнечными лучами",
-          "label_pt": "Sob luz solar direta"
+          "label_pt": "Sob luz solar direta",
+          "label_pt_pt": "Sob luz solar direta"
         },
         {
           "id": "water",
@@ -372,14 +388,16 @@
           "label_da": "I vand",
           "label_hi": "पानी में",
           "label_ru": "В воде",
-          "label_pt": "Na água"
+          "label_pt": "Na água",
+          "label_pt_pt": "Na água"
         }
       ],
       "question_hi": "क्रेयॉन को कहाँ संग्रहित किया जाना चाहिए?",
       "question_ru": "Где следует хранить мелки?",
-      "question_pt": "Onde devem ser armazenados os lápis de cor?"
+      "question_pt": "Onde devem ser armazenados os lápis de cor?",
+      "question_pt_pt": "Onde devem ser armazenados os lápis de cor?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

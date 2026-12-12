@@ -19,6 +19,7 @@
   "title_hi": "खाना बनाना",
   "title_ru": "Кулинария",
   "title_pt": "Cozinhar",
+  "title_pt_pt": "Cozinhar",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम खाना पकाने के बारे में सीखने जा रहे हैं। खाना पकाने का अर्थ अक्सर भोजन को गर्म करके तैयार करना है। लोग भोजन को स्वादिष्ट, खाने के लिए सुरक्षित और साझा करने के लिए तैयार बनाने के लिए पकाते हैं।",
       "script_ru": "Сегодня мы будем учиться готовить. Кулинария – это приготовление пищи, часто путем ее нагревания. Люди готовят, чтобы еда была вкусной, безопасной для употребления и готовой к употреблению.",
-      "script_pt": "Hoje vamos aprender sobre culinária. Cozinhar é preparar alimentos, muitas vezes aquecendo-os. As pessoas cozinham para tornar a comida saborosa, segura para comer e pronta para partilhar."
+      "script_pt": "Hoje vamos aprender sobre culinária. Cozinhar é preparar alimentos, muitas vezes aquecendo-os. As pessoas cozinham para tornar a comida saborosa, segura para comer e pronta para partilhar.",
+      "script_pt_pt": "Hoje vamos aprender sobre culinária. Cozinhar é preparar alimentos, muitas vezes aquecendo-os. As pessoas cozinham para tornar a comida saborosa, segura para comer e pronta para partilhar."
     },
     {
       "id": "safety",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "सुरक्षित रूप से खाना पकाना साफ हाथों और साफ उपकरणों से शुरू होता है। स्टोव, ओवन या तेज़ चाकू का उपयोग करने से पहले हमेशा किसी वयस्क से पूछें। गर्म तवे और उबलता पानी जल सकता है, इसलिए सुरक्षित दूरी बनाए रखें।",
       "script_ru": "Безопасное приготовление пищи начинается с чистых рук и чистых инструментов. Всегда спрашивайте взрослых, прежде чем пользоваться плитой, духовкой или острым ножом. Горячие кастрюли и кипящая вода могут обжечься, поэтому держитесь на безопасном расстоянии.",
-      "script_pt": "Cozinhar em segurança começa com mãos limpas e ferramentas limpas. Pergunte sempre a um adulto antes de utilizar o fogão, o forno ou a faca afiada. Panelas quentes e água a ferver podem queimar, por isso mantenha uma distância segura."
+      "script_pt": "Cozinhar em segurança começa com mãos limpas e ferramentas limpas. Pergunte sempre a um adulto antes de utilizar o fogão, o forno ou a faca afiada. Panelas quentes e água a ferver podem queimar, por isso mantenha uma distância segura.",
+      "script_pt_pt": "Cozinhar em segurança começa com mãos limpas e ferramentas limpas. Pergunte sempre a um adulto antes de utilizar o fogão, o forno ou a faca afiada. Panelas quentes e água a ferver podem queimar, por isso mantenha uma distância segura."
     },
     {
       "id": "measure",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "व्यंजन हमें बताते हैं कि कौन सी सामग्री का उपयोग करना है और कितना जोड़ना है। मापने वाले कप और चम्मच भोजन को सही बनाने में मदद करते हैं। मिश्रण करना, हिलाना और सावधानी से चखना ये सभी खाना पकाने का हिस्सा हैं।",
       "script_ru": "Рецепты сообщают нам, какие ингредиенты использовать и сколько их добавлять. Мерные чашки и ложки помогают пище получаться правильно. Тщательное перемешивание, взбивание и дегустация — все это часть приготовления пищи.",
-      "script_pt": "As receitas dizem-nos quais os ingredientes a usar e quanto adicionar. Os copos e as colheres de medida ajudam a comida a ficar bem. Misturar, mexer e provar cuidadosamente fazem parte da cozedura."
+      "script_pt": "As receitas dizem-nos quais os ingredientes a usar e quanto adicionar. Os copos e as colheres de medida ajudam a comida a ficar bem. Misturar, mexer e provar cuidadosamente fazem parte da cozedura.",
+      "script_pt_pt": "As receitas dizem-nos quais os ingredientes a usar e quanto adicionar. Os copos e as colheres de medida ajudam a comida a ficar bem. Misturar, mexer e provar cuidadosamente fazem parte da cozedura."
     },
     {
       "id": "methods",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "खाना पकाने के कई तरीके हैं। उबालने में गर्म पानी का उपयोग होता है, बेकिंग में सूखे ओवन की गर्मी का उपयोग होता है, तलने में गर्म तेल का उपयोग होता है, और भाप में पकाने के लिए गर्म भाप का उपयोग होता है। प्रत्येक विधि भोजन को एक अलग बनावट और स्वाद देती है।",
       "script_ru": "Есть много способов приготовления еды. Для варки используется горячая вода, для выпечки используется сухой жар, для жарки используется горячее масло, а для приготовления на пару используется горячий пар. Каждый метод придает пище разную текстуру и вкус.",
-      "script_pt": "Existem muitas formas de cozinhar alimentos. A fervura utiliza água quente, a cozedura utiliza calor seco do forno, a fritura utiliza óleo quente e a cozedura a vapor utiliza vapor quente. Cada método confere aos alimentos uma textura e um sabor diferentes."
+      "script_pt": "Existem muitas formas de cozinhar alimentos. A fervura utiliza água quente, a cozedura utiliza calor seco do forno, a fritura utiliza óleo quente e a cozedura a vapor utiliza vapor quente. Cada método confere aos alimentos uma textura e um sabor diferentes.",
+      "script_pt_pt": "Existem muitas formas de cozinhar alimentos. A fervura utiliza água quente, a cozedura utiliza calor seco do forno, a fritura utiliza óleo quente e a cozedura a vapor utiliza vapor quente. Cada método confere aos alimentos uma textura e um sabor diferentes."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लोग दुनिया भर की रेसिपी बनाते हैं। एक साथ खाना बनाना मज़ेदार हो सकता है, और बचे हुए खाने का उपयोग करने से बर्बादी कम हो जाती है। सावधानी से बनाया गया सादा भोजन एक परिवार को करीब ला सकता है।",
       "script_ru": "Сегодня люди готовят рецепты со всего мира. Готовить вместе может быть весело, а использование остатков сокращает количество отходов. Простая еда, приготовленная с осторожностью, может сблизить семью.",
-      "script_pt": "Hoje as pessoas cozinham receitas de todo o mundo. Cozinhar juntos pode ser divertido e usar as sobras reduz o desperdício. Uma refeição simples feita com carinho pode aproximar uma família."
+      "script_pt": "Hoje as pessoas cozinham receitas de todo o mundo. Cozinhar juntos pode ser divertido e usar as sobras reduz o desperdício. Uma refeição simples feita com carinho pode aproximar uma família.",
+      "script_pt_pt": "Hoje as pessoas cozinham receitas de todo o mundo. Cozinhar juntos pode ser divertido e usar as sobras reduz o desperdício. Uma refeição simples feita com carinho pode aproximar uma família."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Vask hænder",
           "label_hi": "अपने हाथ धोएं",
           "label_ru": "Мойте руки",
-          "label_pt": "Lave as mãos"
+          "label_pt": "Lave as mãos",
+          "label_pt_pt": "Lave as mãos"
         },
         {
           "id": "run",
@@ -195,7 +202,8 @@
           "label_da": "Løb udenfor",
           "label_hi": "बाहर भागो",
           "label_ru": "Выбежать на улицу",
-          "label_pt": "Corra para fora"
+          "label_pt": "Corra para fora",
+          "label_pt_pt": "Corra para fora"
         },
         {
           "id": "sleep",
@@ -214,12 +222,14 @@
           "label_da": "Tag en lur",
           "label_hi": "एक झपकी ले लें",
           "label_ru": "Вздремнуть",
-          "label_pt": "Tire uma sesta"
+          "label_pt": "Tire uma sesta",
+          "label_pt_pt": "Tire uma sesta"
         }
       ],
       "question_hi": "खाना पकाने से पहले आपको क्या करना चाहिए?",
       "question_ru": "Что нужно сделать перед приготовлением?",
-      "question_pt": "O que deve fazer antes de cozinhar?"
+      "question_pt": "O que deve fazer antes de cozinhar?",
+      "question_pt_pt": "O que deve fazer antes de cozinhar?"
     },
     {
       "id": "method",
@@ -255,7 +265,8 @@
           "label_da": "Bagning",
           "label_hi": "पकाना",
           "label_ru": "Выпечка",
-          "label_pt": "Cozimento"
+          "label_pt": "Cozimento",
+          "label_pt_pt": "Cozimento"
         },
         {
           "id": "boil",
@@ -274,7 +285,8 @@
           "label_da": "Kogende",
           "label_hi": "उबलना",
           "label_ru": "Кипение",
-          "label_pt": "Ebulição"
+          "label_pt": "Ebulição",
+          "label_pt_pt": "Ebulição"
         },
         {
           "id": "steam",
@@ -293,12 +305,14 @@
           "label_da": "Dampende",
           "label_hi": "भाप",
           "label_ru": "Пропаривание",
-          "label_pt": "Cozinhando"
+          "label_pt": "Cozinhando",
+          "label_pt_pt": "Cozinhando"
         }
       ],
       "question_hi": "ओवन का उपयोग किस विधि में किया जाता है?",
       "question_ru": "В каком методе используется духовка?",
-      "question_pt": "Qual o método que utiliza um forno?"
+      "question_pt": "Qual o método que utiliza um forno?",
+      "question_pt_pt": "Qual o método que utiliza um forno?"
     },
     {
       "id": "adult",
@@ -334,7 +348,8 @@
           "label_da": "En voksen",
           "label_hi": "एक वयस्क",
           "label_ru": "взрослый",
-          "label_pt": "Um adulto"
+          "label_pt": "Um adulto",
+          "label_pt_pt": "Um adulto"
         },
         {
           "id": "nobody",
@@ -353,7 +368,8 @@
           "label_da": "Ingen",
           "label_hi": "कोई नहीं",
           "label_ru": "Никто",
-          "label_pt": "Ninguém"
+          "label_pt": "Ninguém",
+          "label_pt_pt": "Ninguém"
         },
         {
           "id": "pet",
@@ -372,14 +388,16 @@
           "label_da": "Et kæledyr",
           "label_hi": "एक पालतू जानवर",
           "label_ru": "Домашнее животное",
-          "label_pt": "Um animal de estimação"
+          "label_pt": "Um animal de estimação",
+          "label_pt_pt": "Um animal de estimação"
         }
       ],
       "question_hi": "गर्म स्टोव और चाकू के लिए किसकी मदद करनी चाहिए?",
       "question_ru": "Кому следует помогать горячими плитами и ножами?",
-      "question_pt": "Quem deve ajudar com fogões e facas quentes?"
+      "question_pt": "Quem deve ajudar com fogões e facas quentes?",
+      "question_pt_pt": "Quem deve ajudar com fogões e facas quentes?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

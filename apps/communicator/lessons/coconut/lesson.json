@@ -19,6 +19,7 @@
   "title_hi": "नारियल",
   "title_ru": "Кокосы",
   "title_pt": "Cocos",
+  "title_pt_pt": "Cocos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नारियल के बारे में जानने जा रहे हैं। नारियल कठोर भूरे रंग के छिलके वाले बड़े उष्णकटिबंधीय फल हैं। उनके अंदर मीठा पानी और नरम सफेद मांस होता है, और वे ताड़ के पेड़ों पर ऊंचे होते हैं।",
       "script_ru": "Сегодня мы познакомимся с кокосами. Кокосы — крупные тропические фрукты с твердой коричневой скорлупой. Внутри они содержат сладкую воду и мягкую белую мякоть и растут высоко на пальмах.",
-      "script_pt": "Hoje vamos aprender sobre os cocos. Os cocos são grandes frutos tropicais com casca dura e castanha. No seu interior, contêm água doce e polpa branca e macia, e crescem no cimo das palmeiras."
+      "script_pt": "Hoje vamos aprender sobre os cocos. Os cocos são grandes frutos tropicais com casca dura e castanha. No seu interior, contêm água doce e polpa branca e macia, e crescem no cimo das palmeiras.",
+      "script_pt_pt": "Hoje vamos aprender sobre os cocos. Os cocos são grandes frutos tropicais com casca dura e castanha. No seu interior, contêm água doce e polpa branca e macia, e crescem no cimo das palmeiras."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "नारियल दुनिया भर के उष्णकटिबंधीय तटों पर उगते हैं। समुद्री धाराएँ नारियल को समुद्र के पार ले जा सकती हैं और लोग भी इन्हें एक स्थान से दूसरे स्थान तक ले जाते हैं। वे कई द्वीप संस्कृतियों में एक महत्वपूर्ण भोजन और सामग्री हैं।",
       "script_ru": "Кокосы растут вдоль тропических побережий по всему миру. Океанские течения могут переносить кокосы через море, и люди тоже переносили их с места на место. Они являются важной пищей и материалом во многих островных культурах.",
-      "script_pt": "Os cocos crescem ao longo das costas tropicais de todo o mundo. As correntes oceânicas podem transportar os cocos através do mar, e as pessoas também os transportam de um lugar para outro. São um alimento e material importante em muitas culturas insulares."
+      "script_pt": "Os cocos crescem ao longo das costas tropicais de todo o mundo. As correntes oceânicas podem transportar os cocos através do mar, e as pessoas também os transportam de um lugar para outro. São um alimento e material importante em muitas culturas insulares.",
+      "script_pt_pt": "Os cocos crescem ao longo das costas tropicais de todo o mundo. As correntes oceânicas podem transportar os cocos através do mar, e as pessoas também os transportam de um lugar para outro. São um alimento e material importante em muitas culturas insulares."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नारियल का ताड़ लंबा और सीधा बढ़ता है, जिस पर लंबी हरी पत्तियों का मुकुट होता है। पत्तियों के बीच छोटे फूल दिखाई देते हैं, और नारियल उनके नीचे गुच्छों में उगते हैं। नारियल को पकने में कई महीने लग सकते हैं.",
       "script_ru": "Кокосовая пальма вырастает высокой и прямой, с кроной из длинных зеленых листьев. Среди листьев появляются маленькие цветы, а под ними гроздьями растут кокосы. Созревание кокоса может занять несколько месяцев.",
-      "script_pt": "O coqueiro cresce alto e direito, com uma coroa de longas folhas verdes. Pequenas flores aparecem entre as folhas e os cocos crescem em cachos por baixo delas. Pode levar muitos meses para que um coco amadureça."
+      "script_pt": "O coqueiro cresce alto e direito, com uma coroa de longas folhas verdes. Pequenas flores aparecem entre as folhas e os cocos crescem em cachos por baixo delas. Pode levar muitos meses para que um coco amadureça.",
+      "script_pt_pt": "O coqueiro cresce alto e direito, com uma coroa de longas folhas verdes. Pequenas flores aparecem entre as folhas e os cocos crescem em cachos por baixo delas. Pode levar muitos meses para que um coco amadureça."
     },
     {
       "id": "uses",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "नारियल कई तरह से उपयोगी होता है। अंदर का पानी एक ताज़ा पेय है, सफेद मांस को खाया जा सकता है या नारियल के दूध और तेल में दबाया जा सकता है, और भूसी मजबूत फाइबर प्रदान करती है। लोग फल के हर भाग का उपयोग करते हैं।",
       "script_ru": "Кокос полезен во многих отношениях. Вода внутри — освежающий напиток, белую мякоть можно есть или сжимать в кокосовом молоке и масле, а шелуха обеспечивает прочные волокна. Люди используют каждую часть фрукта.",
-      "script_pt": "Um coco é útil de várias formas. A água no interior é uma bebida refrescante, a polpa branca pode ser comida ou transformada em leite e óleo de coco, e a casca fornece fibras fortes. As pessoas utilizam todas as partes da fruta."
+      "script_pt": "Um coco é útil de várias formas. A água no interior é uma bebida refrescante, a polpa branca pode ser comida ou transformada em leite e óleo de coco, e a casca fornece fibras fortes. As pessoas utilizam todas as partes da fruta.",
+      "script_pt_pt": "Um coco é útil de várias formas. A água no interior é uma bebida refrescante, a polpa branca pode ser comida ou transformada em leite e óleo de coco, e a casca fornece fibras fortes. As pessoas utilizam todas as partes da fruta."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में, नारियल का दूध करी और सूप को मलाईदार बनाता है, जबकि कसा हुआ नारियल का उपयोग केक, कुकीज़ और डेसर्ट में किया जाता है। नारियल पानी एक लोकप्रिय पेय है और नारियल तेल का उपयोग खाना पकाने और बेकिंग के लिए किया जाता है।",
       "script_ru": "На кухне кокосовое молоко делает карри и супы сливочными, а тертый кокос используют в тортах, печенье и десертах. Кокосовая вода — популярный напиток, а кокосовое масло используется для приготовления пищи и выпечки.",
-      "script_pt": "Na cozinha, o leite de coco torna cremosos os caris e as sopas, enquanto o coco ralado é utilizado em bolos, bolachas e sobremesas. A água de coco é uma bebida popular e o óleo de coco é utilizado para cozinhar e assar."
+      "script_pt": "Na cozinha, o leite de coco torna cremosos os caris e as sopas, enquanto o coco ralado é utilizado em bolos, bolachas e sobremesas. A água de coco é uma bebida popular e o óleo de coco é utilizado para cozinhar e assar.",
+      "script_pt_pt": "Na cozinha, o leite de coco torna cremosos os caris e as sopas, enquanto o coco ralado é utilizado em bolos, bolachas e sobremesas. A água de coco é uma bebida popular e o óleo de coco é utilizado para cozinhar e assar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et palmetræ",
           "label_hi": "एक ताड़ का पेड़",
           "label_ru": "Пальма",
-          "label_pt": "Uma palmeira"
+          "label_pt": "Uma palmeira",
+          "label_pt_pt": "Uma palmeira"
         },
         {
           "id": "pine",
@@ -195,7 +202,8 @@
           "label_da": "Et fyrretræ",
           "label_hi": "एक देवदार का पेड़",
           "label_ru": "Сосна",
-          "label_pt": "Um pinheiro"
+          "label_pt": "Um pinheiro",
+          "label_pt_pt": "Um pinheiro"
         },
         {
           "id": "apple",
@@ -214,12 +222,14 @@
           "label_da": "Et æbletræ",
           "label_hi": "एक सेब का पेड़",
           "label_ru": "Яблоня",
-          "label_pt": "Uma macieira"
+          "label_pt": "Uma macieira",
+          "label_pt_pt": "Uma macieira"
         }
       ],
       "question_hi": "नारियल किस प्रकार के पेड़ पर उगते हैं?",
       "question_ru": "На каком дереве растут кокосы?",
-      "question_pt": "Em que tipo de árvore crescem os cocos?"
+      "question_pt": "Em que tipo de árvore crescem os cocos?",
+      "question_pt_pt": "Em que tipo de árvore crescem os cocos?"
     },
     {
       "id": "inside",
@@ -255,7 +265,8 @@
           "label_da": "Sødt vand og hvidt kød",
           "label_hi": "मीठा पानी और सफ़ेद गूदा",
           "label_ru": "Сладкая вода и белая мякоть",
-          "label_pt": "Água doce e polpa branca"
+          "label_pt": "Água doce e polpa branca",
+          "label_pt_pt": "Água doce e polpa branca"
         },
         {
           "id": "juice",
@@ -274,7 +285,8 @@
           "label_da": "Kun appelsinjuice",
           "label_hi": "केवल संतरे का रस",
           "label_ru": "Только апельсиновый сок",
-          "label_pt": "Só sumo de laranja"
+          "label_pt": "Só sumo de laranja",
+          "label_pt_pt": "Só sumo de laranja"
         },
         {
           "id": "stone",
@@ -293,12 +305,14 @@
           "label_da": "Én hård skal",
           "label_hi": "एक कठोर खोल",
           "label_ru": "Одна твёрдая скорлупа",
-          "label_pt": "Uma única casca dura"
+          "label_pt": "Uma única casca dura",
+          "label_pt_pt": "Uma única casca dura"
         }
       ],
       "question_hi": "ताजे नारियल के अंदर क्या होता है?",
       "question_ru": "Что находится внутри свежего кокоса?",
-      "question_pt": "O que está dentro de um coco fresco?"
+      "question_pt": "O que está dentro de um coco fresco?",
+      "question_pt_pt": "O que está dentro de um coco fresco?"
     },
     {
       "id": "shell",
@@ -334,7 +348,8 @@
           "label_da": "Hård og brun",
           "label_hi": "कठोर और भूरा",
           "label_ru": "Твёрдый и коричневый",
-          "label_pt": "Duro e castanho"
+          "label_pt": "Duro e castanho",
+          "label_pt_pt": "Duro e castanho"
         },
         {
           "id": "soft",
@@ -353,7 +368,8 @@
           "label_da": "Blød og dunet",
           "label_hi": "नरम और रोयेंदार",
           "label_ru": "Мягкий и пушистый",
-          "label_pt": "Macio e felpudo"
+          "label_pt": "Macio e felpudo",
+          "label_pt_pt": "Macio e felpudo"
         },
         {
           "id": "thin",
@@ -372,14 +388,16 @@
           "label_da": "Tyndt som papir",
           "label_hi": "कागज की तरह पतला",
           "label_ru": "Тонкий, как бумага",
-          "label_pt": "Fino como papel"
+          "label_pt": "Fino como papel",
+          "label_pt_pt": "Fino como papel"
         }
       ],
       "question_hi": "नारियल का बाहरी भाग कैसा होता है?",
       "question_ru": "Как выглядит кокос снаружи?",
-      "question_pt": "Como é a parte exterior de um coco?"
+      "question_pt": "Como é a parte exterior de um coco?",
+      "question_pt_pt": "Como é a parte exterior de um coco?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

@@ -19,6 +19,7 @@
   "title_hi": "मोटरसाइकिलें",
   "title_ru": "Мотоциклы",
   "title_pt": "Motocicletas",
+  "title_pt_pt": "Motocicletas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम मोटरसाइकिल के बारे में जानने जा रहे हैं। मोटरसाइकिल एक इंजन वाला दोपहिया वाहन है। लोग जल्दी यात्रा करने और खुली सड़कों पर मौज-मस्ती करने के लिए इनकी सवारी करते हैं।",
       "script_ru": "Сегодня мы будем изучать мотоциклы. Мотоцикл – это двухколесное транспортное средство с двигателем. Люди ездят на них, чтобы быстро путешествовать и развлечься на открытых дорогах.",
-      "script_pt": "Hoje vamos aprender sobre as motos. Um motociclo é um veículo de duas rodas com motor. As pessoas montam-nos para viajar rapidamente e se divertirem em estradas abertas."
+      "script_pt": "Hoje vamos aprender sobre as motos. Um motociclo é um veículo de duas rodas com motor. As pessoas montam-nos para viajar rapidamente e se divertirem em estradas abertas.",
+      "script_pt_pt": "Hoje vamos aprender sobre as motos. Um motociclo é um veículo de duas rodas com motor. As pessoas montam-nos para viajar rapidamente e se divertirem em estradas abertas."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "मोटरसाइकिल के पहियों के बीच एक इंजन, स्टीयरिंग के लिए हैंडलबार और दोनों पहियों पर ब्रेक होते हैं। सवार जाने के लिए थ्रॉटल घुमाते हैं और गति धीमी करने के लिए ब्रेक दबाते हैं। अच्छे टायर सड़क पर पकड़ बनाने में मदद करते हैं।",
       "script_ru": "Мотоцикл имеет двигатель между колесами, руль для рулевого управления и тормоза на обоих колесах. Гонщики крутят газ, чтобы ехать, и нажимают на тормоза, чтобы замедлиться. Хорошие шины помогают держать дорогу.",
-      "script_pt": "Uma moto tem um motor entre as rodas, um guiador para a direção e travões em ambas as rodas. Os pilotos rodam o acelerador para avançar e apertam os travões para abrandar. Bons pneus ajudam a aderência à estrada."
+      "script_pt": "Uma moto tem um motor entre as rodas, um guiador para a direção e travões em ambas as rodas. Os pilotos rodam o acelerador para avançar e apertam os travões para abrandar. Bons pneus ajudam a aderência à estrada.",
+      "script_pt_pt": "Uma moto tem um motor entre as rodas, um guiador para a direção e travões em ambas as rodas. Os pilotos rodam o acelerador para avançar e apertam os travões para abrandar. Bons pneus ajudam a aderência à estrada."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "मोटरसाइकिलें कारों की तुलना में कम सुरक्षित होती हैं, इसलिए सुरक्षा गियर मायने रखता है। एक हेलमेट सिर की रक्षा करता है, और एक जैकेट और दस्ताने त्वचा की रक्षा करते हैं। सवारों को देखा जाना चाहिए, अंधे स्थानों से दूर रहना चाहिए, और कभी भी बहुत तेज़ सवारी नहीं करनी चाहिए। जब भी सवारी करें, हमेशा हेलमेट पहनें।",
       "script_ru": "Мотоциклы менее защищены, чем автомобили, поэтому защитное снаряжение имеет значение. Шлем защищает голову, а куртка и перчатки защищают кожу. Гонщиков следует видеть, держаться подальше от слепых зон и никогда не ездить слишком быстро. Всегда надевай шлем, когда едешь.",
-      "script_pt": "As motos são menos protegidas do que os automóveis, por isso os equipementos de segurança são importantes. Um capacete protege a cabeça e um casaco e luvas protegem a pele. Os condutores devem ser vistos, manter-se longe de ângulos mortos e nunca andar demasiado rápido. Usa sempre um capacete quando andares."
+      "script_pt": "As motos são menos protegidas do que os automóveis, por isso os equipementos de segurança são importantes. Um capacete protege a cabeça e um casaco e luvas protegem a pele. Os condutores devem ser vistos, manter-se longe de ângulos mortos e nunca andar demasiado rápido. Usa sempre um capacete quando andares.",
+      "script_pt_pt": "As motos são menos protegidas do que os automóveis, por isso os equipementos de segurança são importantes. Um capacete protege a cabeça e um casaco e luvas protegem a pele. Os condutores devem ser vistos, manter-se longe de ângulos mortos e nunca andar demasiado rápido. Usa sempre um capacete quando andares."
     },
     {
       "id": "sport",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "मोटरसाइकिलों का उपयोग रेसिंग और छोटे पैकेज पहुंचाने के लिए भी किया जाता है। कुछ उबड़-खाबड़ गंदगी वाले रास्तों के लिए डिज़ाइन किए गए हैं, जबकि अन्य लंबी यात्राओं के लिए बनाए गए हैं। प्रत्येक प्रकार के टायर और सस्पेंशन अलग-अलग होते हैं।",
       "script_ru": "Мотоциклы также используются для гонок и для доставки небольших посылок. Некоторые из них предназначены для неровных грунтовых дорог, а другие созданы для длительных поездок. Каждый тип имеет разные шины и подвеску.",
-      "script_pt": "As motos são também utilizadas para corridas e entrega de pequenos pacotes. Alguns são concebidos para trilhos de terra acidentada, enquanto outros são construídos para viagens longas. Cada tipo tem pneus e suspensão diferentes."
+      "script_pt": "As motos são também utilizadas para corridas e entrega de pequenos pacotes. Alguns são concebidos para trilhos de terra acidentada, enquanto outros são construídos para viagens longas. Cada tipo tem pneus e suspensão diferentes.",
+      "script_pt_pt": "As motos são também utilizadas para corridas e entrega de pequenos pacotes. Alguns são concebidos para trilhos de terra acidentada, enquanto outros são construídos para viagens longas. Cada tipo tem pneus e suspensão diferentes."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज इलेक्ट्रिक मोटरसाइकिलें आम होती जा रही हैं। वे शांत हैं और कोई निकास धुआं नहीं छोड़ते हैं। चाहे बिजली से चलने वाली हो या पेट्रोल से चलने वाली, मोटरसाइकिलें यात्रा करने का एक तेज़ और कॉम्पैक्ट तरीका बनी हुई हैं।",
       "script_ru": "Сегодня электрические мотоциклы получают все большее распространение. Они тише и не производят выхлопного дыма. Мотоциклы, будь то электрические или бензиновые, остаются быстрым и компактным средством передвижения.",
-      "script_pt": "Hoje as motos elétricas estão a tornar-se mais comuns. São mais silenciosos e não produzem fumo de exaustão. Quer sejam elétricas ou a gasolina, as motos continuam a ser uma forma rápida e compacta de viajar."
+      "script_pt": "Hoje as motos elétricas estão a tornar-se mais comuns. São mais silenciosos e não produzem fumo de exaustão. Quer sejam elétricas ou a gasolina, as motos continuam a ser uma forma rápida e compacta de viajar.",
+      "script_pt_pt": "Hoje as motos elétricas estão a tornar-se mais comuns. São mais silenciosos e não produzem fumo de exaustão. Quer sejam elétricas ou a gasolina, as motos continuam a ser uma forma rápida e compacta de viajar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         },
         {
           "id": "four",
@@ -195,7 +202,8 @@
           "label_da": "Fire",
           "label_hi": "चार",
           "label_ru": "Четыре",
-          "label_pt": "Quatro"
+          "label_pt": "Quatro",
+          "label_pt_pt": "Quatro"
         },
         {
           "id": "six",
@@ -214,12 +222,14 @@
           "label_da": "Seks",
           "label_hi": "छह",
           "label_ru": "Шесть",
-          "label_pt": "Seis"
+          "label_pt": "Seis",
+          "label_pt_pt": "Seis"
         }
       ],
       "question_hi": "मोटरसाइकिल में कितने पहिये होते हैं?",
       "question_ru": "Сколько колес у мотоцикла?",
-      "question_pt": "Quantas rodas tem um motociclo?"
+      "question_pt": "Quantas rodas tem um motociclo?",
+      "question_pt_pt": "Quantas rodas tem um motociclo?"
     },
     {
       "id": "helmet",
@@ -255,7 +265,8 @@
           "label_da": "En hjelm",
           "label_hi": "हेलमेट",
           "label_ru": "Шлем",
-          "label_pt": "Um capacete"
+          "label_pt": "Um capacete",
+          "label_pt_pt": "Um capacete"
         },
         {
           "id": "scarf",
@@ -274,7 +285,8 @@
           "label_da": "Et tørklæde",
           "label_hi": "एक दुपट्टा",
           "label_ru": "Шарф",
-          "label_pt": "Um lenço"
+          "label_pt": "Um lenço",
+          "label_pt_pt": "Um lenço"
         },
         {
           "id": "boots",
@@ -293,12 +305,14 @@
           "label_da": "Støvler",
           "label_hi": "घुटनों तक पहने जाने वाले जूते",
           "label_ru": "Сапоги",
-          "label_pt": "Botas"
+          "label_pt": "Botas",
+          "label_pt_pt": "Botas"
         }
       ],
       "question_hi": "सवार के सिर की सुरक्षा किससे होती है?",
       "question_ru": "Что защищает голову гонщика?",
-      "question_pt": "O que protege a cabeça de um piloto?"
+      "question_pt": "O que protege a cabeça de um piloto?",
+      "question_pt_pt": "O que protege a cabeça de um piloto?"
     },
     {
       "id": "throttle",
@@ -334,7 +348,8 @@
           "label_da": "Gashåndtaget",
           "label_hi": "थ्रॉटल",
           "label_ru": "Ручка газа",
-          "label_pt": "O acelerador"
+          "label_pt": "O acelerador",
+          "label_pt_pt": "O acelerador"
         },
         {
           "id": "mirror",
@@ -353,7 +368,8 @@
           "label_da": "Spejlet",
           "label_hi": "आईना",
           "label_ru": "Зеркало",
-          "label_pt": "O espelho"
+          "label_pt": "O espelho",
+          "label_pt_pt": "O espelho"
         },
         {
           "id": "seat",
@@ -372,14 +388,16 @@
           "label_da": "Sædet",
           "label_hi": "सीट",
           "label_ru": "Сиденье",
-          "label_pt": "O assento"
+          "label_pt": "O assento",
+          "label_pt_pt": "O assento"
         }
       ],
       "question_hi": "सवार तेजी से जाने के लिए क्या मोड़ता है?",
       "question_ru": "Что делает гонщик, чтобы ехать быстрее?",
-      "question_pt": "O que é que o piloto roda para ir mais rápido?"
+      "question_pt": "O que é que o piloto roda para ir mais rápido?",
+      "question_pt_pt": "O que é que o piloto roda para ir mais rápido?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

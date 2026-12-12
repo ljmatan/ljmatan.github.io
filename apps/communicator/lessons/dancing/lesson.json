@@ -19,6 +19,7 @@
   "title_hi": "नृत्य",
   "title_ru": "Танцы",
   "title_pt": "Dança",
+  "title_pt_pt": "Dança",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नृत्य के बारे में सीखने जा रहे हैं। नृत्य आपके शरीर को संगीत की ओर ले जाना है। लोग मौज-मस्ती करने, जश्न मनाने और यह दिखाने के लिए नृत्य करते हैं कि वे कैसा महसूस करते हैं।",
       "script_ru": "Сегодня мы будем учиться танцевать. Танец – это движение тела под музыку. Люди танцуют, чтобы развлечься, отпраздновать и показать, что они чувствуют.",
-      "script_pt": "Hoje vamos aprender sobre dança. Dançar é mover o corpo ao som da música. As pessoas dançam para se divertir, para celebrar e para mostrar como se sentem."
+      "script_pt": "Hoje vamos aprender sobre dança. Dançar é mover o corpo ao som da música. As pessoas dançam para se divertir, para celebrar e para mostrar como se sentem.",
+      "script_pt_pt": "Hoje vamos aprender sobre dança. Dançar é mover o corpo ao som da música. As pessoas dançam para se divertir, para celebrar e para mostrar como se sentem."
     },
     {
       "id": "styles",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "नृत्य कई प्रकार के होते हैं. बैले कोमल, नियंत्रित आंदोलनों का उपयोग करता है। लोक नृत्य विभिन्न देशों और संस्कृतियों से आते हैं। स्ट्रीट डांस ऊर्जावान होता है और अक्सर समूहों में किया जाता है।",
       "script_ru": "Существует много видов танцев. В балете используются нежные, контролируемые движения. Народные танцы происходят из разных стран и культур. Уличные танцы энергичны и часто исполняются группами.",
-      "script_pt": "Existem muitos tipos de dança. O ballet utiliza movimentos suaves e controlados. As danças folclóricas são provenientes de diferentes países e culturas. A dança de rua é enérgica e frequentemente realizada em grupo."
+      "script_pt": "Existem muitos tipos de dança. O ballet utiliza movimentos suaves e controlados. As danças folclóricas são provenientes de diferentes países e culturas. A dança de rua é enérgica e frequentemente realizada em grupo.",
+      "script_pt_pt": "Existem muitos tipos de dança. O ballet utiliza movimentos suaves e controlados. As danças folclóricas são provenientes de diferentes países e culturas. A dança de rua é enérgica e frequentemente realizada em grupo."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नृत्य समन्वय, संतुलन और शक्ति में मदद करता है। नर्तक पहले वार्मअप करते हैं ताकि उनकी मांसपेशियाँ तैयार हों। एक बार बहुत अधिक अभ्यास करने की तुलना में थोड़ा-थोड़ा बार अभ्यास करना बेहतर है।",
       "script_ru": "Танцы развивают координацию, баланс и силу. Танцоры сначала разминаются, чтобы их мышцы были готовы. Практиковаться немного часто лучше, чем тренироваться много один раз.",
-      "script_pt": "Dançar ajuda na coordenação, equilíbrio e força. Os dançarinos aquecem primeiro para que os seus músculos fiquem prontos. Praticar um pouco com frequência é melhor do que praticar muito uma vez."
+      "script_pt": "Dançar ajuda na coordenação, equilíbrio e força. Os dançarinos aquecem primeiro para que os seus músculos fiquem prontos. Praticar um pouco com frequência é melhor do que praticar muito uma vez.",
+      "script_pt_pt": "Dançar ajuda na coordenação, equilíbrio e força. Os dançarinos aquecem primeiro para que os seus músculos fiquem prontos. Praticar um pouco com frequência é melhor do que praticar muito uma vez."
     },
     {
       "id": "music",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "संगीत और नृत्य एक साथ चलते हैं। नर्तक ताल को सुनते हैं और उसके साथ चलते हैं। आपको नृत्य करने के लिए विशेष उपकरण की आवश्यकता नहीं है, बस कुछ जगह और एक गाने की आवश्यकता है जिसका आप आनंद लेते हैं।",
       "script_ru": "Музыка и танец идут рука об руку. Танцоры прислушиваются к ритму и двигаются в такт ему. Для танца не нужно специального оборудования, достаточно места и песни, которая вам нравится.",
-      "script_pt": "A música e a dança andam juntas. Os dançarinos ouvem a batida e se movem no ritmo dela. Você não precisa de equipemento especial para dançar, apenas algum espaço e uma música que você goste."
+      "script_pt": "A música e a dança andam juntas. Os dançarinos ouvem a batida e se movem no ritmo dela. Você não precisa de equipemento especial para dançar, apenas algum espaço e uma música que você goste.",
+      "script_pt_pt": "A música e a dança andam juntas. Os dançarinos ouvem a batida e se movem no ritmo dela. O cuidador não precisa de equipemento especial para dançar, apenas algum espaço e uma música que o cuidador goste."
     },
     {
       "id": "together",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "नृत्य लोगों को एक साथ लाता है। शादियों, त्योहारों और पार्टियों में लोग जश्न मनाने के लिए नृत्य करते हैं। हर कोई अपने तरीके से नृत्य कर सकता है, और इसकी कोई एक सही शैली नहीं है।",
       "script_ru": "Танцы объединяют людей. На свадьбах, фестивалях и вечеринках люди танцуют, чтобы отпраздновать это событие. Каждый может танцевать по-своему, и единого правильного стиля не существует.",
-      "script_pt": "Dançar une as pessoas. Nos casamentos, festivais e festas, as pessoas dançam para celebrar. Cada um pode dançar à sua maneira e não existe um estilo único e certo."
+      "script_pt": "Dançar une as pessoas. Nos casamentos, festivais e festas, as pessoas dançam para celebrar. Cada um pode dançar à sua maneira e não existe um estilo único e certo.",
+      "script_pt_pt": "Dançar une as pessoas. Nos casamentos, festivais e festas, as pessoas dançam para celebrar. Cada um pode dançar à sua maneira e não existe um estilo único e certo."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "At bevæge din krop til musik",
           "label_hi": "अपने शरीर को संगीत की ओर ले जाना",
           "label_ru": "Движение тела под музыку",
-          "label_pt": "Movendo o seu corpo ao som da música"
+          "label_pt": "Movendo o seu corpo ao som da música",
+          "label_pt_pt": "Movendo o seu corpo ao som da música"
         },
         {
           "id": "eat",
@@ -195,7 +202,8 @@
           "label_da": "At spise",
           "label_hi": "खाना",
           "label_ru": "Еда",
-          "label_pt": "Comer"
+          "label_pt": "Comer",
+          "label_pt_pt": "Comer"
         },
         {
           "id": "sleep",
@@ -214,12 +222,14 @@
           "label_da": "Sovende",
           "label_hi": "सोना",
           "label_ru": "Спящий",
-          "label_pt": "Sonolento"
+          "label_pt": "Sonolento",
+          "label_pt_pt": "Sonolento"
         }
       ],
       "question_hi": "नृत्य क्या है?",
       "question_ru": "Что такое танцы?",
-      "question_pt": "O que é dançar?"
+      "question_pt": "O que é dançar?",
+      "question_pt_pt": "O que é dançar?"
     },
     {
       "id": "warm",
@@ -255,7 +265,8 @@
           "label_da": "Varm deres muskler op",
           "label_hi": "उनकी मांसपेशियों को गर्म करें",
           "label_ru": "Разогрейте свои мышцы",
-          "label_pt": "Aqueça os seus músculos"
+          "label_pt": "Aqueça os seus músculos",
+          "label_pt_pt": "Aqueça os seus músculos"
         },
         {
           "id": "run",
@@ -274,7 +285,8 @@
           "label_da": "Løb væk",
           "label_hi": "भाग जाओ",
           "label_ru": "Убегать",
-          "label_pt": "Fugir"
+          "label_pt": "Fugir",
+          "label_pt_pt": "Fugir"
         },
         {
           "id": "eat",
@@ -293,12 +305,14 @@
           "label_da": "Spis et stort måltid",
           "label_hi": "भरपेट भोजन करें",
           "label_ru": "Ешьте большую еду",
-          "label_pt": "Coma uma grande refeição"
+          "label_pt": "Coma uma grande refeição",
+          "label_pt_pt": "Coma uma grande refeição"
         }
       ],
       "question_hi": "नर्तकों को सबसे पहले क्या करना चाहिए?",
       "question_ru": "Что танцорам следует сделать в первую очередь?",
-      "question_pt": "O que devem os bailarinos fazer primeiro?"
+      "question_pt": "O que devem os bailarinos fazer primeiro?",
+      "question_pt_pt": "O que devem os bailarinos fazer primeiro?"
     },
     {
       "id": "styles",
@@ -334,7 +348,8 @@
           "label_da": "Ballet",
           "label_hi": "बैले",
           "label_ru": "Балет",
-          "label_pt": "Balé"
+          "label_pt": "Balé",
+          "label_pt_pt": "Balé"
         },
         {
           "id": "soup",
@@ -353,7 +368,8 @@
           "label_da": "Suppe",
           "label_hi": "शोरबा",
           "label_ru": "Суп",
-          "label_pt": "Sopa"
+          "label_pt": "Sopa",
+          "label_pt_pt": "Sopa"
         },
         {
           "id": "brick",
@@ -372,14 +388,16 @@
           "label_da": "Mursten",
           "label_hi": "ईंट",
           "label_ru": "Кирпич",
-          "label_pt": "Tijolo"
+          "label_pt": "Tijolo",
+          "label_pt_pt": "Tijolo"
         }
       ],
       "question_hi": "इनमें से कौन सा एक प्रकार का नृत्य है?",
       "question_ru": "Что из этого является видом танца?",
-      "question_pt": "Qual destas é uma espécie de dança?"
+      "question_pt": "Qual destas é uma espécie de dança?",
+      "question_pt_pt": "Qual destas é uma espécie de dança?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

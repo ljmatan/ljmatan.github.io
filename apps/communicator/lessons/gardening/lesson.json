@@ -19,6 +19,7 @@
   "title_hi": "बागवानी",
   "title_ru": "Садоводство",
   "title_pt": "Jardinagem",
+  "title_pt_pt": "Jardinagem",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बागवानी के बारे में जानने जा रहे हैं। बागवानी का अर्थ मिट्टी में पौधे उगाना है। माली फूल, सब्जियाँ और जड़ी-बूटियाँ उगाते हैं और वे उनकी देखभाल सावधानी से करते हैं।",
       "script_ru": "Сегодня мы будем изучать садоводство. Садоводство – это выращивание растений в почве. Садовники выращивают цветы, овощи и травы и бережно за ними ухаживают.",
-      "script_pt": "Hoje vamos aprender sobre jardinagem. Jardinar é cultivar plantas no solo. Os jardineiros cultivam flores, legumes e ervas e cuidam deles com cuidado."
+      "script_pt": "Hoje vamos aprender sobre jardinagem. Jardinar é cultivar plantas no solo. Os jardineiros cultivam flores, legumes e ervas e cuidam deles com cuidado.",
+      "script_pt_pt": "Hoje vamos aprender sobre jardinagem. Jardinar é cultivar plantas no solo. Os jardineiros cultivam flores, legumes e ervas e cuidam deles com cuidado."
     },
     {
       "id": "needs",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पौधों को प्रकाश, पानी, हवा और मिट्टी से पोषक तत्वों की आवश्यकता होती है। बहुत कम पानी उन्हें मुरझा देता है और बहुत अधिक पानी देने से उनकी जड़ें सड़ सकती हैं। अपनी उंगली से मिट्टी की जाँच करने से आपको यह जानने में मदद मिलती है कि पानी कब देना है।",
       "script_ru": "Растениям необходимы свет, вода, воздух и питательные вещества из почвы. Слишком мало воды приводит к их увяданию, а слишком много может загнить корни. Проверка почвы пальцем поможет вам узнать, когда поливать.",
-      "script_pt": "As plantas precisam de luz, água, ar e nutrientes do solo. Pouca água faz com que murchem e demasiada água pode apodrecer as suas raízes. Verificar o solo com o dedo ajuda a saber quando regar."
+      "script_pt": "As plantas precisam de luz, água, ar e nutrientes do solo. Pouca água faz com que murchem e demasiada água pode apodrecer as suas raízes. Verificar o solo com o dedo ajuda a saber quando regar.",
+      "script_pt_pt": "As plantas precisam de luz, água, ar e nutrientes do solo. Pouca água faz com que murchem e demasiada água pode apodrecer as suas raízes. Verificar o solo com o dedo ajuda a saber quando regar."
     },
     {
       "id": "tools",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "माली सरल उपकरणों का उपयोग करते हैं। एक ट्रॉवेल छोटे छेद खोदता है, एक पानी का डिब्बा धीरे से पानी डालता है, और दस्ताने हाथों की रक्षा करते हैं। औजारों को हमेशा दूर रखें ताकि कोई उनसे टकरा न जाए।",
       "script_ru": "Садоводы используют простые инструменты. Мастерок выкапывает небольшие ямки, лейка аккуратно поливает, а перчатки защищают руки. Всегда убирайте инструменты, чтобы никто о них не споткнулся.",
-      "script_pt": "Os jardineiros usam ferramentas simples. Uma espátula escava pequenos buracos, um regador rega suavemente e luvas protegem as mãos. Guarde sempre as ferramentas para que ninguém tropece nelas."
+      "script_pt": "Os jardineiros usam ferramentas simples. Uma espátula escava pequenos buracos, um regador rega suavemente e luvas protegem as mãos. Guarde sempre as ferramentas para que ninguém tropece nelas.",
+      "script_pt_pt": "Os jardineiros usam ferramentas simples. Uma espátula escava pequenos buracos, um regador rega suavemente e luvas protegem as mãos. Guarde sempre as ferramentas para que ninguém tropece nelas."
     },
     {
       "id": "grow",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कुछ पौधे तेजी से बढ़ते हैं, जैसे लेट्यूस, जबकि अन्य को महीनों लग जाते हैं। खरपतवार पानी और प्रकाश चुराते हैं, इसलिए माली उन्हें बाहर निकाल देते हैं। मधुमक्खियाँ और तितलियाँ फूलों को परागित करने में मदद करती हैं।",
       "script_ru": "Некоторые растения растут быстро, например салат, а другим требуются месяцы. Сорняки крадут воду и свет, поэтому садоводы их выдергивают. Пчелы и бабочки помогают опылять цветы.",
-      "script_pt": "Algumas plantas crescem rapidamente, como a alface, enquanto outras demoram meses. As ervas daninhas roubam água e luz, por isso os jardineiros arrancam-nas. As abelhas e as borboletas ajudam a polinizar as flores."
+      "script_pt": "Algumas plantas crescem rapidamente, como a alface, enquanto outras demoram meses. As ervas daninhas roubam água e luz, por isso os jardineiros arrancam-nas. As abelhas e as borboletas ajudam a polinizar as flores.",
+      "script_pt_pt": "Algumas plantas crescem rapidamente, como a alface, enquanto outras demoram meses. As ervas daninhas roubam água e luz, por isso os jardineiros arrancam-nas. As abelhas e as borboletas ajudam a polinizar as flores."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लोग घर पर, बालकनियों पर और सामुदायिक उद्यानों में बागवानी करते हैं। कुछ जड़ी-बूटियाँ उगाना भी मज़ेदार हो सकता है। बागवानी धैर्य सिखाती है और हमें यह समझने में मदद करती है कि भोजन कहाँ से आता है।",
       "script_ru": "Сегодня люди садятся дома, на балконах и в общественных садах. Выращивание даже нескольких трав может быть увлекательным занятием. Садоводство учит терпению и помогает нам понять, откуда берется еда.",
-      "script_pt": "Hoje as pessoas cultivam em casa, em varandas e em hortas comunitárias. Cultivar até mesmo algumas ervas pode ser divertido. A jardinagem ensina a ter paciência e ajuda-nos a perceber de onde vêm os alimentos."
+      "script_pt": "Hoje as pessoas cultivam em casa, em varandas e em hortas comunitárias. Cultivar até mesmo algumas ervas pode ser divertido. A jardinagem ensina a ter paciência e ajuda-nos a perceber de onde vêm os alimentos.",
+      "script_pt_pt": "Hoje as pessoas cultivam em casa, em varandas e em hortas comunitárias. Cultivar até mesmo algumas ervas pode ser divertido. A jardinagem ensina a ter paciência e ajuda-nos a perceber de onde vêm os alimentos."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Lys, vand og jord",
           "label_hi": "रोशनी, पानी और मिट्टी",
           "label_ru": "Свет, вода и почва",
-          "label_pt": "Luz, água e solo"
+          "label_pt": "Luz, água e solo",
+          "label_pt_pt": "Luz, água e solo"
         },
         {
           "id": "toys",
@@ -195,7 +202,8 @@
           "label_da": "Legetøj",
           "label_hi": "खिलौने",
           "label_ru": "Игрушки",
-          "label_pt": "Brinquedos"
+          "label_pt": "Brinquedos",
+          "label_pt_pt": "Brinquedos"
         },
         {
           "id": "music",
@@ -214,12 +222,14 @@
           "label_da": "Høj musik",
           "label_hi": "जोर से संगीत",
           "label_ru": "Громкая музыка",
-          "label_pt": "Música alta"
+          "label_pt": "Música alta",
+          "label_pt_pt": "Música alta"
         }
       ],
       "question_hi": "पौधों को बढ़ने के लिए क्या चाहिए?",
       "question_ru": "Что нужно растениям для роста?",
-      "question_pt": "O que precisam as plantas para crescer?"
+      "question_pt": "O que precisam as plantas para crescer?",
+      "question_pt_pt": "O que precisam as plantas para crescer?"
     },
     {
       "id": "tools",
@@ -255,7 +265,8 @@
           "label_da": "En vandkande",
           "label_hi": "पानी देने का एक डिब्बा",
           "label_ru": "Лейка",
-          "label_pt": "Um regador"
+          "label_pt": "Um regador",
+          "label_pt_pt": "Um regador"
         },
         {
           "id": "hammer",
@@ -274,7 +285,8 @@
           "label_da": "En hammer",
           "label_hi": "एक हथौड़ा",
           "label_ru": "молоток",
-          "label_pt": "Um martelo"
+          "label_pt": "Um martelo",
+          "label_pt_pt": "Um martelo"
         },
         {
           "id": "spoon",
@@ -293,12 +305,14 @@
           "label_da": "En ske",
           "label_hi": "चम्मच",
           "label_ru": "Ложка",
-          "label_pt": "Uma colher"
+          "label_pt": "Uma colher",
+          "label_pt_pt": "Uma colher"
         }
       ],
       "question_hi": "कौन सा उपकरण पौधों को धीरे से पानी देता है?",
       "question_ru": "Каким средством бережно поливают растения?",
-      "question_pt": "Que ferramenta rega as plantas suavemente?"
+      "question_pt": "Que ferramenta rega as plantas suavemente?",
+      "question_pt_pt": "Que ferramenta rega as plantas suavemente?"
     },
     {
       "id": "weeds",
@@ -334,7 +348,8 @@
           "label_da": "Ukrudt stjæler vand og lys",
           "label_hi": "खरपतवार पानी और प्रकाश चुरा लेते हैं",
           "label_ru": "Сорняки крадут воду и свет",
-          "label_pt": "As ervas daninhas roubam água e luz"
+          "label_pt": "As ervas daninhas roubam água e luz",
+          "label_pt_pt": "As ervas daninhas roubam água e luz"
         },
         {
           "id": "pretty",
@@ -353,7 +368,8 @@
           "label_da": "At lave mudder",
           "label_hi": "मिट्टी बनाना",
           "label_ru": "Чтобы сделать грязь",
-          "label_pt": "Para fazer lama"
+          "label_pt": "Para fazer lama",
+          "label_pt_pt": "Para fazer lama"
         },
         {
           "id": "fast",
@@ -372,14 +388,16 @@
           "label_da": "At løbe hurtigere",
           "label_hi": "तेजी से दौड़ना",
           "label_ru": "Чтобы бежать быстрее",
-          "label_pt": "Para correr mais depressa"
+          "label_pt": "Para correr mais depressa",
+          "label_pt_pt": "Para correr mais depressa"
         }
       ],
       "question_hi": "बागवान खरपतवार क्यों निकालते हैं?",
       "question_ru": "Зачем садоводы выпалывают сорняки?",
-      "question_pt": "Porque é que os jardineiros arrancam ervas daninhas?"
+      "question_pt": "Porque é que os jardineiros arrancam ervas daninhas?",
+      "question_pt_pt": "Porque é que os jardineiros arrancam ervas daninhas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

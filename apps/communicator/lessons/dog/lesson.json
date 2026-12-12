@@ -19,6 +19,7 @@
   "title_hi": "कुत्ते",
   "title_ru": "Собаки",
   "title_pt": "Cães",
+  "title_pt_pt": "Cães",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम कुत्तों के बारे में जानने जा रहे हैं। कुत्ते वफादार और चंचल जानवर हैं जिन्होंने हजारों वर्षों से लोगों के साथ अपना जीवन साझा किया है। वे सैकड़ों आकृतियों और आकारों में आते हैं, लेकिन वे सभी एक परिवार का हिस्सा होने का गहरा प्यार साझा करते हैं।",
       "script_ru": "Сегодня мы будем изучать собак. Собаки — преданные и игривые животные, которые делили свою жизнь с людьми на протяжении десятков тысяч лет. Они бывают разных форм и размеров, но всех их объединяет глубокая любовь к тому, чтобы быть частью семьи.",
-      "script_pt": "Hoje vamos aprender sobre os cães. Os cães são animais leais e brincalhões que partilham a sua vida com as pessoas há dezenas de milhares de anos. Existem em centenas de formatos e tamanhos, mas todos partilham um profundo amor por fazer parte de uma família."
+      "script_pt": "Hoje vamos aprender sobre os cães. Os cães são animais leais e brincalhões que partilham a sua vida com as pessoas há dezenas de milhares de anos. Existem em centenas de formatos e tamanhos, mas todos partilham um profundo amor por fazer parte de uma família.",
+      "script_pt_pt": "Hoje vamos aprender sobre os cães. Os cães são animais leais e brincalhões que partilham a sua vida com as pessoas há dezenas de milhares de anos. Existem em centenas de formatos e tamanhos, mas todos partilham um profundo amor por fazer parte de uma família."
     },
     {
       "id": "wild_origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बहुत समय पहले, कुत्तों के पूर्वज जंगली भूरे भेड़िये थे। वे जंगलों और खुले मैदानों में झुंड में रहते थे, एक साथ शिकार करते थे और अपने बच्चों की देखभाल करते थे। भेड़िये आज भी जीवित हैं, लेकिन कुत्तों ने बहुत अलग रास्ता अपनाया।",
       "script_ru": "Давным-давно предками собак были дикие серые волки. Они жили стаями в лесах и на открытых равнинах, вместе охотясь и присматривая за потомством. Волки живы и сегодня, но собаки пошли совсем другим путем.",
-      "script_pt": "Há muito tempo, os antepassados ​​dos cães eram lobos cinzentos selvagens. Viviam em matilhas nas florestas e nas planícies abertas, caçando juntos e cuidando das crias. Os lobos ainda estão vivos hoje, mas os cães seguiram um caminho muito diferente."
+      "script_pt": "Há muito tempo, os antepassados ​​dos cães eram lobos cinzentos selvagens. Viviam em matilhas nas florestas e nas planícies abertas, caçando juntos e cuidando das crias. Os lobos ainda estão vivos hoje, mas os cães seguiram um caminho muito diferente.",
+      "script_pt_pt": "Há muito tempo, os antepassados ​​dos cães eram lobos cinzentos selvagens. Viviam em matilhas nas florestas e nas planícies abertas, caçando juntos e cuidando das crias. Os lobos ainda estão vivos hoje, mas os cães seguiram um caminho muito diferente."
     },
     {
       "id": "domestication",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पंद्रह हज़ार साल से भी पहले, दोस्ताना भेड़िये गर्मी और भोजन के लिए मानव कैम्पफ़ायर के पास आने लगे। कई पीढ़ियों में शांत भेड़िये पहले कुत्ते बन गए, जो लोगों को शिकार करने और उनके घरों की निगरानी करने में मदद करते थे।",
       "script_ru": "Более пятнадцати тысяч лет назад дружелюбные волки начали приближаться к человеческим кострам в поисках тепла и еды. На протяжении многих поколений более спокойные волки стали первыми собаками, помогавшими людям охотиться и охранять свои дома.",
-      "script_pt": "Há mais de quinze mil anos, os lobos amigáveis ​​começaram a aproximar-se de fogueiras humanas em busca de calor e alimento. Ao longo de muitas gerações, os lobos mais calmos tornaram-se os primeiros cães, ajudando as pessoas a caçar e a vigiar as suas casas."
+      "script_pt": "Há mais de quinze mil anos, os lobos amigáveis ​​começaram a aproximar-se de fogueiras humanas em busca de calor e alimento. Ao longo de muitas gerações, os lobos mais calmos tornaram-se os primeiros cães, ajudando as pessoas a caçar e a vigiar as suas casas.",
+      "script_pt_pt": "Há mais de quinze mil anos, os lobos amigáveis ​​começaram a aproximar-se de fogueiras humanas em busca de calor e alimento. Ao longo de muitas gerações, os lobos mais calmos tornaram-se os primeiros cães, ajudando as pessoas a caçar e a vigiar as suas casas."
     },
     {
       "id": "body",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "एक कुत्ते की नाक शक्तिशाली होती है, जो हमारी नाक से हज़ार गुना अधिक संवेदनशील होती है। उनके कान शांत आवाज़ों को पकड़ने के लिए घूम सकते हैं, और उनकी पूंछ हमें बताती है कि वे कैसा महसूस करते हैं - खुश होने पर हिलते हैं, चिंतित होने पर झुक जाते हैं।",
       "script_ru": "У собаки мощный нос, в тысячу раз чувствительнее нашего. Их уши могут поворачиваться, чтобы улавливать тихие звуки, а хвост говорит нам, что они чувствуют: виляют, когда счастливы, и низко прижаты, когда обеспокоены.",
-      "script_pt": "Um cão tem um nariz poderoso, mil vezes mais sensível que o nosso. As suas orelhas podem rodar para captar sons baixos, e a sua cauda diz-nos como se sentem - abanando quando estão felizes, baixando quando estão preocupados."
+      "script_pt": "Um cão tem um nariz poderoso, mil vezes mais sensível que o nosso. As suas orelhas podem rodar para captar sons baixos, e a sua cauda diz-nos como se sentem - abanando quando estão felizes, baixando quando estão preocupados.",
+      "script_pt_pt": "Um cão tem um nariz poderoso, mil vezes mais sensível que o nosso. As suas orelhas podem rodar para captar sons baixos, e a sua cauda diz-nos como se sentem - abanando quando estão felizes, baixando quando estão preocupados."
     },
     {
       "id": "puppy",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "कुत्तों के बच्चों को पिल्ले कहा जाता है। वे अंधे और असहाय पैदा होते हैं, और पहले कुछ हफ्तों तक अपनी मां के करीब रहते हैं। जल्द ही वे खेलना, कुश्ती करना और उससे और एक-दूसरे से सीखना शुरू कर देते हैं।",
       "script_ru": "Детёнышей собаки называют щенками. Они рождаются слепыми и беспомощными и первые несколько недель остаются рядом с матерью. Вскоре они начинают играть, бороться и учиться у нее и друг у друга.",
-      "script_pt": "As crias de cão chamam-se cachorrinhos. Nascem cegos e indefesos e ficam perto da mãe durante as primeiras semanas. Logo começam a brincar, a lutar e a aprender com ela e uns com os outros."
+      "script_pt": "As crias de cão chamam-se cachorrinhos. Nascem cegos e indefesos e ficam perto da mãe durante as primeiras semanas. Logo começam a brincar, a lutar e a aprender com ela e uns com os outros.",
+      "script_pt_pt": "As crias de cão chamam-se cachorrinhos. Nascem cegos e indefesos e ficam perto da mãe durante as primeiras semanas. Logo começam a brincar, a lutar e a aprender com ela e uns com os outros."
     },
     {
       "id": "jobs",
@@ -162,7 +168,8 @@
       ],
       "script_hi": "आज कुत्ते बहुत सारे काम करते हैं। वे उन लोगों का मार्गदर्शन करते हैं जो देख नहीं सकते, लापता लोगों की तलाश करते हैं, और भेड़ और मवेशियों वाले खेतों में मदद करते हैं। कुछ कुत्ते मरीजों को आराम देने और उनके चेहरे पर मुस्कान लाने के लिए अस्पतालों में भी जाते हैं।",
       "script_ru": "Сегодня собаки выполняют множество работ. Они направляют слепых людей, ищут пропавших людей, помогают на фермах с овцами и крупным рогатым скотом. Некоторые собаки даже посещают больницы, чтобы успокоить пациентов и вызвать у них улыбку.",
-      "script_pt": "Hoje os cães fazem muitos trabalhos. Orientam pessoas que não vêem, procuram pessoas desaparecidas e ajudam em quintas com ovelhas e gado. Alguns cães chegam a visitar hospitais para confortar os pacientes e fazê-los sorrir."
+      "script_pt": "Hoje os cães fazem muitos trabalhos. Orientam pessoas que não vêem, procuram pessoas desaparecidas e ajudam em quintas com ovelhas e gado. Alguns cães chegam a visitar hospitais para confortar os pacientes e fazê-los sorrir.",
+      "script_pt_pt": "Hoje os cães fazem muitos trabalhos. Orientam pessoas que não vêem, procuram pessoas desaparecidas e ajudam em quintas com ovelhas e gado. Alguns cães chegam a visitar hospitais para confortar os pacientes e fazê-los sorrir."
     },
     {
       "id": "friendship",
@@ -186,7 +193,8 @@
       ],
       "script_hi": "सबसे बढ़कर, कुत्ते परिवार हैं। जब हम घर आते हैं तो वे हमारा स्वागत करते हैं, जब हम उदास होते हैं तो हमारे पास बैठते हैं और हमें खेलने की याद दिलाते हैं। कुत्तों और इंसानों के बीच की दोस्ती दुनिया की सबसे पुरानी और खास दोस्ती में से एक है।",
       "script_ru": "Прежде всего, собаки – это семья. Они приветствуют нас, когда мы приходим домой, сидят рядом, когда нам грустно, и напоминают нам поиграть. Дружба между собаками и людьми – одна из древнейших и особенных в мире.",
-      "script_pt": "Acima de tudo, os cães são uma família. Cumprimentam-nos quando chegamos a casa, sentam-se ao nosso lado quando estamos tristes e lembram-nos de brincar. A amizade entre cães e pessoas é uma das mais antigas e especiais do mundo."
+      "script_pt": "Acima de tudo, os cães são uma família. Cumprimentam-nos quando chegamos a casa, sentam-se ao nosso lado quando estamos tristes e lembram-nos de brincar. A amizade entre cães e pessoas é uma das mais antigas e especiais do mundo.",
+      "script_pt_pt": "Acima de tudo, os cães são uma família. Cumprimentam-nos quando chegamos a casa, sentam-se ao nosso lado quando estamos tristes e lembram-nos de brincar. A amizade entre cães e pessoas é uma das mais antigas e especiais do mundo."
     }
   ],
   "quiz": [
@@ -224,7 +232,8 @@
           "label_da": "Grå ulv",
           "label_hi": "ग्रे वूल्फ़",
           "label_ru": "Серый волк",
-          "label_pt": "Lobo cinzento"
+          "label_pt": "Lobo cinzento",
+          "label_pt_pt": "Lobo cinzento"
         },
         {
           "id": "fox",
@@ -243,7 +252,8 @@
           "label_da": "Ræv",
           "label_hi": "लोमड़ी",
           "label_ru": "Лиса",
-          "label_pt": "Raposa"
+          "label_pt": "Raposa",
+          "label_pt_pt": "Raposa"
         },
         {
           "id": "bear",
@@ -262,12 +272,14 @@
           "label_da": "Bjørn",
           "label_hi": "भालू",
           "label_ru": "Медведь",
-          "label_pt": "Suportar"
+          "label_pt": "Suportar",
+          "label_pt_pt": "Suportar"
         }
       ],
       "question_hi": "कुत्ते किस जंगली जानवर के वंशज हैं?",
       "question_ru": "От какого дикого животного произошли собаки?",
-      "question_pt": "De que animal selvagem descendem os cães?"
+      "question_pt": "De que animal selvagem descendem os cães?",
+      "question_pt_pt": "De que animal selvagem descendem os cães?"
     },
     {
       "id": "nose",
@@ -303,7 +315,8 @@
           "label_da": "Omkring 1.000 gange mere følsom",
           "label_hi": "लगभग 1,000 गुना अधिक संवेदनशील",
           "label_ru": "Примерно в 1000 раз чувствительнее",
-          "label_pt": "Cerca de 1.000 vezes mais sensível"
+          "label_pt": "Cerca de 1.000 vezes mais sensível",
+          "label_pt_pt": "Cerca de 1.000 vezes mais sensível"
         },
         {
           "id": "same",
@@ -322,7 +335,8 @@
           "label_da": "Omtrent det samme",
           "label_hi": "उसी के बारे में",
           "label_ru": "Примерно то же самое",
-          "label_pt": "Quase o mesmo"
+          "label_pt": "Quase o mesmo",
+          "label_pt_pt": "Quase o mesmo"
         },
         {
           "id": "ten_less",
@@ -341,12 +355,14 @@
           "label_da": "Omkring 10 gange mindre følsom",
           "label_hi": "लगभग 10 गुना कम संवेदनशील",
           "label_ru": "Примерно в 10 раз менее чувствителен",
-          "label_pt": "Cerca de 10 vezes menos sensível"
+          "label_pt": "Cerca de 10 vezes menos sensível",
+          "label_pt_pt": "Cerca de 10 vezes menos sensível"
         }
       ],
       "question_hi": "कुत्ते की नाक हमारी नाक से कितनी अधिक संवेदनशील होती है?",
       "question_ru": "Насколько чувствительнее собачий нос по сравнению с нашим?",
-      "question_pt": "Quão mais sensível é o nariz de um cão em comparação com o nosso?"
+      "question_pt": "Quão mais sensível é o nariz de um cão em comparação com o nosso?",
+      "question_pt_pt": "Quão mais sensível é o nariz de um cão em comparação com o nosso?"
     },
     {
       "id": "puppy_name",
@@ -382,7 +398,8 @@
           "label_da": "Hvalp",
           "label_hi": "कुत्ते का पिल्ला",
           "label_ru": "Щенок",
-          "label_pt": "Filhote de cachorro"
+          "label_pt": "Filhote de cachorro",
+          "label_pt_pt": "Filhote de cão"
         },
         {
           "id": "kitten",
@@ -401,7 +418,8 @@
           "label_da": "Killing",
           "label_hi": "बिल्ली का बच्चा",
           "label_ru": "Котенок",
-          "label_pt": "Gatinho"
+          "label_pt": "Gatinho",
+          "label_pt_pt": "Gatinho"
         },
         {
           "id": "foal",
@@ -420,12 +438,14 @@
           "label_da": "Føl",
           "label_hi": "घोड़े का बच्चा",
           "label_ru": "жеребенок",
-          "label_pt": "Potro"
+          "label_pt": "Potro",
+          "label_pt_pt": "Potro"
         }
       ],
       "question_hi": "कुत्ते के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут щенка-щенка?",
-      "question_pt": "Como se chama um cachorrinho?"
+      "question_pt": "Como se chama um cachorrinho?",
+      "question_pt_pt": "Como se chama um cachorrinho?"
     },
     {
       "id": "domestication",
@@ -461,7 +481,8 @@
           "label_da": "For mere end 15.000 år siden",
           "label_hi": "15,000 वर्ष से भी पहले",
           "label_ru": "Более 15 000 лет назад",
-          "label_pt": "Há mais de 15.000 anos"
+          "label_pt": "Há mais de 15.000 anos",
+          "label_pt_pt": "Há mais de 15.000 anos"
         },
         {
           "id": "one_hundred",
@@ -480,7 +501,8 @@
           "label_da": "For omkring 100 år siden",
           "label_hi": "लगभग 100 साल पहले",
           "label_ru": "Около 100 лет назад",
-          "label_pt": "Há cerca de 100 anos"
+          "label_pt": "Há cerca de 100 anos",
+          "label_pt_pt": "Há cerca de 100 anos"
         },
         {
           "id": "one_thousand",
@@ -499,12 +521,14 @@
           "label_da": "For omkring 1.000 år siden",
           "label_hi": "लगभग 1,000 वर्ष पूर्व",
           "label_ru": "Около 1000 лет назад",
-          "label_pt": "Há cerca de 1.000 anos"
+          "label_pt": "Há cerca de 1.000 anos",
+          "label_pt_pt": "Há cerca de 1.000 anos"
         }
       ],
       "question_hi": "लगभग कितने समय पहले लोगों ने कुत्ते पालना शुरू किया था?",
       "question_ru": "Как давно люди начали заводить собак?",
-      "question_pt": "Há quanto tempo as pessoas começaram a ter cães?"
+      "question_pt": "Há quanto tempo as pessoas começaram a ter cães?",
+      "question_pt_pt": "Há quanto tempo as pessoas começaram a ter cães?"
     }
   ],
   "content_version": 20261210,

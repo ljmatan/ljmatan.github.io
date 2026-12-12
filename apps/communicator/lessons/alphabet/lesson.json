@@ -19,6 +19,7 @@
   "title_hi": "वर्णमाला",
   "title_ru": "Алфавит",
   "title_pt": "O Alfabeto",
+  "title_pt_pt": "O Alfabeto",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम वर्णमाला के बारे में जानने जा रहे हैं। वर्णमाला अक्षरों का वह समूह है जिसका उपयोग हम शब्दों को लिखने के लिए करते हैं। अंग्रेजी में A से Z तक छब्बीस अक्षर हैं।",
       "script_ru": "Сегодня мы будем изучать алфавит. Алфавит – это набор букв, которые мы используем для написания слов. В английском языке двадцать шесть букв от А до Я.",
-      "script_pt": "Hoje vamos aprender sobre o alfabeto. O alfabeto é o conjunto de letras que utilizamos para escrever palavras. O inglês tem vinte e seis letras, de A a Z."
+      "script_pt": "Hoje vamos aprender sobre o alfabeto. O alfabeto é o conjunto de letras que utilizamos para escrever palavras. O inglês tem vinte e seis letras, de A a Z.",
+      "script_pt_pt": "Hoje vamos aprender sobre o alfabeto. O alfabeto é o conjunto de letras que utilizamos para escrever palavras. O inglês tem vinte e seis letras, de A a Z."
     },
     {
       "id": "letters",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "कुछ अक्षर स्वर हैं: A, E, I, O, और U. अन्य अक्षर व्यंजन हैं। स्वर हमें प्रत्येक शब्द में ध्वनि उत्पन्न करने में मदद करते हैं।",
       "script_ru": "Некоторые буквы — гласные: А, Е, И, О и У. Остальные буквы — согласные. Гласные помогают нам произносить звуки в каждом слове.",
-      "script_pt": "Algumas letras são vogais: A, E, I, O e U. As outras letras são consoantes. As vogais ajudam-nos a produzir os sons de cada palavra."
+      "script_pt": "Algumas letras são vogais: A, E, I, O e U. As outras letras são consoantes. As vogais ajudam-nos a produzir os sons de cada palavra.",
+      "script_pt_pt": "Algumas letras são vogais: A, E, I, O e U. As outras letras são consoantes. As vogais ajudam-nos a produzir os sons de cada palavra."
     },
     {
       "id": "order",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "हम अक्षरों को एक विशेष क्रम में रखते हैं जिसे एबीसी क्रम कहते हैं। शब्दकोश, अनुक्रमणिका और पुस्तकालय शेल्फ़ इस आदेश का उपयोग करते हैं। इसे जानने से आपको शब्दों को शीघ्रता से ढूंढने में मदद मिलती है।",
       "script_ru": "Мы располагаем буквы в особом порядке, называемом порядком ABC. Этот порядок используется в словарях, указателях и библиотечных полках. Знание этого поможет вам быстро находить слова.",
-      "script_pt": "Colocamos as letras numa ordem especial chamada ordem ABC. Os dicionários, índices e estantes de bibliotecas usam esta ordem. Saber isto ajuda-o a encontrar palavras rapidamente."
+      "script_pt": "Colocamos as letras numa ordem especial chamada ordem ABC. Os dicionários, índices e estantes de bibliotecas usam esta ordem. Saber isto ajuda-o a encontrar palavras rapidamente.",
+      "script_pt_pt": "Colocamos as letras numa ordem especial chamada ordem ABC. Os dicionários, índices e estantes de bibliotecas usam esta ordem. Saber isto ajuda-o a encontrar palavras rapidamente."
     },
     {
       "id": "learn",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बच्चे देखकर, कहकर और लिखकर अक्षर सीखते हैं। वर्णमाला गीत हमें क्रम याद रखने में मदद करते हैं। प्रतिदिन कुछ अक्षरों का अभ्यास करने से पढ़ना आसान हो जाता है।",
       "script_ru": "Дети учат буквы, видя, произнося и записывая их. Алфавитные песни помогают нам запомнить порядок. Практика чтения нескольких букв каждый день облегчает чтение.",
-      "script_pt": "As crianças aprendem as letras vendo-as, dizendo-as e escrevendo-as. As canções do alfabeto ajudam-nos a lembrar a ordem. Praticar algumas letras por dia torna a leitura mais fácil."
+      "script_pt": "As crianças aprendem as letras vendo-as, dizendo-as e escrevendo-as. As canções do alfabeto ajudam-nos a lembrar a ordem. Praticar algumas letras por dia torna a leitura mais fácil.",
+      "script_pt_pt": "As crianças aprendem as letras vendo-as, dizendo-as e escrevendo-as. As canções do alfabeto ajudam-nos a lembrar a ordem. Praticar algumas letras por dia torna a leitura mais fácil."
     },
     {
       "id": "world",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "दुनिया भर में लोग अलग-अलग वर्णमाला और लेखन प्रणालियों का उपयोग करते हैं। कुछ लोग ब्रेल लिपि का उपयोग करके अपनी उंगलियों से पढ़ते हैं। हम चाहे जो भी लिखें, पत्र हमें विचार साझा करने में मदद करते हैं।",
       "script_ru": "Люди во всем мире используют разные алфавиты и системы письма. Некоторые люди читают пальцами, используя шрифт Брайля. Как бы мы ни писали, письма помогают нам делиться идеями.",
-      "script_pt": "As pessoas em todo o mundo usam diferentes alfabetos e sistemas de escrita. Algumas pessoas lêem com os dedos em braille. Independentemente da forma como escrevemos, as cartas ajudam-nos a partilhar ideias."
+      "script_pt": "As pessoas em todo o mundo usam diferentes alfabetos e sistemas de escrita. Algumas pessoas lêem com os dedos em braille. Independentemente da forma como escrevemos, as cartas ajudam-nos a partilhar ideias.",
+      "script_pt_pt": "As pessoas em todo o mundo usam diferentes alfabetos e sistemas de escrita. Algumas pessoas lêem com os dedos em braille. Independentemente da forma como escrevemos, as cartas ajudam-nos a partilhar ideias."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et sæt bogstaver",
           "label_hi": "अक्षरों का एक सेट",
           "label_ru": "Набор букв",
-          "label_pt": "Um conjunto de letras"
+          "label_pt": "Um conjunto de letras",
+          "label_pt_pt": "Um conjunto de letras"
         },
         {
           "id": "numbers",
@@ -195,7 +202,8 @@
           "label_da": "Et sæt tal",
           "label_hi": "संख्याओं का एक सेट",
           "label_ru": "Набор цифр",
-          "label_pt": "Um conjunto de números"
+          "label_pt": "Um conjunto de números",
+          "label_pt_pt": "Um conjunto de números"
         },
         {
           "id": "colours",
@@ -214,12 +222,14 @@
           "label_da": "Et sæt farver",
           "label_hi": "रंगों का एक सेट",
           "label_ru": "Набор цветов",
-          "label_pt": "Um conjunto de cores"
+          "label_pt": "Um conjunto de cores",
+          "label_pt_pt": "Um conjunto de cores"
         }
       ],
       "question_hi": "वर्णमाला क्या है?",
       "question_ru": "Что такое алфавит?",
-      "question_pt": "O que é o alfabeto?"
+      "question_pt": "O que é o alfabeto?",
+      "question_pt_pt": "O que é o alfabeto?"
     },
     {
       "id": "vowels",
@@ -255,7 +265,8 @@
           "label_da": "A, E, I, O, U",
           "label_hi": "ए, ई, आई, ओ, यू",
           "label_ru": "А, Э, Я, О, У",
-          "label_pt": "A, E, eu, o, tu"
+          "label_pt": "A, E, eu, o, tu",
+          "label_pt_pt": "A, E, eu, o, tu"
         },
         {
           "id": "abcde",
@@ -274,7 +285,8 @@
           "label_da": "A, B, C, D, E",
           "label_hi": "ए, बी, सी, डी, ई",
           "label_ru": "А, Б, В, Г, Е",
-          "label_pt": "A, B, C, D, E"
+          "label_pt": "A, B, C, D, E",
+          "label_pt_pt": "A, B, C, D, E"
         },
         {
           "id": "xyz",
@@ -293,12 +305,14 @@
           "label_da": "X, Y, Z",
           "label_hi": "एक्स, वाई, जेड",
           "label_ru": "Х, Ю, Я",
-          "label_pt": "X, Y, Z"
+          "label_pt": "X, Y, Z",
+          "label_pt_pt": "X, Y, Z"
         }
       ],
       "question_hi": "कौन से अक्षर स्वर हैं?",
       "question_ru": "Какие буквы являются гласными?",
-      "question_pt": "Que letras são vogais?"
+      "question_pt": "Que letras são vogais?",
+      "question_pt_pt": "Que letras são vogais?"
     },
     {
       "id": "order",
@@ -334,7 +348,8 @@
           "label_da": "At finde dem hurtigt",
           "label_hi": "ताकि उन्हें जल्दी से ढूंढा जा सके",
           "label_ru": "Чтобы их быстро найти",
-          "label_pt": "Para os encontrar rapidamente"
+          "label_pt": "Para os encontrar rapidamente",
+          "label_pt_pt": "Para os encontrar rapidamente"
         },
         {
           "id": "hide",
@@ -353,7 +368,8 @@
           "label_da": "For at skjule dem",
           "label_hi": "उन्हें छुपाने के लिए",
           "label_ru": "Чтобы скрыть их",
-          "label_pt": "Para escondê-los"
+          "label_pt": "Para escondê-los",
+          "label_pt_pt": "Para escondê-los"
         },
         {
           "id": "count",
@@ -372,14 +388,16 @@
           "label_da": "At tælle dem",
           "label_hi": "उन्हें गिनने के लिए",
           "label_ru": "Чтобы их посчитать",
-          "label_pt": "Para os contar"
+          "label_pt": "Para os contar",
+          "label_pt_pt": "Para os contar"
         }
       ],
       "question_hi": "हम शब्दों को ABC क्रम में क्यों रखते हैं?",
       "question_ru": "Почему мы располагаем слова в порядке ABC?",
-      "question_pt": "Porque colocamos as palavras na ordem ABC?"
+      "question_pt": "Porque colocamos as palavras na ordem ABC?",
+      "question_pt_pt": "Porque colocamos as palavras na ordem ABC?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

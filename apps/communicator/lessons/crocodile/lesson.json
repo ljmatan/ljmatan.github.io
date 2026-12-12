@@ -19,6 +19,7 @@
   "title_hi": "मगरमच्छ",
   "title_ru": "Крокодилы",
   "title_pt": "Crocodilos",
+  "title_pt_pt": "Crocodilos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम मगरमच्छ के बारे में जानने जा रहे हैं। मगरमच्छ सख्त तराजू, शक्तिशाली जबड़े और लंबी पूंछ वाले बड़े सरीसृप होते हैं। वे लाखों वर्षों से पृथ्वी पर रह रहे हैं और पानी और उसके आसपास जीवन के लिए पूरी तरह से अनुकूलित हैं।",
       "script_ru": "Сегодня мы познакомимся с крокодилами. Крокодилы — крупные рептилии с жесткой чешуей, мощными челюстями и длинными хвостами. Они жили на Земле миллионы лет и прекрасно приспособлены к жизни в воде и вокруг нее.",
-      "script_pt": "Hoje vamos aprender sobre os crocodilos. Os crocodilos são répteis grandes com escamas resistentes, mandíbulas poderosas e caudas longas. Vivem na Terra há milhões de anos e estão perfeitamente adaptados à vida dentro e à volta da água."
+      "script_pt": "Hoje vamos aprender sobre os crocodilos. Os crocodilos são répteis grandes com escamas resistentes, mandíbulas poderosas e caudas longas. Vivem na Terra há milhões de anos e estão perfeitamente adaptados à vida dentro e à volta da água.",
+      "script_pt_pt": "Hoje vamos aprender sobre os crocodilos. Os crocodilos são répteis grandes com escamas resistentes, mandíbulas poderosas e caudas longas. Vivem na Terra há milhões de anos e estão perfeitamente adaptados à vida dentro e à volta da água."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "मगरमच्छ दुनिया के गर्म हिस्सों, नदियों, झीलों, दलदलों और तटीय जल में रहते हैं। वे दिन का अधिकांश समय धूप में आराम करते हुए या पानी में चुपचाप प्रतीक्षा करते हुए बिताते हैं। मगरमच्छ के घर में आमतौर पर कीचड़ भरे किनारे होते हैं जहां वह घोंसला बना सकता है।",
       "script_ru": "Крокодилы живут в теплых частях света, в реках, озерах, болотах и ​​прибрежных водах. Большую часть дня они проводят, отдыхая на солнце или спокойно ожидая в воде. У дома крокодила обычно есть илистые берега, где он может построить гнездо.",
-      "script_pt": "Os crocodilos vivem em zonas quentes do mundo, em rios, lagos, pântanos e águas costeiras. Passam grande parte do dia a descansar ao sol ou a esperar tranquilamente na água. A casa de um crocodilo tem geralmente margens lamacentas onde pode construir um ninho."
+      "script_pt": "Os crocodilos vivem em zonas quentes do mundo, em rios, lagos, pântanos e águas costeiras. Passam grande parte do dia a descansar ao sol ou a esperar tranquilamente na água. A casa de um crocodilo tem geralmente margens lamacentas onde pode construir um ninho.",
+      "script_pt_pt": "Os crocodilos vivem em zonas quentes do mundo, em rios, lagos, pântanos e águas costeiras. Passam grande parte do dia a descansar ao sol ou a esperar tranquilamente na água. A casa de um crocodilo tem geralmente margens lamacentas onde pode construir um ninho."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "मगरमच्छ का शरीर कठोर तराजू से ढका होता है जो कवच की तरह काम करता है। इसकी आंखें और नाक इसके सिर पर ऊंचे होते हैं, इसलिए यह देख सकता है और सांस ले सकता है जबकि इसका अधिकांश शरीर पानी के नीचे छिपा हुआ है। इसकी मजबूत पूंछ इसे तैरने में मदद करती है, और इसके जबड़े बड़ी ताकत से बंद हो सकते हैं।",
       "script_ru": "Тело крокодила покрыто твердой чешуей, которая действует как броня. Его глаза и ноздри расположены высоко на голове, поэтому он может смотреть и дышать, в то время как большая часть его тела скрыта под водой. Его сильный хвост помогает ему плавать, а челюсти могут смыкаться с огромной силой.",
-      "script_pt": "O corpo do crocodilo está coberto por escamas duras que funcionam como uma armadura. Os seus olhos e narinas estão no topo da cabeça, para que possa observar e respirar enquanto a maior parte do corpo está escondida debaixo de água. A sua cauda forte ajuda-o a nadar e as suas mandíbulas podem fechar-se com grande força."
+      "script_pt": "O corpo do crocodilo está coberto por escamas duras que funcionam como uma armadura. Os seus olhos e narinas estão no topo da cabeça, para que possa observar e respirar enquanto a maior parte do corpo está escondida debaixo de água. A sua cauda forte ajuda-o a nadar e as suas mandíbulas podem fechar-se com grande força.",
+      "script_pt_pt": "O corpo do crocodilo está coberto por escamas duras que funcionam como uma armadura. Os seus olhos e narinas estão no topo da cabeça, para que possa observar e respirar enquanto a maior parte do corpo está escondida debaixo de água. A sua cauda forte ajuda-o a nadar e as suas mandíbulas podem fechar-se com grande força."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "मगरमच्छ के बच्चे मिट्टी और पौधों के घोंसले में रखे अंडों से निकलते हैं। माँ पास में ही रहती है और बच्चों को पानी तक पहुँचने में मदद कर सकती है। युवा मगरमच्छ छोटे और कमज़ोर होते हैं, इसलिए बड़े होने पर वे उथले पौधों में छिप जाते हैं।",
       "script_ru": "Детеныши крокодилов вылупляются из яиц, отложенных в гнезде из почвы и растений. Мать остается рядом и может помочь птенцам добраться до воды. Молодые крокодилы маленькие и уязвимые, поэтому пока растут, прячутся в неглубоких растениях.",
-      "script_pt": "Os crocodilos bebés nascem de ovos postos num ninho de solo e plantas. A mãe fica por perto e pode ajudar as crias a chegar à água. Os crocodilos jovens são pequenos e vulneráveis, por isso escondem-se em plantas pouco profundas enquanto crescem."
+      "script_pt": "Os crocodilos bebés nascem de ovos postos num ninho de solo e plantas. A mãe fica por perto e pode ajudar as crias a chegar à água. Os crocodilos jovens são pequenos e vulneráveis, por isso escondem-se em plantas pouco profundas enquanto crescem.",
+      "script_pt_pt": "Os crocodilos bebés nascem de ovos postos num ninho de solo e plantas. A mãe fica por perto e pode ajudar as crias a chegar à água. Os crocodilos jovens são pequenos e vulneráveis, por isso escondem-se em plantas pouco profundas enquanto crescem."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कुछ मगरमच्छ प्रजातियाँ निवास स्थान के नुकसान और शिकार के कारण लुप्तप्राय हैं। लोग आर्द्रभूमि की रक्षा करने और आगंतुकों को मगरमच्छ के पानी के पास सुरक्षित रहने के तरीके सिखाने के लिए काम करते हैं। ये प्राचीन सरीसृप स्वस्थ नदियों और दलदलों का एक महत्वपूर्ण हिस्सा हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня некоторые виды крокодилов находятся под угрозой исчезновения из-за утраты среды обитания и охоты. Люди работают над защитой водно-болотных угодий и учат посетителей, как оставаться в безопасности возле крокодиловых вод. Эти древние рептилии являются важной частью здоровых рек и болот. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, algumas espécies de crocodilos estão ameaçadas de extinção devido à perda de habitat e à caça. As pessoas trabalham para proteger as zonas húmidas e para ensinar os visitantes a manterem-se seguros perto das águas dos crocodilos. Estes antigos répteis são uma parte importante de rios e zonas húmidas saudáveis. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, algumas espécies de crocodilos estão ameaçadas de extinção devido à perda de habitat e à caça. As pessoas trabalham para proteger as zonas húmidas e para ensinar os visitantes a manterem-se seguros perto das águas dos crocodilos. Estes antigos répteis são uma parte importante de rios e zonas húmidas saudáveis. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, algumas espécies de crocodilos estão ameaçadas de extinção devido à perda de habitat e à caça. As pessoas trabalham para proteger as zonas húmidas e para ensinar os visitantes a manterem-se seguros perto das águas dos crocodilos. Estes antigos répteis são uma parte importante de rios e zonas húmidas saudáveis. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et krybdyr",
           "label_hi": "एक सरीसृप",
           "label_ru": "Рептилия",
-          "label_pt": "Um réptil"
+          "label_pt": "Um réptil",
+          "label_pt_pt": "Um réptil"
         },
         {
           "id": "mammal",
@@ -195,7 +202,8 @@
           "label_da": "Et pattedyr",
           "label_hi": "एक स्तनपायी",
           "label_ru": "млекопитающее",
-          "label_pt": "Um mamífero"
+          "label_pt": "Um mamífero",
+          "label_pt_pt": "Um mamífero"
         },
         {
           "id": "bird",
@@ -214,12 +222,14 @@
           "label_da": "En fugl",
           "label_hi": "एक पक्षी",
           "label_ru": "Птица",
-          "label_pt": "Um pássaro"
+          "label_pt": "Um pássaro",
+          "label_pt_pt": "Um pássaro"
         }
       ],
       "question_hi": "मगरमच्छ किस प्रकार का जानवर है?",
       "question_ru": "Что за животное крокодил?",
-      "question_pt": "Que tipo de animal é um crocodilo?"
+      "question_pt": "Que tipo de animal é um crocodilo?",
+      "question_pt_pt": "Que tipo de animal é um crocodilo?"
     },
     {
       "id": "eggs",
@@ -255,7 +265,8 @@
           "label_da": "De klækker fra æg",
           "label_hi": "वे अंडे से निकलते हैं",
           "label_ru": "Они вылупляются из яиц",
-          "label_pt": "Eles eclodem de ovos"
+          "label_pt": "Eles eclodem de ovos",
+          "label_pt_pt": "Eles eclodem de ovos"
         },
         {
           "id": "live",
@@ -274,7 +285,8 @@
           "label_da": "De er født levende under vandet",
           "label_hi": "वे पानी के भीतर जीवित पैदा होते हैं",
           "label_ru": "Они рождаются живыми под водой",
-          "label_pt": "Nascem vivos debaixo d’água"
+          "label_pt": "Nascem vivos debaixo d’água",
+          "label_pt_pt": "Nascem vivos debaixo d’água"
         },
         {
           "id": "fur",
@@ -293,12 +305,14 @@
           "label_da": "De vokser af pels",
           "label_hi": "वे फर से उगते हैं",
           "label_ru": "Они растут из меха",
-          "label_pt": "Eles crescem de pele"
+          "label_pt": "Eles crescem de pele",
+          "label_pt_pt": "Eles crescem de pele"
         }
       ],
       "question_hi": "मगरमच्छ के बच्चे अपना जीवन कैसे शुरू करते हैं?",
       "question_ru": "Как крокодильчики начинают свою жизнь?",
-      "question_pt": "Como é que os bebés crocodilos começam as suas vidas?"
+      "question_pt": "Como é que os bebés crocodilos começam as suas vidas?",
+      "question_pt_pt": "Como é que os bebés crocodilos começam as suas vidas?"
     },
     {
       "id": "jaws",
@@ -334,7 +348,8 @@
           "label_da": "Dens kraftige kæber",
           "label_hi": "इसके शक्तिशाली जबड़े",
           "label_ru": "Его мощные челюсти",
-          "label_pt": "As suas mandíbulas poderosas"
+          "label_pt": "As suas mandíbulas poderosas",
+          "label_pt_pt": "As suas mandíbulas poderosas"
         },
         {
           "id": "wings",
@@ -353,7 +368,8 @@
           "label_da": "Dens vinger",
           "label_hi": "इसके पंख",
           "label_ru": "Его крылья",
-          "label_pt": "As suas asas"
+          "label_pt": "As suas asas",
+          "label_pt_pt": "As suas asas"
         },
         {
           "id": "hump",
@@ -372,14 +388,16 @@
           "label_da": "Dens pukkel",
           "label_hi": "इसका कूबड़",
           "label_ru": "Его горб",
-          "label_pt": "A sua corcunda"
+          "label_pt": "A sua corcunda",
+          "label_pt_pt": "A sua corcunda"
         }
       ],
       "question_hi": "मगरमच्छ की सबसे मजबूत विशेषताओं में से एक क्या है?",
       "question_ru": "Какова одна из самых сильных черт крокодила?",
-      "question_pt": "Qual é uma das características mais fortes de um crocodilo?"
+      "question_pt": "Qual é uma das características mais fortes de um crocodilo?",
+      "question_pt_pt": "Qual é uma das características mais fortes de um crocodilo?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

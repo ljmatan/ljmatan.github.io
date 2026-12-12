@@ -19,6 +19,7 @@
   "title_hi": "स्कूटर",
   "title_ru": "Самокаты",
   "title_pt": "Trotinetes",
+  "title_pt_pt": "Trotinetes",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम स्कूटर के बारे में जानने जा रहे हैं। स्कूटर में खड़े होने के लिए एक प्लेटफ़ॉर्म, दो छोटे पहिये और हैंडलबार होते हैं। लोग छोटी दूरी तय करने और मौज-मस्ती करने के लिए स्कूटर का इस्तेमाल करते हैं।",
       "script_ru": "Сегодня мы познакомимся с самокатами. У самоката есть платформа, на которой можно стоять, два маленьких колеса и руль. Люди используют самокаты, чтобы путешествовать на короткие расстояния и развлекаться.",
-      "script_pt": "Hoje vamos aprender sobre as trotinetes. Uma trotinete tem uma plataforma para se apoiar, duas rodas pequenas e um guiador. As pessoas usam trotinetes para percorrer curtas distâncias e divertir-se."
+      "script_pt": "Hoje vamos aprender sobre as trotinetes. Uma trotinete tem uma plataforma para se apoiar, duas rodas pequenas e um guiador. As pessoas usam trotinetes para percorrer curtas distâncias e divertir-se.",
+      "script_pt_pt": "Hoje vamos aprender sobre as trotinetes. Uma trotinete tem uma plataforma para se apoiar, duas rodas pequenas e um guiador. As pessoas usam trotinetes para percorrer curtas distâncias e divertir-se."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "प्लेटफ़ॉर्म वह समतल भाग है जिस पर आप खड़े होते हैं। हैंडलबार आपको चलाने में मदद करते हैं, और ब्रेक आपको धीमा कर देता है। एक घंटी या लाइट अन्य लोगों को आपकी ओर ध्यान आकर्षित करने में मदद करती है।",
       "script_ru": "Платформа — это плоская часть, на которой ты стоишь. Руль помогает тебе управлять, а тормоз замедляет. Звонок или фонарь помогают другим людям заметить тебя.",
-      "script_pt": "A plataforma é a parte plana onde te apoias. O guiador ajuda-te a conduzir e o travão abranda-te. Uma campainha ou uma luz ajuda as outras pessoas a repararem em ti."
+      "script_pt": "A plataforma é a parte plana onde te apoias. O guiador ajuda-te a conduzir e o travão abranda-te. Uma campainha ou uma luz ajuda as outras pessoas a repararem em ti.",
+      "script_pt_pt": "A plataforma é a parte plana onde te apoias. O guiador ajuda-te a conduzir e o travão abranda-te. Uma campainha ou uma luz ajuda as outras pessoas a repararem em ti."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "जब आप सवारी करें तो हमेशा हेलमेट और पैड पहनें। व्यस्त सड़कों से दूर रहें और चिकने, खुले रास्तों का उपयोग करें। प्रस्थान करने से पहले ब्रेक और पहियों की जाँच करें।",
       "script_ru": "Во время езды всегда надевайте шлем и подкладки. Держитесь подальше от оживленных дорог и используйте ровные открытые дороги. Прежде чем отправиться в путь, проверьте тормоза и колеса.",
-      "script_pt": "Use sempre capacete e protetores ao andar. Mantenha-se longe de estradas movimentadas e utilize caminhos abertos e suaves. Verifique o travão e as rodas antes de arrancar."
+      "script_pt": "Use sempre capacete e protetores ao andar. Mantenha-se longe de estradas movimentadas e utilize caminhos abertos e suaves. Verifique o travão e as rodas antes de arrancar.",
+      "script_pt_pt": "Use sempre capacete e protetores ao andar. Mantenha-se longe de estradas movimentadas e utilize caminhos abertos e suaves. Verifique o travão e as rodas antes de arrancar."
     },
     {
       "id": "learn",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "सवारी करना सीखने के लिए अभ्यास की आवश्यकता होती है। हैंडलबार पर दोनों हाथों से धीरे-धीरे शुरुआत करें। आगे देखें, एक पैर तैयार रखें और आराम करने के लिए बार-बार रुकें।",
       "script_ru": "Обучение катанию требует практики. Начните медленно, держа обе руки на руле. Смотрите вперед, держите одну ногу наготове и часто останавливайтесь, чтобы отдохнуть.",
-      "script_pt": "Aprender a andar exige prática. Comece devagar com as duas mãos no guiador. Olhe em frente, mantenha um pé pronto e pare frequentemente para descansar."
+      "script_pt": "Aprender a andar exige prática. Comece devagar com as duas mãos no guiador. Olhe em frente, mantenha um pé pronto e pare frequentemente para descansar.",
+      "script_pt_pt": "Aprender a andar exige prática. Comece devagar com as duas mãos no guiador. Olhe em frente, mantenha um pé pronto e pare frequentemente para descansar."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई स्कूटर इलेक्ट्रिक हैं और तेज़ चल सकते हैं। उन्हें साफ-सुथरे ढंग से पार्क करें ताकि वे रास्ते को अवरुद्ध न करें। आप चाहे जैसी भी सवारी करें, शिष्टाचार और सुरक्षा सबसे अधिक मायने रखती है।",
       "script_ru": "Сегодня многие самокаты электрические и могут ехать быстрее. Паркуй их аккуратно, чтобы они не загораживали дорожки. Как бы ты ни ездил, вежливость и безопасность важнее всего.",
-      "script_pt": "Hoje, muitas trotinetes são elétricas e podem andar mais depressa. Estaciona-as com cuidado para que não bloqueiem os caminhos. Seja como for, a cortesia e a segurança são o mais importante."
+      "script_pt": "Hoje, muitas trotinetes são elétricas e podem andar mais depressa. Estaciona-as com cuidado para que não bloqueiem os caminhos. Seja como for, a cortesia e a segurança são o mais importante.",
+      "script_pt_pt": "Hoje, muitas trotinetes são elétricas e podem andar mais depressa. Estaciona-as com cuidado para que não bloqueiem os caminhos. Seja como for, a cortesia e a segurança são o mais importante."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         },
         {
           "id": "four",
@@ -195,7 +202,8 @@
           "label_da": "Fire",
           "label_hi": "चार",
           "label_ru": "Четыре",
-          "label_pt": "Quatro"
+          "label_pt": "Quatro",
+          "label_pt_pt": "Quatro"
         },
         {
           "id": "six",
@@ -214,12 +222,14 @@
           "label_da": "Seks",
           "label_hi": "छह",
           "label_ru": "Шесть",
-          "label_pt": "Seis"
+          "label_pt": "Seis",
+          "label_pt_pt": "Seis"
         }
       ],
       "question_hi": "स्कूटर में कितने पहिये होते हैं?",
       "question_ru": "Сколько колес у самоката?",
-      "question_pt": "Quantas rodas tem uma scooter?"
+      "question_pt": "Quantas rodas tem uma scooter?",
+      "question_pt_pt": "Quantas rodas tem uma scooter?"
     },
     {
       "id": "safety",
@@ -255,7 +265,8 @@
           "label_da": "En hjelm",
           "label_hi": "हेलमेट",
           "label_ru": "Шлем",
-          "label_pt": "Um capacete"
+          "label_pt": "Um capacete",
+          "label_pt_pt": "Um capacete"
         },
         {
           "id": "scarf",
@@ -274,7 +285,8 @@
           "label_da": "Et tørklæde",
           "label_hi": "एक दुपट्टा",
           "label_ru": "шарф",
-          "label_pt": "Um lenço"
+          "label_pt": "Um lenço",
+          "label_pt_pt": "Um lenço"
         },
         {
           "id": "gloves",
@@ -293,12 +305,14 @@
           "label_da": "Handsker",
           "label_hi": "दस्ताने",
           "label_ru": "Перчатки",
-          "label_pt": "Luvas"
+          "label_pt": "Luvas",
+          "label_pt_pt": "Luvas"
         }
       ],
       "question_hi": "स्कूटर पर आपके सिर की सुरक्षा किससे होती है?",
       "question_ru": "Что защищает голову на самокате?",
-      "question_pt": "O que protege a sua cabeça numa scooter?"
+      "question_pt": "O que protege a sua cabeça numa scooter?",
+      "question_pt_pt": "O que protege a sua cabeça numa scooter?"
     },
     {
       "id": "brake",
@@ -334,7 +348,8 @@
           "label_da": "Bremsen",
           "label_hi": "ब्रेक",
           "label_ru": "Тормоз",
-          "label_pt": "O freio"
+          "label_pt": "O freio",
+          "label_pt_pt": "O freio"
         },
         {
           "id": "bell",
@@ -353,7 +368,8 @@
           "label_da": "Klokken",
           "label_hi": "घंटी",
           "label_ru": "Колокольчик",
-          "label_pt": "O sino"
+          "label_pt": "O sino",
+          "label_pt_pt": "O sino"
         },
         {
           "id": "deck",
@@ -372,14 +388,16 @@
           "label_da": "Ståpladen",
           "label_hi": "प्लेटफ़ॉर्म",
           "label_ru": "Подножка",
-          "label_pt": "A plataforma"
+          "label_pt": "A plataforma",
+          "label_pt_pt": "A plataforma"
         }
       ],
       "question_hi": "स्कूटर की गति धीमी क्यों होती है?",
       "question_ru": "Что замедляет самокат?",
-      "question_pt": "O que abranda uma scooter?"
+      "question_pt": "O que abranda uma scooter?",
+      "question_pt_pt": "O que abranda uma scooter?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

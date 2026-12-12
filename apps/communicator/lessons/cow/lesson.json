@@ -19,6 +19,7 @@
   "title_hi": "गायें",
   "title_ru": "Коровы",
   "title_pt": "Vacas",
+  "title_pt_pt": "Vacas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम गाय के बारे में जानने जा रहे हैं। गायें बड़े, कोमल खेत के जानवर हैं जो दुनिया के लगभग हर हिस्से में लोगों के साथ रहते हैं। वे शांत और मिलनसार हैं, और वे बहुत लंबे समय से खेतों में महत्वपूर्ण सहायक रहे हैं।",
       "script_ru": "Сегодня мы будем изучать коров. Коровы — крупные и нежные сельскохозяйственные животные, которые живут с людьми практически во всех частях света. Они спокойны и дружелюбны и уже долгое время являются важными помощниками на фермах.",
-      "script_pt": "Hoje vamos aprender sobre as vacas. As vacas são animais de quinta grandes e dóceis que convivem com pessoas em quase todas as partes do mundo. São calmos e amigáveis, e há muito tempo que são importantes ajudantes nas quintas."
+      "script_pt": "Hoje vamos aprender sobre as vacas. As vacas são animais de quinta grandes e dóceis que convivem com pessoas em quase todas as partes do mundo. São calmos e amigáveis, e há muito tempo que são importantes ajudantes nas quintas.",
+      "script_pt_pt": "Hoje vamos aprender sobre as vacas. As vacas são animais de quinta grandes e dóceis que convivem com pessoas em quase todas as partes do mundo. São calmos e amigáveis, e há muito tempo que são importantes ajudantes nas quintas."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बहुत पहले, सभी गायें जंगली जानवर थीं जिन्हें ऑरोच कहा जाता था। ऑरोच बड़े और मजबूत थे और यूरोप, एशिया और उत्तरी अफ्रीका के जंगलों और घास के मैदानों में रहते थे। लगभग दस हज़ार साल पहले, मध्य पूर्व में लोगों ने इन जंगली मवेशियों को वश में करना शुरू किया, और इसी तरह से आज हम जिन गायों को जानते हैं, वे बनीं।",
       "script_ru": "Давным-давно все коровы были дикими животными, которых называли зубрами. Зубр был большим и сильным и обитал в лесах и на лугах Европы, Азии и Северной Африки. Около десяти тысяч лет назад люди на Ближнем Востоке начали приручать этот дикий скот, и именно так появились коровы, которых мы знаем сегодня.",
-      "script_pt": "Há muito tempo, todas as vacas eram animais selvagens chamados auroques. O auroque era grande e forte e vivia nas florestas e prados da Europa, Ásia e Norte de África. Há cerca de dez mil anos, as pessoas do Médio Oriente começaram a domesticar este gado selvagem, e foi assim que surgiram as vacas que conhecemos hoje."
+      "script_pt": "Há muito tempo, todas as vacas eram animais selvagens chamados auroques. O auroque era grande e forte e vivia nas florestas e prados da Europa, Ásia e Norte de África. Há cerca de dez mil anos, as pessoas do Médio Oriente começaram a domesticar este gado selvagem, e foi assim que surgiram as vacas que conhecemos hoje.",
+      "script_pt_pt": "Há muito tempo, todas as vacas eram animais selvagens chamados auroques. O auroque era grande e forte e vivia nas florestas e prados da Europa, Ásia e Norte de África. Há cerca de dez mil anos, as pessoas do Médio Oriente começaram a domesticar este gado selvagem, e foi assim que surgiram as vacas que conhecemos hoje."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "गाय का शरीर मजबूत होता है और वह कठोर खुरों के साथ चार पैरों पर खड़ी होती है। अंदर, इसके चार कक्षों वाला एक बहुत ही विशेष पेट होता है जो इसे कठोर घास को पचाने में मदद करता है। इसकी बड़ी-बड़ी आंखें इसके सिर के किनारों पर फैली हुई हैं, इसलिए यह बिना मुड़े लगभग चारों ओर देख सकता है।",
       "script_ru": "Корова имеет сильное тело и стоит на четырех ногах с твердыми копытами. Внутри у него особый желудок с четырьмя камерами, который помогает ему переваривать жесткую траву. Его большие глаза широко расставлены по бокам головы, поэтому он может видеть почти все вокруг, не оборачиваясь.",
-      "script_pt": "Uma vaca tem um corpo forte e está sobre quatro patas com cascos duros. No seu interior, possui um estômago muito especial com quatro câmaras que o auxiliam na digestão da erva dura. Os seus grandes olhos estão arregalados nas laterais da cabeça, de modo que consegue ver quase todo o caminho sem se virar."
+      "script_pt": "Uma vaca tem um corpo forte e está sobre quatro patas com cascos duros. No seu interior, possui um estômago muito especial com quatro câmaras que o auxiliam na digestão da erva dura. Os seus grandes olhos estão arregalados nas laterais da cabeça, de modo que consegue ver quase todo o caminho sem se virar.",
+      "script_pt_pt": "Uma vaca tem um corpo forte e está sobre quatro patas com cascos duros. No seu interior, possui um estômago muito especial com quatro câmaras que o auxiliam na digestão da erva dura. Os seus grandes olhos estão arregalados nas laterais da cabeça, de modo que consegue ver quase todo o caminho sem se virar."
     },
     {
       "id": "calf",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "गाय के बच्चे को बछड़ा कहा जाता है। एक नवजात बछड़ा जन्म के लगभग एक घंटे के भीतर अपने पैरों पर खड़ा हो सकता है। यह अपनी माँ के बहुत करीब रहता है, उसका गर्म दूध पीता है और धीरे-धीरे झुंड की अन्य गायों से सीखता है।",
       "script_ru": "Детёныша коровы называют телёнком. Новорожденный теленок может встать на ноги примерно через час после рождения. Он держится очень близко к матери, пьет ее теплое молоко и постепенно учится у других коров в стаде.",
-      "script_pt": "Uma cria de vaca chama-se vitelo. Um vitelo recém-nascido pode manter-se de pé sobre as suas próprias pernas cerca de uma hora após o nascimento. Fica muito perto da mãe, bebe o seu leite morno e aos poucos vai aprendendo com as outras vacas do rebanho."
+      "script_pt": "Uma cria de vaca chama-se vitelo. Um vitelo recém-nascido pode manter-se de pé sobre as suas próprias pernas cerca de uma hora após o nascimento. Fica muito perto da mãe, bebe o seu leite morno e aos poucos vai aprendendo com as outras vacas do rebanho.",
+      "script_pt_pt": "Uma cria de vaca chama-se vitelo. Um vitelo recém-nascido pode manter-se de pé sobre as suas próprias pernas cerca de uma hora após o nascimento. Fica muito perto da mãe, bebe o seu leite morno e aos poucos vai aprendendo com as outras vacas do rebanho."
     },
     {
       "id": "milk_and_food",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "गायें हमें दूध देती हैं और उस दूध से लोग पनीर, मक्खन और दही बनाते हैं। गायें दिन का अधिकांश समय मैदान में घास खाकर, धीरे-धीरे काटती हुई बिताती हैं। बाद में वे लेट जाते हैं और अपना भोजन फिर से चबाते हैं, जिसे जुगाली करना कहा जाता है।",
       "script_ru": "Коровы дают нам молоко, а из этого молока люди делают сыр, масло и йогурт. Коровы проводят большую часть дня, поедая траву в поле, медленно и нежно кусая ее. Позже они ложатся и снова пережевывают пищу, что называется пережевыванием жвачки.",
-      "script_pt": "As vacas dão-nos leite, e com esse leite as pessoas fazem queijo, manteiga e iogurte. As vacas passam a maior parte do dia a comer erva no campo, dando dentadas lentas e suaves. Mais tarde, deitam-se e mastigam novamente a comida, o que se chama ruminar."
+      "script_pt": "As vacas dão-nos leite, e com esse leite as pessoas fazem queijo, manteiga e iogurte. As vacas passam a maior parte do dia a comer erva no campo, dando dentadas lentas e suaves. Mais tarde, deitam-se e mastigam novamente a comida, o que se chama ruminar.",
+      "script_pt_pt": "As vacas dão-nos leite, e com esse leite as pessoas fazem queijo, manteiga e iogurte. As vacas passam a maior parte do dia a comer erva no campo, dando dentadas lentas e suaves. Mais tarde, deitam-se e mastigam novamente a comida, o que se chama ruminar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Uroksen",
           "label_hi": "ऑरोच",
           "label_ru": "Зубры",
-          "label_pt": "Os auroques"
+          "label_pt": "Os auroques",
+          "label_pt_pt": "Os auroques"
         },
         {
           "id": "bison",
@@ -195,7 +202,8 @@
           "label_da": "Bisonen",
           "label_hi": "बाइसन",
           "label_ru": "Зубр",
-          "label_pt": "O bisonte"
+          "label_pt": "O bisonte",
+          "label_pt_pt": "O bisonte"
         },
         {
           "id": "deer",
@@ -214,12 +222,14 @@
           "label_da": "Hjorten",
           "label_hi": "हिरण",
           "label_ru": "Олень",
-          "label_pt": "O cervo"
+          "label_pt": "O cervo",
+          "label_pt_pt": "O cervo"
         }
       ],
       "question_hi": "गायें किस जंगली जानवर की वंशज हैं?",
       "question_ru": "От какого дикого животного произошли коровы?",
-      "question_pt": "De que animal selvagem descendem as vacas?"
+      "question_pt": "De que animal selvagem descendem as vacas?",
+      "question_pt_pt": "De que animal selvagem descendem as vacas?"
     },
     {
       "id": "baby_name",
@@ -255,7 +265,8 @@
           "label_da": "Kalv",
           "label_hi": "बछड़ा",
           "label_ru": "Теленок",
-          "label_pt": "Vitelo"
+          "label_pt": "Vitelo",
+          "label_pt_pt": "Vitelo"
         },
         {
           "id": "foal",
@@ -274,7 +285,8 @@
           "label_da": "Føl",
           "label_hi": "घोड़े का बच्चा",
           "label_ru": "жеребенок",
-          "label_pt": "Potro"
+          "label_pt": "Potro",
+          "label_pt_pt": "Potro"
         },
         {
           "id": "kid",
@@ -293,12 +305,14 @@
           "label_da": "Gedekid",
           "label_hi": "बकरी का बच्चा",
           "label_ru": "Козлёнок",
-          "label_pt": "Miúdo"
+          "label_pt": "Miúdo",
+          "label_pt_pt": "Miúdo"
         }
       ],
       "question_hi": "गाय के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут корову?",
-      "question_pt": "Como se chama uma vaca bebé?"
+      "question_pt": "Como se chama uma vaca bebé?",
+      "question_pt_pt": "Como se chama uma vaca bebé?"
     },
     {
       "id": "stomach",
@@ -334,7 +348,8 @@
           "label_da": "Fire",
           "label_hi": "चार",
           "label_ru": "Четыре",
-          "label_pt": "Quatro"
+          "label_pt": "Quatro",
+          "label_pt_pt": "Quatro"
         },
         {
           "id": "one",
@@ -353,7 +368,8 @@
           "label_da": "Et",
           "label_hi": "एक",
           "label_ru": "Один",
-          "label_pt": "Um"
+          "label_pt": "Um",
+          "label_pt_pt": "Um"
         },
         {
           "id": "two",
@@ -372,12 +388,14 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         }
       ],
       "question_hi": "गाय के पेट में कितने कक्ष होते हैं?",
       "question_ru": "Сколько камер желудка у коровы?",
-      "question_pt": "Quantas câmaras estomacais tem uma vaca?"
+      "question_pt": "Quantas câmaras estomacais tem uma vaca?",
+      "question_pt_pt": "Quantas câmaras estomacais tem uma vaca?"
     }
   ],
   "content_version": 20261210,

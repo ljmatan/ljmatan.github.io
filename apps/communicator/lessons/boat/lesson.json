@@ -19,6 +19,7 @@
   "title_hi": "नौकाओं",
   "title_ru": "Лодки",
   "title_pt": "Barcos",
+  "title_pt_pt": "Barcos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नावों के बारे में जानने जा रहे हैं। नाव एक ऐसा वाहन है जो पानी पर तैरता और चलता है। लोग यात्रा, मछली पकड़ने, सामान ढोने और मनोरंजन के लिए नावों का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем изучать лодки. Лодка – это транспортное средство, которое плавает и передвигается по воде. Люди используют лодки для путешествий, рыбалки, перевозки грузов и развлечений.",
-      "script_pt": "Hoje vamos aprender sobre barcos. Um barco é um veículo que flutua e se move na água. As pessoas utilizam os barcos para viajar, pescar, transportar mercadorias e divertir-se."
+      "script_pt": "Hoje vamos aprender sobre barcos. Um barco é um veículo que flutua e se move na água. As pessoas utilizam os barcos para viajar, pescar, transportar mercadorias e divertir-se.",
+      "script_pt_pt": "Hoje vamos aprender sobre barcos. Um barco é um veículo que flutua e se move na água. As pessoas utilizam os barcos para viajar, pescar, transportar mercadorias e divertir-se."
     },
     {
       "id": "history",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "हजारों वर्षों से लोग नावों का उपयोग करते आ रहे हैं। प्रारंभिक नावें साधारण बेड़ा या खोखली लकड़ियाँ होती थीं। बाद में, नौकायन जहाज़ महासागरों को पार करने लगे और भाप से चलने वाली नौकाओं ने यात्रा को तेज़ और अधिक विश्वसनीय बना दिया।",
       "script_ru": "Люди использовали лодки на протяжении тысячелетий. Ранние лодки представляли собой простые плоты или полые бревна. Позже океаны пересекли парусные корабли, а лодки с паровым двигателем сделали путешествия более быстрыми и надежными.",
-      "script_pt": "As pessoas usam barcos há milhares de anos. Os primeiros barcos eram simples jangadas ou troncos ocos. Mais tarde, os navios à vela cruzaram os oceanos e os barcos a vapor tornaram as viagens mais rápidas e fiáveis."
+      "script_pt": "As pessoas usam barcos há milhares de anos. Os primeiros barcos eram simples jangadas ou troncos ocos. Mais tarde, os navios à vela cruzaram os oceanos e os barcos a vapor tornaram as viagens mais rápidas e fiáveis.",
+      "script_pt_pt": "As pessoas usam barcos há milhares de anos. Os primeiros barcos eram simples jangadas ou troncos ocos. Mais tarde, os navios à vela cruzaram os oceanos e os barcos a vapor tornaram as viagens mais rápidas e fiáveis."
     },
     {
       "id": "parts",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नाव का पतवार वह शरीर है जो तैरता है। पीछे की ओर एक पतवार चलाने में मदद करती है, और एक पाल या मोटर शक्ति प्रदान करती है। लाइफ जैकेट और रेडियो किसी भी नाव पर महत्वपूर्ण सुरक्षा उपकरण हैं।",
       "script_ru": "Корпус лодки – это тело, которое плавает. Руль сзади помогает управлять, а парус или мотор обеспечивают мощность. Спасательные жилеты и радио — важные средства безопасности на любой лодке.",
-      "script_pt": "O casco de um barco é o corpo que flutua. Um leme na parte traseira ajuda a conduzir e uma vela ou motor fornece energia. Os coletes salva-vidas e o rádio são equipementos de segurança importantes em qualquer embarcação."
+      "script_pt": "O casco de um barco é o corpo que flutua. Um leme na parte traseira ajuda a conduzir e uma vela ou motor fornece energia. Os coletes salva-vidas e o rádio são equipementos de segurança importantes em qualquer embarcação.",
+      "script_pt_pt": "O casco de um barco é o corpo que flutua. Um leme na parte traseira ajuda a conduzir e uma vela ou motor fornece energia. Os coletes salva-vidas e o rádio são equipementos de segurança importantes em qualquer embarcação."
     },
     {
       "id": "types",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "नावें कई प्रकार की होती हैं। सेलबोट हवा का उपयोग करते हैं, नौकाएँ यात्रियों को ले जाती हैं, मालवाहक जहाज सामान ले जाते हैं, और कश्ती छोटी और पैडल वाली होती हैं। प्रत्येक डिज़ाइन पानी पर एक अलग काम के लिए उपयुक्त है।",
       "script_ru": "Есть много видов лодок. Парусники используют ветер, паромы перевозят пассажиров, грузовые суда перевозят товары, а каяки маленькие и с веслами. Каждый дизайн подходит для определенной работы на воде.",
-      "script_pt": "Existem muitos tipos de barcos. Os veleiros aproveitam o vento, os ferries transportam passageiros, os cargueiros movimentam mercadorias e os caiaques são pequenos e remados. Cada design adapta-se a um trabalho diferente na água."
+      "script_pt": "Existem muitos tipos de barcos. Os veleiros aproveitam o vento, os ferries transportam passageiros, os cargueiros movimentam mercadorias e os caiaques são pequenos e remados. Cada design adapta-se a um trabalho diferente na água.",
+      "script_pt_pt": "Existem muitos tipos de barcos. Os veleiros aproveitam o vento, os ferries transportam passageiros, os cargueiros movimentam mercadorias e os caiaques são pequenos e remados. Cada design adapta-se a um trabalho diferente na água."
     },
     {
       "id": "safety",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज दुनिया भर में नावों का उपयोग किया जाता है। बाहर निकलने से पहले मौसम की जांच कर लें और लाइफ जैकेट पहन लें। नावों को स्थिर रखा जाना चाहिए, और बच्चों को हमेशा एक वयस्क के करीब रहना चाहिए।",
       "script_ru": "Сегодня лодки используются во всем мире. Прежде чем отправиться в путь, проверьте погоду и наденьте спасательный жилет. Лодки должны быть устойчивыми, а дети всегда должны оставаться рядом со взрослыми.",
-      "script_pt": "Hoje os barcos são utilizados em todo o mundo. Antes de partir, verifique o tempo e use um colete salva-vidas. Os barcos devem ser mantidos estáveis ​​e as crianças devem estar sempre perto de um adulto."
+      "script_pt": "Hoje os barcos são utilizados em todo o mundo. Antes de partir, verifique o tempo e use um colete salva-vidas. Os barcos devem ser mantidos estáveis ​​e as crianças devem estar sempre perto de um adulto.",
+      "script_pt_pt": "Hoje os barcos são utilizados em todo o mundo. Antes de partir, verifique o tempo e use um colete salva-vidas. Os barcos devem ser mantidos estáveis ​​e as crianças devem estar sempre perto de um adulto."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Skroget",
           "label_hi": "नाव का पेंदा",
           "label_ru": "Корпус",
-          "label_pt": "O casco"
+          "label_pt": "O casco",
+          "label_pt_pt": "O casco"
         },
         {
           "id": "sail",
@@ -195,7 +202,8 @@
           "label_da": "Sejlet",
           "label_hi": "पाल",
           "label_ru": "Парус",
-          "label_pt": "A vela"
+          "label_pt": "A vela",
+          "label_pt_pt": "A vela"
         },
         {
           "id": "rudder",
@@ -214,12 +222,14 @@
           "label_da": "Roret",
           "label_hi": "पतवार",
           "label_ru": "Руль направления",
-          "label_pt": "O leme"
+          "label_pt": "O leme",
+          "label_pt_pt": "O leme"
         }
       ],
       "question_hi": "नाव का कौन सा भाग पानी पर तैरता है?",
       "question_ru": "Какая часть лодки плавает на воде?",
-      "question_pt": "Que parte de um barco flutua na água?"
+      "question_pt": "Que parte de um barco flutua na água?",
+      "question_pt_pt": "Que parte de um barco flutua na água?"
     },
     {
       "id": "steer",
@@ -255,7 +265,8 @@
           "label_da": "Roret",
           "label_hi": "पतवार",
           "label_ru": "Руль направления",
-          "label_pt": "O leme"
+          "label_pt": "O leme",
+          "label_pt_pt": "O leme"
         },
         {
           "id": "anchor",
@@ -274,7 +285,8 @@
           "label_da": "Ankeret",
           "label_hi": "लंगर",
           "label_ru": "Якорь",
-          "label_pt": "A âncora"
+          "label_pt": "A âncora",
+          "label_pt_pt": "A âncora"
         },
         {
           "id": "deck",
@@ -293,12 +305,14 @@
           "label_da": "Dækket",
           "label_hi": "डेक",
           "label_ru": "Палуба",
-          "label_pt": "O convés"
+          "label_pt": "O convés",
+          "label_pt_pt": "O convés"
         }
       ],
       "question_hi": "नाव चलाने में क्या मदद करता है?",
       "question_ru": "Что помогает управлять лодкой?",
-      "question_pt": "O que ajuda a conduzir um barco?"
+      "question_pt": "O que ajuda a conduzir um barco?",
+      "question_pt_pt": "O que ajuda a conduzir um barco?"
     },
     {
       "id": "safety",
@@ -334,7 +348,8 @@
           "label_da": "En redningsvest",
           "label_hi": "जीवनरक्षक जैकेट",
           "label_ru": "Спасательный жилет",
-          "label_pt": "Um colete salva-vidas"
+          "label_pt": "Um colete salva-vidas",
+          "label_pt_pt": "Um colete salva-vidas"
         },
         {
           "id": "scarf",
@@ -353,7 +368,8 @@
           "label_da": "Et tørklæde",
           "label_hi": "दुपट्टा",
           "label_ru": "шарф",
-          "label_pt": "Um lenço"
+          "label_pt": "Um lenço",
+          "label_pt_pt": "Um lenço"
         },
         {
           "id": "backpack",
@@ -372,14 +388,16 @@
           "label_da": "En rygsæk",
           "label_hi": "बैकपैक",
           "label_ru": "Рюкзак",
-          "label_pt": "Uma mochila"
+          "label_pt": "Uma mochila",
+          "label_pt_pt": "Uma mochila"
         }
       ],
       "question_hi": "आपको छोटी नाव में क्या पहनना चाहिए?",
       "question_ru": "Что следует носить в маленькой лодке?",
-      "question_pt": "O que deve vestir num barco pequeno?"
+      "question_pt": "O que deve vestir num barco pequeno?",
+      "question_pt_pt": "O que deve vestir num barco pequeno?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

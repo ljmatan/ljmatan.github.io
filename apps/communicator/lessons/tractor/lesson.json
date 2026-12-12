@@ -19,6 +19,7 @@
   "title_hi": "ट्रैक्टर",
   "title_ru": "Тракторы",
   "title_pt": "Tratores",
+  "title_pt_pt": "Tratores",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम ट्रैक्टर के बारे में जानने जा रहे हैं। ट्रैक्टर बड़े पहियों और शक्तिशाली इंजन वाली एक मजबूत कृषि मशीन है। किसान औजार खींचने और भारी काम करने के लिए ट्रैक्टर का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем изучать тракторы. Трактор – это мощная сельскохозяйственная машина с большими колесами и мощным двигателем. Фермеры используют тракторы для буксировки инструментов и выполнения тяжелой работы.",
-      "script_pt": "Hoje vamos aprender sobre os tratores. Um trator é uma máquina agrícola robusta, com rodas grandes e um motor potente. Os agricultores utilizam tratores para puxar ferramentas e realizar trabalhos pesados."
+      "script_pt": "Hoje vamos aprender sobre os tratores. Um trator é uma máquina agrícola robusta, com rodas grandes e um motor potente. Os agricultores utilizam tratores para puxar ferramentas e realizar trabalhos pesados.",
+      "script_pt_pt": "Hoje vamos aprender sobre os tratores. Um trator é uma máquina agrícola robusta, com rodas grandes e um motor potente. Os agricultores utilizam tratores para puxar ferramentas e realizar trabalhos pesados."
     },
     {
       "id": "wheels",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "ट्रैक्टरों में पीछे के पहिये बड़े होते हैं जो नरम मिट्टी को पकड़ते हैं और स्टीयरिंग के लिए आगे के पहिये छोटे होते हैं। बड़े पहिये ट्रैक्टर को धीरे-धीरे लेकिन बड़ी ताकत से चलने में मदद करते हैं। यह इसे हल और ट्रेलर खींचने के लिए उपयुक्त बनाता है।",
       "script_ru": "Тракторы имеют большие задние колеса, которые цепляются за мягкую почву, и меньшие передние колеса для управления. Большие колеса помогают трактору двигаться медленно, но с большой силой. Это делает его идеальным для буксировки плугов и прицепов.",
-      "script_pt": "Os tratores têm rodas traseiras grandes que seguram o solo macio e rodas dianteiras mais pequenas para a direção. As rodas grandes ajudam o trator a mover-se lentamente, mas com demasiada força. Isto torna-o perfeito para puxar arados e reboques."
+      "script_pt": "Os tratores têm rodas traseiras grandes que seguram o solo macio e rodas dianteiras mais pequenas para a direção. As rodas grandes ajudam o trator a mover-se lentamente, mas com demasiada força. Isto torna-o perfeito para puxar arados e reboques.",
+      "script_pt_pt": "Os tratores têm rodas traseiras grandes que seguram o solo macio e rodas dianteiras mais pequenas para a direção. As rodas grandes ajudam o trator a mover-se lentamente, mas com demasiada força. Isto torna-o perfeito para puxar arados e reboques."
     },
     {
       "id": "work",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "किसान एक ट्रैक्टर में अलग-अलग मशीनें जोड़ते हैं। हल मिट्टी पलटता है, सीड ड्रिल बीज बोता है, और ट्रेलर फसलें ढोता है। एक ट्रैक्टर अपने उपकरण बदल कर कई काम कर सकता है।",
       "script_ru": "Фермеры присоединяют к трактору разные машины. Плуг вспахивает почву, сеялка сеет семена, а прицеп перевозит урожай. Один трактор может выполнять множество работ, меняя навесное оборудование.",
-      "script_pt": "Os agricultores acoplam diferentes máquinas a um trator. Um arado revira o solo, uma semeadora planta sementes e um reboque transporta as culturas. Um tractor pode realizar muitos trabalhos trocando as suas ferramentas."
+      "script_pt": "Os agricultores acoplam diferentes máquinas a um trator. Um arado revira o solo, uma semeadora planta sementes e um reboque transporta as culturas. Um tractor pode realizar muitos trabalhos trocando as suas ferramentas.",
+      "script_pt_pt": "Os agricultores acoplam diferentes máquinas a um trator. Um arado revira o solo, uma semeadora planta sementes e um reboque transporta as culturas. Um tractor pode realizar muitos trabalhos trocando as suas ferramentas."
     },
     {
       "id": "safety",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "ट्रैक्टर भारी होते हैं और खड़ी जमीन पर पलट सकते हैं। किसान इन्हें धीरे-धीरे और सावधानी से चलाते हैं। बच्चों को सुरक्षित दूरी से देखना चाहिए और कभी भी किसी वयस्क के बिना ट्रैक्टर पर नहीं चढ़ना चाहिए।",
       "script_ru": "Тракторы тяжелые и могут опрокинуться на крутых склонах. Фермеры водят их медленно и осторожно. Детям следует наблюдать с безопасного расстояния и никогда не садиться на трактор без взрослого.",
-      "script_pt": "Os tratores são pesados ​​e podem tombar em terrenos íngremes. Os agricultores conduzem-nos lenta e cuidadosamente. As crianças devem observar a uma distância segura e nunca subir para o trator sem a presença de um adulto."
+      "script_pt": "Os tratores são pesados ​​e podem tombar em terrenos íngremes. Os agricultores conduzem-nos lenta e cuidadosamente. As crianças devem observar a uma distância segura e nunca subir para o trator sem a presença de um adulto.",
+      "script_pt_pt": "Os tratores são pesados ​​e podem tombar em terrenos íngremes. Os agricultores conduzem-nos lenta e cuidadosamente. As crianças devem observar a uma distância segura e nunca subir para o trator sem a presença de um adulto."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई ट्रैक्टर अधिक सटीक रूप से पौधे लगाने और कटाई करने के लिए कंप्यूटर और उपग्रह मार्गदर्शन का उपयोग करते हैं। कुछ लोग पंक्तियों में स्वयं गाड़ी भी चला सकते हैं। ये सुधार किसानों को कम बर्बादी के साथ भोजन उगाने में मदद करते हैं।",
       "script_ru": "Сегодня многие тракторы используют компьютеры и спутниковое наведение для более точной посадки и сбора урожая. Некоторые могут даже вести себя вдоль рядов. Эти улучшения помогают фермерам выращивать продукты питания с меньшим количеством отходов.",
-      "script_pt": "Hoje em dia, muitos tratores utilizam computadores e orientação por satélite para plantar e colher com maior precisão. Alguns podem até conduzir sozinhos ao longo das filas. Estas melhorias ajudam os agricultores a cultivar alimentos com menos desperdício."
+      "script_pt": "Hoje em dia, muitos tratores utilizam computadores e orientação por satélite para plantar e colher com maior precisão. Alguns podem até conduzir sozinhos ao longo das filas. Estas melhorias ajudam os agricultores a cultivar alimentos com menos desperdício.",
+      "script_pt_pt": "Hoje em dia, muitos tratores utilizam computadores e orientação por satélite para plantar e colher com maior precisão. Alguns podem até conduzir sozinhos ao longo das filas. Estas melhorias ajudam os agricultores a cultivar alimentos com menos desperdício."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Til landbrugsarbejde",
           "label_hi": "खेत का काम",
           "label_ru": "Фермерские работы",
-          "label_pt": "Trabalho agrícola"
+          "label_pt": "Trabalho agrícola",
+          "label_pt_pt": "Trabalho agrícola"
         },
         {
           "id": "flying",
@@ -195,7 +202,8 @@
           "label_da": "Til at flyve",
           "label_hi": "फ्लाइंग",
           "label_ru": "Летающий",
-          "label_pt": "Vôo"
+          "label_pt": "Vôo",
+          "label_pt_pt": "Vôo"
         },
         {
           "id": "swimming",
@@ -214,12 +222,14 @@
           "label_da": "Til at svømme",
           "label_hi": "तैरना",
           "label_ru": "Плавание",
-          "label_pt": "Natação"
+          "label_pt": "Natação",
+          "label_pt_pt": "Natação"
         }
       ],
       "question_hi": "ट्रैक्टर का मुख्य रूप से उपयोग किस लिए किया जाता है?",
       "question_ru": "Для чего в основном используется трактор?",
-      "question_pt": "Para que serve principalmente um tractor?"
+      "question_pt": "Para que serve principalmente um tractor?",
+      "question_pt_pt": "Para que serve principalmente um tractor?"
     },
     {
       "id": "wheels",
@@ -255,7 +265,8 @@
           "label_da": "For at gribe fat i jorden og trække tunge redskaber",
           "label_hi": "मिट्टी को पकड़ना और भारी औजारों को खींचना",
           "label_ru": "Для захвата почвы и буксировки тяжелых инструментов",
-          "label_pt": "Para agarrar o solo e puxar ferramentas pesadas"
+          "label_pt": "Para agarrar o solo e puxar ferramentas pesadas",
+          "label_pt_pt": "Para agarrar o solo e puxar ferramentas pesadas"
         },
         {
           "id": "fast",
@@ -274,7 +285,8 @@
           "label_da": "For at køre meget hurtigt",
           "label_hi": "बहुत तेजी से जाना",
           "label_ru": "Идти очень быстро",
-          "label_pt": "Para ir muito rápido"
+          "label_pt": "Para ir muito rápido",
+          "label_pt_pt": "Para ir muito rápido"
         },
         {
           "id": "float",
@@ -293,12 +305,14 @@
           "label_da": "For at flyde på vand",
           "label_hi": "पानी पर तैरना",
           "label_ru": "Плавать на воде",
-          "label_pt": "Para flutuar na água"
+          "label_pt": "Para flutuar na água",
+          "label_pt_pt": "Para flutuar na água"
         }
       ],
       "question_hi": "ट्रैक्टर के पिछले पहिये इतने बड़े क्यों होते हैं?",
       "question_ru": "Почему задние колеса трактора такие большие?",
-      "question_pt": "Porque é que as rodas traseiras dos tratores são tão grandes?"
+      "question_pt": "Porque é que as rodas traseiras dos tratores são tão grandes?",
+      "question_pt_pt": "Porque é que as rodas traseiras dos tratores são tão grandes?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "I sikker afstand",
           "label_hi": "सुरक्षित दूरी पर",
           "label_ru": "На безопасном расстоянии",
-          "label_pt": "A uma distância segura"
+          "label_pt": "A uma distância segura",
+          "label_pt_pt": "A uma distância segura"
         },
         {
           "id": "front",
@@ -353,7 +368,8 @@
           "label_da": "Lige foran",
           "label_hi": "ठीक सामने में",
           "label_ru": "Прямо перед",
-          "label_pt": "Bem na frente"
+          "label_pt": "Bem na frente",
+          "label_pt_pt": "Bem na frente"
         },
         {
           "id": "wheel",
@@ -372,14 +388,16 @@
           "label_da": "På hjulet",
           "label_hi": "पहिये पर",
           "label_ru": "На колесе",
-          "label_pt": "Na roda"
+          "label_pt": "Na roda",
+          "label_pt_pt": "Na roda"
         }
       ],
       "question_hi": "बच्चों को चालू ट्रैक्टर के पास कहाँ खड़ा होना चाहिए?",
       "question_ru": "Где должны стоять дети возле работающего трактора?",
-      "question_pt": "Onde devem as crianças estar perto de um trator em funcionamento?"
+      "question_pt": "Onde devem as crianças estar perto de um trator em funcionamento?",
+      "question_pt_pt": "Onde devem as crianças estar perto de um trator em funcionamento?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

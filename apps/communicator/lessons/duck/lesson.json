@@ -19,6 +19,7 @@
   "title_hi": "बतख",
   "title_ru": "Утки",
   "title_pt": "Patos",
+  "title_pt_pt": "Patos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बत्तखों के बारे में जानने जा रहे हैं। बत्तख जलपक्षी हैं जिनके पैर जालदार, जलरोधक पंख और एक हंसमुख क्वैक हैं। वे दुनिया भर में तालाबों, नदियों और आर्द्रभूमियों के पास रहते हैं।",
       "script_ru": "Сегодня мы будем изучать уток. Утки – водоплавающие птицы с перепончатыми лапами, водонепроницаемыми перьями и веселым кряканием. Они живут возле прудов, рек и водно-болотных угодий по всему миру.",
-      "script_pt": "Hoje vamos aprender sobre os patos. Os patos são aves aquáticas com patas palmadas, penas impermeáveis ​​e um charlatão alegre. Vivem perto de lagoas, rios e pântanos em todo o mundo."
+      "script_pt": "Hoje vamos aprender sobre os patos. Os patos são aves aquáticas com patas palmadas, penas impermeáveis ​​e um charlatão alegre. Vivem perto de lagoas, rios e pântanos em todo o mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre os patos. Os patos são aves aquáticas com patas palmadas, penas impermeáveis ​​e um charlatão alegre. Vivem perto de lagoas, rios e pântanos em todo o mundo."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बत्तखें पानी में और उसके आसपास घर पर रहती हैं। वे अपने बच्चों को खिलाने, आराम करने और पालने के लिए तालाबों, झीलों, नदियों और दलदलों का उपयोग करते हैं। कुछ बत्तखें पूरे वर्ष एक ही स्थान पर रहती हैं, जबकि अन्य गर्म मौसम खोजने के लिए लंबी दूरी तय करती हैं।",
       "script_ru": "Утки чувствуют себя как дома в воде и вокруг нее. Пруды, озера, реки и болота они используют для кормления, отдыха и выращивания молодняка. Некоторые утки остаются на одном и том же месте круглый год, а другие преодолевают большие расстояния в поисках более теплой погоды.",
-      "script_pt": "Os patos estão em casa dentro e perto da água. Utilizam lagoas, lagos, rios e pântanos para alimentar, descansar e criar as suas crias. Alguns patos ficam no mesmo local durante todo o ano, enquanto outros viajam longas distâncias para encontrar um clima mais quente."
+      "script_pt": "Os patos estão em casa dentro e perto da água. Utilizam lagoas, lagos, rios e pântanos para alimentar, descansar e criar as suas crias. Alguns patos ficam no mesmo local durante todo o ano, enquanto outros viajam longas distâncias para encontrar um clima mais quente.",
+      "script_pt_pt": "Os patos estão em casa dentro e perto da água. Utilizam lagoas, lagos, rios e pântanos para alimentar, descansar e criar as suas crias. Alguns patos ficam no mesmo local durante todo o ano, enquanto outros viajam longas distâncias para encontrar um clima mais quente."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बत्तख का शरीर पानी के लिए बना है। इसके जाल वाले पैर चप्पू की तरह पानी के खिलाफ धक्का देते हैं, और इसकी चौड़ी चोंच पौधों और छोटे जीवों को पकड़ने के लिए अच्छी होती है। एक विशेष तेल इसके पंखों को जलरोधी बनाता है, जिससे बत्तख लंबी तैराकी के बाद भी सूखी रहती है।",
       "script_ru": "Тело утки создано для воды. Его перепончатые лапы давят на воду, как весла, а широкий клюв позволяет ловить растения и мелких существ. Специальное масло делает ее перья водонепроницаемыми, поэтому утка остается сухой даже после длительного плавания.",
-      "script_pt": "O corpo de um pato foi feito para a água. Os seus pés palmados empurram a água como remos, e o seu bico largo é bom para colher plantas e pequenas criaturas. Um óleo especial torna as suas penas impermeáveis, para que o pato se mantenha seco mesmo depois de um longo mergulho."
+      "script_pt": "O corpo de um pato foi feito para a água. Os seus pés palmados empurram a água como remos, e o seu bico largo é bom para colher plantas e pequenas criaturas. Um óleo especial torna as suas penas impermeáveis, para que o pato se mantenha seco mesmo depois de um longo mergulho.",
+      "script_pt_pt": "O corpo de um pato foi feito para a água. Os seus pés palmados empurram a água como remos, e o seu bico largo é bom para colher plantas e pequenas criaturas. Um óleo especial torna as suas penas impermeáveis, para que o pato se mantenha seco mesmo depois de um longo mergulho."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बत्तख के बच्चों को बत्तख के चूज़े कहा जाता है। वे पानी के पास घोंसले में अंडों से निकलते हैं और जल्द ही एक साफ-सुथरी पंक्ति में अपनी मां के पीछे-पीछे चलते हैं। बत्तख के बच्चे लगभग तुरंत ही तैर सकते हैं, लेकिन गर्मी और सुरक्षा के लिए वे उसके करीब रहते हैं।",
       "script_ru": "Птенцов утки называют утятами. Они вылупляются из яиц в гнезде у воды и вскоре следуют за матерью аккуратной линией. Утята почти сразу могут плавать, но держатся рядом с ней для тепла и защиты.",
-      "script_pt": "As crias de pato chamam-se patinhos. Eclodem dos ovos num ninho perto da água e logo seguem a mãe numa linha organizada. Os patinhos podem nadar quase imediatamente, mas mantêm-se perto dela para se aquecerem e se protegerem."
+      "script_pt": "As crias de pato chamam-se patinhos. Eclodem dos ovos num ninho perto da água e logo seguem a mãe numa linha organizada. Os patinhos podem nadar quase imediatamente, mas mantêm-se perto dela para se aquecerem e se protegerem.",
+      "script_pt_pt": "As crias de pato chamam-se patinhos. Eclodem dos ovos num ninho perto da água e logo seguem a mãe numa linha organizada. Os patinhos podem nadar quase imediatamente, mas mantêm-se perto dela para se aquecerem e se protegerem."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज बत्तखें जंगली आर्द्रभूमियों और खेतों में रहती हैं। वे बीज फैलाने और छोटे कीड़ों को खाने में मदद करते हैं, और उनका प्रवास प्रकृति की महान यात्राओं में से एक है। साफ पानी और घोंसले के लिए सुरक्षित स्थान हर जगह बत्तखों के लिए महत्वपूर्ण हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня утки живут в диких заболоченных местах и ​​на фермах. Они помогают распространять семена и поедать мелких насекомых, а их миграция — одно из величайших путешествий природы. Чистая вода и безопасные места для гнездования важны для уток повсюду. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje os patos vivem em zonas húmidas selvagens e em quintas. Ajudam a espalhar sementes e a comer pequenos insetos, e a sua migração é uma das grandes viagens da natureza. Água limpa e locais seguros para nidificar são importantes para os patos em todo o lado. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje os patos vivem em zonas húmidas selvagens e em quintas. Ajudam a espalhar sementes e a comer pequenos insetos, e a sua migração é uma das grandes viagens da natureza. Água limpa e locais seguros para nidificar são importantes para os patos em todo o lado. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje os patos vivem em zonas húmidas selvagens e em quintas. Ajudam a espalhar sementes e a comer pequenos insetos, e a sua migração é uma das grandes viagens da natureza. Água limpa e locais seguros para nidificar são importantes para os patos em todo o lado. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En ælling",
           "label_hi": "एक बत्तख का बच्चा",
           "label_ru": "Утёнок",
-          "label_pt": "Um patinho"
+          "label_pt": "Um patinho",
+          "label_pt_pt": "Um patinho"
         },
         {
           "id": "chick",
@@ -195,7 +202,8 @@
           "label_da": "En kylling",
           "label_hi": "एक चूजा",
           "label_ru": "Цыплёнок",
-          "label_pt": "Um pintinho"
+          "label_pt": "Um pintinho",
+          "label_pt_pt": "Um pintinho"
         },
         {
           "id": "gosling",
@@ -214,12 +222,14 @@
           "label_da": "En gæsling",
           "label_hi": "एक हंस का बच्चा",
           "label_ru": "Гусёнок",
-          "label_pt": "Um gansinho"
+          "label_pt": "Um gansinho",
+          "label_pt_pt": "Um gansinho"
         }
       ],
       "question_hi": "बत्तख के बच्चे को क्या कहते हैं?",
       "question_ru": "Как называется утенок?",
-      "question_pt": "Como se chama um patinho?"
+      "question_pt": "Como se chama um patinho?",
+      "question_pt_pt": "Como se chama um patinho?"
     },
     {
       "id": "feet",
@@ -255,7 +265,8 @@
           "label_da": "Dens svømmehudsfødder",
           "label_hi": "इसके जालदार पैर",
           "label_ru": "Его перепончатые ноги",
-          "label_pt": "Os seus pés palmados"
+          "label_pt": "Os seus pés palmados",
+          "label_pt_pt": "Os seus pés palmados"
         },
         {
           "id": "claws",
@@ -274,7 +285,8 @@
           "label_da": "Dens skarpe kløer",
           "label_hi": "इसके नुकीले पंजे",
           "label_ru": "Его острые когти",
-          "label_pt": "As suas garras afiadas"
+          "label_pt": "As suas garras afiadas",
+          "label_pt_pt": "As suas garras afiadas"
         },
         {
           "id": "wings",
@@ -293,12 +305,14 @@
           "label_da": "Dens vinger",
           "label_hi": "इसके पंख",
           "label_ru": "Его крылья",
-          "label_pt": "As suas asas"
+          "label_pt": "As suas asas",
+          "label_pt_pt": "As suas asas"
         }
       ],
       "question_hi": "बत्तख को पानी में चप्पू चलाने में क्या मदद मिलती है?",
       "question_ru": "Что помогает утке передвигаться по воде?",
-      "question_pt": "O que ajuda um pato a remar na água?"
+      "question_pt": "O que ajuda um pato a remar na água?",
+      "question_pt_pt": "O que ajuda um pato a remar na água?"
     },
     {
       "id": "water",
@@ -334,7 +348,8 @@
           "label_da": "Deres fjer har en vandtæt olie",
           "label_hi": "इनके पंखों में जलरोधक तेल होता है",
           "label_ru": "Их перья покрыты водостойким маслом.",
-          "label_pt": "As suas penas possuem um óleo à prova de água"
+          "label_pt": "As suas penas possuem um óleo à prova de água",
+          "label_pt_pt": "As suas penas possuem um óleo à prova de água"
         },
         {
           "id": "umbrella",
@@ -353,7 +368,8 @@
           "label_da": "De bærer en lille paraply",
           "label_hi": "वे एक छोटा सा छाता रखते हैं",
           "label_ru": "Они несут небольшой зонтик",
-          "label_pt": "Transportam um pequeno guarda-chuva"
+          "label_pt": "Transportam um pequeno guarda-chuva",
+          "label_pt_pt": "Transportam um pequeno guarda-chuva"
         },
         {
           "id": "fur",
@@ -372,14 +388,16 @@
           "label_da": "De har tyk pels",
           "label_hi": "उनके पास मोटा फर है",
           "label_ru": "У них густая шерсть",
-          "label_pt": "Têm pêlo grosso"
+          "label_pt": "Têm pêlo grosso",
+          "label_pt_pt": "Têm pêlo grosso"
         }
       ],
       "question_hi": "बत्तखें पानी में सूखी क्यों रहती हैं?",
       "question_ru": "Почему утки остаются сухими в воде?",
-      "question_pt": "Porque é que os patos ficam secos na água?"
+      "question_pt": "Porque é que os patos ficam secos na água?",
+      "question_pt_pt": "Porque é que os patos ficam secos na água?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

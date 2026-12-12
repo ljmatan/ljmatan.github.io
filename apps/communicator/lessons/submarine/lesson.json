@@ -19,6 +19,7 @@
   "title_hi": "पनडुब्बियों",
   "title_ru": "Подводные лодки",
   "title_pt": "Submarinos",
+  "title_pt_pt": "Submarinos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पनडुब्बियों के बारे में जानने जा रहे हैं। पनडुब्बी एक ऐसी नाव है जो पानी के भीतर यात्रा कर सकती है। लोग समुद्र का पता लगाने, समुद्री जीवन का अध्ययन करने और मुसीबत में जहाजों को बचाने के लिए पनडुब्बियों का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем изучать подводные лодки. Подводная лодка – это лодка, которая может путешествовать под водой. Люди используют подводные лодки, чтобы исследовать океан, изучать морскую жизнь и спасать корабли, попавшие в беду.",
-      "script_pt": "Hoje vamos aprender sobre os submarinos. Um submarino é um barco que pode viajar debaixo de água. As pessoas utilizam submarinos para explorar o oceano, estudar a vida marinha e resgatar navios em apuros."
+      "script_pt": "Hoje vamos aprender sobre os submarinos. Um submarino é um barco que pode viajar debaixo de água. As pessoas utilizam submarinos para explorar o oceano, estudar a vida marinha e resgatar navios em apuros.",
+      "script_pt_pt": "Hoje vamos aprender sobre os submarinos. Um submarino é um barco que pode viajar debaixo de água. As pessoas utilizam submarinos para explorar o oceano, estudar a vida marinha e resgatar navios em apuros."
     },
     {
       "id": "dive",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "एक पनडुब्बी विशेष टैंकों में पानी भरकर गोता लगाती है, जिससे वह भारी हो जाती है। फिर से ऊपर उठने के लिए यह पानी को हवा के साथ बाहर धकेलता है। मजबूत खिड़कियाँ और कैमरे क्रू को नीचे की दुनिया देखने देते हैं।",
       "script_ru": "Подводная лодка погружается, заполняя водой специальные резервуары, что делает ее тяжелой. Чтобы снова подняться, он выталкивает воду вместе с воздухом. Мощные окна и камеры позволяют команде видеть мир внизу.",
-      "script_pt": "Um submarino mergulha enchendo tanques especiais com água, o que o torna pesado. Para voltar a subir, empurra a água com o ar. Janelas e câmaras fortes permitem que a tripulação veja o mundo abaixo."
+      "script_pt": "Um submarino mergulha enchendo tanques especiais com água, o que o torna pesado. Para voltar a subir, empurra a água com o ar. Janelas e câmaras fortes permitem que a tripulação veja o mundo abaixo.",
+      "script_pt_pt": "Um submarino mergulha enchendo tanques especiais com água, o que o torna pesado. Para voltar a subir, empurra a água com o ar. Janelas e câmaras fortes permitem que a tripulação veja o mundo abaixo."
     },
     {
       "id": "life",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "चालक दल हफ्तों तक पनडुब्बी के अंदर रह सकते हैं। वे स्वच्छ हवा में सांस लेते हैं और भोजन, पानी और ईंधन ले जाते हैं। हर कोई नौकरियां साझा करता है और रेडियो द्वारा सतह के संपर्क में रहता है।",
       "script_ru": "Экипажи могут жить внутри подводной лодки неделями. Они дышат чистым воздухом и несут с собой еду, воду и топливо. Все делят работу и поддерживают связь с поверхностью по радио.",
-      "script_pt": "As tripulações podem viver dentro de um submarino durante semanas. Respiram ar limpo e transportam comida, água e combustível. Todos partilham empregos e mantêm contacto com a superfície através da rádio."
+      "script_pt": "As tripulações podem viver dentro de um submarino durante semanas. Respiram ar limpo e transportam comida, água e combustível. Todos partilham empregos e mantêm contacto com a superfície através da rádio.",
+      "script_pt_pt": "As tripulações podem viver dentro de um submarino durante semanas. Respiram ar limpo e transportam comida, água e combustível. Todos partilham empregos e mantêm contacto com a superfície através da rádio."
     },
     {
       "id": "explore",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "वैज्ञानिक समुद्र तल का मानचित्रण करने और जहाजों के मलबे की खोज करने के लिए पनडुब्बियों का उपयोग करते हैं। छोटी रोबोट पनडुब्बियां सुरक्षित रूप से लोगों की क्षमता से अधिक गहराई तक जा सकती हैं। वे अजीब मछलियों और पानी के नीचे के पहाड़ों की तस्वीरें भेजते हैं।",
       "script_ru": "Ученые используют подводные лодки для составления карт морского дна и обнаружения кораблекрушений. Небольшие подводные лодки-роботы могут погружаться глубже, чем люди могут безопасно. Они присылают обратно фотографии странных рыб и подводных гор.",
-      "script_pt": "Os cientistas usam submarinos para mapear o fundo do mar e descobrir naufrágios. Os pequenos submarinos robóticos podem ir mais fundo do que as pessoas em segurança. Enviam fotos de peixes estranhos e montanhas subaquáticas."
+      "script_pt": "Os cientistas usam submarinos para mapear o fundo do mar e descobrir naufrágios. Os pequenos submarinos robóticos podem ir mais fundo do que as pessoas em segurança. Enviam fotos de peixes estranhos e montanhas subaquáticas.",
+      "script_pt_pt": "Os cientistas usam submarinos para mapear o fundo do mar e descobrir naufrágios. Os pequenos submarinos robóticos podem ir mais fundo do que as pessoas em segurança. Enviam fotos de peixes estranhos e montanhas subaquáticas."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज पनडुब्बियां हमें समुद्र को समझने और उसकी रक्षा करने में मदद करती हैं। वे शांत, मजबूत और दूर तक यात्रा करने के लिए बने हैं। गहरा समुद्र अभी भी पृथ्वी पर सबसे कम खोजे गए स्थानों में से एक है।",
       "script_ru": "Сегодня подводные лодки помогают нам понять океан и защитить его. Они тихие, сильные и созданы для дальних путешествий. Глубокое море по-прежнему остается одним из наименее изученных мест на Земле.",
-      "script_pt": "Hoje, os submarinos ajudam-nos a compreender o oceano e a protegê-lo. São silenciosos, fortes e construídos para viajar para longe. O fundo do mar é ainda um dos locais menos explorados da Terra."
+      "script_pt": "Hoje, os submarinos ajudam-nos a compreender o oceano e a protegê-lo. São silenciosos, fortes e construídos para viajar para longe. O fundo do mar é ainda um dos locais menos explorados da Terra.",
+      "script_pt_pt": "Hoje, os submarinos ajudam-nos a compreender o oceano e a protegê-lo. São silenciosos, fortes e construídos para viajar para longe. O fundo do mar é ainda um dos locais menos explorados da Terra."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Undervands",
           "label_hi": "पानी के नीचे",
           "label_ru": "Подводный",
-          "label_pt": "Subaquático"
+          "label_pt": "Subaquático",
+          "label_pt_pt": "Subaquático"
         },
         {
           "id": "sky",
@@ -195,7 +202,8 @@
           "label_da": "I himlen",
           "label_hi": "आकाश में",
           "label_ru": "В небе",
-          "label_pt": "No céu"
+          "label_pt": "No céu",
+          "label_pt_pt": "No céu"
         },
         {
           "id": "road",
@@ -214,12 +222,14 @@
           "label_da": "På en vej",
           "label_hi": "एक सड़क पर",
           "label_ru": "На дороге",
-          "label_pt": "Numa estrada"
+          "label_pt": "Numa estrada",
+          "label_pt_pt": "Numa estrada"
         }
       ],
       "question_hi": "पनडुब्बी कहाँ यात्रा करती है?",
       "question_ru": "Куда движется подводная лодка?",
-      "question_pt": "Para onde viaja um submarino?"
+      "question_pt": "Para onde viaja um submarino?",
+      "question_pt_pt": "Para onde viaja um submarino?"
     },
     {
       "id": "dive",
@@ -255,7 +265,8 @@
           "label_da": "Vand",
           "label_hi": "पानी",
           "label_ru": "Вода",
-          "label_pt": "Água"
+          "label_pt": "Água",
+          "label_pt_pt": "Água"
         },
         {
           "id": "air",
@@ -274,7 +285,8 @@
           "label_da": "Luft",
           "label_hi": "वायु",
           "label_ru": "Воздух",
-          "label_pt": "Ar"
+          "label_pt": "Ar",
+          "label_pt_pt": "Ar"
         },
         {
           "id": "sand",
@@ -293,12 +305,14 @@
           "label_da": "Sand",
           "label_hi": "रेत",
           "label_ru": "Песок",
-          "label_pt": "Areia"
+          "label_pt": "Areia",
+          "label_pt_pt": "Areia"
         }
       ],
       "question_hi": "पनडुब्बी को गोता लगाने के लिए टैंकों में क्या भरा जाता है?",
       "question_ru": "Что заправляет танки для погружения подводной лодки?",
-      "question_pt": "O que enche os tanques para fazer um mergulho submarino?"
+      "question_pt": "O que enche os tanques para fazer um mergulho submarino?",
+      "question_pt_pt": "O que enche os tanques para fazer um mergulho submarino?"
     },
     {
       "id": "use",
@@ -334,7 +348,8 @@
           "label_da": "At udforske havet",
           "label_hi": "सागर की खोज",
           "label_ru": "Исследование океана",
-          "label_pt": "Explorando o oceano"
+          "label_pt": "Explorando o oceano",
+          "label_pt_pt": "Explorando o oceano"
         },
         {
           "id": "cooking",
@@ -353,7 +368,8 @@
           "label_da": "At lave mad",
           "label_hi": "खाना पकाना",
           "label_ru": "Приготовление еды",
-          "label_pt": "Cozinhar comida"
+          "label_pt": "Cozinhar comida",
+          "label_pt_pt": "Cozinhar comida"
         },
         {
           "id": "farming",
@@ -372,14 +388,16 @@
           "label_da": "Dyrkning af afgrøder",
           "label_hi": "फसलें उगाना",
           "label_ru": "Выращивание сельскохозяйственных культур",
-          "label_pt": "Cultivo de culturas"
+          "label_pt": "Cultivo de culturas",
+          "label_pt_pt": "Cultivo de culturas"
         }
       ],
       "question_hi": "वैज्ञानिक पनडुब्बियों का उपयोग किस लिए करते हैं?",
       "question_ru": "Для чего ученые используют подводные лодки?",
-      "question_pt": "Para que utilizam os cientistas os submarinos?"
+      "question_pt": "Para que utilizam os cientistas os submarinos?",
+      "question_pt_pt": "Para que utilizam os cientistas os submarinos?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

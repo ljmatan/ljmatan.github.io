@@ -19,6 +19,7 @@
   "title_hi": "बसों",
   "title_ru": "Автобусы",
   "title_pt": "Ônibus",
+  "title_pt_pt": "Autocarro",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बसों के बारे में जानने जा रहे हैं। बस एक लंबी सड़क पर चलने वाला वाहन है जो एक साथ कई यात्रियों को ले जाता है। लोग स्कूल, काम और शहर के आसपास यात्रा करने के लिए बसों का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем изучать автобусы. Автобус – это длинное транспортное средство, перевозящее одновременно много пассажиров. Люди используют автобусы, чтобы ездить в школу, на работу и по городу.",
-      "script_pt": "Hoje vamos aprender sobre ônibus. Um autocarro é um veículo rodoviário longo que transporta muitos passageiros ao mesmo tempo. As pessoas utilizam os autocarros para se deslocarem para a escola, para o trabalho e para passear pela cidade."
+      "script_pt": "Hoje vamos aprender sobre ônibus. Um autocarro é um veículo rodoviário longo que transporta muitos passageiros ao mesmo tempo. As pessoas utilizam os autocarros para se deslocarem para a escola, para o trabalho e para passear pela cidade.",
+      "script_pt_pt": "Hoje vamos aprender sobre autocarro. Um autocarro é um veículo rodoviário longo que transporta muitos passageiros ao mesmo tempo. As pessoas utilizam os autocarros para se deslocarem para a escola, para o trabalho e para passear pela cidade."
     },
     {
       "id": "routes",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बसें निर्धारित मार्गों का अनुसरण करती हैं और चिह्नित स्टॉप पर रुकती हैं। रूट मैप और समय सारिणी से पता चलता है कि बस कहाँ जाती है और कब आती है। स्टॉप पर इंतज़ार करना और लोगों को पहले उतरने देना सभी को सुरक्षित रखता है।",
       "script_ru": "Автобусы следуют по установленному маршруту и ​​останавливаются на отмеченных остановках. Карта маршрута и расписание показывают, куда ходит автобус и когда он прибывает. Ожидание на остановке и предоставление людям возможности выйти первыми обеспечивает безопасность всех.",
-      "script_pt": "Os autocarros seguem percursos definidos e param em paragens marcadas. Um mapa de percursos e horários mostram para onde vai o autocarro e quando chega. Esperar na paragem e deixar as pessoas descerem primeiro mantém todos em segurança."
+      "script_pt": "Os autocarros seguem percursos definidos e param em paragens marcadas. Um mapa de percursos e horários mostram para onde vai o autocarro e quando chega. Esperar na paragem e deixar as pessoas descerem primeiro mantém todos em segurança.",
+      "script_pt_pt": "Os autocarros seguem percursos definidos e param em paragens marcadas. Um mapa de percursos e horários mostram para onde vai o autocarro e quando chega. Esperar na paragem e deixar as pessoas descerem primeiro mantém todos em segurança."
     },
     {
       "id": "types",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बसें कई प्रकार की होती हैं. सिटी बसें छोटे मार्गों पर चलती हैं, स्कूल बसें बच्चों को ले जाती हैं, और कोच बसें शहरों के बीच यात्रा करती हैं। कुछ बसें डबल डेकर हैं, जिनमें दो मंजिलों पर सीटें हैं।",
       "script_ru": "Есть много видов автобусов. Городские автобусы курсируют по коротким маршрутам, школьные автобусы возят детей, а туристические автобусы курсируют между городами. Некоторые автобусы двухэтажные, с сиденьями на двух этажах.",
-      "script_pt": "Existem muitos tipos de autocarros. Os autocarros urbanos fazem percursos curtos, os autocarros escolares transportam crianças e os autocarros viajam entre cidades. Alguns autocarros são de dois andares, com bancos em dois andares."
+      "script_pt": "Existem muitos tipos de autocarros. Os autocarros urbanos fazem percursos curtos, os autocarros escolares transportam crianças e os autocarros viajam entre cidades. Alguns autocarros são de dois andares, com bancos em dois andares.",
+      "script_pt_pt": "Existem muitos tipos de autocarros. Os autocarros urbanos fazem percursos curtos, os autocarros escolares transportam crianças e os autocarros viajam entre cidades. Alguns autocarros são de dois andares, com bancos em dois andares."
     },
     {
       "id": "safety",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बस में, रेलिंग को पकड़ें और जब बस चल रही हो तो बैठे रहें। यदि सीट बेल्ट है तो पहनें। कभी भी बस के सामने न दौड़ें, क्योंकि हो सकता है कि ड्राइवर आपको देख न सके।",
       "script_ru": "В автобусе держитесь за поручень и оставайтесь на месте во время движения автобуса. Пристегнитесь ремнем безопасности, если он есть. Никогда не бегайте перед автобусом, потому что водитель может вас не увидеть.",
-      "script_pt": "No autocarro, segure o corrimão e permaneça sentado quando o autocarro estiver em movimento. Use cinto de segurança, se existir. Nunca corra para a frente de um autocarro, pois o motorista pode não o ver."
+      "script_pt": "No autocarro, segure o corrimão e permaneça sentado quando o autocarro estiver em movimento. Use cinto de segurança, se existir. Nunca corra para a frente de um autocarro, pois o motorista pode não o ver.",
+      "script_pt_pt": "No autocarro, segure o corrimão e permaneça sentado quando o autocarro estiver em movimento. Use cinto de segurança, se existir. Nunca corra para a frente de um autocarro, pois o motorista pode não o ver."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई शहर इलेक्ट्रिक बसें जोड़ रहे हैं। वे डीजल बसों की तुलना में अधिक शांत और साफ-सुथरी हैं। अच्छी बस सेवाएँ यातायात को कम करने और सभी के लिए यात्रा को आसान बनाने में मदद करती हैं।",
       "script_ru": "Сегодня во многих городах появляются электрические автобусы. Они тише и чище, чем дизельные автобусы. Хорошее автобусное сообщение помогает сократить пробки и облегчить путешествие для всех.",
-      "script_pt": "Hoje, muitas cidades estão a adicionar autocarros elétricos. São mais silenciosos e limpos que os autocarros a diesel. Bons serviços de autocarros ajudam a reduzir o trânsito e facilitam as viagens para todos."
+      "script_pt": "Hoje, muitas cidades estão a adicionar autocarros elétricos. São mais silenciosos e limpos que os autocarros a diesel. Bons serviços de autocarros ajudam a reduzir o trânsito e facilitam as viagens para todos.",
+      "script_pt_pt": "Hoje, muitas cidades estão a adicionar autocarros elétricos. São mais silenciosos e limpos que os autocarros a diesel. Bons serviços de autocarros ajudam a reduzir o trânsito e facilitam as viagens para todos."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Medbringer mange passagerer",
           "label_hi": "कई यात्रियों को ले जाना",
           "label_ru": "Перевозка большого количества пассажиров",
-          "label_pt": "Transportando muitos passageiros"
+          "label_pt": "Transportando muitos passageiros",
+          "label_pt_pt": "Transportando muitos passageiros"
         },
         {
           "id": "flying",
@@ -195,7 +202,8 @@
           "label_da": "Flyvende",
           "label_hi": "फ्लाइंग",
           "label_ru": "Летающий",
-          "label_pt": "Vôo"
+          "label_pt": "Vôo",
+          "label_pt_pt": "Vôo"
         },
         {
           "id": "cooking",
@@ -214,12 +222,14 @@
           "label_da": "Madlavning",
           "label_hi": "खाना बनाना",
           "label_ru": "Кулинария",
-          "label_pt": "Cozinhar"
+          "label_pt": "Cozinhar",
+          "label_pt_pt": "Cozinhar"
         }
       ],
       "question_hi": "बस का उपयोग किस लिए किया जाता है?",
       "question_ru": "Для чего нужен автобус?",
-      "question_pt": "Para que serve um autocarro?"
+      "question_pt": "Para que serve um autocarro?",
+      "question_pt_pt": "Para que serve um autocarro?"
     },
     {
       "id": "where",
@@ -255,7 +265,8 @@
           "label_da": "Ved et busstoppested",
           "label_hi": "एक बस स्टॉप पर",
           "label_ru": "На автобусной остановке",
-          "label_pt": "Num ponto de ônibus"
+          "label_pt": "Num ponto de ônibus",
+          "label_pt_pt": "Num paragem de autocarro"
         },
         {
           "id": "roof",
@@ -274,7 +285,8 @@
           "label_da": "På et tag",
           "label_hi": "एक छत पर",
           "label_ru": "На крыше",
-          "label_pt": "Num telhado"
+          "label_pt": "Num telhado",
+          "label_pt_pt": "Num telhado"
         },
         {
           "id": "river",
@@ -293,12 +305,14 @@
           "label_da": "I en flod",
           "label_hi": "एक नदी में",
           "label_ru": "В реке",
-          "label_pt": "Num rio"
+          "label_pt": "Num rio",
+          "label_pt_pt": "Num rio"
         }
       ],
       "question_hi": "लोग बस का इंतज़ार कहाँ करते हैं?",
       "question_ru": "Где люди ждут автобус?",
-      "question_pt": "Onde é que as pessoas esperam o autocarro?"
+      "question_pt": "Onde é que as pessoas esperam o autocarro?",
+      "question_pt_pt": "Onde é que as pessoas esperam o autocarro?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "Hold i gelænderet og bliv siddende",
           "label_hi": "रेलिंग पकड़ें और बैठे रहें",
           "label_ru": "Держитесь за поручень и оставайтесь на месте",
-          "label_pt": "Segure o corrimão e fique sentado"
+          "label_pt": "Segure o corrimão e fique sentado",
+          "label_pt_pt": "Segure o corrimão e fique sentado"
         },
         {
           "id": "jump",
@@ -353,7 +368,8 @@
           "label_da": "Hop mellem sæderne",
           "label_hi": "सीटों के बीच कूदें",
           "label_ru": "Прыгайте между сиденьями",
-          "label_pt": "Salte entre os assentos"
+          "label_pt": "Salte entre os assentos",
+          "label_pt_pt": "Salte entre os assentos"
         },
         {
           "id": "open",
@@ -372,14 +388,16 @@
           "label_da": "Åbn døren",
           "label_hi": "दरवाजा खाेलें",
           "label_ru": "Откройте дверь",
-          "label_pt": "Abrir a porta"
+          "label_pt": "Abrir a porta",
+          "label_pt_pt": "Abrir a porta"
         }
       ],
       "question_hi": "जब बस चल रही हो तो आपको क्या करना चाहिए?",
       "question_ru": "Что делать во время движения автобуса?",
-      "question_pt": "O que deve fazer enquanto o autocarro está em movimento?"
+      "question_pt": "O que deve fazer enquanto o autocarro está em movimento?",
+      "question_pt_pt": "O que deve fazer enquanto o autocarro está em movimento?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

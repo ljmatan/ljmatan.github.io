@@ -19,6 +19,7 @@
   "title_hi": "डॉल्फ़िन",
   "title_ru": "Дельфины",
   "title_pt": "Golfinhos",
+  "title_pt_pt": "Golfinhos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम डॉल्फ़िन के बारे में जानने जा रहे हैं। डॉल्फ़िन चतुर और चंचल समुद्री स्तनधारी हैं जिन्हें लहरों में उछलना और उछलना पसंद है। वे ठीक वैसे ही हवा में सांस लेते हैं जैसे हम लेते हैं, उनके सिर के ऊपर एक छोटे से छेद के माध्यम से जिसे ब्लोहोल कहा जाता है।",
       "script_ru": "Сегодня мы познакомимся с дельфинами. Дельфины — умные и игривые морские млекопитающие, которые любят прыгать и плескаться в волнах. Они дышат воздухом так же, как и мы, через небольшое отверстие на макушке, называемое дыхало.",
-      "script_pt": "Hoje vamos aprender sobre os golfinhos. Os golfinhos são mamíferos marinhos inteligentes e brincalhões que adoram saltar e mergulhar nas ondas. Respiram ar tal como nós, através de um pequeno orifício no topo das suas cabeças chamado respiradouro."
+      "script_pt": "Hoje vamos aprender sobre os golfinhos. Os golfinhos são mamíferos marinhos inteligentes e brincalhões que adoram saltar e mergulhar nas ondas. Respiram ar tal como nós, através de um pequeno orifício no topo das suas cabeças chamado respiradouro.",
+      "script_pt_pt": "Hoje vamos aprender sobre os golfinhos. Os golfinhos são mamíferos marinhos inteligentes e brincalhões que adoram saltar e mergulhar nas ondas. Respiram ar tal como nós, através de um pequeno orifício no topo das suas cabeças chamado respiradouro."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "डॉल्फ़िन दुनिया भर के महासागरों में रहती हैं। कुछ प्रकार गर्म उष्णकटिबंधीय समुद्र पसंद करते हैं, जबकि अन्य ठंडे तटों के पास ठंडे पानी का आनंद लेते हैं। कुछ विशेष प्रकार की डॉल्फ़िन समुद्र में नहीं बल्कि बड़ी नदियों में रहती हैं।",
       "script_ru": "Дельфины живут в океанах по всему миру. Некоторые виды предпочитают теплые тропические моря, а другие предпочитают более прохладные воды у более холодных побережий. Некоторые виды дельфинов живут вообще не в море, а в больших реках.",
-      "script_pt": "Os golfinhos vivem nos oceanos de todo o mundo. Alguns tipos preferem mares tropicais quentes, enquanto outros desfrutam de águas mais frias perto de costas mais frias. Alguns tipos especiais de golfinhos não vivem no mar, mas sim em grandes rios."
+      "script_pt": "Os golfinhos vivem nos oceanos de todo o mundo. Alguns tipos preferem mares tropicais quentes, enquanto outros desfrutam de águas mais frias perto de costas mais frias. Alguns tipos especiais de golfinhos não vivem no mar, mas sim em grandes rios.",
+      "script_pt_pt": "Os golfinhos vivem nos oceanos de todo o mundo. Alguns tipos preferem mares tropicais quentes, enquanto outros desfrutam de águas mais frias perto de costas mais frias. Alguns tipos especiais de golfinhos não vivem no mar, mas sim em grandes rios."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "डॉल्फ़िन का शरीर चिकनी भूरे रंग की त्वचा के साथ चिकना, सुव्यवस्थित होता है। इसकी पीठ पर एक घुमावदार पंख है, और किनारों पर दो फ्लिपर्स हैं जो इसे चलाने में मदद करते हैं। इसके शरीर के अंत में एक शक्तिशाली पूंछ होती है जो इसे पानी में बहुत तेज़ी से धकेलती है।",
       "script_ru": "У дельфина гладкое, обтекаемое тело с серой кожей.",
-      "script_pt": "Um golfinho tem um corpo elegante e aerodinâmico com uma pele lisa e cinzenta. Nas costas existe uma barbatana curva e nas laterais duas barbatanas que o auxiliam na direção. No final do seu corpo existe uma cauda poderosa que o empurra através da água muito rapidamente."
+      "script_pt": "Um golfinho tem um corpo elegante e aerodinâmico com uma pele lisa e cinzenta. Nas costas existe uma barbatana curva e nas laterais duas barbatanas que o auxiliam na direção. No final do seu corpo existe uma cauda poderosa que o empurra através da água muito rapidamente.",
+      "script_pt_pt": "Um golfinho tem um corpo elegante e aerodinâmico com uma pele lisa e cinzenta. Nas costas existe uma barbatana curva e nas laterais duas barbatanas que o auxiliam na direção. No final do seu corpo existe uma cauda poderosa que o empurra através da água muito rapidamente."
     },
     {
       "id": "calf",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "डॉल्फिन के बच्चों को डॉल्फिन शावक कहा जाता है। जन्म के क्षण से ही, छोटा डॉल्फिन शावक अपनी मां के करीब तैरता है और लगभग कभी उसका साथ नहीं छोड़ता। यह पानी के भीतर उसका गर्म दूध पीता है और उससे गोता लगाना, खेलना और भोजन ढूंढना सीखता है।",
       "script_ru": "Детёнышей дельфина называют дельфинятами. С самого момента рождения дельфинёнок плавает рядом с матерью и почти никогда не покидает ее. Он пьет ее теплое молоко под водой и учится у нее нырять, играть и находить еду.",
-      "script_pt": "As crias de golfinho chamam-se golfinhos bebés. Desde o momento em que nasce, a cria nada perto da mãe e quase nunca sai do seu lado. Bebe o seu leite quente debaixo de água e aprende com ela como mergulhar, brincar e encontrar comida."
+      "script_pt": "As crias de golfinho chamam-se golfinhos bebés. Desde o momento em que nasce, a cria nada perto da mãe e quase nunca sai do seu lado. Bebe o seu leite quente debaixo de água e aprende com ela como mergulhar, brincar e encontrar comida.",
+      "script_pt_pt": "As crias de golfinho chamam-se golfinhos bebés. Desde o momento em que nasce, a cria nada perto da mãe e quase nunca sai do seu lado. Bebe o seu leite quente debaixo de água e aprende com ela como mergulhar, brincar e encontrar comida."
     },
     {
       "id": "smarts",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "डॉल्फ़िन बहुत बुद्धिमान जानवर हैं और वे पॉड्स नामक परिवार समूहों में एक साथ रहना पसंद करते हैं। वे एक-दूसरे से क्लिक, सीटियां और चीख-पुकार के साथ बात करते हैं, लगभग उनकी अपनी भाषा की तरह। गहरे पानी में मछली खोजने के लिए, वे इकोलोकेशन का उपयोग करते हैं, आवाज़ भेजते हैं और वापस आने वाली गूँज को सुनते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Дельфины — очень умные животные, и им нравится жить вместе семейными группами, называемыми стайками. Они разговаривают друг с другом щелчками, свистом и писком, почти как на своем собственном языке. Чтобы найти рыбу в темной воде, они используют эхолокацию, посылая звуки и прислушиваясь к возвращающемуся эху. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Os golfinhos são animais muito inteligentes e gostam de viver juntos em grupos familiares chamados vagens. Conversam entre si com estalidos, assobios e guinchos, quase como uma linguagem própria. Para encontrar peixes na água escura, utilizam a ecolocalização, emitindo sons e ouvindo os ecos que regressam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Os golfinhos são animais muito inteligentes e gostam de viver juntos em grupos familiares chamados vagens. Conversam entre si com estalidos, assobios e guinchos, quase como uma linguagem própria. Para encontrar peixes na água escura, utilizam a ecolocalização, emitindo sons e ouvindo os ecos que regressam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Os golfinhos são animais muito inteligentes e gostam de viver juntos em grupos familiares chamados vagens. Conversam entre si com estalidos, assobios e guinchos, quase como uma linguagem própria. Para encontrar peixes na água escura, utilizam a ecolocalização, emitindo sons e ouvindo os ecos que regressam. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Gennem et åndehul oven på hovedet",
           "label_hi": "उनके सिर के ऊपर एक ब्लोहोल के माध्यम से",
           "label_ru": "Через дыхало на макушке головы",
-          "label_pt": "Através de um respiradouro no topo da cabeça"
+          "label_pt": "Através de um respiradouro no topo da cabeça",
+          "label_pt_pt": "Através de um respiradouro no topo da cabeça"
         },
         {
           "id": "gills",
@@ -195,7 +202,8 @@
           "label_da": "Gennem gæller ligesom fisk",
           "label_hi": "मछली की तरह गलफड़ों के माध्यम से",
           "label_ru": "Через жабры, как рыбы",
-          "label_pt": "Através de guelras como os peixes"
+          "label_pt": "Através de guelras como os peixes",
+          "label_pt_pt": "Através de guelras como os peixes"
         },
         {
           "id": "nose",
@@ -214,12 +222,14 @@
           "label_da": "Gennem en næse ligesom en hund",
           "label_hi": "कुत्ते जैसी नाक से",
           "label_ru": "Через нос, как собака",
-          "label_pt": "Pelo nariz como um cão"
+          "label_pt": "Pelo nariz como um cão",
+          "label_pt_pt": "Pelo nariz como um cão"
         }
       ],
       "question_hi": "डॉल्फ़िन कैसे सांस लेती हैं?",
       "question_ru": "Как дышат дельфины?",
-      "question_pt": "Como respiram os golfinhos?"
+      "question_pt": "Como respiram os golfinhos?",
+      "question_pt_pt": "Como respiram os golfinhos?"
     },
     {
       "id": "group_name",
@@ -255,7 +265,8 @@
           "label_da": "En delfinflok",
           "label_hi": "डॉल्फिनों का झुंड",
           "label_ru": "Стая дельфинов",
-          "label_pt": "Um grupo de golfinhos"
+          "label_pt": "Um grupo de golfinhos",
+          "label_pt_pt": "Um grupo de golfinhos"
         },
         {
           "id": "herd",
@@ -274,7 +285,8 @@
           "label_da": "En hjord",
           "label_hi": "मवेशियों का झुंड",
           "label_ru": "Стадо",
-          "label_pt": "Um rebanho"
+          "label_pt": "Um rebanho",
+          "label_pt_pt": "Um rebanho"
         },
         {
           "id": "flock",
@@ -293,12 +305,14 @@
           "label_da": "En flok (fugle)",
           "label_hi": "पक्षियों का झुंड",
           "label_ru": "Стая",
-          "label_pt": "Um bando"
+          "label_pt": "Um bando",
+          "label_pt_pt": "Um bando"
         }
       ],
       "question_hi": "डॉल्फ़िन के समूह को क्या कहा जाता है?",
       "question_ru": "Как называется группа дельфинов?",
-      "question_pt": "Como se designa um grupo de golfinhos?"
+      "question_pt": "Como se designa um grupo de golfinhos?",
+      "question_pt_pt": "Como se designa um grupo de golfinhos?"
     },
     {
       "id": "find_food",
@@ -334,7 +348,8 @@
           "label_da": "Ved at lave klik og lytte til ekkoet",
           "label_hi": "क्लिक करके और प्रतिध्वनि सुनकर",
           "label_ru": "Делая клики и слушая эхо",
-          "label_pt": "Fazendo cliques e ouvindo o eco"
+          "label_pt": "Fazendo cliques e ouvindo o eco",
+          "label_pt_pt": "Fazendo cliques e ouvindo o eco"
         },
         {
           "id": "smell",
@@ -353,7 +368,8 @@
           "label_da": "Ved at lugte dem",
           "label_hi": "उन्हें सूंघकर",
           "label_ru": "Понюхав их",
-          "label_pt": "Ao cheirá-los"
+          "label_pt": "Ao cheirá-los",
+          "label_pt_pt": "Ao cheirá-los"
         },
         {
           "id": "sight_only",
@@ -372,12 +388,14 @@
           "label_da": "Kun ved synet",
           "label_hi": "केवल दृष्टि से",
           "label_ru": "Только на вид",
-          "label_pt": "Somente à vista"
+          "label_pt": "Somente à vista",
+          "label_pt_pt": "Somente à vista"
         }
       ],
       "question_hi": "डॉल्फ़िन गहरे पानी में मछलियाँ कैसे ढूंढती हैं?",
       "question_ru": "Как дельфины находят рыбу в темной воде?",
-      "question_pt": "Como é que os golfinhos encontram peixes em águas escuras?"
+      "question_pt": "Como é que os golfinhos encontram peixes em águas escuras?",
+      "question_pt_pt": "Como é que os golfinhos encontram peixes em águas escuras?"
     }
   ],
   "content_version": 20261210,

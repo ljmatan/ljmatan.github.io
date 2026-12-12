@@ -19,6 +19,7 @@
   "title_hi": "रेफ्रिजरेटर",
   "title_ru": "Холодильники",
   "title_pt": "Geladeiras",
+  "title_pt_pt": "Frigoríficos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम रेफ्रिजरेटर के बारे में जानने जा रहे हैं। रेफ्रिजरेटर एक ऐसी मशीन है जो भोजन को ठंडा रखती है। ठंडा तापमान कीटाणुओं को धीमा कर देता है और भोजन को लंबे समय तक ताजा रहने में मदद करता है।",
       "script_ru": "Сегодня мы познакомимся с холодильниками. Холодильник – это машина, которая сохраняет пищу холодной. Холодные температуры замедляют рост микробов и помогают пище дольше оставаться свежей.",
-      "script_pt": "Hoje vamos aprender sobre os frigoríficos. O frigorífico é uma máquina que mantém os alimentos frios. As temperaturas frias abrandam os germes e ajudam os alimentos a manterem-se frescos durante mais tempo."
+      "script_pt": "Hoje vamos aprender sobre os frigoríficos. O frigorífico é uma máquina que mantém os alimentos frios. As temperaturas frias abrandam os germes e ajudam os alimentos a manterem-se frescos durante mais tempo.",
+      "script_pt_pt": "Hoje vamos aprender sobre os frigoríficos. O frigorífico é uma máquina que mantém os alimentos frios. As temperaturas frias abrandam os germes e ajudam os alimentos a manterem-se frescos durante mais tempo."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "एक रेफ्रिजरेटर में फल और सब्जियों के लिए अलमारियां, दराजें और बोतलों के लिए जगह वाला एक दरवाजा होता है। ऊपर या नीचे का फ्रीजर भोजन को जमाकर रखता है। दरवाजे के चारों ओर लगी सील ठंडी हवा को अंदर रखती है।",
       "script_ru": "В холодильнике есть полки, ящики для фруктов и овощей и дверца с местом для бутылок. Морозильная камера в верхней или нижней части сохраняет продукты замороженными. Уплотнение вокруг двери удерживает холодный воздух внутри.",
-      "script_pt": "O frigorífico possui prateleiras, gavetas para frutas e legumes e uma porta com espaço para garrafas. O congelador na parte superior ou inferior mantém os alimentos congelados. Uma vedação à volta da porta mantém o ar frio no interior."
+      "script_pt": "O frigorífico possui prateleiras, gavetas para frutas e legumes e uma porta com espaço para garrafas. O congelador na parte superior ou inferior mantém os alimentos congelados. Uma vedação à volta da porta mantém o ar frio no interior.",
+      "script_pt_pt": "O frigorífico possui prateleiras, gavetas para frutas e legumes e uma porta com espaço para garrafas. O congelador na parte superior ou inferior mantém os alimentos congelados. Uma vedação à volta da porta mantém o ar frio no interior."
     },
     {
       "id": "history",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "रेफ्रिजरेटर से पहले, लोग भोजन को ठंडा रखने के लिए आइसबॉक्स और बर्फ के ब्लॉक का उपयोग करते थे। बीसवीं सदी के दौरान घरों में इलेक्ट्रिक रेफ्रिजरेटर आम हो गए। उन्होंने परिवारों के खरीदारी करने और खाना पकाने के तरीके को बदल दिया।",
       "script_ru": "До появления холодильников люди использовали ящики со льдом и блоки льда, чтобы сохранять еду прохладной. Электрические холодильники стали обычным явлением в домах в двадцатом веке. Они изменили то, как семьи делали покупки и готовили.",
-      "script_pt": "Antes dos frigoríficos, as pessoas usavam caixas de gelo e blocos de gelo para manter os alimentos frescos. Os frigoríficos elétricos tornaram-se comuns nas habitações durante o século XX. Mudaram a forma como as famílias compravam e cozinhavam."
+      "script_pt": "Antes dos frigoríficos, as pessoas usavam caixas de gelo e blocos de gelo para manter os alimentos frescos. Os frigoríficos elétricos tornaram-se comuns nas habitações durante o século XX. Mudaram a forma como as famílias compravam e cozinhavam.",
+      "script_pt_pt": "Antes dos frigoríficos, as pessoas usavam caixas de gelo e blocos de gelo para manter os alimentos frescos. Os frigoríficos elétricos tornaram-se comuns nas habitações durante o século XX. Mudaram a forma como as famílias compravam e cozinhavam."
     },
     {
       "id": "food",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "खरीदारी के तुरंत बाद दूध, मांस और अन्य ताज़ा भोजन फ्रिज में रख दें। कच्चे मांस को खाने के लिए तैयार भोजन से दूर रखें। तारीखें जांचें और जिस भोजन से बदबू आ रही हो या खराब दिख रहा हो उसे फेंक दें। कभी भी रेफ्रिजरेटर या फ्रीज़र के अंदर न चढ़ें।",
       "script_ru": "Положите молоко, мясо и другие свежие продукты в холодильник сразу после покупки. Держите сырое мясо отдельно от готовой еды. Проверьте даты и выбросьте еду, которая плохо пахнет или выглядит. Никогда не залезай внутрь холодильника или морозильника.",
-      "script_pt": "Coloque o leite, a carne e outros alimentos frescos no frigorífico logo após as compras. Mantenha a carne crua longe dos alimentos prontos a consumir. Verifique as datas e deite fora os alimentos que cheiram ou têm mau aspeto. Nunca entres dentro de um frigorífico ou congelador."
+      "script_pt": "Coloque o leite, a carne e outros alimentos frescos no frigorífico logo após as compras. Mantenha a carne crua longe dos alimentos prontos a consumir. Verifique as datas e deite fora os alimentos que cheiram ou têm mau aspeto. Nunca entres dentro de um frigorífico ou congelador.",
+      "script_pt_pt": "Coloque o leite, a carne e outros alimentos frescos no frigorífico logo após as compras. Mantenha a carne crua longe dos alimentos prontos a consumir. Verifique as datas e deite fora os alimentos que cheiram ou têm mau aspeto. Nunca entres dentro de um frigorífico ou congelador."
     },
     {
       "id": "energy",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज रेफ्रिजरेटर पुराने मॉडलों की तुलना में कम ऊर्जा का उपयोग करते हैं। दरवाज़ा जल्दी से बंद करने और कॉइल्स को साफ़ रखने से उन्हें कुशलतापूर्वक चलने में मदद मिलती है। एक अच्छी तरह से भंडारित फ्रिज स्वस्थ भोजन को आसान बनाता है।",
       "script_ru": "Сегодня холодильники потребляют меньше энергии, чем старые модели. Быстрое закрытие дверцы и поддержание чистоты катушек помогает им работать эффективно. Хорошо укомплектованный холодильник облегчает здоровое питание.",
-      "script_pt": "Hoje, os frigoríficos consomem menos energia do que os modelos mais antigos. Fechar a porta rapidamente e manter as bobinas limpas ajuda-as a funcionar de forma eficiente. Um frigorífico bem abastecido facilita refeições saudáveis."
+      "script_pt": "Hoje, os frigoríficos consomem menos energia do que os modelos mais antigos. Fechar a porta rapidamente e manter as bobinas limpas ajuda-as a funcionar de forma eficiente. Um frigorífico bem abastecido facilita refeições saudáveis.",
+      "script_pt_pt": "Hoje, os frigoríficos consomem menos energia do que os modelos mais antigos. Fechar a porta rapidamente e manter as bobinas limpas ajuda-as a funcionar de forma eficiente. Um frigorífico bem abastecido facilita refeições saudáveis."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Det holder maden kold",
           "label_hi": "भोजन को ठंडा रखता है",
           "label_ru": "Сохраняет еду холодной",
-          "label_pt": "Mantém a comida fria"
+          "label_pt": "Mantém a comida fria",
+          "label_pt_pt": "Mantém a comida fria"
         },
         {
           "id": "hot",
@@ -195,7 +202,8 @@
           "label_da": "Det laver mad",
           "label_hi": "भोजन पकाता है",
           "label_ru": "Готовит еду",
-          "label_pt": "Cozinha comida"
+          "label_pt": "Cozinha comida",
+          "label_pt_pt": "Cozinha comida"
         },
         {
           "id": "wash",
@@ -214,12 +222,14 @@
           "label_da": "Det vasker tøj",
           "label_hi": "कपड़े धोता है",
           "label_ru": "Стирает одежду",
-          "label_pt": "Lava roupas"
+          "label_pt": "Lava roupas",
+          "label_pt_pt": "Lava roupas"
         }
       ],
       "question_hi": "रेफ्रिजरेटर क्या करता है?",
       "question_ru": "Что делает холодильник?",
-      "question_pt": "O que faz um frigorífico?"
+      "question_pt": "O que faz um frigorífico?",
+      "question_pt_pt": "O que faz um frigorífico?"
     },
     {
       "id": "freezer",
@@ -255,7 +265,8 @@
           "label_da": "Fryseren",
           "label_hi": "फ्रीजर",
           "label_ru": "Морозильная камера",
-          "label_pt": "O congelador"
+          "label_pt": "O congelador",
+          "label_pt_pt": "O congelador"
         },
         {
           "id": "shelf",
@@ -274,7 +285,8 @@
           "label_da": "Hylden",
           "label_hi": "अलमारी",
           "label_ru": "Полка",
-          "label_pt": "A prateleira"
+          "label_pt": "A prateleira",
+          "label_pt_pt": "A prateleira"
         },
         {
           "id": "door",
@@ -293,12 +305,14 @@
           "label_da": "Døren",
           "label_hi": "दरवाजा",
           "label_ru": "Дверь",
-          "label_pt": "A porta"
+          "label_pt": "A porta",
+          "label_pt_pt": "A porta"
         }
       ],
       "question_hi": "कौन सा भाग भोजन को जमा देता है?",
       "question_ru": "Какая часть замораживает продукты?",
-      "question_pt": "Qual a parte que congela os alimentos?"
+      "question_pt": "Qual a parte que congela os alimentos?",
+      "question_pt_pt": "Qual a parte que congela os alimentos?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "Væk fra mad, der er klar til at spise",
           "label_hi": "खाने के लिए तैयार भोजन से दूर",
           "label_ru": "Вдали от готовой еды",
-          "label_pt": "Longe da comida pronta para consumo"
+          "label_pt": "Longe da comida pronta para consumo",
+          "label_pt_pt": "Longe da comida pronta para consumo"
         },
         {
           "id": "top",
@@ -353,7 +368,8 @@
           "label_da": "Oven på salaten",
           "label_hi": "सलाद के ऊपर",
           "label_ru": "Поверх салата",
-          "label_pt": "Em cima da salada"
+          "label_pt": "Em cima da salada",
+          "label_pt_pt": "Em cima da salada"
         },
         {
           "id": "floor",
@@ -372,14 +388,16 @@
           "label_da": "På gulvet",
           "label_hi": "फर्श पर",
           "label_ru": "На полу",
-          "label_pt": "No chão"
+          "label_pt": "No chão",
+          "label_pt_pt": "No chão"
         }
       ],
       "question_hi": "कच्चे मांस को कहाँ संग्रहित किया जाना चाहिए?",
       "question_ru": "Где хранить сырое мясо?",
-      "question_pt": "Onde deve ser armazenada a carne crua?"
+      "question_pt": "Onde deve ser armazenada a carne crua?",
+      "question_pt_pt": "Onde deve ser armazenada a carne crua?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

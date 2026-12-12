@@ -19,6 +19,7 @@
   "title_hi": "नेपच्यून",
   "title_ru": "Нептун",
   "title_pt": "Neptuno",
+  "title_pt_pt": "Neptuno",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नेपच्यून के बारे में जानने जा रहे हैं। नेपच्यून सूर्य से आठवां ग्रह और हमारे तारे से सबसे दूर का ग्रह है। यह शक्तिशाली हवाओं वाला एक गहरे नीले रंग का बर्फ का विशाल पिंड है।",
       "script_ru": "Сегодня мы познакомимся с Нептуном. Нептун — восьмая планета от Солнца и самая дальняя планета от нашей звезды. Это темно-синий ледяной гигант с мощными ветрами.",
-      "script_pt": "Hoje vamos aprender sobre Neptuno. Neptuno é o oitavo planeta a contar do Sol e o planeta mais distante da nossa estrela. É um gigante de gelo azul profundo com ventos fortes."
+      "script_pt": "Hoje vamos aprender sobre Neptuno. Neptuno é o oitavo planeta a contar do Sol e o planeta mais distante da nossa estrela. É um gigante de gelo azul profundo com ventos fortes.",
+      "script_pt_pt": "Hoje vamos aprender sobre Neptuno. Neptuno é o oitavo planeta a contar do Sol e o planeta mais distante da nossa estrela. É um gigante de gelo azul profundo com ventos fortes."
     },
     {
       "id": "winds",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "सौरमंडल में नेपच्यून में सबसे तेज़ हवाएँ चलती हैं। ये एक हजार किलोमीटर प्रति घंटे से भी तेज गति से उड़ सकते हैं। इसके नीले वातावरण में तूफ़ान आते और गायब हो जाते हैं।",
       "script_ru": "На Нептуне самые сильные ветры в Солнечной системе. Они могут дуть со скоростью более тысячи километров в час. Штормы появляются и исчезают в его голубой атмосфере.",
-      "script_pt": "Neptuno tem os ventos mais fortes do sistema solar. Podem explodir a mais de mil quilómetros por hora. As tempestades aparecem e desaparecem na sua atmosfera azul."
+      "script_pt": "Neptuno tem os ventos mais fortes do sistema solar. Podem explodir a mais de mil quilómetros por hora. As tempestades aparecem e desaparecem na sua atmosfera azul.",
+      "script_pt_pt": "Neptuno tem os ventos mais fortes do sistema solar. Podem explodir a mais de mil quilómetros por hora. As tempestades aparecem e desaparecem na sua atmosfera azul."
     },
     {
       "id": "discovery",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नेप्च्यून पहला ग्रह था जिसे देखे जाने से पहले गणित द्वारा खोजा गया था। खगोलविदों ने देखा कि यूरेनस थोड़ा अजीब तरीके से घूम रहा था और भविष्यवाणी की कि कोई अन्य ग्रह इसे खींच रहा था। जल्द ही उन्हें आकाश में नेपच्यून मिला।",
       "script_ru": "Нептун был первой планетой, обнаруженной с помощью математики еще до того, как ее увидели. Астрономы заметили, что Уран движется немного странно, и предсказали, что его притягивает другая планета. Вскоре они нашли на небе Нептун.",
-      "script_pt": "Neptuno foi o primeiro planeta encontrado pela matemática antes de ser visto. Os astrónomos repararam que Urano se movia de forma um pouco estranha e previram que outro planeta o estava a puxar. Logo encontraram Neptuno no céu."
+      "script_pt": "Neptuno foi o primeiro planeta encontrado pela matemática antes de ser visto. Os astrónomos repararam que Urano se movia de forma um pouco estranha e previram que outro planeta o estava a puxar. Logo encontraram Neptuno no céu.",
+      "script_pt_pt": "Neptuno foi o primeiro planeta encontrado pela matemática antes de ser visto. Os astrónomos repararam que Urano se movia de forma um pouco estranha e previram que outro planeta o estava a puxar. Logo encontraram Neptuno no céu."
     },
     {
       "id": "moon",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "नेपच्यून के कई चंद्रमा हैं। इसका सबसे बड़ा चंद्रमा, ट्राइटन, बर्फीला है और इसमें गीजर हैं जो अंतरिक्ष में सामग्री छिड़कते हैं। ट्राइटन अधिकांश चंद्रमाओं की विपरीत दिशा में नेपच्यून की परिक्रमा करता है, जो वैज्ञानिकों के लिए पहेली है।",
       "script_ru": "У Нептуна много спутников. Его самый большой спутник, Тритон, покрыт льдом и имеет гейзеры, которые выбрасывают материал в космос. Тритон вращается вокруг Нептуна в направлении, противоположном большинству спутников, что озадачивает ученых.",
-      "script_pt": "Neptuno tem muitas luas. A sua maior lua, Tritão, é gelada e possui géiseres que espalham material no espaço. Tritão orbita Neptuno na direção oposta à maioria das luas, o que confunde os cientistas."
+      "script_pt": "Neptuno tem muitas luas. A sua maior lua, Tritão, é gelada e possui géiseres que espalham material no espaço. Tritão orbita Neptuno na direção oposta à maioria das luas, o que confunde os cientistas.",
+      "script_pt_pt": "Neptuno tem muitas luas. A sua maior lua, Tritão, é gelada e possui géiseres que espalham material no espaço. Tritão orbita Neptuno na direção oposta à maioria das luas, o que confunde os cientistas."
     },
     {
       "id": "explore",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "वोयाजर 2 एकमात्र अंतरिक्ष यान है जिसने नेप्च्यून का दौरा किया है। इसने 1989 में उड़ान भरी और हमारी पहली नज़दीकी तस्वीरें भेजीं। नए मिशन एक दिन फिर से इस हवादार नीली दुनिया का पता लगा सकते हैं।",
       "script_ru": "«Вояджер-2» — единственный космический корабль, посетивший Нептун. Он пролетел мимо в 1989 году и прислал нам первые фотографии с близкого расстояния. Возможно, однажды новые миссии снова исследуют этот ветреный синий мир.",
-      "script_pt": "A Voyager 2 é a única nave espacial que visitou Neptuno. Passou a voar em 1989 e enviou as nossas primeiras fotos aproximadas. Novas missões poderão um dia voltar a explorar este mundo azul e ventoso."
+      "script_pt": "A Voyager 2 é a única nave espacial que visitou Neptuno. Passou a voar em 1989 e enviou as nossas primeiras fotos aproximadas. Novas missões poderão um dia voltar a explorar este mundo azul e ventoso.",
+      "script_pt_pt": "A Voyager 2 é a única nave espacial que visitou Neptuno. Passou a voar em 1989 e enviou as nossas primeiras fotos aproximadas. Novas missões poderão um dia voltar a explorar este mundo azul e ventoso."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Den ottende planet",
           "label_hi": "आठवां ग्रह",
           "label_ru": "Восьмая планета",
-          "label_pt": "O oitavo planeta"
+          "label_pt": "O oitavo planeta",
+          "label_pt_pt": "O oitavo planeta"
         },
         {
           "id": "sixth",
@@ -195,7 +202,8 @@
           "label_da": "Den sjette planet",
           "label_hi": "छठा ग्रह",
           "label_ru": "Шестая планета",
-          "label_pt": "O sexto planeta"
+          "label_pt": "O sexto planeta",
+          "label_pt_pt": "O sexto planeta"
         },
         {
           "id": "first",
@@ -214,12 +222,14 @@
           "label_da": "Den første planet",
           "label_hi": "पहला ग्रह",
           "label_ru": "Первая планета",
-          "label_pt": "O primeiro planeta"
+          "label_pt": "O primeiro planeta",
+          "label_pt_pt": "O primeiro planeta"
         }
       ],
       "question_hi": "नेपच्यून सूर्य से कौन सा ग्रह है?",
       "question_ru": "Какая планета находится от Солнца Нептуну?",
-      "question_pt": "Que planeta é Neptuno do Sol?"
+      "question_pt": "Que planeta é Neptuno do Sol?",
+      "question_pt_pt": "Que planeta é Neptuno do Sol?"
     },
     {
       "id": "wind",
@@ -255,7 +265,8 @@
           "label_da": "Meget kraftig vind",
           "label_hi": "बहुत तेज हवाएं",
           "label_ru": "Очень сильный ветер",
-          "label_pt": "Ventos muito fortes"
+          "label_pt": "Ventos muito fortes",
+          "label_pt_pt": "Ventos muito fortes"
         },
         {
           "id": "fire",
@@ -274,7 +285,8 @@
           "label_da": "Floder af ild",
           "label_hi": "आग की नदियाँ",
           "label_ru": "Реки огня",
-          "label_pt": "Rios de fogo"
+          "label_pt": "Rios de fogo",
+          "label_pt_pt": "Rios de fogo"
         },
         {
           "id": "trees",
@@ -293,12 +305,14 @@
           "label_da": "Kæmpe skove",
           "label_hi": "विशाल जंगल",
           "label_ru": "Огромные леса",
-          "label_pt": "Enormes florestas"
+          "label_pt": "Enormes florestas",
+          "label_pt_pt": "Enormes florestas"
         }
       ],
       "question_hi": "नेपच्यून किस लिए प्रसिद्ध है?",
       "question_ru": "Чем знаменит Нептун?",
-      "question_pt": "Pelo que é famoso Neptuno?"
+      "question_pt": "Pelo que é famoso Neptuno?",
+      "question_pt_pt": "Pelo que é famoso Neptuno?"
     },
     {
       "id": "found",
@@ -334,7 +348,8 @@
           "label_da": "Ved matematik og derefter et teleskop",
           "label_hi": "गणित से और फिर दूरबीन से",
           "label_ru": "Математикой, а затем телескопом",
-          "label_pt": "Pela matemática e depois por um telescópio"
+          "label_pt": "Pela matemática e depois por um telescópio",
+          "label_pt_pt": "Pela matemática e depois por um telescópio"
         },
         {
           "id": "photo",
@@ -353,7 +368,8 @@
           "label_da": "Ved et fotografi fra en telefon",
           "label_hi": "फ़ोन से एक तस्वीर द्वारा",
           "label_ru": "По фотографии с телефона",
-          "label_pt": "Por uma fotografia de um telefone"
+          "label_pt": "Por uma fotografia de um telefone",
+          "label_pt_pt": "Por uma fotografia de um telefone"
         },
         {
           "id": "swim",
@@ -372,14 +388,16 @@
           "label_da": "Ved at svømme til det",
           "label_hi": "उस तक तैर कर",
           "label_ru": "Подплывая к нему",
-          "label_pt": "Nadando até ele"
+          "label_pt": "Nadando até ele",
+          "label_pt_pt": "Nadando até ele"
         }
       ],
       "question_hi": "नेपच्यून की खोज सबसे पहले कैसे हुई?",
       "question_ru": "Как был впервые открыт Нептун?",
-      "question_pt": "Como é que Neptuno foi descoberto pela primeira vez?"
+      "question_pt": "Como é que Neptuno foi descoberto pela primeira vez?",
+      "question_pt_pt": "Como é que Neptuno foi descoberto pela primeira vez?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

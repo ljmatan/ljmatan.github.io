@@ -19,6 +19,7 @@
   "title_hi": "कक्षाओं",
   "title_ru": "Классы",
   "title_pt": "Salas de aula",
+  "title_pt_pt": "Salas de aula",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम कक्षाओं के बारे में जानने जा रहे हैं। कक्षा एक ऐसा कमरा है जहाँ शिक्षक और छात्र एक साथ सीखते हैं। इसमें आमतौर पर किताबों के लिए डेस्क, एक बोर्ड और अलमारियां होती हैं।",
       "script_ru": "Сегодня мы познакомимся с классами. Класс – это помещение, где учитель и ученики учатся вместе. Обычно там есть парты, доска и полки для книг.",
-      "script_pt": "Hoje vamos aprender sobre as salas de aula. Uma sala de aula é uma sala onde professor e alunos aprendem juntos. Geralmente possui secretárias, quadro e estantes para livros."
+      "script_pt": "Hoje vamos aprender sobre as salas de aula. Uma sala de aula é uma sala onde professor e alunos aprendem juntos. Geralmente possui secretárias, quadro e estantes para livros.",
+      "script_pt_pt": "Hoje vamos aprender sobre as salas de aula. Uma sala de aula é uma sala onde professor e alunos aprendem juntos. Geralmente possui secretárias, quadro e estantes para livros."
     },
     {
       "id": "layout",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "डेस्क की व्यवस्था की गई है ताकि हर कोई शिक्षक और बोर्ड को देख सके। पेंसिल, रूलर और किताबें जैसी सामग्रियाँ पास में रखी हुई हैं। एक साफ-सुथरी कक्षा हर किसी को ध्यान केंद्रित करने में मदद करती है।",
       "script_ru": "Парты расставлены так, чтобы все могли видеть учителя и доску. Рядом хранятся такие материалы, как карандаши, линейки и книги. Опрятный класс помогает каждому сосредоточиться.",
-      "script_pt": "As carteiras estão dispostas de forma a que todos possam ver o professor e o quadro. Materiais como lápis, réguas e livros são mantidos por perto. Uma sala de aula organizada ajuda todos a concentrarem-se."
+      "script_pt": "As carteiras estão dispostas de forma a que todos possam ver o professor e o quadro. Materiais como lápis, réguas e livros são mantidos por perto. Uma sala de aula organizada ajuda todos a concentrarem-se.",
+      "script_pt_pt": "As carteiras estão dispostas de forma a que todos possam ver o professor e o quadro. Materiais como lápis, réguas e livros são mantidos por perto. Uma sala de aula organizada ajuda todos a concentrarem-se."
     },
     {
       "id": "learning",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पाठों में पढ़ना, लिखना, गणित, विज्ञान और कला शामिल हो सकते हैं। छात्र प्रश्न पूछते हैं और अकेले या समूहों में काम करते हैं। एक शांत, दयालु कक्षा हर किसी को प्रयास करने में सुरक्षित महसूस कराने में मदद करती है।",
       "script_ru": "Уроки могут включать чтение, письмо, математику, естественные науки и искусство. Студенты задают вопросы и работают индивидуально или в группах. Спокойный, добрый класс помогает каждому чувствовать себя в безопасности.",
-      "script_pt": "As aulas podem incluir leitura, escrita, matemática, ciências e arte. Os alunos colocam questões e trabalham sozinhos ou em grupo. Uma sala de aula calma e gentil ajuda todos a sentirem-se seguros para tentar."
+      "script_pt": "As aulas podem incluir leitura, escrita, matemática, ciências e arte. Os alunos colocam questões e trabalham sozinhos ou em grupo. Uma sala de aula calma e gentil ajuda todos a sentirem-se seguros para tentar.",
+      "script_pt_pt": "As aulas podem incluir leitura, escrita, matemática, ciências e arte. Os alunos colocam questões e trabalham sozinhos ou em grupo. Uma sala de aula calma e gentil ajuda todos a sentirem-se seguros para tentar."
     },
     {
       "id": "rules",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कक्षाएँ सरल नियमों के साथ सबसे अच्छा काम करती हैं। जब कोई बोल रहा हो तो सुनें, बारी-बारी से बोलें और साझा की गई बातों का ध्यान रखें। सहपाठियों के प्रति दयालु होने से सभी के लिए सीखना आसान हो जाता है।",
       "script_ru": "Классные комнаты лучше всего работают с простыми правилами. Слушайте, когда кто-то говорит, ходите по очереди и следите за общими делами. Доброе отношение к одноклассникам облегчает обучение для всех.",
-      "script_pt": "As salas de aula funcionam melhor com regras simples. Ouça quando alguém está a falar, reveze-se e trate das coisas partilhadas. Ser gentil com os colegas torna a aprendizagem mais fácil para todos."
+      "script_pt": "As salas de aula funcionam melhor com regras simples. Ouça quando alguém está a falar, reveze-se e trate das coisas partilhadas. Ser gentil com os colegas torna a aprendizagem mais fácil para todos.",
+      "script_pt_pt": "As salas de aula funcionam melhor com regras simples. Ouça quando alguém está a falar, reveze-se e trate das coisas partilhadas. Ser gentil com os colegas torna a aprendizagem mais fácil para todos."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कक्षाएँ अक्सर किताबों के साथ-साथ कंप्यूटर और टैबलेट का भी उपयोग करती हैं। कुछ पाठ बाहर या ऑनलाइन होते हैं। हालाँकि वे सुसज्जित हैं, कक्षाएँ प्रश्न पूछने और बढ़ने के स्थान हैं।",
       "script_ru": "Сегодня в классах наряду с книгами часто используются компьютеры и планшеты. Некоторые уроки проводятся на открытом воздухе или онлайн. Как бы они ни были оборудованы, классы — это место, где можно задавать вопросы и расти.",
-      "script_pt": "Hoje, as salas de aula utilizam frequentemente computadores e tablets juntamente com livros. Algumas aulas decorrem ao ar livre ou online. Por mais equipedas que estejam, as salas de aula são locais para fazer perguntas e crescer."
+      "script_pt": "Hoje, as salas de aula utilizam frequentemente computadores e tablets juntamente com livros. Algumas aulas decorrem ao ar livre ou online. Por mais equipedas que estejam, as salas de aula são locais para fazer perguntas e crescer.",
+      "script_pt_pt": "Hoje, as salas de aula utilizam frequentemente computadores e tablets juntamente com livros. Algumas aulas decorrem ao ar livre ou online. Por mais equipedas que estejam, as salas de aula são locais para fazer perguntas e crescer."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "studerende og en lærer",
           "label_hi": "छात्र और एक शिक्षक",
           "label_ru": "Студенты и учитель",
-          "label_pt": "Alunos e um professor"
+          "label_pt": "Alunos e um professor",
+          "label_pt_pt": "Alunos e um professor"
         },
         {
           "id": "only babies",
@@ -195,7 +202,8 @@
           "label_da": "Kun babyer",
           "label_hi": "केवल बच्चे",
           "label_ru": "Только младенцы",
-          "label_pt": "Apenas bebés"
+          "label_pt": "Apenas bebés",
+          "label_pt_pt": "Apenas bebés"
         },
         {
           "id": "no one",
@@ -214,12 +222,14 @@
           "label_da": "Ingen",
           "label_hi": "किसी को भी नहीं।",
           "label_ru": "Никто",
-          "label_pt": "Ninguém"
+          "label_pt": "Ninguém",
+          "label_pt_pt": "Ninguém"
         }
       ],
       "question_hi": "कक्षा में कौन सीखता है?",
       "question_ru": "Кто учится в классе?",
-      "question_pt": "Quem aprende na sala de aula?"
+      "question_pt": "Quem aprende na sala de aula?",
+      "question_pt_pt": "Quem aprende na sala de aula?"
     },
     {
       "id": "what",
@@ -255,7 +265,8 @@
           "label_da": "Et bræt",
           "label_hi": "एक बोर्ड",
           "label_ru": "Доска",
-          "label_pt": "Um tabuleiro"
+          "label_pt": "Um tabuleiro",
+          "label_pt_pt": "Um tabuleiro"
         },
         {
           "id": "bed",
@@ -274,7 +285,8 @@
           "label_da": "En seng",
           "label_hi": "एक बिस्तर",
           "label_ru": "Кровать",
-          "label_pt": "Uma cama"
+          "label_pt": "Uma cama",
+          "label_pt_pt": "Uma cama"
         },
         {
           "id": "pool",
@@ -293,12 +305,14 @@
           "label_da": "En swimmingpool",
           "label_hi": "एक स्विमिंग पूल",
           "label_ru": "Бассейн",
-          "label_pt": "Uma piscina"
+          "label_pt": "Uma piscina",
+          "label_pt_pt": "Uma piscina"
         }
       ],
       "question_hi": "आमतौर पर कक्षा के सामने क्या होता है?",
       "question_ru": "Что обычно находится перед классом?",
-      "question_pt": "O que está geralmente na frente da sala de aula?"
+      "question_pt": "O que está geralmente na frente da sala de aula?",
+      "question_pt_pt": "O que está geralmente na frente da sala de aula?"
     },
     {
       "id": "rules",
@@ -334,7 +348,8 @@
           "label_da": "At hjælpe alle med at lære og føle sig trygge",
           "label_hi": "हर किसी को सीखने और सुरक्षित महसूस करने में मदद करना",
           "label_ru": "Помочь каждому учиться и чувствовать себя в безопасности",
-          "label_pt": "Para ajudar todos a aprender e a sentir-se seguros"
+          "label_pt": "Para ajudar todos a aprender e a sentir-se seguros",
+          "label_pt_pt": "Para ajudar todos a aprender e a sentir-se seguros"
         },
         {
           "id": "fun",
@@ -353,7 +368,8 @@
           "label_da": "At lave larm",
           "label_hi": "शोर मचाने के लिए",
           "label_ru": "Чтобы шуметь",
-          "label_pt": "Para fazer barulho"
+          "label_pt": "Para fazer barulho",
+          "label_pt_pt": "Para fazer barulho"
         },
         {
           "id": "food",
@@ -372,14 +388,16 @@
           "label_da": "At spise slik",
           "label_hi": "मिठाई खाना",
           "label_ru": "Есть сладости",
-          "label_pt": "Para comer doces"
+          "label_pt": "Para comer doces",
+          "label_pt_pt": "Para comer doces"
         }
       ],
       "question_hi": "कक्षाओं में नियम क्यों होते हैं?",
       "question_ru": "Почему в классах есть правила?",
-      "question_pt": "Porque é que as salas de aula têm regras?"
+      "question_pt": "Porque é que as salas de aula têm regras?",
+      "question_pt_pt": "Porque é que as salas de aula têm regras?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

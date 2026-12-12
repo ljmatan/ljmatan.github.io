@@ -19,6 +19,7 @@
   "title_hi": "सोफे",
   "title_ru": "Диваны",
   "title_pt": "Sofás",
+  "title_pt_pt": "Sofás",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम सोफे के बारे में जानने जा रहे हैं। सोफा दो या दो से अधिक लोगों के लिए एक लंबी, मुलायम सीट होती है। परिवार सोफे का उपयोग आराम करने, पढ़ने, बात करने और साथ में फिल्में देखने के लिए करते हैं।",
       "script_ru": "Сегодня мы познакомимся с диванами. Диван – это длинное мягкое сиденье для двух и более человек. Семьи используют диваны, чтобы вместе отдыхать, читать, разговаривать и смотреть фильмы.",
-      "script_pt": "Hoje vamos aprender sobre sofás. Um sofá é um assento longo e macio para duas ou mais pessoas. As famílias usam sofás para relaxar, ler, conversar e ver filmes juntas."
+      "script_pt": "Hoje vamos aprender sobre sofás. Um sofá é um assento longo e macio para duas ou mais pessoas. As famílias usam sofás para relaxar, ler, conversar e ver filmes juntas.",
+      "script_pt_pt": "Hoje vamos aprender sobre sofás. Um sofá é um assento longo e macio para duas ou mais pessoas. As famílias usam sofás para relaxar, ler, conversar e ver filmes juntas."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "सोफे में एक मजबूत फ्रेम, मोटे कुशन और झुकने के लिए एक पीठ होती है। कुछ सोफे बिस्तरों में तब्दील हो जाते हैं, और कुछ के नीचे भंडारण की जगह होती है। आर्मरेस्ट आपकी बाहों को आराम करने के लिए आरामदायक जगह देते हैं।",
       "script_ru": "Диван имеет прочный каркас, толстые подушки и спинку, на которую можно опереться. Некоторые диваны раскладываются в кровати, а под некоторыми имеется место для хранения вещей. Подлокотники дают вашим рукам удобное место для отдыха.",
-      "script_pt": "Um sofá tem uma estrutura forte, almofadas grossas e um encosto para se apoiar. Alguns sofás transformam-se em camas e alguns têm espaço de arrumação por baixo. Os apoios de braços proporcionam aos seus braços um local confortável para descansar."
+      "script_pt": "Um sofá tem uma estrutura forte, almofadas grossas e um encosto para se apoiar. Alguns sofás transformam-se em camas e alguns têm espaço de arrumação por baixo. Os apoios de braços proporcionam aos seus braços um local confortável para descansar.",
+      "script_pt_pt": "Um sofá tem uma estrutura forte, almofadas grossas e um encosto para se apoiar. Alguns sofás transformam-se em camas e alguns têm espaço de arrumação por baixo. Os apoios de braços proporcionam aos seus braços um local confortável para descansar."
     },
     {
       "id": "living",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "सोफा अक्सर लिविंग रूम का केंद्र होता है। यह शांत समय बिताने और कहानियाँ साझा करने का स्थान है। पेय पदार्थ को सोफ़े के बजाय मेज़ पर रखने से उसे साफ़ रखने में मदद मिलती है।",
       "script_ru": "Диван часто является центром гостиной. Это место для спокойного времяпрепровождения и обмена историями. Если вы поставите напитки на стол, а не на диван, это поможет сохранить его в чистоте.",
-      "script_pt": "O sofá é, normalmente, o centro da sala. É um lugar para momentos de silêncio e para partilhar histórias. Manter as bebidas na mesa em vez do sofá ajuda a mantê-lo limpo."
+      "script_pt": "O sofá é, normalmente, o centro da sala. É um lugar para momentos de silêncio e para partilhar histórias. Manter as bebidas na mesa em vez do sofá ajuda a mantê-lo limpo.",
+      "script_pt_pt": "O sofá é, normalmente, o centro da sala. É um lugar para momentos de silêncio e para partilhar histórias. Manter as bebidas na mesa em vez do sofá ajuda a mantê-lo limpo."
     },
     {
       "id": "types",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "सोफे कई आकार में आते हैं। एक कोने वाला सोफा एक कोने में फिट बैठता है, दो सीटों वाला छोटा होता है, और एक सोफा बिस्तर मेहमानों को सोने के लिए जगह देता है। ऐसा चुनें जो कमरे में फिट हो और आरामदायक लगे।",
       "script_ru": "Диваны бывают разных форм. Угловой диван помещается в угол, двухместный маленький, а диван-кровать дает гостям возможность спать. Выберите тот, который соответствует размеру комнаты и удобен.",
-      "script_pt": "Os sofás existem em vários formatos. Um sofá de canto cabe num canto, um sofá de dois lugares é pequeno e um sofá-cama oferece aos hóspedes um lugar para dormir. Escolha um que se adapte ao ambiente e que seja confortável."
+      "script_pt": "Os sofás existem em vários formatos. Um sofá de canto cabe num canto, um sofá de dois lugares é pequeno e um sofá-cama oferece aos hóspedes um lugar para dormir. Escolha um que se adapte ao ambiente e que seja confortável.",
+      "script_pt_pt": "Os sofás existem em vários formatos. Um sofá de canto cabe num canto, um sofá de dois lugares é pequeno e um sofá-cama oferece aos hóspedes um lugar para dormir. Escolha um que se adapte ao ambiente e que seja confortável."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "देखभाल करने पर सोफ़ा अधिक समय तक चलता है। टुकड़ों को वैक्यूम करने और कुशनों को फुलाने से वे ताज़ा रहते हैं। अगर कुछ गिर जाए तो उसे तुरंत पोंछ लें ताकि उस पर कोई दाग न रह जाए।",
       "script_ru": "Диваны служат дольше, если за ними ухаживать. Пылесосьте крошки и взбейте подушки, чтобы они оставались свежими. Если что-то пролилось, быстро вытрите это, чтобы не осталось пятен.",
-      "script_pt": "Os sofás duram mais tempo quando são bem cuidados. Aspirar migalhas e almofadas fofas mantém-nas frescas. Se algo derramar, limpe rapidamente para não deixar manchas."
+      "script_pt": "Os sofás duram mais tempo quando são bem cuidados. Aspirar migalhas e almofadas fofas mantém-nas frescas. Se algo derramar, limpe rapidamente para não deixar manchas.",
+      "script_pt_pt": "Os sofás duram mais tempo quando são bem cuidados. Aspirar migalhas e almofadas fofas mantém-nas frescas. Se algo derramar, limpe rapidamente para não deixar manchas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et langt, blødt sæde",
           "label_hi": "एक लम्बा मुलायम आसन",
           "label_ru": "Длинное мягкое сиденье",
-          "label_pt": "Um assento longo e macio"
+          "label_pt": "Um assento longo e macio",
+          "label_pt_pt": "Um assento longo e macio"
         },
         {
           "id": "bed",
@@ -195,7 +202,8 @@
           "label_da": "En gryde",
           "label_hi": "खाना पकाने का एक बर्तन",
           "label_ru": "Кастрюля",
-          "label_pt": "Uma panela"
+          "label_pt": "Uma panela",
+          "label_pt_pt": "Uma panela"
         },
         {
           "id": "car",
@@ -214,12 +222,14 @@
           "label_da": "En bil",
           "label_hi": "एक कार",
           "label_ru": "Автомобиль",
-          "label_pt": "Um carro"
+          "label_pt": "Um carro",
+          "label_pt_pt": "Um carro"
         }
       ],
       "question_hi": "सोफा क्या है?",
       "question_ru": "Что такое диван?",
-      "question_pt": "O que é um sofá?"
+      "question_pt": "O que é um sofá?",
+      "question_pt_pt": "O que é um sofá?"
     },
     {
       "id": "people",
@@ -255,7 +265,8 @@
           "label_da": "To eller flere",
           "label_hi": "दो या अधिक",
           "label_ru": "Два или более",
-          "label_pt": "Dois ou mais"
+          "label_pt": "Dois ou mais",
+          "label_pt_pt": "Dois ou mais"
         },
         {
           "id": "one",
@@ -274,7 +285,8 @@
           "label_da": "Kun én",
           "label_hi": "केवल एक",
           "label_ru": "Только один",
-          "label_pt": "Apenas um"
+          "label_pt": "Apenas um",
+          "label_pt_pt": "Apenas um"
         },
         {
           "id": "ten",
@@ -293,12 +305,14 @@
           "label_da": "Præcis ti",
           "label_hi": "बिल्कुल दस",
           "label_ru": "Ровно десять",
-          "label_pt": "Exatamente dez"
+          "label_pt": "Exatamente dez",
+          "label_pt_pt": "Exatamente dez"
         }
       ],
       "question_hi": "एक सोफे पर कितने लोग बैठ सकते हैं?",
       "question_ru": "Сколько человек может сидеть на диване?",
-      "question_pt": "Quantas pessoas se podem sentar num sofá?"
+      "question_pt": "Quantas pessoas se podem sentar num sofá?",
+      "question_pt_pt": "Quantas pessoas se podem sentar num sofá?"
     },
     {
       "id": "care",
@@ -334,7 +348,8 @@
           "label_da": "Holde den ren og støvsuge den",
           "label_hi": "इसे साफ रखें और वैक्यूम करें",
           "label_ru": "Держите его в чистоте и пылесосьте",
-          "label_pt": "Mantenha-o limpo e aspire"
+          "label_pt": "Mantenha-o limpo e aspire",
+          "label_pt_pt": "Mantenha-o limpo e aspire"
         },
         {
           "id": "jump",
@@ -353,7 +368,8 @@
           "label_da": "Hoppe på den med sko",
           "label_hi": "जूते के साथ उस पर कूदो",
           "label_ru": "Прыгай на него в обуви",
-          "label_pt": "Salte com sapatos"
+          "label_pt": "Salte com sapatos",
+          "label_pt_pt": "Salte com sapatos"
         },
         {
           "id": "wet",
@@ -372,14 +388,16 @@
           "label_da": "Spilde drikkevarer på den",
           "label_hi": "उस पर पेय पदार्थ गिराओ",
           "label_ru": "Пролить на него напитки",
-          "label_pt": "Deite-lhe bebidas"
+          "label_pt": "Deite-lhe bebidas",
+          "label_pt_pt": "Deite-lhe bebidas"
         }
       ],
       "question_hi": "आप सोफे की देखभाल में कैसे मदद कर सकते हैं?",
       "question_ru": "Как помочь в уходе за диваном?",
-      "question_pt": "Como pode ajudar a cuidar de um sofá?"
+      "question_pt": "Como pode ajudar a cuidar de um sofá?",
+      "question_pt_pt": "Como pode ajudar a cuidar de um sofá?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

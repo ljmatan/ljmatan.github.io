@@ -19,6 +19,7 @@
   "title_hi": "सेब",
   "title_ru": "Яблоки",
   "title_pt": "Maçãs",
+  "title_pt_pt": "Maçãs",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम सेब के बारे में जानने जा रहे हैं। सेब कुरकुरे, मीठे और रसीले फल हैं जो दुनिया के लगभग हर हिस्से में उगते हैं। वे कई रंगों में आते हैं - लाल, हरा, पीला और यहां तक ​​कि गुलाबी भी।",
       "script_ru": "Сегодня мы будем изучать яблоки. Яблоки — хрустящие, сладкие и сочные фрукты, которые растут практически во всех частях света. Они бывают разных цветов — красного, зеленого, желтого и даже розового.",
-      "script_pt": "Hoje vamos aprender sobre as maçãs. As maçãs são frutos crocantes, doces e suculentos que crescem em quase todas as partes do mundo. Existem em várias cores – vermelho, verde, amarelo e até rosa."
+      "script_pt": "Hoje vamos aprender sobre as maçãs. As maçãs são frutos crocantes, doces e suculentos que crescem em quase todas as partes do mundo. Existem em várias cores – vermelho, verde, amarelo e até rosa.",
+      "script_pt_pt": "Hoje vamos aprender sobre as maçãs. As maçãs são frutos crocantes, doces e suculentos que crescem em quase todas as partes do mundo. Existem em várias cores – vermelho, verde, amarelo e até rosa."
     },
     {
       "id": "tree",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "सेब ऊँचे सेब के पेड़ों पर उगते हैं। वसंत ऋतु में पेड़ नरम गुलाबी और सफेद फूलों से भर जाता है, जो गर्मियों में धीरे-धीरे छोटे हरे सेब में बदल जाते हैं। शरद ऋतु तक सेब बड़े, पक जाते हैं और तोड़ने के लिए तैयार हो जाते हैं।",
       "script_ru": "Яблоки растут на высоких яблонях. Весной дерево покрывается нежно-розовыми и белыми цветами, которые летом медленно превращаются в крошечные зеленые яблоки. К осени яблоки становятся большими, созревшими и готовыми к сбору.",
-      "script_pt": "As maçãs crescem em macieiras altas. Na primavera, a árvore se enche de flores brancas e rosa suaves, que lentamente se transformam em pequenas maçãs verdes durante o verão. No outono, as maçãs estão grandes, maduras e prontas para serem colhidas."
+      "script_pt": "As maçãs crescem em macieiras altas. Na primavera, a árvore se enche de flores brancas e rosa suaves, que lentamente se transformam em pequenas maçãs verdes durante o verão. No outono, as maçãs estão grandes, maduras e prontas para serem colhidas.",
+      "script_pt_pt": "As maçãs crescem em macieiras altas. Na primavera, a árvore se enche de flores brancas e rosa suaves, que lentamente se transformam em pequenas maçãs verdes durante o verão. No outono, as maçãs estão grandes, maduras e prontas para serem colhidas."
     },
     {
       "id": "history",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "सेब हजारों वर्षों से मानव जीवन का हिस्सा रहा है। वे सबसे पहले मध्य एशिया के जंगली जंगलों में, कजाकिस्तान नामक देश के पास उगे थे। यात्री पुराने व्यापार मार्गों पर सेब के बीज ले गए, और इस प्रकार सेब दुनिया के लगभग हर कोने में फैल गया।",
       "script_ru": "Яблоки были частью жизни человека на протяжении тысячелетий. Впервые они выросли в диких лесах Средней Азии, недалеко от страны под названием Казахстан. Путешественники везли семена яблонь по старым торговым дорогам, и так яблоки распространились почти во все уголки мира.",
-      "script_pt": "As maçãs fazem parte da vida humana há milhares de anos. Cresceram primeiro nas florestas selvagens da Ásia Central, perto de um país chamado Cazaquistão. Os viajantes transportavam sementes de maçã pelas antigas estradas comerciais, e assim as maçãs espalharam-se por quase todos os cantos do mundo."
+      "script_pt": "As maçãs fazem parte da vida humana há milhares de anos. Cresceram primeiro nas florestas selvagens da Ásia Central, perto de um país chamado Cazaquistão. Os viajantes transportavam sementes de maçã pelas antigas estradas comerciais, e assim as maçãs espalharam-se por quase todos os cantos do mundo.",
+      "script_pt_pt": "As maçãs fazem parte da vida humana há milhares de anos. Cresceram primeiro nas florestas selvagens da Ásia Central, perto de um país chamado Cazaquistão. Os viajantes transportavam sementes de maçã pelas antigas estradas comerciais, e assim as maçãs espalharam-se por quase todos os cantos do mundo."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "सेब की सात हजार से भी अधिक प्रजातियाँ हैं। कुछ मीठे और चमकीले लाल रंग के होते हैं, जो ताज़ा खाने के लिए बिल्कुल उपयुक्त हैं। अन्य खट्टे और पीले-हरे रंग के होते हैं, जो पाई और क्रम्बल पकाने के लिए बिल्कुल उपयुक्त होते हैं।",
       "script_ru": "Существует более семи тысяч сортов яблок. Некоторые из них сладкие и ярко-красные, идеально подходящие для употребления в свежем виде. Другие кислые и желто-зеленые, идеально подходящие для выпечки пирогов и крамблов.",
-      "script_pt": "Existem mais de sete mil tipos de maçãs. Algumas são doces e de um vermelho vivo, perfeitas para comer frescas. Outras são ácidas e verde-amareladas, perfeitas para tartes e crumble."
+      "script_pt": "Existem mais de sete mil tipos de maçãs. Algumas são doces e de um vermelho vivo, perfeitas para comer frescas. Outras são ácidas e verde-amareladas, perfeitas para tartes e crumble.",
+      "script_pt_pt": "Existem mais de sete mil tipos de maçãs. Algumas são doces e de um vermelho vivo, perfeitas para comer frescas. Outras são ácidas e verde-amareladas, perfeitas para tartes e crumble."
     },
     {
       "id": "nutrition",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "सेब आपके लिए बहुत अच्छे हैं. वे फाइबर से भरपूर होते हैं जो आपके पेट को मदद करते हैं, और विटामिन सी के छोटे टुकड़े होते हैं जो आपके शरीर को मजबूत रहने में मदद करते हैं। एक पुरानी कहावत है: प्रतिदिन एक सेब डॉक्टर को दूर रखता है।",
       "script_ru": "Яблоки очень полезны. Они полны клетчатки, которая помогает вашему животу, и небольшого количества витамина С, который помогает вашему телу оставаться сильным. Есть старая поговорка: яблоко в день избавит от врача.",
-      "script_pt": "As maçãs são muito boas para si. Estão cheias de fibras que ajudam a barriga e de um pouco de vitamina C que ajuda o corpo a manter-se forte. Há um velho ditado que diz: uma maçã por dia mantém o médico longe."
+      "script_pt": "As maçãs são muito boas para si. Estão cheias de fibras que ajudam a barriga e de um pouco de vitamina C que ajuda o corpo a manter-se forte. Há um velho ditado que diz: uma maçã por dia mantém o médico longe.",
+      "script_pt_pt": "As maçãs são muito boas para si. Estão cheias de fibras que ajudam a barriga e de um pouco de vitamina C que ajuda o corpo a manter-se forte. Há um velho ditado que diz: uma maçã por dia mantém o médico longe."
     },
     {
       "id": "harvest",
@@ -162,7 +168,8 @@
       ],
       "script_hi": "जब सेब तैयार हो जाते हैं, तो लोग उन्हें शाखा से धीरे से मोड़कर तोड़ लेते हैं। परिवार और दोस्त अक्सर सेब से भरी टोकरियाँ इकट्ठा करने और उन्हें घर पर साझा करने के लिए एक साथ बगीचों में जाते हैं।",
       "script_ru": "Когда яблоки готовы, люди собирают их, осторожно скручивая с ветки. Семьи и друзья часто вместе ходят в сады, чтобы собрать корзины с яблоками и поделиться ими дома.",
-      "script_pt": "Quando as maçãs estão prontas, as pessoas colhem-nas torcendo-as suavemente para fora do ramo. As famílias e os amigos costumam ir juntos aos pomares recolher cestos cheios de maçãs e partilhá-los em casa."
+      "script_pt": "Quando as maçãs estão prontas, as pessoas colhem-nas torcendo-as suavemente para fora do ramo. As famílias e os amigos costumam ir juntos aos pomares recolher cestos cheios de maçãs e partilhá-los em casa.",
+      "script_pt_pt": "Quando as maçãs estão prontas, as pessoas colhem-nas torcendo-as suavemente para fora do ramo. As famílias e os amigos costumam ir juntos aos pomares recolher cestos cheios de maçãs e partilhá-los em casa."
     },
     {
       "id": "kitchen",
@@ -186,7 +193,8 @@
       ],
       "script_hi": "सेब का आनंद हम कई तरह से ले सकते हैं. हम उन्हें ताज़ा काटते हैं, उन्हें लंचबॉक्स में काटते हैं, उन्हें जूस में दबाते हैं, या उन्हें गर्म पाई में पकाते हैं जो कि रसोई को एक मीठी, आरामदायक गंध से भर देते हैं।",
       "script_ru": "Мы можем наслаждаться яблоками разными способами. Мы кусаем их свежими, нарезаем в коробку для завтрака, выжимаем из них сок или запекаем теплые пироги, которые наполняют кухню сладким, уютным запахом.",
-      "script_pt": "Podemos saborear maçãs de várias formas. Mordemo-las frescas, cortamo-las numa lancheira, transformamo-las em sumo ou assamos em tartes quentes que enchem a cozinha com um cheiro doce e aconchegante."
+      "script_pt": "Podemos saborear maçãs de várias formas. Mordemo-las frescas, cortamo-las numa lancheira, transformamo-las em sumo ou assamos em tartes quentes que enchem a cozinha com um cheiro doce e aconchegante.",
+      "script_pt_pt": "Podemos saborear maçãs de várias formas. Mordemo-las frescas, cortamo-las numa lancheira, transformamo-las em sumo ou assamos em tartes quentes que enchem a cozinha com um cheiro doce e aconchegante."
     }
   ],
   "quiz": [
@@ -224,7 +232,8 @@
           "label_da": "Centralasien",
           "label_hi": "मध्य एशिया",
           "label_ru": "Центральная Азия",
-          "label_pt": "Ásia Central"
+          "label_pt": "Ásia Central",
+          "label_pt_pt": "Ásia Central"
         },
         {
           "id": "antarctica",
@@ -243,7 +252,8 @@
           "label_da": "Antarktis",
           "label_hi": "अंटार्कटिका",
           "label_ru": "Антарктида",
-          "label_pt": "Antártica"
+          "label_pt": "Antártica",
+          "label_pt_pt": "Antártica"
         },
         {
           "id": "amazon",
@@ -262,12 +272,14 @@
           "label_da": "Amazonas-regnskoven",
           "label_hi": "अमेज़न वर्षावन",
           "label_ru": "Тропический лес Амазонки",
-          "label_pt": "A floresta amazónica"
+          "label_pt": "A floresta amazónica",
+          "label_pt_pt": "A floresta amazónica"
         }
       ],
       "question_hi": "सेब सबसे पहले जंगल में कहाँ उगे थे?",
       "question_ru": "Где впервые выросли яблоки в дикой природе?",
-      "question_pt": "Onde cresceram as maçãs pela primeira vez na natureza?"
+      "question_pt": "Onde cresceram as maçãs pela primeira vez na natureza?",
+      "question_pt_pt": "Onde cresceram as maçãs pela primeira vez na natureza?"
     },
     {
       "id": "varieties",
@@ -303,7 +315,8 @@
           "label_da": "Mere end 7.000",
           "label_hi": "7,000 से अधिक",
           "label_ru": "Более 7000",
-          "label_pt": "Mais de 7.000"
+          "label_pt": "Mais de 7.000",
+          "label_pt_pt": "Mais de 7.000"
         },
         {
           "id": "three",
@@ -322,7 +335,8 @@
           "label_da": "Kun 3",
           "label_hi": "केवल 3",
           "label_ru": "Только 3",
-          "label_pt": "Apenas 3"
+          "label_pt": "Apenas 3",
+          "label_pt_pt": "Apenas 3"
         },
         {
           "id": "fifty",
@@ -341,12 +355,14 @@
           "label_da": "Omkring 50",
           "label_hi": "लगभग पचास",
           "label_ru": "Около 50",
-          "label_pt": "Cerca de 50"
+          "label_pt": "Cerca de 50",
+          "label_pt_pt": "Cerca de 50"
         }
       ],
       "question_hi": "सेब लगभग कितने प्रकार के होते हैं?",
       "question_ru": "Сколько примерно видов яблок существует?",
-      "question_pt": "Quantos tipos de maçã existem?"
+      "question_pt": "Quantos tipos de maçã existem?",
+      "question_pt_pt": "Quantos tipos de maçã existem?"
     },
     {
       "id": "season",
@@ -382,7 +398,8 @@
           "label_da": "Efterår",
           "label_hi": "शरद ऋतु",
           "label_ru": "Осень",
-          "label_pt": "Outono"
+          "label_pt": "Outono",
+          "label_pt_pt": "Outono"
         },
         {
           "id": "spring",
@@ -401,7 +418,8 @@
           "label_da": "Forår",
           "label_hi": "वसंत",
           "label_ru": "Весна",
-          "label_pt": "Primavera"
+          "label_pt": "Primavera",
+          "label_pt_pt": "Primavera"
         },
         {
           "id": "winter",
@@ -420,12 +438,14 @@
           "label_da": "Vinter",
           "label_hi": "सर्दी",
           "label_ru": "Зима",
-          "label_pt": "Inverno"
+          "label_pt": "Inverno",
+          "label_pt_pt": "Inverno"
         }
       ],
       "question_hi": "अधिकांश सेब किस मौसम में तोड़ने के लिए तैयार होते हैं?",
       "question_ru": "В какое время года больше всего яблок можно собирать?",
-      "question_pt": "Em que estação está a maioria das maçãs pronta para ser colhida?"
+      "question_pt": "Em que estação está a maioria das maçãs pronta para ser colhida?",
+      "question_pt_pt": "Em que estação está a maioria das maçãs pronta para ser colhida?"
     },
     {
       "id": "saying",
@@ -461,7 +481,8 @@
           "label_da": "Et æble om dagen holder lægen væk",
           "label_hi": "प्रतिदिन एक सेब डॉक्टर से दूर रखता है",
           "label_ru": "Яблоко в день отпугивает врача",
-          "label_pt": "Uma maçã por dia mantém o médico longe"
+          "label_pt": "Uma maçã por dia mantém o médico longe",
+          "label_pt_pt": "Uma maçã por dia mantém o médico longe"
         },
         {
           "id": "fly_away",
@@ -480,7 +501,8 @@
           "label_da": "Æbler kan få dig til at flyve",
           "label_hi": "सेब आपको उड़ने पर मजबूर कर सकते हैं",
           "label_ru": "Яблоки могут заставить вас летать",
-          "label_pt": "As maçãs podem fazer voar"
+          "label_pt": "As maçãs podem fazer voar",
+          "label_pt_pt": "As maçãs podem fazer voar"
         },
         {
           "id": "are_sour",
@@ -499,12 +521,14 @@
           "label_da": "Alle æbler er sure",
           "label_hi": "सभी सेब खट्टे हैं",
           "label_ru": "Все яблоки кислые",
-          "label_pt": "Todas as maçãs estão azedas"
+          "label_pt": "Todas as maçãs estão azedas",
+          "label_pt_pt": "Todas as maçãs estão azedas"
         }
       ],
       "question_hi": "सेब के बारे में पुरानी कहावत हमें क्या बताती है?",
       "question_ru": "О чем говорит нам старая поговорка о яблоках?",
-      "question_pt": "O que nos diz o velho ditado sobre as maçãs?"
+      "question_pt": "O que nos diz o velho ditado sobre as maçãs?",
+      "question_pt_pt": "O que nos diz o velho ditado sobre as maçãs?"
     }
   ],
   "content_version": 20261210,

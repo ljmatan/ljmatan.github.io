@@ -19,6 +19,7 @@
   "title_hi": "किताबें",
   "title_ru": "Книги",
   "title_pt": "Livros",
+  "title_pt_pt": "Livros",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम किताबों के बारे में जानने जा रहे हैं। एक पुस्तक एक आवरण द्वारा एक साथ रखे गए पृष्ठों का एक समूह है। किताबें कहानियाँ सुना सकती हैं, तथ्य सिखा सकती हैं, कविताएँ साझा कर सकती हैं, या सुंदर चित्र दिखा सकती हैं।",
       "script_ru": "Сегодня мы будем изучать книги. Книга – это набор страниц, скрепленных обложкой. Книги могут рассказывать истории, учить фактам, делиться стихами или показывать красивые картинки.",
-      "script_pt": "Hoje vamos aprender sobre livros. Um livro é um conjunto de páginas unidas por uma capa. Os livros podem contar histórias, ensinar factos, partilhar poemas ou mostrar belas imagens."
+      "script_pt": "Hoje vamos aprender sobre livros. Um livro é um conjunto de páginas unidas por uma capa. Os livros podem contar histórias, ensinar factos, partilhar poemas ou mostrar belas imagens.",
+      "script_pt_pt": "Hoje vamos aprender sobre livros. Um livro é um conjunto de páginas unidas por uma capa. Os livros podem contar histórias, ensinar factos, partilhar poemas ou mostrar belas imagens."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "कवर पृष्ठों की सुरक्षा करता है और शीर्षक दिखाता है। पुस्तक की रीढ़ किताब को एक साथ रखती है और आमतौर पर शीर्षक भी दिखाती है। पन्ने कागज के बनाए जा सकते हैं या स्क्रीन पर दिखाए जा सकते हैं।",
       "script_ru": "Обложка защищает страницы и показывает заголовок. Корешок скрепляет книгу и обычно показывает название. Страницы могут быть сделаны из бумаги или показаны на экране.",
-      "script_pt": "A capa protege as páginas e mostra o título. A lombada mantém o livro unido e geralmente também mostra o título. As páginas podem ser feitas de papel ou apresentadas num tela."
+      "script_pt": "A capa protege as páginas e mostra o título. A lombada mantém o livro unido e geralmente também mostra o título. As páginas podem ser feitas de papel ou apresentadas num tela.",
+      "script_pt_pt": "A capa protege as páginas e mostra o título. A lombada mantém o livro unido e geralmente também mostra o título. As páginas podem ser feitas de papel ou apresentadas num ecrã."
     },
     {
       "id": "types",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "किताबें कई प्रकार की होती हैं. चित्र पुस्तकें शब्दों और कला को जोड़ती हैं, अध्याय पुस्तकें लंबी कहानियाँ बताती हैं, और तथ्य पुस्तकें दुनिया को समझाती हैं। कविता की किताबें लय और ध्वनि के साथ बजती हैं।",
       "script_ru": "Есть много видов книг. В книгах с картинками сочетаются слова и искусство, в главах рассказывается более длинная история, а в книгах фактов объясняется мир. Книги стихов играют ритмом и звуком.",
-      "script_pt": "Existem muitos tipos de livros. Os livros ilustrados combinam palavras e arte, os livros com capítulos contam histórias mais longas e os livros de factos explicam o mundo. Os livros de poesia jogam com o ritmo e o som."
+      "script_pt": "Existem muitos tipos de livros. Os livros ilustrados combinam palavras e arte, os livros com capítulos contam histórias mais longas e os livros de factos explicam o mundo. Os livros de poesia jogam com o ritmo e o som.",
+      "script_pt_pt": "Existem muitos tipos de livros. Os livros ilustrados combinam palavras e arte, os livros com capítulos contam histórias mais longas e os livros de factos explicam o mundo. Os livros de poesia jogam com o ritmo e o som."
     },
     {
       "id": "reading",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "पढ़ना हमें घर छोड़े बिना नई जगहों पर ले जाता है। यह शब्दावली, कल्पना और सहानुभूति का निर्माण करता है। पुस्तकालय मुफ़्त में किताबें उधार देते हैं और पाठकों को उनकी अगली पसंदीदा कहानी ढूंढने में मदद करते हैं।",
       "script_ru": "Чтение переносит нас в новые места, не выходя из дома. Это развивает словарный запас, воображение и эмпатию. Библиотеки предоставляют книги бесплатно и помогают читателям найти следующую любимую историю.",
-      "script_pt": "Ler leva-nos a novos lugares sem sair de casa. Constrói vocabulário, imaginação e empatia. As bibliotecas emprestam livros gratuitamente e ajudam os leitores a encontrar a sua próxima história favorita."
+      "script_pt": "Ler leva-nos a novos lugares sem sair de casa. Constrói vocabulário, imaginação e empatia. As bibliotecas emprestam livros gratuitamente e ajudam os leitores a encontrar a sua próxima história favorita.",
+      "script_pt_pt": "Ler leva-nos a novos lugares sem sair de casa. Constrói vocabulário, imaginação e empatia. As bibliotecas emprestam livros gratuitamente e ajudam os leitores a encontrar a sua próxima história favorita."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "जब हम उनकी देखभाल करते हैं तो किताबें लंबे समय तक टिकती हैं। साफ हाथ, मुड़े हुए कोने के बजाय एक बुकमार्क और एक सूखी शेल्फ पेजों को अच्छी स्थिति में रखती है। किसी मित्र के साथ पुस्तक साझा करना उसका आनंद लेने के सर्वोत्तम तरीकों में से एक है।",
       "script_ru": "Книги служат дольше, если мы о них заботимся. Чистые руки, закладка вместо загнутого уголка и сухая полка сохраняют страницы в хорошем состоянии. Поделиться книгой с другом — один из лучших способов получить от нее удовольствие.",
-      "script_pt": "Os livros duram mais tempo quando cuidamos deles. Mãos limpas, um marcador em vez de um canto dobrado e uma prateleira seca mantêm as páginas em bom estado. Partilhar um livro com um amigo é uma das melhores formas de o desfrutar."
+      "script_pt": "Os livros duram mais tempo quando cuidamos deles. Mãos limpas, um marcador em vez de um canto dobrado e uma prateleira seca mantêm as páginas em bom estado. Partilhar um livro com um amigo é uma das melhores formas de o desfrutar.",
+      "script_pt_pt": "Os livros duram mais tempo quando cuidamos deles. Mãos limpas, um marcador em vez de um canto dobrado e uma prateleira seca mantêm as páginas em bom estado. Partilhar um livro com um amigo é uma das melhores formas de o desfrutar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Sider",
           "label_hi": "पृष्ठों",
           "label_ru": "Страницы",
-          "label_pt": "Páginas"
+          "label_pt": "Páginas",
+          "label_pt_pt": "Páginas"
         },
         {
           "id": "wheels",
@@ -195,7 +202,8 @@
           "label_da": "Hjul",
           "label_hi": "पहियों",
           "label_ru": "Колеса",
-          "label_pt": "Rodas"
+          "label_pt": "Rodas",
+          "label_pt_pt": "Rodas"
         },
         {
           "id": "batteries",
@@ -214,12 +222,14 @@
           "label_da": "Batterier",
           "label_hi": "बैटरियों",
           "label_ru": "Батареи",
-          "label_pt": "Baterias"
+          "label_pt": "Baterias",
+          "label_pt_pt": "Baterias"
         }
       ],
       "question_hi": "किताब के अंदर क्या है?",
       "question_ru": "Что находится внутри книги?",
-      "question_pt": "O que está dentro de um livro?"
+      "question_pt": "O que está dentro de um livro?",
+      "question_pt_pt": "O que está dentro de um livro?"
     },
     {
       "id": "spine",
@@ -255,7 +265,8 @@
           "label_da": "Bogens ryg",
           "label_hi": "पुस्तक की रीढ़",
           "label_ru": "Корешок",
-          "label_pt": "A lombada"
+          "label_pt": "A lombada",
+          "label_pt_pt": "A lombada"
         },
         {
           "id": "cover",
@@ -274,7 +285,8 @@
           "label_da": "Kun omslaget",
           "label_hi": "केवल आवरण",
           "label_ru": "Только обложка",
-          "label_pt": "A capa só"
+          "label_pt": "A capa só",
+          "label_pt_pt": "A capa só"
         },
         {
           "id": "bookmark",
@@ -293,12 +305,14 @@
           "label_da": "Bogmærket",
           "label_hi": "बुकमार्क",
           "label_ru": "Закладка",
-          "label_pt": "O marcador"
+          "label_pt": "O marcador",
+          "label_pt_pt": "O marcador"
         }
       ],
       "question_hi": "पुस्तक के पृष्ठों को एक साथ क्या बांधे रखता है?",
       "question_ru": "Что скрепляет страницы?",
-      "question_pt": "O que mantém as páginas unidas?"
+      "question_pt": "O que mantém as páginas unidas?",
+      "question_pt_pt": "O que mantém as páginas unidas?"
     },
     {
       "id": "library",
@@ -334,7 +348,8 @@
           "label_da": "Et bibliotek",
           "label_hi": "एक पुस्तकालय",
           "label_ru": "Библиотека",
-          "label_pt": "Uma biblioteca"
+          "label_pt": "Uma biblioteca",
+          "label_pt_pt": "Uma biblioteca"
         },
         {
           "id": "garage",
@@ -353,7 +368,8 @@
           "label_da": "En garage",
           "label_hi": "एक गेराज",
           "label_ru": "Гараж",
-          "label_pt": "Uma garagem"
+          "label_pt": "Uma garagem",
+          "label_pt_pt": "Uma garagem"
         },
         {
           "id": "bakery",
@@ -372,14 +388,16 @@
           "label_da": "Et bageri",
           "label_hi": "एक बेकरी",
           "label_ru": "Пекарня",
-          "label_pt": "Uma padaria"
+          "label_pt": "Uma padaria",
+          "label_pt_pt": "Uma padaria"
         }
       ],
       "question_hi": "आप मुफ़्त में किताबें कहाँ से उधार ले सकते हैं?",
       "question_ru": "Где можно взять книги бесплатно?",
-      "question_pt": "Onde pode requisitar livros gratuitamente?"
+      "question_pt": "Onde pode requisitar livros gratuitamente?",
+      "question_pt_pt": "Onde pode requisitar livros gratuitamente?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

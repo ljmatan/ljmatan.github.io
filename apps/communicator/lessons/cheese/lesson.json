@@ -19,6 +19,7 @@
   "title_hi": "पनीर",
   "title_ru": "Сыр",
   "title_pt": "Queijo",
+  "title_pt_pt": "Queijo",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पनीर के बारे में जानने जा रहे हैं। पनीर दूध से बना एक मलाईदार या गाढ़ा भोजन है। दुनिया भर की रसोई में लोग अनगिनत तरीकों से इसका आनंद लेते हैं।",
       "script_ru": "Сегодня мы будем изучать сыр. Сыр — это сливочный или твердый продукт, приготовленный из молока. Люди наслаждаются им бесчисленными способами на кухнях по всему миру.",
-      "script_pt": "Hoje vamos aprender sobre o queijo. O queijo é um alimento cremoso ou firme feito de leite. As pessoas gostam dele de inúmeras formas em cozinhas de todo o mundo."
+      "script_pt": "Hoje vamos aprender sobre o queijo. O queijo é um alimento cremoso ou firme feito de leite. As pessoas gostam dele de inúmeras formas em cozinhas de todo o mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre o queijo. O queijo é um alimento cremoso ou firme feito de leite. As pessoas gostam dele de inúmeras formas em cozinhas de todo o mundo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "लोग कम से कम सात हजार वर्षों से पनीर बना रहे हैं। यह संभवतः संयोग से शुरू हुआ, जब दूध जानवरों के पेट से बनी थैलियों में ले जाया जाता था। जैसे-जैसे लोगों ने यात्रा की, दूध गाढ़ा हो गया और पहला पनीर बन गया।",
       "script_ru": "Люди производят сыр уже как минимум семь тысяч лет. Вероятно, это началось случайно, когда молоко стали носить в мешках, сделанных из желудков животных. Когда люди путешествовали, молоко становилось густым и стало первым сыром.",
-      "script_pt": "À medida que as pessoas viajavam, o leite tornou-se espesso e deu origem ao primeiro queijo."
+      "script_pt": "À medida que as pessoas viajavam, o leite tornou-se espesso e deu origem ao primeiro queijo.",
+      "script_pt_pt": "À medida que as pessoas viajavam, o leite tornou-se espesso e deu origem ao primeiro queijo."
     },
     {
       "id": "making",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पनीर बनाने के लिए दूध को हल्का गर्म किया जाता है और उसमें रेनेट नामक एक विशेष सामग्री मिलाई जाती है। दूध नरम दही और पानीदार मट्ठे में अलग हो जाता है। फिर दही को एक साथ दबाया जाता है और उस पनीर का आकार दिया जाता है जिसे हम जानते हैं।",
       "script_ru": "Для приготовления сыра молоко осторожно нагревают и добавляют специальный ингредиент, называемый сычужным ферментом. Молоко распадается на мягкий творог и водянистую сыворотку. Затем творог прессуют и придают ему форму знакомого нам сыра.",
-      "script_pt": "Para fazer queijo, o leite é aquecido suavemente e é adicionado um ingrediente especial chamado coalho. O leite separa-se em coalhada macia e soro aguado. A coalhada é depois prensada e moldada no queijo que conhecemos."
+      "script_pt": "Para fazer queijo, o leite é aquecido suavemente e é adicionado um ingrediente especial chamado coalho. O leite separa-se em coalhada macia e soro aguado. A coalhada é depois prensada e moldada no queijo que conhecemos.",
+      "script_pt_pt": "Para fazer queijo, o leite é aquecido suavemente e é adicionado um ingrediente especial chamado coalho. O leite separa-se em coalhada macia e soro aguado. A coalhada é depois prensada e moldada no queijo que conhecemos."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "दुनिया में हज़ारों अलग-अलग प्रकार की चीज़े हैं। कुछ नरम और सफेद होते हैं, कुछ कठोर और पीले होते हैं, कुछ की नसें नीली होती हैं, कुछ मोत्ज़ारेला की तरह लचीले होते हैं, और कुछ के छिलके तेज़ गंध वाले होते हैं। प्रत्येक पनीर की अपनी उम्र, अपना स्वाद और अपना देश होता है।",
       "script_ru": "В мире существуют тысячи различных сыров. Некоторые из них мягкие и белые, некоторые твердые и желтые, у некоторых голубые прожилки, некоторые эластичные, как моцарелла, а у некоторых корка сильно пахнет. У каждого сыра свой возраст, свой вкус и своя родина.",
-      "script_pt": "Existem milhares de queijos diferentes no mundo. Alguns são macios e brancos, outros são duros e amarelos, outros têm veias azuis, outros são elásticos como a mozarela e outros têm cascas com cheiro forte. Cada queijo tem a sua idade, o seu sabor e o seu país de origem."
+      "script_pt": "Existem milhares de queijos diferentes no mundo. Alguns são macios e brancos, outros são duros e amarelos, outros têm veias azuis, outros são elásticos como a mozarela e outros têm cascas com cheiro forte. Cada queijo tem a sua idade, o seu sabor e o seu país de origem.",
+      "script_pt_pt": "Existem milhares de queijos diferentes no mundo. Alguns são macios e brancos, outros são duros e amarelos, outros têm veias azuis, outros são elásticos como a mozarela e outros têm cascas com cheiro forte. Cada queijo tem a sua idade, o seu sabor e o seu país de origem."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "किचन में पनीर का आनंद कई तरह से लिया जा सकता है. इसे ब्रेड पर काटा जाता है, पिज़्ज़ा के ऊपर पिघलाया जाता है, या गर्म पास्ता के ऊपर कसा जाता है। यह अपने आप में अद्भुत है, इसे ताजे फल और कुरकुरे क्रैकर्स के साथ परोसा जाता है।",
       "script_ru": "На кухне сыр можно попробовать по-разному. Его нарезают на хлеб, растапливают поверх пиццы или натирают на горячую пасту. Он также прекрасен сам по себе, поданный со свежими фруктами и хрустящими крекерами.",
-      "script_pt": "Na cozinha, o queijo pode ser apreciado de várias formas. É fatiado no pão, derretido em cima da pizza ou ralado sobre massa quente. Também fica maravilhoso sozinho, servido com fruta fresca e bolachas crocantes."
+      "script_pt": "Na cozinha, o queijo pode ser apreciado de várias formas. É fatiado no pão, derretido em cima da pizza ou ralado sobre massa quente. Também fica maravilhoso sozinho, servido com fruta fresca e bolachas crocantes.",
+      "script_pt_pt": "Na cozinha, o queijo pode ser apreciado de várias formas. É fatiado no pão, derretido em cima da pizza ou ralado sobre massa quente. Também fica maravilhoso sozinho, servido com fruta fresca e bolachas crocantes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Mælk",
           "label_hi": "दूध",
           "label_ru": "Молоко",
-          "label_pt": "Leite"
+          "label_pt": "Leite",
+          "label_pt_pt": "Leite"
         },
         {
           "id": "water",
@@ -195,7 +202,8 @@
           "label_da": "Vand",
           "label_hi": "पानी",
           "label_ru": "Вода",
-          "label_pt": "Água"
+          "label_pt": "Água",
+          "label_pt_pt": "Água"
         },
         {
           "id": "flour",
@@ -214,12 +222,14 @@
           "label_da": "Mel",
           "label_hi": "आटा",
           "label_ru": "Мука",
-          "label_pt": "Farinha"
+          "label_pt": "Farinha",
+          "label_pt_pt": "Farinha"
         }
       ],
       "question_hi": "पनीर किससे बनता है?",
       "question_ru": "Из чего делают сыр?",
-      "question_pt": "De que é feito o queijo?"
+      "question_pt": "De que é feito o queijo?",
+      "question_pt_pt": "De que é feito o queijo?"
     },
     {
       "id": "age",
@@ -255,7 +265,8 @@
           "label_da": "Mindst 7.000 år",
           "label_hi": "कम से कम 7,000 वर्ष",
           "label_ru": "По крайней мере 7000 лет",
-          "label_pt": "Pelo menos 7.000 anos"
+          "label_pt": "Pelo menos 7.000 anos",
+          "label_pt_pt": "Pelo menos 7.000 anos"
         },
         {
           "id": "one_hundred",
@@ -274,7 +285,8 @@
           "label_da": "Omkring 100 år",
           "label_hi": "लगभग 100 वर्ष",
           "label_ru": "Около 100 лет",
-          "label_pt": "Cerca de 100 anos"
+          "label_pt": "Cerca de 100 anos",
+          "label_pt_pt": "Cerca de 100 anos"
         },
         {
           "id": "ten_million",
@@ -293,12 +305,14 @@
           "label_da": "Omkring 10.000.000 år",
           "label_hi": "लगभग 10,000,000 वर्ष",
           "label_ru": "Около 10 000 000 лет",
-          "label_pt": "Cerca de 10.000.000 anos"
+          "label_pt": "Cerca de 10.000.000 anos",
+          "label_pt_pt": "Cerca de 10.000.000 anos"
         }
       ],
       "question_hi": "लोग लगभग कितने समय से पनीर बना रहे हैं?",
       "question_ru": "Как давно люди производят сыр?",
-      "question_pt": "Há quanto tempo as pessoas fazem queijo?"
+      "question_pt": "Há quanto tempo as pessoas fazem queijo?",
+      "question_pt_pt": "Há quanto tempo as pessoas fazem queijo?"
     },
     {
       "id": "curds_whey",
@@ -334,7 +348,8 @@
           "label_da": "Bløde ostemasser og vandet valle",
           "label_hi": "मुलायम दही और पानी जैसा मट्ठा",
           "label_ru": "Мягкий творог и водянистая сыворотка",
-          "label_pt": "Coalhada macia e soro de leite aguado"
+          "label_pt": "Coalhada macia e soro de leite aguado",
+          "label_pt_pt": "Coalhada macia e soro de leite aguado"
         },
         {
           "id": "oil_and_sugar",
@@ -353,7 +368,8 @@
           "label_da": "Olie og sukker",
           "label_hi": "तेल और चीनी",
           "label_ru": "Масло и сахар",
-          "label_pt": "Óleo e açúcar"
+          "label_pt": "Óleo e açúcar",
+          "label_pt_pt": "Óleo e açúcar"
         },
         {
           "id": "bread_and_butter",
@@ -372,12 +388,14 @@
           "label_da": "Brød og smør",
           "label_hi": "ब्रेड और मक्खन",
           "label_ru": "Хлеб с маслом",
-          "label_pt": "Pão e manteiga"
+          "label_pt": "Pão e manteiga",
+          "label_pt_pt": "Pão e manteiga"
         }
       ],
       "question_hi": "जब पनीर बनता है तो दूध अलग हो जाता है...",
       "question_ru": "При изготовлении сыра молоко разделяется на...",
-      "question_pt": "Quando o queijo é feito, o leite separa-se em…"
+      "question_pt": "Quando o queijo é feito, o leite separa-se em…",
+      "question_pt_pt": "Quando o queijo é feito, o leite separa-se em…"
     }
   ],
   "content_version": 20261210,

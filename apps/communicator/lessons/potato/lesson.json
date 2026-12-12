@@ -19,6 +19,7 @@
   "title_hi": "आलू",
   "title_ru": "Картофель",
   "title_pt": "Batatas",
+  "title_pt_pt": "Batatas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम आलू के बारे में जानने जा रहे हैं। आलू स्टार्चयुक्त सब्जियाँ हैं जो जमीन के अंदर उगती हैं। वे दुनिया के सबसे महत्वपूर्ण खाद्य पदार्थों में से एक हैं और लगभग किसी भी अन्य सब्जी की तुलना में अधिक तरीकों से पकाया जा सकता है।",
       "script_ru": "Сегодня мы будем изучать картофель. Картофель — крахмалистый овощ, растущий под землей. Они являются одним из самых важных продуктов в мире, и их можно готовить множеством способов, чем любой другой овощ.",
-      "script_pt": "Hoje vamos aprender sobre as batatas. As batatas são vegetais ricos em amido que crescem no subsolo. São um dos alimentos mais importantes do mundo e podem ser cozinhados de mais formas do que qualquer outro vegetal."
+      "script_pt": "Hoje vamos aprender sobre as batatas. As batatas são vegetais ricos em amido que crescem no subsolo. São um dos alimentos mais importantes do mundo e podem ser cozinhados de mais formas do que qualquer outro vegetal.",
+      "script_pt_pt": "Hoje vamos aprender sobre as batatas. As batatas são vegetais ricos em amido que crescem no subsolo. São um dos alimentos mais importantes do mundo e podem ser cozinhados de mais formas do que qualquer outro vegetal."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "आलू सबसे पहले दक्षिण अमेरिका के एंडीज़ पर्वतों में उगे। वहां के लोगों ने हजारों वर्षों से उनकी खेती की है। बाद में नाविक आलू को यूरोप और दुनिया के अन्य हिस्सों में ले गए, जहां वे एक मूल्यवान और पेट भरने वाला भोजन बन गए।",
       "script_ru": "Картофель впервые вырос в Андах Южной Америки. Люди там выращивали их тысячи лет. Позднее моряки перевезли картофель в Европу и другие части света, где он стал ценной и сытной пищей.",
-      "script_pt": "As batatas cresceram pela primeira vez nas montanhas dos Andes, na América do Sul. As pessoas de lá cultivam-nas há milhares de anos. Mais tarde, os marinheiros levaram as batatas para a Europa e outras partes do mundo, onde se tornaram um alimento valioso e abundante."
+      "script_pt": "As batatas cresceram pela primeira vez nas montanhas dos Andes, na América do Sul. As pessoas de lá cultivam-nas há milhares de anos. Mais tarde, os marinheiros levaram as batatas para a Europa e outras partes do mundo, onde se tornaram um alimento valioso e abundante.",
+      "script_pt_pt": "As batatas cresceram pela primeira vez nas montanhas dos Andes, na América do Sul. As pessoas de lá cultivam-nas há milhares de anos. Mais tarde, os marinheiros levaram as batatas para a Europa e outras partes do mundo, onde se tornaram um alimento valioso e abundante."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "आलू के पौधे में जमीन के ऊपर हरी पत्तियाँ उगती हैं, लेकिन जो हिस्सा हम खाते हैं वह कंद है जो जमीन के नीचे बनता है। किसान वसंत ऋतु में छोटे बीज वाले आलू बोते हैं और शरद ऋतु में नई फसल खोदते हैं। एक पौधा कई आलू पैदा कर सकता है।",
       "script_ru": "У картофеля над землей растут зеленые листья, но та часть, которую мы едим, представляет собой клубень, образующийся под землей. Весной фермеры сажают мелкий семенной картофель, а осенью выкапывают новый урожай. Одно растение может дать несколько картофелин.",
-      "script_pt": "Uma planta de batata produz folhas verdes acima do solo, mas a parte que comemos é um tubérculo que se forma no subsolo. Os agricultores plantam pequenas batatas de semente na Primavera e desenterram a nova cultura no Outono. Uma única planta pode produzir várias batatas."
+      "script_pt": "Uma planta de batata produz folhas verdes acima do solo, mas a parte que comemos é um tubérculo que se forma no subsolo. Os agricultores plantam pequenas batatas de semente na Primavera e desenterram a nova cultura no Outono. Uma única planta pode produzir várias batatas.",
+      "script_pt_pt": "Uma planta de batata produz folhas verdes acima do solo, mas a parte que comemos é um tubérculo que se forma no subsolo. Os agricultores plantam pequenas batatas de semente na Primavera e desenterram a nova cultura no Outono. Uma única planta pode produzir várias batatas."
     },
     {
       "id": "nutrition",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "आलू हमें ऊर्जा देते हैं क्योंकि इनमें स्टार्च होता है। इनमें विटामिन सी, फाइबर और खनिज भी होते हैं। यह महत्वपूर्ण है कि हरे आलू या पौधे की हरी पत्तियाँ न खाएँ, क्योंकि ये हिस्से हमें अस्वस्थ महसूस करा सकते हैं।",
       "script_ru": "Картофель дает нам энергию, потому что содержит крахмал. Они также содержат витамин С, клетчатку и минералы. Важно не есть зеленый картофель или зеленые листья растения, потому что эти части могут вызвать у нас недомогание.",
-      "script_pt": "As batatas dão-nos energia porque contêm amido. Contêm também vitamina C, fibras e minerais. É importante não comer batata verde ou folhas verdes da planta, pois estas partes podem fazer-nos mal."
+      "script_pt": "As batatas dão-nos energia porque contêm amido. Contêm também vitamina C, fibras e minerais. É importante não comer batata verde ou folhas verdes da planta, pois estas partes podem fazer-nos mal.",
+      "script_pt_pt": "As batatas dão-nos energia porque contêm amido. Contêm também vitamina C, fibras e minerais. É importante não comer batata verde ou folhas verdes da planta, pois estas partes podem fazer-nos mal."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में आलू को उबाला जाता है, मसला जाता है, भूना जाता है, तला जाता है और बेक किया जाता है। इन्हें चिप्स, सूप, सलाद और पकौड़ी में बनाया जा सकता है। क्योंकि वे भरने वाले और उगाने में आसान होते हैं, आलू कई देशों में एक आरामदायक भोजन बन गया है।",
       "script_ru": "На кухне картофель варят, пюрируют, обжаривают, жарят и запекают. Из них можно приготовить чипсы, суп, салат и пельмени. Поскольку картофель сытный и его легко выращивать, он стал привычной пищей во многих странах.",
-      "script_pt": "Na cozinha, as batatas são cozidas, esmagadas, assadas, fritas e assadas. Podem ser transformados em batatas fritas, sopa, salada e bolinhos. Por serem abundantes e fáceis de cultivar, as batatas tornaram-se um alimento reconfortante em muitos países."
+      "script_pt": "Na cozinha, as batatas são cozidas, esmagadas, assadas, fritas e assadas. Podem ser transformados em batatas fritas, sopa, salada e bolinhos. Por serem abundantes e fáceis de cultivar, as batatas tornaram-se um alimento reconfortante em muitos países.",
+      "script_pt_pt": "Na cozinha, as batatas são cozidas, esmagadas, assadas, fritas e assadas. Podem ser transformados em batatas fritas, sopa, salada e bolinhos. Por serem abundantes e fáceis de cultivar, as batatas tornaram-se um alimento reconfortante em muitos países."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Den underjordiske knold",
           "label_hi": "भूमिगत कंद",
           "label_ru": "Подземный клубень",
-          "label_pt": "O tubérculo subterrâneo"
+          "label_pt": "O tubérculo subterrâneo",
+          "label_pt_pt": "O tubérculo subterrâneo"
         },
         {
           "id": "leaf",
@@ -195,7 +202,8 @@
           "label_da": "De grønne blade",
           "label_hi": "हरे पत्ते",
           "label_ru": "Зеленые листья",
-          "label_pt": "As folhas verdes"
+          "label_pt": "As folhas verdes",
+          "label_pt_pt": "As folhas verdes"
         },
         {
           "id": "flower",
@@ -214,12 +222,14 @@
           "label_da": "Blomsterne",
           "label_hi": "फूल",
           "label_ru": "Цветы",
-          "label_pt": "As flores"
+          "label_pt": "As flores",
+          "label_pt_pt": "As flores"
         }
       ],
       "question_hi": "हम आलू के पौधे का कौन सा भाग खाते हैं?",
       "question_ru": "Какую часть картофеля мы едим?",
-      "question_pt": "Que parte da planta da batata comemos?"
+      "question_pt": "Que parte da planta da batata comemos?",
+      "question_pt_pt": "Que parte da planta da batata comemos?"
     },
     {
       "id": "origin",
@@ -255,7 +265,8 @@
           "label_da": "I Andesbjergene",
           "label_hi": "एंडीज़ पर्वतों में",
           "label_ru": "В горах Анд",
-          "label_pt": "Nas montanhas dos Andes"
+          "label_pt": "Nas montanhas dos Andes",
+          "label_pt_pt": "Nas montanhas dos Andes"
         },
         {
           "id": "desert",
@@ -274,7 +285,8 @@
           "label_da": "I Sahara-ørkenen",
           "label_hi": "सहारा रेगिस्तान में",
           "label_ru": "В пустыне Сахара",
-          "label_pt": "No deserto do Saara"
+          "label_pt": "No deserto do Saara",
+          "label_pt_pt": "No deserto do Saara"
         },
         {
           "id": "arctic",
@@ -293,12 +305,14 @@
           "label_da": "I Arktis",
           "label_hi": "आर्कटिक में",
           "label_ru": "В Арктике",
-          "label_pt": "No Ártico"
+          "label_pt": "No Ártico",
+          "label_pt_pt": "No Ártico"
         }
       ],
       "question_hi": "आलू सबसे पहले कहाँ उगे थे?",
       "question_ru": "Где впервые вырос картофель?",
-      "question_pt": "Onde cresceram primeiro as batatas?"
+      "question_pt": "Onde cresceram primeiro as batatas?",
+      "question_pt_pt": "Onde cresceram primeiro as batatas?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "Grønne kartofler og blade",
           "label_hi": "हरे आलू और पत्तियां",
           "label_ru": "Зеленый картофель и листья",
-          "label_pt": "Batatas e folhas verdes"
+          "label_pt": "Batatas e folhas verdes",
+          "label_pt_pt": "Batatas e folhas verdes"
         },
         {
           "id": "cooked",
@@ -353,7 +368,8 @@
           "label_da": "Kogte kartofler",
           "label_hi": "पके हुए आलू",
           "label_ru": "Вареный картофель",
-          "label_pt": "Batatas cozidas"
+          "label_pt": "Batatas cozidas",
+          "label_pt_pt": "Batatas cozidas"
         },
         {
           "id": "peeled",
@@ -372,14 +388,16 @@
           "label_da": "Skrællede kartofler",
           "label_hi": "छिले हुए आलू",
           "label_ru": "Очищенный картофель",
-          "label_pt": "Batatas descascadas"
+          "label_pt": "Batatas descascadas",
+          "label_pt_pt": "Batatas descascadas"
         }
       ],
       "question_hi": "आपको आलू के पौधे का कौन सा भाग नहीं खाना चाहिए?",
       "question_ru": "Какую часть картофеля нельзя есть?",
-      "question_pt": "Que parte da planta da batata não deve comer?"
+      "question_pt": "Que parte da planta da batata não deve comer?",
+      "question_pt_pt": "Que parte da planta da batata não deve comer?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

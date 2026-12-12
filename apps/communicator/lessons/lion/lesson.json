@@ -19,6 +19,7 @@
   "title_hi": "शेर",
   "title_ru": "Львы",
   "title_pt": "Leões",
+  "title_pt_pt": "Leões",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम शेरों के बारे में जानने जा रहे हैं। शेर मजबूत शरीर और शक्तिशाली पंजे वाली बड़ी, सुनहरी बड़ी बिल्लियाँ हैं। उन्हें अक्सर सवाना का राजा कहा जाता है क्योंकि वे बहादुर, शक्तिशाली और गर्व से भरे हुए हैं।",
       "script_ru": "Сегодня мы узнаем о львах. Львы — большие золотистые кошки с сильным телом и мощными лапами. Их часто называют королями саванны, потому что они храбры, могущественны и полны гордости.",
-      "script_pt": "Hoje vamos aprender sobre os leões. Os leões são grandes felinos dourados com corpos fortes e patas poderosas. São frequentemente chamados de reis da savana porque são corajosos, poderosos e cheios de orgulho."
+      "script_pt": "Hoje vamos aprender sobre os leões. Os leões são grandes felinos dourados com corpos fortes e patas poderosas. São frequentemente chamados de reis da savana porque são corajosos, poderosos e cheios de orgulho.",
+      "script_pt_pt": "Hoje vamos aprender sobre os leões. Os leões são grandes felinos dourados com corpos fortes e patas poderosas. São frequentemente chamados de reis da savana porque são corajosos, poderosos e cheios de orgulho."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "शेर मुख्यतः अफ़्रीका के विस्तृत घास के मैदानों में रहते हैं, भारत में इनकी आबादी कम है। वे लंबी घास और कुछ बिखरे हुए पेड़ों वाले खुले स्थान पसंद करते हैं। वहां से वे ज़मीन पर नज़र रख सकते हैं और उन जानवरों के झुंडों को देख सकते हैं जो उनके घर में रहते हैं।",
       "script_ru": "Львы живут в основном на обширных лугах Африки, с меньшей популяцией в Индии. Они предпочитают открытые пространства с высокой травой и несколькими разбросанными деревьями. Оттуда они могут наблюдать за землей и видеть стада животных, живущих в их доме.",
-      "script_pt": "Os leões vivem principalmente nas vastas pastagens de África, com uma população mais reduzida na Índia. Preferem espaços abertos com erva alta e algumas árvores dispersas. Dali podem vigiar a terra e ver os rebanhos de animais que partilham a sua casa."
+      "script_pt": "Os leões vivem principalmente nas vastas pastagens de África, com uma população mais reduzida na Índia. Preferem espaços abertos com erva alta e algumas árvores dispersas. Dali podem vigiar a terra e ver os rebanhos de animais que partilham a sua casa.",
+      "script_pt_pt": "Os leões vivem principalmente nas vastas pastagens de África, com uma população mais reduzida na Índia. Preferem espaços abertos com erva alta e algumas árvores dispersas. Dali podem vigiar a terra e ver os rebanhos de animais que partilham a sua casa."
     },
     {
       "id": "pride",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "शेर परिवार समूहों में रहते हैं जिन्हें प्राइड्स कहा जाता है। एक गौरव आम तौर पर कई माताओं, उनके शावकों और कुछ वयस्क पुरुषों से बना होता है। गर्व में शेर एक साथ काम करते हैं, एक-दूसरे का ख्याल रखते हैं और जो भोजन पकड़ते हैं उसे साझा करते हैं।",
       "script_ru": "Львы живут семейными группами, называемыми прайдами. Прайд обычно состоит из нескольких матерей, их детенышей и нескольких взрослых самцов. Львы в прайде работают вместе, заботятся друг о друге и делятся добытой пищей.",
-      "script_pt": "Os Leões vivem em grupos familiares chamados bandos. Um bando é geralmente composto por várias mães, as suas crias e alguns machos adultos. Os leões da alcateia trabalham juntos, cuidam uns dos outros e partilham a comida que pescam."
+      "script_pt": "Os Leões vivem em grupos familiares chamados bandos. Um bando é geralmente composto por várias mães, as suas crias e alguns machos adultos. Os leões da alcateia trabalham juntos, cuidam uns dos outros e partilham a comida que pescam.",
+      "script_pt_pt": "Os Leões vivem em grupos familiares chamados bandos. Um bando é geralmente composto por várias mães, as suas crias e alguns machos adultos. Os leões da alcateia trabalham juntos, cuidam uns dos outros e partilham a comida que pescam."
     },
     {
       "id": "cub",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "शेर के बच्चे को शावक कहा जाता है। शावक अपने बालों पर मुलायम धब्बों के साथ पैदा होते हैं और जीवन के पहले महीनों तक अपनी माँ का दूध पीते हैं। वे अपने भाई-बहनों के साथ खेलते-कूदते हुए शिकार करना सीखते हैं।",
       "script_ru": "Детёнышей льва называют львятами. Детеныши рождаются с мягкими пятнами на шерсти и первые месяцы жизни пьют молоко матери. Они учатся охотиться, играя и кувыркаясь со своими братьями и сестрами.",
-      "script_pt": "As crias de leão chamam-se leõezinhos. As crias nascem com manchas moles no pelo e bebem o leite materno durante os primeiros meses de vida. Aprendem a caçar brincando e rolando com os seus irmãos e irmãs."
+      "script_pt": "As crias de leão chamam-se leõezinhos. As crias nascem com manchas moles no pelo e bebem o leite materno durante os primeiros meses de vida. Aprendem a caçar brincando e rolando com os seus irmãos e irmãs.",
+      "script_pt_pt": "As crias de leão chamam-se leõezinhos. As crias nascem com manchas moles no pelo e bebem o leite materno durante os primeiros meses de vida. Aprendem a caçar brincando e rolando com os seus irmãos e irmãs."
     },
     {
       "id": "roar_and_hunt",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "एक नर शेर का मोटा अयाल अन्य शेरों को दिखाता है कि वह कितना मजबूत और वयस्क है। उनकी शक्तिशाली दहाड़ पूरे सवाना में कई किलोमीटर दूर से सुनी जा सकती है। शेरनियाँ अधिकांश शिकार करती हैं, शाम और भोर में चुपचाप एक साथ काम करती हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Густая грива льва-самца показывает другим львам, насколько он силен и взрослый. Их могучий рев слышен за многие километры по саванне. Львицы выполняют большую часть охоты, тихо работая вместе в сумерках и на рассвете. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "A juba espessa de um leão macho mostra aos outros leões o quão forte e adulto ele é. O seu poderoso rugido pode ser ouvido a muitos quilómetros de distância, através da savana. As leoas fazem a maior parte da caça, trabalhando juntas silenciosamente ao anoitecer e ao amanhecer. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "A juba espessa de um leão macho mostra aos outros leões o quão forte e adulto ele é. O seu poderoso rugido pode ser ouvido a muitos quilómetros de distância, através da savana. As leoas fazem a maior parte da caça, trabalhando juntas silenciosamente ao anoitecer e ao amanhecer. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "A juba espessa de um leão macho mostra aos outros leões o quão forte e adulto ele é. O seu poderoso rugido pode ser ouvido a muitos quilómetros de distância, através da savana. As leoas fazem a maior parte da caça, trabalhando juntas silenciosamente ao anoitecer e ao amanhecer. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En flok",
           "label_hi": "शेरों का समूह",
           "label_ru": "Прайд",
-          "label_pt": "Um bando de leões"
+          "label_pt": "Um bando de leões",
+          "label_pt_pt": "Um bando de leões"
         },
         {
           "id": "pack",
@@ -195,7 +202,8 @@
           "label_da": "En ulveflok",
           "label_hi": "एक झुंड",
           "label_ru": "Стая",
-          "label_pt": "Uma matilha"
+          "label_pt": "Uma matilha",
+          "label_pt_pt": "Uma matilha"
         },
         {
           "id": "herd",
@@ -214,12 +222,14 @@
           "label_da": "En hjord",
           "label_hi": "एक झुण्ड",
           "label_ru": "Стадо",
-          "label_pt": "Um rebanho"
+          "label_pt": "Um rebanho",
+          "label_pt_pt": "Um rebanho"
         }
       ],
       "question_hi": "सिंह परिवार समूह को क्या कहते हैं?",
       "question_ru": "Как называется семейная группа львов?",
-      "question_pt": "Como se designa um grupo familiar de leões?"
+      "question_pt": "Como se designa um grupo familiar de leões?",
+      "question_pt_pt": "Como se designa um grupo familiar de leões?"
     },
     {
       "id": "cub",
@@ -255,7 +265,8 @@
           "label_da": "Løveunge",
           "label_hi": "शावक",
           "label_ru": "Львёнок",
-          "label_pt": "Leãozinho"
+          "label_pt": "Leãozinho",
+          "label_pt_pt": "Leãozinho"
         },
         {
           "id": "pup",
@@ -274,7 +285,8 @@
           "label_da": "Hvalp",
           "label_hi": "पिल्ला",
           "label_ru": "Щенок",
-          "label_pt": "Cachorro (de cão)"
+          "label_pt": "Cachorro (de cão)",
+          "label_pt_pt": "Cão (de cão)"
         },
         {
           "id": "kit",
@@ -293,12 +305,14 @@
           "label_da": "Ræveunge",
           "label_hi": "लोमड़ी का बच्चा",
           "label_ru": "Лисёнок",
-          "label_pt": "Cria de raposa"
+          "label_pt": "Cria de raposa",
+          "label_pt_pt": "Cria de raposa"
         }
       ],
       "question_hi": "शेर के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут львенка?",
-      "question_pt": "Como se chama um leão bebé?"
+      "question_pt": "Como se chama um leão bebé?",
+      "question_pt_pt": "Como se chama um leão bebé?"
     },
     {
       "id": "hunters",
@@ -334,7 +348,8 @@
           "label_da": "Løvinderne (hunnerne)",
           "label_hi": "शेरनी (मादा)",
           "label_ru": "Львицы (самки)",
-          "label_pt": "As leoas (fêmeas)"
+          "label_pt": "As leoas (fêmeas)",
+          "label_pt_pt": "As leoas (fêmeas)"
         },
         {
           "id": "males",
@@ -353,7 +368,8 @@
           "label_da": "De voksne hanner",
           "label_hi": "वयस्क नर",
           "label_ru": "Взрослые самцы",
-          "label_pt": "Os machos adultos"
+          "label_pt": "Os machos adultos",
+          "label_pt_pt": "Os machos adultos"
         },
         {
           "id": "cubs",
@@ -372,12 +388,14 @@
           "label_da": "De små unger",
           "label_hi": "युवा शावक",
           "label_ru": "Молодые детёныши",
-          "label_pt": "Os filhotes"
+          "label_pt": "Os filhotes",
+          "label_pt_pt": "Os filhotes"
         }
       ],
       "question_hi": "शेर की शान में सबसे ज्यादा शिकार कौन करता है?",
       "question_ru": "Кто занимается большей частью охоты в львином прайде?",
-      "question_pt": "Quem faz a maior parte da caça numa alcateia de leões?"
+      "question_pt": "Quem faz a maior parte da caça numa alcateia de leões?",
+      "question_pt_pt": "Quem faz a maior parte da caça numa alcateia de leões?"
     }
   ],
   "content_version": 20261210,

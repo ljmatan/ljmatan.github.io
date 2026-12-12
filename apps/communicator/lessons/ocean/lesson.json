@@ -19,6 +19,7 @@
   "title_hi": "सागर",
   "title_ru": "Океан",
   "title_pt": "O oceano",
+  "title_pt_pt": "O oceano",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम समुद्र के बारे में जानने जा रहे हैं। महासागर खारे पानी का एक विशाल भंडार है जो पृथ्वी के अधिकांश भाग को कवर करता है। यह मछली, व्हेल, मूंगा चट्टानें और कई अन्य जीवित चीजों का घर है।",
       "script_ru": "Сегодня мы будем изучать океан. Океан – это огромный водоем с соленой водой, который покрывает большую часть Земли. Здесь обитают рыбы, киты, коралловые рифы и многие другие живые существа.",
-      "script_pt": "Hoje vamos aprender sobre o oceano. O oceano é uma enorme massa de água salgada que cobre a maior parte da Terra. É o lar de peixes, baleias, recifes de coral e muitos outros seres vivos."
+      "script_pt": "Hoje vamos aprender sobre o oceano. O oceano é uma enorme massa de água salgada que cobre a maior parte da Terra. É o lar de peixes, baleias, recifes de coral e muitos outros seres vivos.",
+      "script_pt_pt": "Hoje vamos aprender sobre o oceano. O oceano é uma enorme massa de água salgada que cobre a maior parte da Terra. É o lar de peixes, baleias, recifes de coral e muitos outros seres vivos."
     },
     {
       "id": "five",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पाँच महासागर हैं: प्रशांत, अटलांटिक, भारतीय, दक्षिणी और आर्कटिक। प्रशांत महासागर सबसे बड़ा और गहरा है। साथ में वे ग्रह के चारों ओर पानी को जोड़ते हैं और स्थानांतरित करते हैं।",
       "script_ru": "Существует пять океанов: Тихий, Атлантический, Индийский, Южный и Северный Ледовитый. Тихий океан является самым большим и глубоким. Вместе они соединяют и перемещают воду по всей планете.",
-      "script_pt": "Existem cinco oceanos: Pacífico, Atlântico, Índico, Sul e Ártico. O Pacífico é o maior e mais profundo. Juntos, ligam e movimentam água por todo o planeta."
+      "script_pt": "Existem cinco oceanos: Pacífico, Atlântico, Índico, Sul e Ártico. O Pacífico é o maior e mais profundo. Juntos, ligam e movimentam água por todo o planeta.",
+      "script_pt_pt": "Existem cinco oceanos: Pacífico, Atlântico, Índico, Sul e Ártico. O Pacífico é o maior e mais profundo. Juntos, ligam e movimentam água por todo o planeta."
     },
     {
       "id": "waves",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "समुद्र का पानी सदैव गतिशील रहता है। लहरें सतह पर बहने वाली हवा से बनती हैं। चंद्रमा के गुरुत्वाकर्षण के कारण ज्वार-भाटे उठते और गिरते हैं, और धाराएँ दुनिया भर में गर्म और ठंडा पानी ले जाती हैं।",
       "script_ru": "Океанская вода всегда движется. Волны создаются ветром, дующим по поверхности. Приливы и отливы возникают из-за гравитации Луны, а течения разносят теплую и холодную воду по всему миру.",
-      "script_pt": "A água do oceano está sempre em movimento. As ondas são formadas pelo vento que sopra à superfície. As marés sobem e descem devido à gravidade da Lua, e as correntes transportam água quente e fria por todo o mundo."
+      "script_pt": "A água do oceano está sempre em movimento. As ondas são formadas pelo vento que sopra à superfície. As marés sobem e descem devido à gravidade da Lua, e as correntes transportam água quente e fria por todo o mundo.",
+      "script_pt_pt": "A água do oceano está sempre em movimento. As ondas são formadas pelo vento que sopra à superfície. As marés sobem e descem devido à gravidade da Lua, e as correntes transportam água quente e fria por todo o mundo."
     },
     {
       "id": "life",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "सागर जीवन से भरपूर है. छोटे प्लवक छोटी मछलियों को खिलाते हैं, और छोटी मछलियाँ बड़ी मछलियों को खिलाती हैं। मूंगे की चट्टानें पानी के नीचे के शहरों की तरह हैं, जो हजारों प्रजातियों को आश्रय देती हैं।",
       "script_ru": "Океан полон жизни. Крошечный планктон питает мелкую рыбу, а мелкая рыба питается более крупной. Коралловые рифы подобны подводным городам, укрывающим тысячи видов.",
-      "script_pt": "O oceano está cheio de vida. O minúsculo plâncton alimenta os peixes pequenos, e os peixes pequenos alimentam os maiores. Os recifes de coral são como cidades subaquáticas, albergando milhares de espécies."
+      "script_pt": "O oceano está cheio de vida. O minúsculo plâncton alimenta os peixes pequenos, e os peixes pequenos alimentam os maiores. Os recifes de coral são como cidades subaquáticas, albergando milhares de espécies.",
+      "script_pt_pt": "O oceano está cheio de vida. O minúsculo plâncton alimenta os peixes pequenos, e os peixes pequenos alimentam os maiores. Os recifes de coral são como cidades subaquáticas, albergando milhares de espécies."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "सागर को हमारी देखभाल की ज़रूरत है। प्लास्टिक का कचरा जानवरों को नुकसान पहुंचा सकता है और पानी को प्रदूषित कर सकता है। कम प्लास्टिक का उपयोग करने और समुद्र तटों को साफ रखने से सभी के लिए समुद्र की रक्षा करने में मदद मिलती है। किसी वयस्क के बिना कभी समुद्र में न तैरें।",
       "script_ru": "Океан нуждается в нашей заботе. Пластиковый мусор может причинить вред животным и загрязнить воду. Использование меньшего количества пластика и поддержание чистоты пляжей помогает защитить море для всех. Никогда не плавай в океане без взрослого.",
-      "script_pt": "O oceano precisa dos nossos cuidados. O lixo plástico pode ferir os animais e poluir a água. Usar menos plástico e manter as praias limpas ajuda a proteger o mar para todos. Nunca nades no oceano sem um adulto."
+      "script_pt": "O oceano precisa dos nossos cuidados. O lixo plástico pode ferir os animais e poluir a água. Usar menos plástico e manter as praias limpas ajuda a proteger o mar para todos. Nunca nades no oceano sem um adulto.",
+      "script_pt_pt": "O oceano precisa dos nossos cuidados. O lixo plástico pode ferir os animais e poluir a água. Usar menos plástico e manter as praias limpas ajuda a proteger o mar para todos. Nunca nades no oceano sem um adulto."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Saltvand",
           "label_hi": "नमक का पानी",
           "label_ru": "Соленая вода",
-          "label_pt": "Água salgada"
+          "label_pt": "Água salgada",
+          "label_pt_pt": "Água salgada"
         },
         {
           "id": "milk",
@@ -195,7 +202,8 @@
           "label_da": "Mælk",
           "label_hi": "दूध",
           "label_ru": "Молоко",
-          "label_pt": "Leite"
+          "label_pt": "Leite",
+          "label_pt_pt": "Leite"
         },
         {
           "id": "sand",
@@ -214,12 +222,14 @@
           "label_da": "Sand",
           "label_hi": "रेत",
           "label_ru": "Песок",
-          "label_pt": "Areia"
+          "label_pt": "Areia",
+          "label_pt_pt": "Areia"
         }
       ],
       "question_hi": "महासागर किससे बना है?",
       "question_ru": "Из чего состоит океан?",
-      "question_pt": "De que é constituído o oceano?"
+      "question_pt": "De que é constituído o oceano?",
+      "question_pt_pt": "De que é constituído o oceano?"
     },
     {
       "id": "largest",
@@ -255,7 +265,8 @@
           "label_da": "Stillehavet",
           "label_hi": "प्रशांत महासागर",
           "label_ru": "Тихий океан",
-          "label_pt": "O Pacífico"
+          "label_pt": "O Pacífico",
+          "label_pt_pt": "O Pacífico"
         },
         {
           "id": "arctic",
@@ -274,7 +285,8 @@
           "label_da": "Arktis",
           "label_hi": "आर्कटिक",
           "label_ru": "Арктика",
-          "label_pt": "O Ártico"
+          "label_pt": "O Ártico",
+          "label_pt_pt": "O Ártico"
         },
         {
           "id": "indian",
@@ -293,12 +305,14 @@
           "label_da": "Det Indiske Ocean",
           "label_hi": "हिंद महासागर",
           "label_ru": "Индийский океан",
-          "label_pt": "O Índico"
+          "label_pt": "O Índico",
+          "label_pt_pt": "O Índico"
         }
       ],
       "question_hi": "कौन सा महासागर सबसे बड़ा है?",
       "question_ru": "Какой океан самый большой?",
-      "question_pt": "Qual dos oceanos é o maior?"
+      "question_pt": "Qual dos oceanos é o maior?",
+      "question_pt_pt": "Qual dos oceanos é o maior?"
     },
     {
       "id": "tides",
@@ -334,7 +348,8 @@
           "label_da": "Månens tyngdekraft",
           "label_hi": "चंद्रमा का गुरुत्वाकर्षण",
           "label_ru": "Гравитация Луны",
-          "label_pt": "A gravidade da Lua"
+          "label_pt": "A gravidade da Lua",
+          "label_pt_pt": "A gravidade da Lua"
         },
         {
           "id": "wind",
@@ -353,7 +368,8 @@
           "label_da": "Kun vind",
           "label_hi": "केवल हवा",
           "label_ru": "Только ветер",
-          "label_pt": "Somente vento"
+          "label_pt": "Somente vento",
+          "label_pt_pt": "Somente vento"
         },
         {
           "id": "fish",
@@ -372,14 +388,16 @@
           "label_da": "Fisk",
           "label_hi": "मछली",
           "label_ru": "Рыба",
-          "label_pt": "Peixe"
+          "label_pt": "Peixe",
+          "label_pt_pt": "Peixe"
         }
       ],
       "question_hi": "समुद्री ज्वार पैदा करने में क्या मदद करता है?",
       "question_ru": "Что помогает создавать океанские приливы?",
-      "question_pt": "O que ajuda a criar as marés oceânicas?"
+      "question_pt": "O que ajuda a criar as marés oceânicas?",
+      "question_pt_pt": "O que ajuda a criar as marés oceânicas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

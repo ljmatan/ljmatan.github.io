@@ -19,6 +19,7 @@
   "title_hi": "वाशिंग मशीन",
   "title_ru": "Стиральные машины",
   "title_pt": "Máquinas de lavar roupa",
+  "title_pt_pt": "Máquinas de lavar roupa",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम वॉशिंग मशीन के बारे में जानने जा रहे हैं। वॉशिंग मशीन पानी, साबुन और कताई से कपड़े साफ करती है। इससे लोगों का काफी समय और मेहनत बचती है।",
       "script_ru": "Сегодня мы познакомимся со стиральными машинами. Стиральная машина очищает одежду водой, мылом и отжимом. Это экономит людям много времени и тяжелой работы.",
-      "script_pt": "Hoje vamos aprender sobre máquinas de lavar roupa. Uma máquina de lavar roupa limpa a roupa com água, sabão e centrifugação. Poupa muito tempo e trabalho árduo das pessoas."
+      "script_pt": "Hoje vamos aprender sobre máquinas de lavar roupa. Uma máquina de lavar roupa limpa a roupa com água, sabão e centrifugação. Poupa muito tempo e trabalho árduo das pessoas.",
+      "script_pt_pt": "Hoje vamos aprender sobre máquinas de lavar roupa. Uma máquina de lavar roupa limpa a roupa com água, sabão e centrifugação. Poupa muito tempo e trabalho árduo das pessoas."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "कपड़े एक गोल ड्रम में चले जाते हैं। मशीन पानी और डिटर्जेंट भरती है, फिर गंदगी को ढीला करने के लिए ड्रम को घुमाती है। अंत में, यह पानी निचोड़ने के लिए तेजी से घूमता है।",
       "script_ru": "Одежда попадает в круглый барабан. Машина наполняет воду и моющее средство, а затем вращает барабан, чтобы удалить грязь. В конце он быстро вращается, чтобы выжать воду.",
-      "script_pt": "As roupas vão para um tambor redondo. A máquina enche com água e detergente e depois roda o tambor para soltar a sujidade. No final, gira rapidamente para espremer a água."
+      "script_pt": "As roupas vão para um tambor redondo. A máquina enche com água e detergente e depois roda o tambor para soltar a sujidade. No final, gira rapidamente para espremer a água.",
+      "script_pt_pt": "As roupas vão para um tambor redondo. A máquina enche com água e detergente e depois roda o tambor para soltar a sujidade. No final, gira rapidamente para espremer a água."
     },
     {
       "id": "history",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बहुत समय पहले लोग नदियों या तालाबों में हाथ से कपड़े धोते थे। इसमें कई घंटे लग गए. वॉशिंग मशीनों ने कपड़े धोना बहुत आसान बना दिया और घरों को साफ-सुथरा रखने में मदद की।",
       "script_ru": "Давным-давно люди стирали одежду вручную в реках или кадках. Это заняло много часов. Стиральные машины значительно облегчили стирку и помогли поддерживать чистоту в домах.",
-      "script_pt": "Há muito tempo, as pessoas lavavam roupa à mão em rios ou banheiras. Demorou muitas horas. As máquinas de lavar roupa tornaram a roupa muito mais fácil e ajudaram a manter as casas mais limpas."
+      "script_pt": "Há muito tempo, as pessoas lavavam roupa à mão em rios ou banheiras. Demorou muitas horas. As máquinas de lavar roupa tornaram a roupa muito mais fácil e ajudaram a manter as casas mais limpas.",
+      "script_pt_pt": "Há muito tempo, as pessoas lavavam roupa à mão em rios ou banheiras. Demorou muitas horas. As máquinas de lavar roupa tornaram a roupa muito mais fácil e ajudaram a manter as casas mais limpas."
     },
     {
       "id": "sort",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "धोने से पहले कपड़ों को रंग और कपड़े के प्रकार के अनुसार अलग करें। जेबों में टिश्यू और सिक्के की जाँच करें। सही मात्रा में डिटर्जेंट का उपयोग करें और कुछ खास धोने से पहले वयस्क से पूछें। कभी भी वॉशिंग मशीन के अंदर न चढ़ें और उसके पास न खेलें।",
       "script_ru": "Перед стиркой сортируй одежду по цвету и ткани. Проверяй карманы на платки и монеты. Используй правильное количество моющего средства и спрашивай взрослого перед стиркой особых вещей. Никогда не залезай внутрь стиральной машины и не играй рядом с ней.",
-      "script_pt": "Separa a roupa por cor e tecido antes de lavar. Verifica os bolsos para lenços e moedas. Usa a quantidade certa de detergente e pede a um adulto antes de lavar algo especial. Nunca entres dentro de uma máquina de lavar nem brinques perto dela."
+      "script_pt": "Separa a roupa por cor e tecido antes de lavar. Verifica os bolsos para lenços e moedas. Usa a quantidade certa de detergente e pede a um adulto antes de lavar algo especial. Nunca entres dentro de uma máquina de lavar nem brinques perto dela.",
+      "script_pt_pt": "Separa a roupa por cor e tecido antes de lavar. Verifica os bolsos para lenços e moedas. Usa a quantidade certa de detergente e pede a um adulto antes de lavar algo especial. Nunca entres dentro de uma máquina de lavar nem brinques perto dela."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई वॉशिंग मशीनें कम पानी और बिजली का उपयोग करती हैं। लाइन पर कपड़े सुखाने से और भी अधिक ऊर्जा की बचत होती है। कपड़ों की देखभाल करने से उन्हें लंबे समय तक चलने में मदद मिलती है और बर्बादी कम होती है।",
       "script_ru": "Сегодня многие стиральные машины потребляют меньше воды и электроэнергии. Сушка одежды на веревке экономит еще больше энергии. Уход за одеждой помогает ей прослужить дольше и сокращает количество отходов.",
-      "script_pt": "Hoje, muitas máquinas de lavar roupa utilizam menos água e eletricidade. Secar a roupa no estendal economiza ainda mais energia. Cuidar das roupas ajuda-as a durar mais tempo e reduz o desperdício."
+      "script_pt": "Hoje, muitas máquinas de lavar roupa utilizam menos água e eletricidade. Secar a roupa no estendal economiza ainda mais energia. Cuidar das roupas ajuda-as a durar mais tempo e reduz o desperdício.",
+      "script_pt_pt": "Hoje, muitas máquinas de lavar roupa utilizam menos água e eletricidade. Secar a roupa no estendal economiza ainda mais energia. Cuidar das roupas ajuda-as a durar mais tempo e reduz o desperdício."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Tøj",
           "label_hi": "कपड़े",
           "label_ru": "Одежда",
-          "label_pt": "Roupa"
+          "label_pt": "Roupa",
+          "label_pt_pt": "Roupa"
         },
         {
           "id": "dishes",
@@ -195,7 +202,8 @@
           "label_da": "Opvask",
           "label_hi": "व्यंजन",
           "label_ru": "Тарелки",
-          "label_pt": "Pratos"
+          "label_pt": "Pratos",
+          "label_pt_pt": "Pratos"
         },
         {
           "id": "cars",
@@ -214,12 +222,14 @@
           "label_da": "Biler",
           "label_hi": "कारें",
           "label_ru": "Автомобили",
-          "label_pt": "Carros"
+          "label_pt": "Carros",
+          "label_pt_pt": "Carros"
         }
       ],
       "question_hi": "वॉशिंग मशीन क्या साफ़ करती है?",
       "question_ru": "Что очищает стиральная машина?",
-      "question_pt": "O que é uma máquina de lavar roupa limpa?"
+      "question_pt": "O que é uma máquina de lavar roupa limpa?",
+      "question_pt_pt": "O que é uma máquina de lavar roupa limpa?"
     },
     {
       "id": "drum",
@@ -255,7 +265,8 @@
           "label_da": "I tromlen",
           "label_hi": "ढोल",
           "label_ru": "Барабан",
-          "label_pt": "O tambor"
+          "label_pt": "O tambor",
+          "label_pt_pt": "O tambor"
         },
         {
           "id": "drawer",
@@ -274,7 +285,8 @@
           "label_da": "I vaskemiddelskuffen",
           "label_hi": "डिटर्जेंट दराज",
           "label_ru": "Ящик для моющих средств",
-          "label_pt": "A gaveta do detergente"
+          "label_pt": "A gaveta do detergente",
+          "label_pt_pt": "A gaveta do detergente"
         },
         {
           "id": "cable",
@@ -293,12 +305,14 @@
           "label_da": "I kablet",
           "label_hi": "केबल",
           "label_ru": "Кабель",
-          "label_pt": "O cabo"
+          "label_pt": "O cabo",
+          "label_pt_pt": "O cabo"
         }
       ],
       "question_hi": "मशीन के अंदर कपड़े कहाँ जाते हैं?",
       "question_ru": "Куда попадает одежда в машину?",
-      "question_pt": "Para onde vão as roupas dentro da máquina?"
+      "question_pt": "Para onde vão as roupas dentro da máquina?",
+      "question_pt_pt": "Para onde vão as roupas dentro da máquina?"
     },
     {
       "id": "sort",
@@ -334,7 +348,8 @@
           "label_da": "For at farverne ikke skal smitte af",
           "label_hi": "रंगों को फैलने से रोकने के लिए",
           "label_ru": "Чтобы цвета не текли",
-          "label_pt": "Para evitar que as cores corram"
+          "label_pt": "Para evitar que as cores corram",
+          "label_pt_pt": "Para evitar que as cores corram"
         },
         {
           "id": "fun",
@@ -353,7 +368,8 @@
           "label_da": "For at lave larm",
           "label_hi": "शोर मचाने के लिए",
           "label_ru": "Чтобы шуметь",
-          "label_pt": "Para fazer barulho"
+          "label_pt": "Para fazer barulho",
+          "label_pt_pt": "Para fazer barulho"
         },
         {
           "id": "dry",
@@ -372,14 +388,16 @@
           "label_da": "For at de tørrer hurtigere",
           "label_hi": "उन्हें तेजी से सुखाने के लिए",
           "label_ru": "Чтобы они быстрее высохли",
-          "label_pt": "Para os secar mais rápido"
+          "label_pt": "Para os secar mais rápido",
+          "label_pt_pt": "Para os secar mais rápido"
         }
       ],
       "question_hi": "आपको धोने से पहले कपड़े क्यों छांटने चाहिए?",
       "question_ru": "Почему нужно сортировать одежду перед стиркой?",
-      "question_pt": "Porque deve separar as roupas antes de lavar?"
+      "question_pt": "Porque deve separar as roupas antes de lavar?",
+      "question_pt_pt": "Porque deve separar as roupas antes de lavar?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

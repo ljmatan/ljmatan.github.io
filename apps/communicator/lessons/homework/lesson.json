@@ -19,6 +19,7 @@
   "title_hi": "गृहकार्य",
   "title_ru": "Домашнее задание",
   "title_pt": "Trabalho de casa",
+  "title_pt_pt": "Trabalho de casa",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम होमवर्क के बारे में जानने जा रहे हैं। होमवर्क वह स्कूली कार्य है जो छात्र घर पर करते हैं। इससे उन्हें कक्षा में सीखी गई बातों का अभ्यास करने में मदद मिलती है।",
       "script_ru": "Сегодня мы будем изучать домашнее задание. Домашнее задание – это школьная работа, которую учащиеся выполняют дома. Это помогает им практиковать то, что они узнали на уроке.",
-      "script_pt": "Hoje vamos aprender sobre os trabalhos de casa. Os trabalhos de casa são uma tarefa escolar que os alunos fazem em casa. Ajuda-os a praticar o que aprenderam em sala de aula."
+      "script_pt": "Hoje vamos aprender sobre os trabalhos de casa. Os trabalhos de casa são uma tarefa escolar que os alunos fazem em casa. Ajuda-os a praticar o que aprenderam em sala de aula.",
+      "script_pt_pt": "Hoje vamos aprender sobre os trabalhos de casa. Os trabalhos de casa são uma tarefa escolar que os alunos fazem em casa. Ajuda-os a praticar o que aprenderam em sala de aula."
     },
     {
       "id": "why",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "होमवर्क से छात्रों को पढ़ने, लिखने या गणित का अभ्यास करने का समय मिलता है। इससे उन्हें स्वयं काम करना सीखने में भी मदद मिलती है। शिक्षक इसका उपयोग यह देखने के लिए करते हैं कि छात्र क्या समझते हैं और किस चीज़ में अधिक सहायता की आवश्यकता है।",
       "script_ru": "Домашнее задание дает учащимся время попрактиковаться в чтении, письме или математике. Это также помогает им научиться работать самостоятельно. Учителя используют его, чтобы увидеть, что ученики понимают, а что требует дополнительной помощи.",
-      "script_pt": "O trabalho de casa dá aos alunos tempo para praticar a leitura, a escrita ou a matemática. Também os ajuda a aprender a trabalhar por conta própria. Os professores utilizam-no para ver o que os alunos compreendem e o que precisa de mais ajuda."
+      "script_pt": "O trabalho de casa dá aos alunos tempo para praticar a leitura, a escrita ou a matemática. Também os ajuda a aprender a trabalhar por conta própria. Os professores utilizam-no para ver o que os alunos compreendem e o que precisa de mais ajuda.",
+      "script_pt_pt": "O trabalho de casa dá aos alunos tempo para praticar a leitura, a escrita ou a matemática. Também os ajuda a aprender a trabalhar por conta própria. Os professores utilizam-no para ver o que os alunos compreendem e o que precisa de mais ajuda."
     },
     {
       "id": "space",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक शांत, साफ-सुथरी जगह होमवर्क को आसान बनाती है। डेस्क साफ़ रखें और ध्यान भटकाने वाली स्क्रीन बंद कर दें। एक गिलास पानी और एक छोटा ब्रेक आपको ध्यान केंद्रित रखने में मदद कर सकता है।",
       "script_ru": "Тихое и аккуратное пространство облегчает домашнюю работу. Держите стол свободным и отключите отвлекающие экраны. Стакан воды и небольшой перерыв помогут вам сосредоточиться.",
-      "script_pt": "Um espaço tranquilo e arrumado facilita o trabalho a partir de casa. Mantenha a mesa limpa e desligue os telas que distraem. Um copo de água e uma pequena pausa podem ajudá-lo a manter o foco."
+      "script_pt": "Um espaço tranquilo e arrumado facilita o trabalho a partir de casa. Mantenha a mesa limpa e desligue os telas que distraem. Um copo de água e uma pequena pausa podem ajudá-lo a manter o foco.",
+      "script_pt_pt": "Um espaço tranquilo e arrumado facilita o trabalho a partir de casa. Mantenha a mesa limpa e desligue os ecrãs que distraem. Um copo de água e uma pequena pausa podem ajudá-lo a manter o foco."
     },
     {
       "id": "help",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "यदि होमवर्क मुश्किल है, तो निर्देशों को दोबारा पढ़ें और एक समय में एक कदम उठाने का प्रयास करें। अगर आप फंस गए हैं तो मदद मांगें, लेकिन अपना काम खुद करें। गलतियाँ सीखने का हिस्सा हैं।",
       "script_ru": "Если домашнее задание сложное, прочитайте инструкции еще раз и попробуйте выполнить его шаг за шагом. Попросите помощи, если вы застряли, но делайте свою работу самостоятельно. Ошибки – это часть обучения.",
-      "script_pt": "Se o trabalho de casa for complicado, leia novamente as instruções e tente um passo de cada vez. Peça ajuda se estiver bloqueado, mas faça o seu próprio trabalho. Os erros fazem parte do aprendizado."
+      "script_pt": "Se o trabalho de casa for complicado, leia novamente as instruções e tente um passo de cada vez. Peça ajuda se estiver bloqueado, mas faça o seu próprio trabalho. Os erros fazem parte do aprendizado.",
+      "script_pt_pt": "Se o trabalho de casa for complicado, leia novamente as instruções e tente um passo de cada vez. Peça ajuda se estiver bloqueado, mas faça o seu próprio trabalho. Os erros fazem parte do aprendizado."
     },
     {
       "id": "balance",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "होमवर्क में पूरी शाम नहीं लगनी चाहिए। ब्रेक लें, और खेलने और आराम के लिए समय छोड़ें। यदि यह बहुत कठिन या बहुत लंबा लगता है, तो किसी वयस्क को बताएं ताकि वे मदद कर सकें।",
       "script_ru": "Домашняя работа не должна занимать весь вечер. Делайте перерывы и оставляйте время для игр и отдыха. Если вам кажется, что это слишком сложно или слишком долго, скажите об этом взрослым, чтобы они могли помочь.",
-      "script_pt": "O trabalho de casa não deve durar a noite toda. Faça pausas e reserve tempo para brincar e descansar. Se parecer demasiado difícil ou demasiado longo, diga a um adulto para que ele possa ajudar."
+      "script_pt": "O trabalho de casa não deve durar a noite toda. Faça pausas e reserve tempo para brincar e descansar. Se parecer demasiado difícil ou demasiado longo, diga a um adulto para que ele possa ajudar.",
+      "script_pt_pt": "O trabalho de casa não deve durar a noite toda. Faça pausas e reserve tempo para brincar e descansar. Se parecer demasiado difícil ou demasiado longo, diga a um adulto para que ele possa ajudar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Skolearbejde udført derhjemme",
           "label_hi": "स्कूल का काम घर पर ही किया",
           "label_ru": "Школьные задания выполняются дома",
-          "label_pt": "Trabalho escolar feito em casa"
+          "label_pt": "Trabalho escolar feito em casa",
+          "label_pt_pt": "Trabalho escolar feito em casa"
         },
         {
           "id": "food",
@@ -195,7 +202,8 @@
           "label_da": "En type mad",
           "label_hi": "एक प्रकार का भोजन",
           "label_ru": "Тип еды",
-          "label_pt": "Um tipo de alimento"
+          "label_pt": "Um tipo de alimento",
+          "label_pt_pt": "Um tipo de alimento"
         },
         {
           "id": "game",
@@ -214,12 +222,14 @@
           "label_da": "Et computerspil",
           "label_hi": "कम्प्यूटर खेल",
           "label_ru": "Компьютерная игра",
-          "label_pt": "Um jogo de computador"
+          "label_pt": "Um jogo de computador",
+          "label_pt_pt": "Um jogo de computador"
         }
       ],
       "question_hi": "होमवर्क क्या है?",
       "question_ru": "Что такое домашнее задание?",
-      "question_pt": "O que é o trabalho de casa?"
+      "question_pt": "O que é o trabalho de casa?",
+      "question_pt_pt": "O que é o trabalho de casa?"
     },
     {
       "id": "where",
@@ -255,7 +265,8 @@
           "label_da": "Et stille, ryddeligt skrivebord",
           "label_hi": "एक शांत, सुव्यवस्थित डेस्क",
           "label_ru": "Тихий и аккуратный стол",
-          "label_pt": "Uma mesa silenciosa e arrumada"
+          "label_pt": "Uma mesa silenciosa e arrumada",
+          "label_pt_pt": "Uma mesa silenciosa e arrumada"
         },
         {
           "id": "tv",
@@ -274,7 +285,8 @@
           "label_da": "Foran et højt fjernsyn",
           "label_hi": "तेज़ आवाज़ वाले टेलीविज़न के सामने",
           "label_ru": "Перед громким телевизором",
-          "label_pt": "Em frente de uma televisão barulhenta"
+          "label_pt": "Em frente de uma televisão barulhenta",
+          "label_pt_pt": "Em frente de uma televisão barulhenta"
         },
         {
           "id": "bed",
@@ -293,12 +305,14 @@
           "label_da": "Under sengen",
           "label_hi": "बिस्तर के नीचे",
           "label_ru": "Под кроватью",
-          "label_pt": "Debaixo da cama"
+          "label_pt": "Debaixo da cama",
+          "label_pt_pt": "Debaixo da cama"
         }
       ],
       "question_hi": "होमवर्क करने के लिए अच्छी जगह कहाँ है?",
       "question_ru": "Где лучше всего делать домашнее задание?",
-      "question_pt": "Onde é um bom local para fazer os trabalhos de casa?"
+      "question_pt": "Onde é um bom local para fazer os trabalhos de casa?",
+      "question_pt_pt": "Onde é um bom local para fazer os trabalhos de casa?"
     },
     {
       "id": "stuck",
@@ -334,7 +348,8 @@
           "label_da": "Spørg en voksen om hjælp",
           "label_hi": "किसी वयस्क से मदद मांगें",
           "label_ru": "Попросите помощи у взрослого",
-          "label_pt": "Peça ajuda a um adulto"
+          "label_pt": "Peça ajuda a um adulto",
+          "label_pt_pt": "Peça ajuda a um adulto"
         },
         {
           "id": "copy",
@@ -353,7 +368,8 @@
           "label_da": "Kopier en vens arbejde",
           "label_hi": "किसी मित्र के कार्य की प्रतिलिपि बनाएँ",
           "label_ru": "Скопируйте работу друга",
-          "label_pt": "Copiar o trabalho de um amigo"
+          "label_pt": "Copiar o trabalho de um amigo",
+          "label_pt_pt": "Copiar o trabalho de um amigo"
         },
         {
           "id": "stop",
@@ -372,14 +388,16 @@
           "label_da": "Prøv aldrig igen",
           "label_hi": "दोबारा कभी प्रयास न करें",
           "label_ru": "Никогда не пытайтесь снова",
-          "label_pt": "Nunca mais tente"
+          "label_pt": "Nunca mais tente",
+          "label_pt_pt": "Nunca mais tente"
         }
       ],
       "question_hi": "यदि गृहकार्य बहुत कठिन हो तो आपको क्या करना चाहिए?",
       "question_ru": "Что делать, если домашнее задание слишком сложное?",
-      "question_pt": "O que deve fazer se o trabalho de casa for muito difícil?"
+      "question_pt": "O que deve fazer se o trabalho de casa for muito difícil?",
+      "question_pt_pt": "O que deve fazer se o trabalho de casa for muito difícil?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

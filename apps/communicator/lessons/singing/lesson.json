@@ -19,6 +19,7 @@
   "title_hi": "गायन",
   "title_ru": "Пение",
   "title_pt": "Cantoria",
+  "title_pt_pt": "Cantoria",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम गायन के बारे में सीखने जा रहे हैं। संगीत बनाने के लिए अपनी आवाज़ का उपयोग करना गायन है। लोग अकेले, समूह में और अपने पसंदीदा गाने गाते हैं।",
       "script_ru": "Сегодня мы будем учиться пению. Пение — это использование голоса для создания музыки. Люди поют в одиночку, группами и под свои любимые песни.",
-      "script_pt": "Hoje vamos aprender sobre o canto. Cantar é usar a voz para fazer música. As pessoas cantam sozinhas, em grupo e em conjunto com as suas músicas preferidas."
+      "script_pt": "Hoje vamos aprender sobre o canto. Cantar é usar a voz para fazer música. As pessoas cantam sozinhas, em grupo e em conjunto com as suas músicas preferidas.",
+      "script_pt_pt": "Hoje vamos aprender sobre o canto. Cantar é usar a voz para fazer música. As pessoas cantam sozinhas, em grupo e em conjunto com as suas músicas preferidas."
     },
     {
       "id": "voice",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "गायन की शुरुआत सांस लेने से होती है। हवा आपके गले में स्वर रज्जुओं से होकर गुजरती है और उन्हें कंपन कराती है। अच्छी मुद्रा और हल्के वार्म-अप का अभ्यास करने से आपकी आवाज़ स्पष्ट होने में मदद मिलती है।",
       "script_ru": "Пение начинается с дыхания. Воздух проходит мимо голосовых связок в горле и заставляет их вибрировать. Правильная осанка и легкая разминка помогут вашему голосу звучать отчетливо.",
-      "script_pt": "Cantar começa com a respiração. O ar passa pelas cordas vocais da garganta e fá-las vibrar. Praticar uma boa postura e aquecimentos suaves ajuda a que a sua voz soe clara."
+      "script_pt": "Cantar começa com a respiração. O ar passa pelas cordas vocais da garganta e fá-las vibrar. Praticar uma boa postura e aquecimentos suaves ajuda a que a sua voz soe clara.",
+      "script_pt_pt": "Cantar começa com a respiração. O ar passa pelas cordas vocais da garganta e fá-las vibrar. Praticar uma boa postura e aquecimentos suaves ajuda a que a sua voz soe clara."
     },
     {
       "id": "songs",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "गाने तेज़ या धीमे, ख़ुशी वाले या दुखद हो सकते हैं। गाना बजानेवालों का समूह गायकों का एक समूह है जो एक साथ गाते हैं। वे समय पर बने रहने के लिए एक कंडक्टर को देखते हैं और एक-दूसरे की बात सुनते हैं।",
       "script_ru": "Песни могут быть быстрыми или медленными, веселыми или грустными. Хор – это группа певцов, поющих вместе. Они наблюдают за дирижером и слушают друг друга, чтобы не отставать от времени.",
-      "script_pt": "As músicas podem ser rápidas ou lentas, alegres ou tristes. Um coro é um grupo de cantores que cantam em conjunto. Observam um maestro e ouvem-se um ao outro para ficarem no tempo."
+      "script_pt": "As músicas podem ser rápidas ou lentas, alegres ou tristes. Um coro é um grupo de cantores que cantam em conjunto. Observam um maestro e ouvem-se um ao outro para ficarem no tempo.",
+      "script_pt_pt": "As músicas podem ser rápidas ou lentas, alegres ou tristes. Um coro é um grupo de cantores que cantam em conjunto. Observam um maestro e ouvem-se um ao outro para ficarem no tempo."
     },
     {
       "id": "feelings",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "गायन हमें भावनाओं को व्यक्त करने और शांत होने में मदद कर सकता है। लोरी बच्चों को सोने में मदद करती है, और गायन के खेल बच्चों को शब्द सीखने में मदद करते हैं। गायन का आनंद लेने के लिए आपको एक उत्तम आवाज़ की आवश्यकता नहीं है।",
       "script_ru": "Пение может помочь нам выразить чувства и успокоиться. Колыбельные помогают детям заснуть, а игры с пением помогают детям выучить слова. Чтобы получать удовольствие от пения, не обязательно иметь идеальный голос.",
-      "script_pt": "Cantar pode ajudar-nos a expressar sentimentos e a acalmar-nos. As canções de embalar ajudam os bebés a dormir e os jogos de canto ajudam as crianças a aprender palavras. Não precisa de uma voz perfeita para gostar de cantar."
+      "script_pt": "Cantar pode ajudar-nos a expressar sentimentos e a acalmar-nos. As canções de embalar ajudam os bebés a dormir e os jogos de canto ajudam as crianças a aprender palavras. Não precisa de uma voz perfeita para gostar de cantar.",
+      "script_pt_pt": "Cantar pode ajudar-nos a expressar sentimentos e a acalmar-nos. As canções de embalar ajudam os bebés a dormir e os jogos de canto ajudam as crianças a aprender palavras. Não precisa de uma voz perfeita para gostar de cantar."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "अपनी आवाज़ का ख्याल रखें. पानी पिएं, चिल्लाने से बचें और थकान महसूस होने पर अपनी आवाज को आराम दें। यदि गाने से आपके गले में दर्द होता है, तो रुकें और किसी वयस्क को बताएं।",
       "script_ru": "Берегите свой голос. Пейте воду, избегайте криков и давайте голосу отдых, когда он чувствует усталость. Если от пения болит горло, остановитесь и скажите об этом взрослому.",
-      "script_pt": "Cuide da sua voz. Beba água, evite gritar e descanse a voz quando sentir cansaço. Se cantar lhe dói a garganta, pare e conte a um adulto."
+      "script_pt": "Cuide da sua voz. Beba água, evite gritar e descanse a voz quando sentir cansaço. Se cantar lhe dói a garganta, pare e conte a um adulto.",
+      "script_pt_pt": "Cuide da sua voz. Beba água, evite gritar e descanse a voz quando sentir cansaço. Se cantar lhe dói a garganta, pare e conte a um adulto."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Din stemme",
           "label_hi": "आपकी आवाज",
           "label_ru": "Ваш голос",
-          "label_pt": "A sua voz"
+          "label_pt": "A sua voz",
+          "label_pt_pt": "A sua voz"
         },
         {
           "id": "feet",
@@ -195,7 +202,8 @@
           "label_da": "Dine fødder",
           "label_hi": "अपने पैरों",
           "label_ru": "Твои ноги",
-          "label_pt": "Os seus pés"
+          "label_pt": "Os seus pés",
+          "label_pt_pt": "Os seus pés"
         },
         {
           "id": "hands",
@@ -214,12 +222,14 @@
           "label_da": "Dine hænder",
           "label_hi": "आपके हाथ",
           "label_ru": "Ваши руки",
-          "label_pt": "As suas mãos"
+          "label_pt": "As suas mãos",
+          "label_pt_pt": "As suas mãos"
         }
       ],
       "question_hi": "आप क्या गाते थे?",
       "question_ru": "Что вы используете, чтобы петь?",
-      "question_pt": "O que usa para cantar?"
+      "question_pt": "O que usa para cantar?",
+      "question_pt_pt": "O que usa para cantar?"
     },
     {
       "id": "choir",
@@ -255,7 +265,8 @@
           "label_da": "Et kor",
           "label_hi": "एक गाना बजानेवाला",
           "label_ru": "Хор",
-          "label_pt": "Um coro"
+          "label_pt": "Um coro",
+          "label_pt_pt": "Um coro"
         },
         {
           "id": "team",
@@ -274,7 +285,8 @@
           "label_da": "Et fodboldhold",
           "label_hi": "एक फुटबॉल टीम",
           "label_ru": "Футбольная команда",
-          "label_pt": "Um time de futebol"
+          "label_pt": "Um time de futebol",
+          "label_pt_pt": "Uma equipa de futebol"
         },
         {
           "id": "band",
@@ -293,12 +305,14 @@
           "label_da": "Et bageri",
           "label_hi": "एक बेकरी",
           "label_ru": "Пекарня",
-          "label_pt": "Uma padaria"
+          "label_pt": "Uma padaria",
+          "label_pt_pt": "Uma padaria"
         }
       ],
       "question_hi": "गायकों के समूह को क्या कहते हैं?",
       "question_ru": "Как называется группа певцов?",
-      "question_pt": "Como se designa um grupo de cantores?"
+      "question_pt": "Como se designa um grupo de cantores?",
+      "question_pt_pt": "Como se designa um grupo de cantores?"
     },
     {
       "id": "care",
@@ -334,7 +348,8 @@
           "label_da": "At drikke vand",
           "label_hi": "पेय जल",
           "label_ru": "Питьевая вода",
-          "label_pt": "Água potável"
+          "label_pt": "Água potável",
+          "label_pt_pt": "Água potável"
         },
         {
           "id": "shout",
@@ -353,7 +368,8 @@
           "label_da": "At råbe højt",
           "label_hi": "जोर-जोर से चिल्लाना",
           "label_ru": "Громко кричать",
-          "label_pt": "Gritando bem alto"
+          "label_pt": "Gritando bem alto",
+          "label_pt_pt": "Gritando bem alto"
         },
         {
           "id": "cold",
@@ -372,14 +388,16 @@
           "label_da": "At synge i kulden",
           "label_hi": "ठंड में गाना",
           "label_ru": "Пение на холоде",
-          "label_pt": "Cantando no frio"
+          "label_pt": "Cantando no frio",
+          "label_pt_pt": "Cantando no frio"
         }
       ],
       "question_hi": "आपकी आवाज़ को स्वस्थ रखने में क्या मदद करता है?",
       "question_ru": "Что помогает сохранить голос здоровым?",
-      "question_pt": "O que ajuda a manter a sua voz saudável?"
+      "question_pt": "O que ajuda a manter a sua voz saudável?",
+      "question_pt_pt": "O que ajuda a manter a sua voz saudável?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

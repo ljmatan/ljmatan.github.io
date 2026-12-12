@@ -19,6 +19,7 @@
   "title_hi": "टाइगर्स",
   "title_ru": "Тигры",
   "title_pt": "Tigres",
+  "title_pt_pt": "Tigres",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बाघों के बारे में जानने जा रहे हैं। बाघ दुनिया की सबसे बड़ी जंगली बिल्लियाँ हैं। अपने चमकीले नारंगी फर, गहरी धारियों और शक्तिशाली शरीर के साथ, वे हमारे ग्रह पर सबसे आकर्षक जानवरों में से हैं।",
       "script_ru": "Сегодня мы собираемся узнать о тиграх. Тигры — самые крупные дикие кошки в мире. Благодаря ярко-оранжевому меху, темным полосам и мощному телу они являются одними из самых ярких животных на нашей планете.",
-      "script_pt": "Hoje vamos aprender sobre os tigres. Os tigres são os maiores felinos selvagens do mundo. Com o seu pelo laranja brilhante, riscas escuras e corpos poderosos, estão entre os animais mais marcantes do nosso planeta."
+      "script_pt": "Hoje vamos aprender sobre os tigres. Os tigres são os maiores felinos selvagens do mundo. Com o seu pelo laranja brilhante, riscas escuras e corpos poderosos, estão entre os animais mais marcantes do nosso planeta.",
+      "script_pt_pt": "Hoje vamos aprender sobre os tigres. Os tigres são os maiores felinos selvagens do mundo. Com o seu pelo laranja brilhante, riscas escuras e corpos poderosos, estão entre os animais mais marcantes do nosso planeta."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बाघ एशिया में जंगलों, घास के मैदानों और दलदलों में रहते हैं। वे अकेले रहने वाले जानवर हैं और अकेले रहना पसंद करते हैं, सिवाय इसके कि जब माँ अपने बच्चों का पालन-पोषण कर रही हो। प्रत्येक बाघ का अपना बड़ा क्षेत्र होता है, जिसे वह गंध से चिह्नित करता है ताकि अन्य बाघों को पता चले कि वह वहां है।",
       "script_ru": "Тигры живут в Азии, в лесах, лугах и болотах. Они одиночные животные и предпочитают жить в одиночестве, за исключением случаев, когда мать воспитывает детенышей. У каждого тигра есть своя большая территория, которую он помечает запахом, чтобы другие тигры знали, что он там находится.",
-      "script_pt": "Os tigres vivem na Ásia, em florestas, pastagens e pântanos. São animais solitários e preferem viver sozinhos, exceto quando a mãe está a criar as suas crias. Cada tigre tem o seu próprio território, que marca com o seu cheiro para que os outros tigres saibam que está lá."
+      "script_pt": "Os tigres vivem na Ásia, em florestas, pastagens e pântanos. São animais solitários e preferem viver sozinhos, exceto quando a mãe está a criar as suas crias. Cada tigre tem o seu próprio território, que marca com o seu cheiro para que os outros tigres saibam que está lá.",
+      "script_pt_pt": "Os tigres vivem na Ásia, em florestas, pastagens e pântanos. São animais solitários e preferem viver sozinhos, exceto quando a mãe está a criar as suas crias. Cada tigre tem o seu próprio território, que marca com o seu cheiro para que os outros tigres saibam que está lá."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "प्रत्येक बाघ की उंगलियों की उंगलियों की तरह ही धारियों का अपना पैटर्न होता है। इसके मजबूत पैर और नुकीले पंजे इसे चुपचाप पीछा करने और लंबी दूरी तक छलांग लगाने में मदद करते हैं। बाघ अंधेरे में अच्छी तरह देख सकते हैं, और उनके नारंगी और काले रंग जंगल की छाया में मिल जाते हैं।",
       "script_ru": "У каждого тигра свой рисунок полос, как отпечаток пальца. Сильные ноги и острые когти помогают ему бесшумно преследовать и прыгать на большие расстояния. Тигры хорошо видят в темноте, а их оранжевый и черный цвета сливаются с тенями леса.",
-      "script_pt": "Cada tigre tem o seu próprio padrão de riscas, assim como uma impressão digital. As suas pernas fortes e as garras afiadas ajudam-no a caminhar silenciosamente e a saltar grandes distâncias. Os tigres vêem bem no escuro e as suas cores laranja e preta misturam-se com as sombras da floresta."
+      "script_pt": "Cada tigre tem o seu próprio padrão de riscas, assim como uma impressão digital. As suas pernas fortes e as garras afiadas ajudam-no a caminhar silenciosamente e a saltar grandes distâncias. Os tigres vêem bem no escuro e as suas cores laranja e preta misturam-se com as sombras da floresta.",
+      "script_pt_pt": "Cada tigre tem o seu próprio padrão de riscas, assim como uma impressão digital. As suas pernas fortes e as garras afiadas ajudam-no a caminhar silenciosamente e a saltar grandes distâncias. Os tigres vêem bem no escuro e as suas cores laranja e preta misturam-se com as sombras da floresta."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बाघ के बच्चे को शावक कहा जाता है। वे अंधे और असहाय पैदा होते हैं, इसलिए उनकी मां उन्हें सुरक्षित मांद में छिपाकर रखती है। जैसे-जैसे वे बड़े होते हैं, वह उन्हें शिकार करना सिखाती है और शावक अकेले रहने के लिए प्रस्थान करने से पहले लगभग दो साल तक उसके साथ रहते हैं।",
       "script_ru": "Детёнышей тигра называют тигрятами. Они рождаются слепыми и беспомощными, поэтому мать прячет их в безопасном логове. Она учит их охотиться, пока они растут, и детеныши остаются с ней около двух лет, прежде чем отправиться жить самостоятельно.",
-      "script_pt": "As crias de tigre chamam-se tigrinhos. Nascem cegos e indefesos, por isso a mãe mantém-nos escondidos num covil seguro. Ensina-os a caçar à medida que crescem, e as crias ficam com ela durante cerca de dois anos antes de partirem para viver por conta própria."
+      "script_pt": "As crias de tigre chamam-se tigrinhos. Nascem cegos e indefesos, por isso a mãe mantém-nos escondidos num covil seguro. Ensina-os a caçar à medida que crescem, e as crias ficam com ela durante cerca de dois anos antes de partirem para viver por conta própria.",
+      "script_pt_pt": "As crias de tigre chamam-se tigrinhos. Nascem cegos e indefesos, por isso a mãe mantém-nos escondidos num covil seguro. Ensina-os a caçar à medida que crescem, e as crias ficam com ela durante cerca de dois anos antes de partirem para viver por conta própria."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज बाघ ख़तरे में हैं, और केवल कुछ हज़ार ही जंगल में बचे हैं। लोग अपने जंगलों की रक्षा करने और अवैध शिकार को रोकने के लिए काम कर रहे हैं। बाघ कई संस्कृतियों में ताकत और सुंदरता का प्रतीक हैं, और देखभाल के साथ हम उन्हें जंगल में घूमते रहने में मदद कर सकते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня тигры находятся под угрозой исчезновения, и в дикой природе осталось всего несколько тысяч. Люди работают над защитой своих лесов и прекращением незаконной охоты. Тигры являются символом силы и красоты во многих культурах, и, проявив заботу, мы можем помочь им продолжать бродить по дикой природе. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje os tigres estão ameaçados de extinção e apenas alguns milhares permanecem na natureza. As pessoas estão a trabalhar para proteger as suas florestas e acabar com a caça ilegal. Os tigres são um símbolo de força e beleza em muitas culturas e, com cuidado, podemos ajudá-los a continuar a vaguear pela natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje os tigres estão ameaçados de extinção e apenas alguns milhares permanecem na natureza. As pessoas estão a trabalhar para proteger as suas florestas e acabar com a caça ilegal. Os tigres são um símbolo de força e beleza em muitas culturas e, com cuidado, podemos ajudá-los a continuar a vaguear pela natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje os tigres estão ameaçados de extinção e apenas alguns milhares permanecem na natureza. As pessoas estão a trabalhar para proteger as suas florestas e acabar com a caça ilegal. Os tigres são um símbolo de força e beleza em muitas culturas e, com cuidado, podemos ajudá-los a continuar a vaguear pela natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Hver tigers mønster er forskelligt",
           "label_hi": "हर बाघ का पैटर्न अलग होता है",
           "label_ru": "Рисунок каждого тигра различен",
-          "label_pt": "O padrão de cada tigre é diferente"
+          "label_pt": "O padrão de cada tigre é diferente",
+          "label_pt_pt": "O padrão de cada tigre é diferente"
         },
         {
           "id": "same",
@@ -195,7 +202,8 @@
           "label_da": "Alle tigre har nøjagtig de samme striber",
           "label_hi": "सभी बाघों की धारियाँ बिल्कुल एक जैसी होती हैं",
           "label_ru": "У всех тигров одинаковые полосы",
-          "label_pt": "Todos os tigres têm exatamente as mesmas riscas"
+          "label_pt": "Todos os tigres têm exatamente as mesmas riscas",
+          "label_pt_pt": "Todos os tigres têm exatamente as mesmas riscas"
         },
         {
           "id": "glow",
@@ -214,12 +222,14 @@
           "label_da": "De lyser i mørket",
           "label_hi": "वे अंधेरे में चमकते हैं",
           "label_ru": "Они светятся в темноте",
-          "label_pt": "Eles brilham no escuro"
+          "label_pt": "Eles brilham no escuro",
+          "label_pt_pt": "Eles brilham no escuro"
         }
       ],
       "question_hi": "बाघ की धारियों में क्या खास है?",
       "question_ru": "Что особенного в полосках тигра?",
-      "question_pt": "O que há de especial nas riscas de um tigre?"
+      "question_pt": "O que há de especial nas riscas de um tigre?",
+      "question_pt_pt": "O que há de especial nas riscas de um tigre?"
     },
     {
       "id": "baby",
@@ -255,7 +265,8 @@
           "label_da": "En unge",
           "label_hi": "एक शावक",
           "label_ru": "детеныш",
-          "label_pt": "Um filhote"
+          "label_pt": "Um filhote",
+          "label_pt_pt": "Um filhote"
         },
         {
           "id": "kitten",
@@ -274,7 +285,8 @@
           "label_da": "En killing",
           "label_hi": "एक बिल्ली का बच्चा",
           "label_ru": "Котёнок",
-          "label_pt": "Um gatinho"
+          "label_pt": "Um gatinho",
+          "label_pt_pt": "Um gatinho"
         },
         {
           "id": "foal",
@@ -293,12 +305,14 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "жеребенок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         }
       ],
       "question_hi": "बाघ के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут тигренка?",
-      "question_pt": "Como se chama um tigre bebé?"
+      "question_pt": "Como se chama um tigre bebé?",
+      "question_pt_pt": "Como se chama um tigre bebé?"
     },
     {
       "id": "home",
@@ -334,7 +348,8 @@
           "label_da": "Asien",
           "label_hi": "एशिया",
           "label_ru": "Азия",
-          "label_pt": "Ásia"
+          "label_pt": "Ásia",
+          "label_pt_pt": "Ásia"
         },
         {
           "id": "africa",
@@ -353,7 +368,8 @@
           "label_da": "Afrika",
           "label_hi": "अफ़्रीका",
           "label_ru": "Африка",
-          "label_pt": "África"
+          "label_pt": "África",
+          "label_pt_pt": "África"
         },
         {
           "id": "australia",
@@ -372,14 +388,16 @@
           "label_da": "Australien",
           "label_hi": "ऑस्ट्रेलिया",
           "label_ru": "Австралия",
-          "label_pt": "Austrália"
+          "label_pt": "Austrália",
+          "label_pt_pt": "Austrália"
         }
       ],
       "question_hi": "जंगल में बाघ किस महाद्वीप पर रहते हैं?",
       "question_ru": "На каком континенте обитают тигры в дикой природе?",
-      "question_pt": "Em que continente vivem os tigres em estado selvagem?"
+      "question_pt": "Em que continente vivem os tigres em estado selvagem?",
+      "question_pt_pt": "Em que continente vivem os tigres em estado selvagem?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

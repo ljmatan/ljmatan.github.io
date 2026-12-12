@@ -19,6 +19,7 @@
   "title_hi": "अंगूर",
   "title_ru": "Виноград",
   "title_pt": "Uvas",
+  "title_pt_pt": "Uvas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम अंगूर के बारे में जानने जा रहे हैं। अंगूर छोटे, रसीले फल हैं जो चढ़ाई वाली बेलों पर गुच्छों में उगते हैं। वे हरे, लाल या बैंगनी हो सकते हैं, और उन्हें ताज़ा खाया जाता है या जूस, जेली और किशमिश बनाया जाता है।",
       "script_ru": "Сегодня мы будем изучать виноград. Виноград – это маленькие сочные плоды, которые растут гроздьями на вьющихся лозах. Они могут быть зелеными, красными или фиолетовыми, их едят свежими или готовят из них сок, желе и изюм.",
-      "script_pt": "Hoje vamos aprender sobre as uvas. As uvas são frutos pequenos e suculentos que crescem em cachos nas trepadeiras. Podem ser verdes, vermelhos ou roxos e são consumidos frescos ou transformados em sumo, geleia e passas."
+      "script_pt": "Hoje vamos aprender sobre as uvas. As uvas são frutos pequenos e suculentos que crescem em cachos nas trepadeiras. Podem ser verdes, vermelhos ou roxos e são consumidos frescos ou transformados em sumo, geleia e passas.",
+      "script_pt_pt": "Hoje vamos aprender sobre as uvas. As uvas são frutos pequenos e suculentos que crescem em cachos nas trepadeiras. Podem ser verdes, vermelhos ou roxos e são consumidos frescos ou transformados em sumo, geleia e passas."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "अंगूर हजारों वर्षों से उगाये जाते रहे हैं। मध्य पूर्व और भूमध्य सागर के आसपास के लोगों ने लकड़ी के सहारे बेलों को प्रशिक्षित करना और गर्मियों के अंत में फलों की कटाई करना सीखा। वहां से अंगूर यूरोप और अंततः दुनिया के कई अन्य हिस्सों में फैल गया।",
       "script_ru": "Виноград выращивают уже тысячи лет. Люди на Ближнем Востоке и в странах Средиземноморья научились выращивать лозы на деревянных опорах и собирать плоды в конце лета. Оттуда виноград распространился в Европу, а затем и во многие другие части мира.",
-      "script_pt": "As uvas são cultivadas há milhares de anos. As pessoas do Médio Oriente e de todo o Mediterrâneo aprenderam a cultivar as vinhas em suportes de madeira e a colher os frutos no final do verão. A partir daí, as uvas espalharam-se pela Europa e, eventualmente, por muitas outras partes do mundo."
+      "script_pt": "As uvas são cultivadas há milhares de anos. As pessoas do Médio Oriente e de todo o Mediterrâneo aprenderam a cultivar as vinhas em suportes de madeira e a colher os frutos no final do verão. A partir daí, as uvas espalharam-se pela Europa e, eventualmente, por muitas outras partes do mundo.",
+      "script_pt_pt": "As uvas são cultivadas há milhares de anos. As pessoas do Médio Oriente e de todo o Mediterrâneo aprenderam a cultivar as vinhas em suportes de madeira e a colher os frutos no final do verão. A partir daí, as uvas espalharam-se pela Europa e, eventualmente, por muitas outras partes do mundo."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक अंगूर की लता घुंघराले टेंड्रिल का उपयोग करके चढ़ती है जो समर्थन के चारों ओर लपेटती है। वसंत ऋतु में इसमें पत्तियाँ और छोटे फूल उगते हैं, और गर्मियों तक फूल छोटे हरे अंगूर बन जाते हैं। धूप में पकने पर अंगूर फूल जाते हैं और रंग बदल लेते हैं।",
       "script_ru": "Виноградная лоза поднимается с помощью вьющихся усиков, обвивающих опоры. Весной на нем вырастают листья и крошечные цветки, а к лету цветы превращаются в маленькие зеленые виноградинки. Виноград набухает и меняет цвет по мере созревания на солнце.",
-      "script_pt": "Uma trepadeira trepa usando gavinhas encaracoladas que envolvem suportes. Na primavera crescem folhas e pequenas flores, e no verão as flores transformam-se em pequenas uvas verdes. As uvas incham e mudam de cor à medida que amadurecem ao sol."
+      "script_pt": "Uma trepadeira trepa usando gavinhas encaracoladas que envolvem suportes. Na primavera crescem folhas e pequenas flores, e no verão as flores transformam-se em pequenas uvas verdes. As uvas incham e mudam de cor à medida que amadurecem ao sol.",
+      "script_pt_pt": "Uma trepadeira trepa usando gavinhas encaracoladas que envolvem suportes. Na primavera crescem folhas e pequenas flores, e no verão as flores transformam-se em pequenas uvas verdes. As uvas incham e mudam de cor à medida que amadurecem ao sol."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "अंगूर कई प्रकार के होते हैं. कुछ बीजरहित और मीठे होते हैं जिनका उपयोग ताजा खाने के लिए किया जाता है, जबकि अन्य का उपयोग जूस या वाइन के लिए किया जाता है। किशमिश वे अंगूर हैं जिन्हें धूप में या गर्म ओवन में तब तक सुखाया जाता है जब तक कि उनका अधिकांश पानी खत्म न हो जाए।",
       "script_ru": "Существует много сортов винограда. Некоторые из них не содержат косточек и сладкие, их можно есть в свежем виде, а другие используют для приготовления сока или вина. Изюм — это виноград, высушенный на солнце или в теплой духовке до тех пор, пока из него не выпарится большая часть воды.",
-      "script_pt": "Existem muitos tipos de uvas. Alguns não têm sementes e são doces para serem consumidos frescos, enquanto outros são utilizados para fazer sumo ou vinho. As passas são uvas que foram secas ao sol ou num forno quente até que a maior parte da água tenha acabado."
+      "script_pt": "Existem muitos tipos de uvas. Alguns não têm sementes e são doces para serem consumidos frescos, enquanto outros são utilizados para fazer sumo ou vinho. As passas são uvas que foram secas ao sol ou num forno quente até que a maior parte da água tenha acabado.",
+      "script_pt_pt": "Existem muitos tipos de uvas. Alguns não têm sementes e são doces para serem consumidos frescos, enquanto outros são utilizados para fazer sumo ou vinho. As passas são uvas que foram secas ao sol ou num forno quente até que a maior parte da água tenha acabado."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में अंगूर को ताज़ा खाया जाता है या फलों के सलाद और चीज़ बोर्ड में डाला जाता है। इन्हें दबाकर जूस बनाया जा सकता है, जेली में पकाया जा सकता है या किशमिश बनाने के लिए सुखाया जा सकता है। ठंडे अंगूर का एक गुच्छा एक सरल और ताज़ा नाश्ता है। छोटे बच्चों के लिए अंगूर को छोटे टुकड़ों में काटें, क्योंकि पूरा अंगूर दम घुटने का कारण बन सकता है।",
       "script_ru": "На кухне виноград едят свежим или добавляют во фруктовые салаты и сырные тарелки. Из него делают сок, варят желе или сушат изюм. Гроздь прохладного винограда — простой и освежающий перекус. Для маленьких детей разрезай виноград на мелкие кусочки, потому что целая виноградина может стать причиной удушья.",
-      "script_pt": "Na cozinha, as uvas comem-se frescas ou juntam-se a saladas de fruta e tábuas de queijo. Podem ser prensadas para sumo, cozinhadas para gelatina ou secas para passas. Um cacho de uvas frescas é um lanche simples e refrescante. Corta as uvas em pedaços pequenos para crianças pequenas, porque uma uva inteira pode provocar asfixia."
+      "script_pt": "Na cozinha, as uvas comem-se frescas ou juntam-se a saladas de fruta e tábuas de queijo. Podem ser prensadas para sumo, cozinhadas para gelatina ou secas para passas. Um cacho de uvas frescas é um lanche simples e refrescante. Corta as uvas em pedaços pequenos para crianças pequenas, porque uma uva inteira pode provocar asfixia.",
+      "script_pt_pt": "Na cozinha, as uvas comem-se frescas ou juntam-se a saladas de fruta e tábuas de queijo. Podem ser prensadas para sumo, cozinhadas para gelatina ou secas para passas. Um cacho de uvas frescas é um lanche simples e refrescante. Corta as uvas em pedaços pequenos para crianças pequenas, porque uma uva inteira pode provocar asfixia."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "I klaser på en vinstok",
           "label_hi": "बेल पर गुच्छों में",
           "label_ru": "В пучках на лозе",
-          "label_pt": "Em cachos numa videira"
+          "label_pt": "Em cachos numa videira",
+          "label_pt_pt": "Em cachos numa videira"
         },
         {
           "id": "root",
@@ -195,7 +202,8 @@
           "label_da": "Under jorden som kartofler",
           "label_hi": "आलू की तरह भूमिगत",
           "label_ru": "Под землей, как картошка",
-          "label_pt": "Subterrâneo como as batatas"
+          "label_pt": "Subterrâneo como as batatas",
+          "label_pt_pt": "Subterrâneo como as batatas"
         },
         {
           "id": "tree",
@@ -214,12 +222,14 @@
           "label_da": "På et højt fyrretræ",
           "label_hi": "एक ऊँचे देवदार के पेड़ पर",
           "label_ru": "На высокой сосне",
-          "label_pt": "Num pinheiro alto"
+          "label_pt": "Num pinheiro alto",
+          "label_pt_pt": "Num pinheiro alto"
         }
       ],
       "question_hi": "अंगूर कैसे उगते हैं?",
       "question_ru": "Как растет виноград?",
-      "question_pt": "Como crescem as uvas?"
+      "question_pt": "Como crescem as uvas?",
+      "question_pt_pt": "Como crescem as uvas?"
     },
     {
       "id": "raisin",
@@ -255,7 +265,8 @@
           "label_da": "En tørret drue",
           "label_hi": "एक सूखा हुआ अंगूर",
           "label_ru": "Сушеный виноград",
-          "label_pt": "Uma uva seca"
+          "label_pt": "Uma uva seca",
+          "label_pt_pt": "Uma uva seca"
         },
         {
           "id": "nut",
@@ -274,7 +285,8 @@
           "label_da": "En slags nød",
           "label_hi": "एक प्रकार का अखरोट",
           "label_ru": "Что-то вроде ореха",
-          "label_pt": "Uma espécie de noz"
+          "label_pt": "Uma espécie de noz",
+          "label_pt_pt": "Uma espécie de noz"
         },
         {
           "id": "seed",
@@ -293,12 +305,14 @@
           "label_da": "Et vindruekerne",
           "label_hi": "एक अंगूर का बीज",
           "label_ru": "Виноградное семя",
-          "label_pt": "Uma semente de uva"
+          "label_pt": "Uma semente de uva",
+          "label_pt_pt": "Uma semente de uva"
         }
       ],
       "question_hi": "किशमिश क्या है?",
       "question_ru": "Что такое изюм?",
-      "question_pt": "O que é uma passa?"
+      "question_pt": "O que é uma passa?",
+      "question_pt_pt": "O que é uma passa?"
     },
     {
       "id": "color",
@@ -334,7 +348,8 @@
           "label_da": "Grøn, rød eller lilla",
           "label_hi": "हरा, लाल या बैंगनी",
           "label_ru": "Зеленый, красный или фиолетовый",
-          "label_pt": "Verde, vermelho ou roxo"
+          "label_pt": "Verde, vermelho ou roxo",
+          "label_pt_pt": "Verde, vermelho ou roxo"
         },
         {
           "id": "blue",
@@ -353,7 +368,8 @@
           "label_da": "Kun blå",
           "label_hi": "केवल नीला",
           "label_ru": "Только синий",
-          "label_pt": "Apenas azul"
+          "label_pt": "Apenas azul",
+          "label_pt_pt": "Apenas azul"
         },
         {
           "id": "black_white",
@@ -372,14 +388,16 @@
           "label_da": "Kun sort/hvid",
           "label_hi": "केवल काले और सफेद",
           "label_ru": "Только черно-белое",
-          "label_pt": "Apenas preto e branco"
+          "label_pt": "Apenas preto e branco",
+          "label_pt_pt": "Apenas preto e branco"
         }
       ],
       "question_hi": "अंगूर किस रंग के हो सकते हैं?",
       "question_ru": "Какого цвета может быть виноград?",
-      "question_pt": "Que cores podem ser as uvas?"
+      "question_pt": "Que cores podem ser as uvas?",
+      "question_pt_pt": "Que cores podem ser as uvas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

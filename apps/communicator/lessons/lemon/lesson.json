@@ -19,6 +19,7 @@
   "title_hi": "नींबू",
   "title_ru": "Лимоны",
   "title_pt": "Limões",
+  "title_pt_pt": "Limões",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम नींबू के बारे में जानने जा रहे हैं। नींबू चमकीले पीले खट्टे फल हैं जिनका स्वाद तीखा, खट्टा होता है। इनका उपयोग पूरी दुनिया में पेय पदार्थों, खाना पकाने और बेकिंग में किया जाता है।",
       "script_ru": "Сегодня мы познакомимся с лимонами. Лимоны – ярко-желтые цитрусовые с острым кисловатым вкусом. Их используют в напитках, кулинарии и выпечке по всему миру.",
-      "script_pt": "Hoje vamos aprender sobre os limões. Os limões são citrinos amarelos brilhantes com um sabor ácido e acentuado. São utilizados em bebidas, culinária e panificação em todo o mundo."
+      "script_pt": "Hoje vamos aprender sobre os limões. Os limões são citrinos amarelos brilhantes com um sabor ácido e acentuado. São utilizados em bebidas, culinária e panificação em todo o mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre os limões. Os limões são citrinos amarelos brilhantes com um sabor ácido e acentuado. São utilizados em bebidas, culinária e panificação em todo o mundo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "नींबू सबसे पहले एशिया में उगाए गए और व्यापार मार्गों से यूरोप और उससे आगे ले जाए गए। वे इटली, स्पेन, कैलिफ़ोर्निया और दक्षिण अमेरिका के कुछ हिस्सों जैसे गर्म, धूप वाले स्थानों में सबसे अच्छे से उगते हैं। नींबू का पेड़ कई वर्षों तक फल दे सकता है।",
       "script_ru": "Лимоны впервые выросли в Азии и были доставлены по торговым путям в Европу и за ее пределы. Лучше всего они растут в теплых и солнечных местах, таких как Италия, Испания, Калифорния и некоторые районы Южной Америки. Лимонное дерево может плодоносить долгие годы.",
-      "script_pt": "Os limões cresceram pela primeira vez na Ásia e foram transportados através das rotas comerciais para a Europa e para além dela. Crescem melhor em locais quentes e ensolarados, como Itália, Espanha, Califórnia e partes da América do Sul. Um limoeiro pode produzir frutos durante muitos anos."
+      "script_pt": "Os limões cresceram pela primeira vez na Ásia e foram transportados através das rotas comerciais para a Europa e para além dela. Crescem melhor em locais quentes e ensolarados, como Itália, Espanha, Califórnia e partes da América do Sul. Um limoeiro pode produzir frutos durante muitos anos.",
+      "script_pt_pt": "Os limões cresceram pela primeira vez na Ásia e foram transportados através das rotas comerciais para a Europa e para além dela. Crescem melhor em locais quentes e ensolarados, como Itália, Espanha, Califórnia e partes da América do Sul. Um limoeiro pode produzir frutos durante muitos anos."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "नींबू के पेड़ में चमकदार हरी पत्तियाँ और छोटे सफेद फूल होते हैं जिनकी सुगंध अच्छी होती है। फूल हरे फल बन जाते हैं, जो पकने पर धीरे-धीरे पीले हो जाते हैं। नींबू को विकसित होने और तोड़ने के लिए तैयार होने में कई महीने लग सकते हैं।",
       "script_ru": "У лимонных деревьев блестящие зеленые листья и маленькие белые цветы со сладким запахом. Цветки превращаются в зеленые плоды, которые по мере созревания постепенно желтеют. Лимонам может потребоваться несколько месяцев, чтобы вырасти и быть готовыми к сбору.",
-      "script_pt": "Os limoeiros têm folhas verdes brilhantes e pequenas flores brancas com um cheiro doce. As flores transformam-se em frutos verdes, que lentamente se tornam amarelos à medida que amadurecem. Os limões podem demorar vários meses a crescer e a ficar prontos para serem colhidos."
+      "script_pt": "Os limoeiros têm folhas verdes brilhantes e pequenas flores brancas com um cheiro doce. As flores transformam-se em frutos verdes, que lentamente se tornam amarelos à medida que amadurecem. Os limões podem demorar vários meses a crescer e a ficar prontos para serem colhidos.",
+      "script_pt_pt": "Os limoeiros têm folhas verdes brilhantes e pequenas flores brancas com um cheiro doce. As flores transformam-se em frutos verdes, que lentamente se tornam amarelos à medida que amadurecem. Os limões podem demorar vários meses a crescer e a ficar prontos para serem colhidos."
     },
     {
       "id": "nutrition",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "नींबू विटामिन सी से भरपूर होता है और इसमें साइट्रिक एसिड होता है, जो उन्हें खट्टा स्वाद देता है। नींबू के रस का उपयोग लोग भोजन और पेय पदार्थों में स्वाद बढ़ाने के लिए करते हैं। पीले छिलके, जिसे ज़ेस्ट कहा जाता है, का उपयोग खाना पकाने और बेकिंग में भी किया जाता है।",
       "script_ru": "Лимоны богаты витамином С и содержат лимонную кислоту, которая придает им кислый вкус. Люди используют лимонный сок для придания вкуса еде и напиткам. Желтая кожура, называемая цедрой, также используется в кулинарии и выпечке.",
-      "script_pt": "Os limões são ricos em vitamina C e contêm ácido cítrico, o que lhes confere um sabor amargo. As pessoas usam sumo de limão para dar sabor a alimentos e bebidas. A casca amarela, chamada raspa, é também utilizada na culinária e na panificação."
+      "script_pt": "Os limões são ricos em vitamina C e contêm ácido cítrico, o que lhes confere um sabor amargo. As pessoas usam sumo de limão para dar sabor a alimentos e bebidas. A casca amarela, chamada raspa, é também utilizada na culinária e na panificação.",
+      "script_pt_pt": "Os limões são ricos em vitamina C e contêm ácido cítrico, o que lhes confere um sabor amargo. As pessoas usam sumo de limão para dar sabor a alimentos e bebidas. A casca amarela, chamada raspa, é também utilizada na culinária e na panificação."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में, नींबू नींबू पानी, सलाद ड्रेसिंग, सॉस और मिठाइयाँ बन जाते हैं। नींबू का एक निचोड़ मछली, सब्जियों और चाय का स्वाद बढ़ा सकता है। इसका ताज़ा, तीखा स्वाद इसे घर में रखने के लिए एक उपयोगी फल बनाता है।",
       "script_ru": "На кухне лимоны превращаются в лимонад, заправки для салатов, соусы и десерты. Выжатый лимон может улучшить вкус рыбы, овощей и чая. Его свежий, кислый вкус делает его полезным фруктом, который можно хранить дома.",
-      "script_pt": "Na cozinha, os limões transformam-se em limonada, molho para salada, molhos e sobremesas. Um sumo de limão pode realçar o sabor do peixe, dos legumes e do chá. O seu sabor fresco e acentuado torna-a uma fruta útil para salvar em casa."
+      "script_pt": "Na cozinha, os limões transformam-se em limonada, molho para salada, molhos e sobremesas. Um sumo de limão pode realçar o sabor do peixe, dos legumes e do chá. O seu sabor fresco e acentuado torna-a uma fruta útil para salvar em casa.",
+      "script_pt_pt": "Na cozinha, os limões transformam-se em limonada, molho para salada, molhos e sobremesas. Um sumo de limão pode realçar o sabor do peixe, dos legumes e do chá. O seu sabor fresco e acentuado torna-a uma fruta útil para guardar em casa."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Sur",
           "label_hi": "खट्टा",
           "label_ru": "Кислый",
-          "label_pt": "Azedo"
+          "label_pt": "Azedo",
+          "label_pt_pt": "Azedo"
         },
         {
           "id": "sweet",
@@ -195,7 +202,8 @@
           "label_da": "Meget sød",
           "label_hi": "बहुत अच्छे",
           "label_ru": "Очень мило",
-          "label_pt": "Muito doce"
+          "label_pt": "Muito doce",
+          "label_pt_pt": "Muito doce"
         },
         {
           "id": "salty",
@@ -214,12 +222,14 @@
           "label_da": "Saltet",
           "label_hi": "नमकीन",
           "label_ru": "Соленый",
-          "label_pt": "Salgado"
+          "label_pt": "Salgado",
+          "label_pt_pt": "Salgado"
         }
       ],
       "question_hi": "नींबू का स्वाद कैसा होता है?",
       "question_ru": "Какой вкус у лимона?",
-      "question_pt": "Qual é o sabor de um limão?"
+      "question_pt": "Qual é o sabor de um limão?",
+      "question_pt_pt": "Qual é o sabor de um limão?"
     },
     {
       "id": "vitamin",
@@ -255,7 +265,8 @@
           "label_da": "C-vitamin",
           "label_hi": "विटामिन सी",
           "label_ru": "Витамин С",
-          "label_pt": "Vitamina C"
+          "label_pt": "Vitamina C",
+          "label_pt_pt": "Vitamina C"
         },
         {
           "id": "d",
@@ -274,7 +285,8 @@
           "label_da": "D-vitamin",
           "label_hi": "विटामिन डी",
           "label_ru": "Витамин Д",
-          "label_pt": "Vitamina D"
+          "label_pt": "Vitamina D",
+          "label_pt_pt": "Vitamina D"
         },
         {
           "id": "b12",
@@ -293,12 +305,14 @@
           "label_da": "Vitamin B12",
           "label_hi": "विटामिन बी 12",
           "label_ru": "Витамин В12",
-          "label_pt": "Vitamina B12"
+          "label_pt": "Vitamina B12",
+          "label_pt_pt": "Vitamina B12"
         }
       ],
       "question_hi": "नींबू किस विटामिन से भरपूर होता है?",
       "question_ru": "Какими витаминами богаты лимоны?",
-      "question_pt": "Em que vitamina são ricos os limões?"
+      "question_pt": "Em que vitamina são ricos os limões?",
+      "question_pt_pt": "Em que vitamina são ricos os limões?"
     },
     {
       "id": "tree",
@@ -334,7 +348,8 @@
           "label_da": "Et træ",
           "label_hi": "एक वृक्ष",
           "label_ru": "Дерево",
-          "label_pt": "Uma árvore"
+          "label_pt": "Uma árvore",
+          "label_pt_pt": "Uma árvore"
         },
         {
           "id": "vine",
@@ -353,7 +368,8 @@
           "label_da": "En vinstok",
           "label_hi": "एक लता",
           "label_ru": "виноградная лоза",
-          "label_pt": "Uma videira"
+          "label_pt": "Uma videira",
+          "label_pt_pt": "Uma videira"
         },
         {
           "id": "bush",
@@ -372,14 +388,16 @@
           "label_da": "En lille kaktus",
           "label_hi": "एक छोटा सा कैक्टस",
           "label_ru": "Маленький кактус",
-          "label_pt": "Um pequeno cato"
+          "label_pt": "Um pequeno cato",
+          "label_pt_pt": "Um pequeno cato"
         }
       ],
       "question_hi": "नींबू किस प्रकार के पौधे पर उगते हैं?",
       "question_ru": "На каком растении растут лимоны?",
-      "question_pt": "Em que tipo de planta crescem os limões?"
+      "question_pt": "Em que tipo de planta crescem os limões?",
+      "question_pt_pt": "Em que tipo de planta crescem os limões?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

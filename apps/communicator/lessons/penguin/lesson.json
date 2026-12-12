@@ -19,6 +19,7 @@
   "title_hi": "पेंगुइन",
   "title_ru": "Пингвины",
   "title_pt": "Pinguins",
+  "title_pt_pt": "Pinguins",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पेंगुइन के बारे में जानने जा रहे हैं। पेंगुइन पक्षी हैं, लेकिन वे हवा में उड़ नहीं सकते। इसके बजाय, वे अद्भुत तैराक हैं। अपने काले और सफेद पंखों और अजीब ढंग से चलने वाली चाल के साथ, पेंगुइन पृथ्वी पर सबसे अधिक पसंद किए जाने वाले जानवरों में से कुछ हैं।",
       "script_ru": "Сегодня мы познакомимся с пингвинами. Пингвины — птицы, но они не умеют летать в воздухе. Напротив, они прекрасные пловцы. Пингвины с их черно-белыми перьями и забавной походкой вперевалку являются одними из самых любимых животных на Земле.",
-      "script_pt": "Hoje vamos aprender sobre os pinguins. Os pinguins são aves, mas não conseguem voar no ar. Em vez disso, são nadadores maravilhosos. Com as suas penas pretas e brancas e o seu andar engraçado, os pinguins são alguns dos animais mais adorados da Terra."
+      "script_pt": "Hoje vamos aprender sobre os pinguins. Os pinguins são aves, mas não conseguem voar no ar. Em vez disso, são nadadores maravilhosos. Com as suas penas pretas e brancas e o seu andar engraçado, os pinguins são alguns dos animais mais adorados da Terra.",
+      "script_pt_pt": "Hoje vamos aprender sobre os pinguins. Os pinguins são aves, mas não conseguem voar no ar. Em vez disso, são nadadores maravilhosos. Com as suas penas pretas e brancas e o seu andar engraçado, os pinguins são alguns dos animais mais adorados da Terra."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पेंगुइन दुनिया के दक्षिणी हिस्से में रहते हैं, खासकर अंटार्कटिका में और दक्षिण अमेरिका, अफ्रीका, ऑस्ट्रेलिया और न्यूजीलैंड के तटों पर। वे बड़े समूहों में एकत्रित होते हैं जिन्हें उपनिवेश कहा जाता है। बर्फ और ठंडा पानी उनका घर है, और वे वहां जीवन के लिए बिल्कुल उपयुक्त हैं।",
       "script_ru": "Пингвины живут в южной половине мира, особенно в Антарктиде и вдоль побережий Южной Америки, Африки, Австралии и Новой Зеландии. Они собираются в большие группы, называемые колониями. Лед и холодная вода — их дом, и они прекрасно подходят для жизни там.",
-      "script_pt": "Os pinguins vivem na metade sul do mundo, especialmente na Antártida e ao longo das costas da América do Sul, África, Austrália e Nova Zelândia. Reúnem-se em grandes grupos chamados colónias. O gelo e a água fria são o seu lar e são perfeitamente adequados para a vida ali."
+      "script_pt": "Os pinguins vivem na metade sul do mundo, especialmente na Antártida e ao longo das costas da América do Sul, África, Austrália e Nova Zelândia. Reúnem-se em grandes grupos chamados colónias. O gelo e a água fria são o seu lar e são perfeitamente adequados para a vida ali.",
+      "script_pt_pt": "Os pinguins vivem na metade sul do mundo, especialmente na Antártida e ao longo das costas da América do Sul, África, Austrália e Nova Zelândia. Reúnem-se em grandes grupos chamados colónias. O gelo e a água fria são o seu lar e são perfeitamente adequados para a vida ali."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "पेंगुइन का शरीर तैराकी के लिए बना है। इसके पंख कठोर फ़्लिपर्स बन गए हैं जो इसे चप्पू की तरह पानी में धकेलते हैं। इसके पंख छोटे और जलरोधक होते हैं, और वसा की एक मोटी परत इसे ठंडे समुद्र में गर्म रखती है। काली पीठ और सफेद पेट इसे ऊपर और नीचे के शिकारियों से छिपने में मदद करते हैं।",
       "script_ru": "Тело пингвина создано для плавания. Его крылья превратились в жесткие ласты, которые толкают его по воде, как весла. Его перья маленькие и водонепроницаемые, а толстый слой жира сохраняет тепло в ледяном море. Черная спина и белый живот помогают ему скрываться от хищников сверху и снизу.",
-      "script_pt": "O corpo do pinguim foi feito para nadar. As suas asas tornaram-se barbatanas rígidas que o empurram pela água como remos. As suas penas são pequenas e impermeáveis, e uma espessa camada de gordura mantém-no quente em mares gelados. O dorso preto e a barriga branca ajudam-no a esconder-se dos predadores que estão por cima e por baixo."
+      "script_pt": "O corpo do pinguim foi feito para nadar. As suas asas tornaram-se barbatanas rígidas que o empurram pela água como remos. As suas penas são pequenas e impermeáveis, e uma espessa camada de gordura mantém-no quente em mares gelados. O dorso preto e a barriga branca ajudam-no a esconder-se dos predadores que estão por cima e por baixo.",
+      "script_pt_pt": "O corpo do pinguim foi feito para nadar. As suas asas tornaram-se barbatanas rígidas que o empurram pela água como remos. As suas penas são pequenas e impermeáveis, e uma espessa camada de gordura mantém-no quente em mares gelados. O dorso preto e a barriga branca ajudam-no a esconder-se dos predadores que estão por cima e por baixo."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "पेंगुइन के माता-पिता बारी-बारी से अपने अंडे की देखभाल करते हैं। एक माता-पिता अंडे को अपने पैरों पर गर्म रखता है जबकि दूसरा मछली पकड़ने के लिए बाहर तैरता है। जब चूजा फूटता है तो वह रोएंदार और भूरे रंग का होता है। यह गर्मी और भोजन के लिए अपने माता-पिता के करीब तब तक रहता है जब तक कि यह अपने आप तैरने के लिए तैयार न हो जाए।",
       "script_ru": "Родители-пингвины по очереди заботятся о своем яйце. Один родитель держит яйцо в тепле на ногах, а другой плывет ловить рыбу. Когда птенец вылупляется, он пушистый и серый. Он остается рядом со своими родителями, чтобы согреться и поесть, пока не будет готов плавать самостоятельно.",
-      "script_pt": "Os pais pinguins revezam-se no cuidado do ovo. Um dos progenitores mantém o ovo quente enquanto o outro nada para pescar. Quando o cachorro nasce, fica fofo e cinzento. Fica perto dos pais em busca de calor e comida até estar pronto para nadar sozinho."
+      "script_pt": "Os pais pinguins revezam-se no cuidado do ovo. Um dos progenitores mantém o ovo quente enquanto o outro nada para pescar. Quando o cachorro nasce, fica fofo e cinzento. Fica perto dos pais em busca de calor e comida até estar pronto para nadar sozinho.",
+      "script_pt_pt": "Os pais pinguins revezam-se no cuidado do ovo. Um dos progenitores mantém o ovo quente enquanto o outro nada para pescar. Quando o cão nasce, fica fofo e cinzento. Fica perto dos pais em busca de calor e comida até estar pronto para nadar sozinho."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज पेंगुइन बदलते समुद्रों और पिघलती बर्फ का सामना कर रहे हैं और कई लोग उनकी सुरक्षा के लिए काम कर रहे हैं। वे अपनी प्रसन्नचित्त चाल और अद्भुत तैराकी के कारण फिल्मों, किताबों और कहानियों में प्रसिद्ध हैं। पेंगुइन को पानी में सरकते हुए देखना इस बात की अद्भुत याद दिलाता है कि प्रकृति कितनी आश्चर्यजनक हो सकती है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня пингвины сталкиваются с изменением моря и таянием льдов, и многие люди стараются их защитить. Они известны в фильмах, книгах и рассказах благодаря своей веселой походке и потрясающему плаванию. Наблюдение за тем, как пингвин скользит по воде, является прекрасным напоминанием о том, какой удивительной может быть природа. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, os pinguins enfrentam mudanças nos mares e o degelo, e muitas pessoas trabalham para os proteger. São famosos em filmes, livros e histórias por causa do seu andar alegre e natação incrível. Observar um pinguim a deslizar pela água é um lembrete maravilhoso de como a natureza pode ser surpreendente. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, os pinguins enfrentam mudanças nos mares e o degelo, e muitas pessoas trabalham para os proteger. São famosos em filmes, livros e histórias por causa do seu andar alegre e natação incrível. Observar um pinguim a deslizar pela água é um lembrete maravilhoso de como a natureza pode ser surpreendente. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, os pinguins enfrentam mudanças nos mares e o degelo, e muitas pessoas trabalham para os proteger. São famosos em filmes, livros e histórias por causa do seu andar alegre e natação incrível. Observar um pinguim a deslizar pela água é um lembrete maravilhoso de como a natureza pode ser surpreendente. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En fugl der svømmer",
           "label_hi": "एक पक्षी जो तैरता है",
           "label_ru": "Птица, которая плавает",
-          "label_pt": "Um pássaro que nada"
+          "label_pt": "Um pássaro que nada",
+          "label_pt_pt": "Um pássaro que nada"
         },
         {
           "id": "fish",
@@ -195,7 +202,8 @@
           "label_da": "En slags fisk",
           "label_hi": "एक प्रकार की मछली",
           "label_ru": "Вид рыбы",
-          "label_pt": "Uma espécie de peixe"
+          "label_pt": "Uma espécie de peixe",
+          "label_pt_pt": "Uma espécie de peixe"
         },
         {
           "id": "mammal",
@@ -214,12 +222,14 @@
           "label_da": "Et lodnet pattedyr",
           "label_hi": "एक रोएँदार स्तनपायी",
           "label_ru": "Пушистое млекопитающее",
-          "label_pt": "Um mamífero peludo"
+          "label_pt": "Um mamífero peludo",
+          "label_pt_pt": "Um mamífero peludo"
         }
       ],
       "question_hi": "पेंगुइन किस प्रकार का जानवर है?",
       "question_ru": "Что за животное пингвин?",
-      "question_pt": "Que tipo de animal é um pinguim?"
+      "question_pt": "Que tipo de animal é um pinguim?",
+      "question_pt_pt": "Que tipo de animal é um pinguim?"
     },
     {
       "id": "home",
@@ -255,7 +265,8 @@
           "label_da": "På den sydlige halvkugle",
           "label_hi": "दक्षिणी गोलार्ध में",
           "label_ru": "В южном полушарии",
-          "label_pt": "No hemisfério sul"
+          "label_pt": "No hemisfério sul",
+          "label_pt_pt": "No hemisfério sul"
         },
         {
           "id": "desert",
@@ -274,7 +285,8 @@
           "label_da": "I varme ørkener",
           "label_hi": "गर्म रेगिस्तानों में",
           "label_ru": "В жарких пустынях",
-          "label_pt": "Em desertos quentes"
+          "label_pt": "Em desertos quentes",
+          "label_pt_pt": "Em desertos quentes"
         },
         {
           "id": "north",
@@ -293,12 +305,14 @@
           "label_da": "På Nordpolen",
           "label_hi": "उत्तरी ध्रुव पर",
           "label_ru": "На Северном полюсе",
-          "label_pt": "No Pólo Norte"
+          "label_pt": "No Pólo Norte",
+          "label_pt_pt": "No Pólo Norte"
         }
       ],
       "question_hi": "पेंगुइन अधिकतर कहाँ रहते हैं?",
       "question_ru": "Где в основном живут пингвины?",
-      "question_pt": "Onde vivem sobretudo os pinguins?"
+      "question_pt": "Onde vivem sobretudo os pinguins?",
+      "question_pt_pt": "Onde vivem sobretudo os pinguins?"
     },
     {
       "id": "baby",
@@ -334,7 +348,8 @@
           "label_da": "En pingvinunge",
           "label_hi": "पेंगुइन का बच्चा",
           "label_ru": "Пингвинёнок",
-          "label_pt": "Um filhote de pinguim"
+          "label_pt": "Um filhote de pinguim",
+          "label_pt_pt": "Um filhote de pinguim"
         },
         {
           "id": "pup",
@@ -353,7 +368,8 @@
           "label_da": "En hvalp",
           "label_hi": "एक पिल्ला",
           "label_ru": "Щенок",
-          "label_pt": "Um cachorrinho"
+          "label_pt": "Um cachorrinho",
+          "label_pt_pt": "Um cachorrinho"
         },
         {
           "id": "foal",
@@ -372,14 +388,16 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "жеребенок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         }
       ],
       "question_hi": "शिशु पेंगुइन को क्या कहा जाता है?",
       "question_ru": "Как зовут детеныша пингвиненка?",
-      "question_pt": "Como se chama um pinguim bebé?"
+      "question_pt": "Como se chama um pinguim bebé?",
+      "question_pt_pt": "Como se chama um pinguim bebé?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

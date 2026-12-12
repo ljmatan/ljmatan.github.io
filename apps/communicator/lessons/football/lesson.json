@@ -19,6 +19,7 @@
   "title_hi": "फ़ुटबॉल",
   "title_ru": "Футбол",
   "title_pt": "Futebol",
+  "title_pt_pt": "Futebol",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम फुटबॉल के बारे में जानने जा रहे हैं। फुटबॉल एक टीम गेम है जो गोल गेंद से खेला जाता है। दो टीमें गेंद को दूसरी टीम के जाल में मारकर गोल करने की कोशिश करती हैं।",
       "script_ru": "Сегодня мы будем изучать футбол. Футбол – это командная игра, в которую играют круглым мячом. Две команды пытаются забить гол, забивая мяч в ворота другой команды.",
-      "script_pt": "Hoje vamos aprender sobre futebol. O futebol é um jogo de equipe jogado com uma bola redonda. Duas equipes tentam marcar golos chutando a bola para a baliza adversária."
+      "script_pt": "Hoje vamos aprender sobre futebol. O futebol é um jogo de equipe jogado com uma bola redonda. Duas equipes tentam marcar golos chutando a bola para a baliza adversária.",
+      "script_pt_pt": "Hoje vamos aprender sobre futebol. O futebol é um jogo de equipa jogado com uma bola redonda. Duas equipas tentam marcar golos chutando a bola para a baliza adversária."
     },
     {
       "id": "teams",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "प्रत्येक फुटबॉल टीम में मैदान पर ग्यारह खिलाड़ी होते हैं। एक खिलाड़ी गोलकीपर होता है, जो गेंद को अंदर जाने से रोकने की कोशिश करता है। अन्य खिलाड़ी पास देते हैं, ड्रिबल करते हैं और शूट करते हैं।",
       "script_ru": "Каждая футбольная команда имеет на поле одиннадцать игроков. Один игрок — вратарь, который пытается остановить попадание мяча. Остальные игроки пасуют, ведут мяч и бросают.",
-      "script_pt": "Cada equipe de futebol tem onze jogadores em campo. Um jogador é o guarda-redes, que tenta impedir a entrada da bola. Os outros jogadores passam, driblam e rematam."
+      "script_pt": "Cada equipe de futebol tem onze jogadores em campo. Um jogador é o guarda-redes, que tenta impedir a entrada da bola. Os outros jogadores passam, driblam e rematam.",
+      "script_pt_pt": "Cada equipa de futebol tem onze jogadores em campo. Um jogador é o guarda-redes, que tenta impedir a entrada da bola. Os outros jogadores passam, driblam e rematam."
     },
     {
       "id": "rules",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक रेफरी यह सुनिश्चित करता है कि हर कोई नियमों का पालन करे। गोलकीपर को छोड़कर, खिलाड़ी गेंद को अपने हाथों से नहीं छू सकते। एक गोल तब गिना जाता है जब पूरी गेंद गोल रेखा को पार कर जाती है।",
       "script_ru": "Судья следит за тем, чтобы все соблюдали правила. Игрокам нельзя касаться мяча руками, кроме вратаря. Гол засчитывается, когда весь мяч пересекает линию ворот.",
-      "script_pt": "Um árbitro garante que todos seguem as regras. Os jogadores não podem tocar na bola com as mãos, exceto o guarda-redes. Um golo conta quando toda a bola cruza a linha de baliza."
+      "script_pt": "Um árbitro garante que todos seguem as regras. Os jogadores não podem tocar na bola com as mãos, exceto o guarda-redes. Um golo conta quando toda a bola cruza a linha de baliza.",
+      "script_pt_pt": "Um árbitro garante que todos seguem as regras. Os jogadores não podem tocar na bola com as mãos, exceto o guarda-redes. Um golo conta quando toda a bola cruza a linha de baliza."
     },
     {
       "id": "skills",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "अच्छे फ़ुटबॉल खिलाड़ी पासिंग, ड्रिब्लिंग और शूटिंग का अभ्यास करते हैं। ऊपर देखने से आपको अपने साथियों को देखने में मदद मिलती है। टीम वर्क और निष्पक्ष खेल उतना ही मायने रखता है जितना गति और कौशल।",
       "script_ru": "Хорошие футболисты практикуют пас, дриблинг и броски. Взгляд вверх поможет вам увидеть своих товарищей по команде. Командная работа и честная игра имеют такое же значение, как скорость и мастерство.",
-      "script_pt": "Os bons jogadores de futebol praticam passes, dribles e lançamentos. Olhar para cima ajuda-o a ver os seus companheiros de equipe. O trabalho em equipe e o fair play são tão importantes como a velocidade e a habilidade."
+      "script_pt": "Os bons jogadores de futebol praticam passes, dribles e lançamentos. Olhar para cima ajuda-o a ver os seus companheiros de equipe. O trabalho em equipe e o fair play são tão importantes como a velocidade e a habilidade.",
+      "script_pt_pt": "Os bons jogadores de futebol praticam passes, dribles e lançamentos. Olhar para cima ajuda-o a ver os seus companheiros de equipa. O trabalho em equipa e o fair play são tão importantes como a velocidade e a habilidade."
     },
     {
       "id": "fun",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "फुटबॉल पूरी दुनिया में खेला जाता है. आप किसी क्लब में, स्कूल में या सिर्फ दोस्तों के साथ खेल सकते हैं। सबसे महत्वपूर्ण बात मौज-मस्ती करना और अन्य खिलाड़ियों के प्रति दयालु होना है।",
       "script_ru": "В футбол играют во всем мире. Вы можете играть в клубе, в школе или просто с друзьями. Самое главное — получать удовольствие и быть добрым к другим игрокам.",
-      "script_pt": "O futebol é praticado em todo o mundo. Pode jogar num clube, na escola ou apenas com amigos. O mais importante é divertir-se e ser gentil com os outros jogadores."
+      "script_pt": "O futebol é praticado em todo o mundo. Pode jogar num clube, na escola ou apenas com amigos. O mais importante é divertir-se e ser gentil com os outros jogadores.",
+      "script_pt_pt": "O futebol é praticado em todo o mundo. Pode jogar num clube, na escola ou apenas com amigos. O mais importante é divertir-se e ser gentil com os outros jogadores."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Sparke bolden i nettet",
           "label_hi": "गेंद को नेट में मारो",
           "label_ru": "Забить мяч в сетку",
-          "label_pt": "Chutar a bola na rede"
+          "label_pt": "Chutar a bola na rede",
+          "label_pt_pt": "Chutar a bola na rede"
         },
         {
           "id": "hands",
@@ -195,7 +202,8 @@
           "label_da": "Kast bolden over en væg",
           "label_hi": "गेंद को दीवार के पार फेंको",
           "label_ru": "Перебросить мяч через стену",
-          "label_pt": "Atira a bola por cima de uma parede"
+          "label_pt": "Atira a bola por cima de uma parede",
+          "label_pt_pt": "Atira a bola por cima de uma parede"
         },
         {
           "id": "run",
@@ -214,12 +222,14 @@
           "label_da": "Løb rundt på banen",
           "label_hi": "पिच के चारों ओर दौड़ें",
           "label_ru": "Бегать по полю",
-          "label_pt": "Corra pelo campo"
+          "label_pt": "Corra pelo campo",
+          "label_pt_pt": "Corra pelo campo"
         }
       ],
       "question_hi": "आप फुटबॉल में कैसे स्कोर करते हैं?",
       "question_ru": "Как забивать в футболе?",
-      "question_pt": "Como marca no futebol?"
+      "question_pt": "Como marca no futebol?",
+      "question_pt_pt": "Como marca no futebol?"
     },
     {
       "id": "player",
@@ -255,7 +265,8 @@
           "label_da": "Målmanden",
           "label_hi": "गोलकीपर",
           "label_ru": "Вратарь",
-          "label_pt": "O guarda-redes"
+          "label_pt": "O guarda-redes",
+          "label_pt_pt": "O guarda-redes"
         },
         {
           "id": "striker",
@@ -274,7 +285,8 @@
           "label_da": "Angriberen",
           "label_hi": "स्ट्राइकर",
           "label_ru": "Нападающий",
-          "label_pt": "O atacante"
+          "label_pt": "O atacante",
+          "label_pt_pt": "O atacante"
         },
         {
           "id": "referee",
@@ -293,12 +305,14 @@
           "label_da": "Dommeren",
           "label_hi": "रेफ़री",
           "label_ru": "Рефери",
-          "label_pt": "O árbitro"
+          "label_pt": "O árbitro",
+          "label_pt_pt": "O árbitro"
         }
       ],
       "question_hi": "पिच पर कौन अपने हाथों का उपयोग कर सकता है?",
       "question_ru": "Кто может использовать свои руки на поле?",
-      "question_pt": "Quem pode usar as mãos em campo?"
+      "question_pt": "Quem pode usar as mãos em campo?",
+      "question_pt_pt": "Quem pode usar as mãos em campo?"
     },
     {
       "id": "team",
@@ -334,7 +348,8 @@
           "label_da": "Elleve",
           "label_hi": "ग्यारह",
           "label_ru": "Одиннадцать",
-          "label_pt": "Onze"
+          "label_pt": "Onze",
+          "label_pt_pt": "Onze"
         },
         {
           "id": "two",
@@ -353,7 +368,8 @@
           "label_da": "To",
           "label_hi": "दो",
           "label_ru": "Два",
-          "label_pt": "Dois"
+          "label_pt": "Dois",
+          "label_pt_pt": "Dois"
         },
         {
           "id": "twenty",
@@ -372,14 +388,16 @@
           "label_da": "Tyve",
           "label_hi": "बीस",
           "label_ru": "Двадцать",
-          "label_pt": "Vinte"
+          "label_pt": "Vinte",
+          "label_pt_pt": "Vinte"
         }
       ],
       "question_hi": "एक फुटबॉल टीम में मैदान पर कितने खिलाड़ी होते हैं?",
       "question_ru": "Сколько игроков футбольной команды находится на поле?",
-      "question_pt": "Quantos jogadores há numa equipe de futebol em campo?"
+      "question_pt": "Quantos jogadores há numa equipe de futebol em campo?",
+      "question_pt_pt": "Quantos jogadores há numa equipa de futebol em campo?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

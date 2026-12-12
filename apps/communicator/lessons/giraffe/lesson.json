@@ -19,6 +19,7 @@
   "title_hi": "जिराफ",
   "title_ru": "Жирафы",
   "title_pt": "Girafas",
+  "title_pt_pt": "Girafas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम जिराफ के बारे में जानने जा रहे हैं। जिराफ़ ज़मीन पर सबसे ऊँचे जानवर हैं। अपनी लंबी गर्दन, पैटर्न वाले कोट और कोमल आंखों के साथ, वे दुनिया में सबसे ज्यादा पहचाने जाने वाले जानवरों में से एक हैं।",
       "script_ru": "Сегодня мы познакомимся с жирафами. Жирафы — самые высокие животные на суше. Благодаря своей длинной шее, узорчатой ​​шерсти и нежным глазам они являются одними из самых узнаваемых животных в мире.",
-      "script_pt": "Hoje vamos aprender sobre as girafas. As girafas são os animais mais altos da terra. Com pescoços compridos, pelagem estampada e olhos gentis, são um dos animais mais reconhecidos do mundo."
+      "script_pt": "Hoje vamos aprender sobre as girafas. As girafas são os animais mais altos da terra. Com pescoços compridos, pelagem estampada e olhos gentis, são um dos animais mais reconhecidos do mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre as girafas. As girafas são os animais mais altos da terra. Com pescoços compridos, pelagem estampada e olhos gentis, são um dos animais mais reconhecidos do mundo."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "जिराफ अफ्रीका में, खुले सवाना और हल्के जंगलों में रहते हैं। वे ढीले समूहों में यात्रा करते हैं और दिन का अधिकांश समय ऊँचे पेड़ों, विशेषकर बबूल की पत्तियाँ खाकर बिताते हैं। उनकी ऊंचाई उन्हें उस भोजन तक पहुंचने में मदद करती है जो अन्य जानवर नहीं कर सकते।",
       "script_ru": "Жирафы живут в Африке, в открытых саваннах и светлых лесах. Они путешествуют разрозненными группами и проводят большую часть дня, поедая листья с высоких деревьев, особенно акации. Их рост позволяет им добираться до еды, чего не могут другие животные.",
-      "script_pt": "As girafas vivem em África, em savanas abertas e em florestas límpidas. Viajam em grupos soltos e passam grande parte do dia a comer folhas de árvores altas, especialmente acácias. A sua altura permite-lhes atingir alimentos que outros animais não conseguem."
+      "script_pt": "As girafas vivem em África, em savanas abertas e em florestas límpidas. Viajam em grupos soltos e passam grande parte do dia a comer folhas de árvores altas, especialmente acácias. A sua altura permite-lhes atingir alimentos que outros animais não conseguem.",
+      "script_pt_pt": "As girafas vivem em África, em savanas abertas e em florestas límpidas. Viajam em grupos soltos e passam grande parte do dia a comer folhas de árvores altas, especialmente acácias. A sua altura permite-lhes atingir alimentos que outros animais não conseguem."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "जिराफ़ की गर्दन दो मीटर लंबी हो सकती है, फिर भी उसकी गर्दन की हड्डियों की संख्या आपकी जितनी ही होती है। इसकी लंबी जीभ कांटेदार शाखाओं से पत्तियां खींच सकती है, और इसके सिर पर छोटे सींगों को ओस्सिकोन कहा जाता है। प्रत्येक जिराफ़ के धब्बे का पैटर्न फिंगरप्रिंट की तरह अलग होता है।",
       "script_ru": "Шея жирафа может достигать двух метров в длину, но у нее такое же количество шейных костей, как и у вас. Его длинный язык может срывать листья с колючих ветвей, а маленькие рожки на голове называются оссиконами. Рисунок пятен у каждого жирафа различен, как отпечатки пальцев.",
-      "script_pt": "O pescoço de uma girafa pode ter dois metros de comprimento, mas tem o mesmo número de ossos do pescoço que tu. A sua longa língua pode arrancar folhas de ramos espinhosos, e os pequenos chifres na sua cabeça são chamados de ossicones. O padrão de manchas de cada girafa é diferente, como uma impressão digital."
+      "script_pt": "O pescoço de uma girafa pode ter dois metros de comprimento, mas tem o mesmo número de ossos do pescoço que tu. A sua longa língua pode arrancar folhas de ramos espinhosos, e os pequenos chifres na sua cabeça são chamados de ossicones. O padrão de manchas de cada girafa é diferente, como uma impressão digital.",
+      "script_pt_pt": "O pescoço de uma girafa pode ter dois metros de comprimento, mas tem o mesmo número de ossos do pescoço que tu. A sua longa língua pode arrancar folhas de ramos espinhosos, e os pequenos chifres na sua cabeça são chamados de ossicones. O padrão de manchas de cada girafa é diferente, como uma impressão digital."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "जिराफ़ के बच्चों को जिराफ़ का शावक कहा जाता है। एक नवजात बछड़ा पहले से ही लगभग दो मीटर लंबा होता है और एक घंटे के भीतर खड़ा हो सकता है। इसकी माँ इसे अपने पास रखती है और इसकी रक्षा करती है, जबकि झुंड की अन्य मादाएँ अक्सर बच्चों की देखभाल करने में मदद करती हैं।",
       "script_ru": "Детёнышей жирафа называют жирафятами. Новорожденный теленок уже имеет рост почти два метра и может стоять на ногах уже через час. Мать держит его рядом и защищает, а другие самки стада часто помогают присматривать за детенышами.",
-      "script_pt": "As crias de girafa chamam-se girafinhas. Um vitelo recém-nascido já tem quase dois metros de altura e consegue manter-se de pé no espaço de uma hora. A sua mãe mantém-no por perto e protege-o, enquanto outras fêmeas do rebanho ajudam frequentemente a cuidar das crias."
+      "script_pt": "As crias de girafa chamam-se girafinhas. Um vitelo recém-nascido já tem quase dois metros de altura e consegue manter-se de pé no espaço de uma hora. A sua mãe mantém-no por perto e protege-o, enquanto outras fêmeas do rebanho ajudam frequentemente a cuidar das crias.",
+      "script_pt_pt": "As crias de girafa chamam-se girafinhas. Um vitelo recém-nascido já tem quase dois metros de altura e consegue manter-se de pé no espaço de uma hora. A sua mãe mantém-no por perto e protege-o, enquanto outras fêmeas do rebanho ajudam frequentemente a cuidar das crias."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज जिराफ़ों को अपने घर खोने का सामना करना पड़ रहा है क्योंकि घास के मैदान खेतों में बदल गए हैं। लोग उन स्थानों की सुरक्षा के लिए काम कर रहे हैं जहां वे रहते हैं। जिराफों के झुंड को सवाना में धीरे-धीरे चलते हुए देखना प्रकृति के सबसे खूबसूरत दृश्यों में से एक है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня жирафам грозит потеря своих домов, поскольку луга превращаются в фермы. Люди работают, чтобы защитить места, где они живут. Видеть, как стадо жирафов медленно движется по саванне, — одно из самых красивых зрелищ в природе. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, as girafas enfrentam a perda das suas casas à medida que as pastagens são transformadas em quintas. As pessoas estão a trabalhar para proteger os locais onde vivem. Ver uma manada de girafas a mover-se lentamente pela savana é uma das mais belas paisagens da natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, as girafas enfrentam a perda das suas casas à medida que as pastagens são transformadas em quintas. As pessoas estão a trabalhar para proteger os locais onde vivem. Ver uma manada de girafas a mover-se lentamente pela savana é uma das mais belas paisagens da natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, as girafas enfrentam a perda das suas casas à medida que as pastagens são transformadas em quintas. As pessoas estão a trabalhar para proteger os locais onde vivem. Ver uma manada de girafas a mover-se lentamente pela savana é uma das mais belas paisagens da natureza. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Det er det højeste landdyr",
           "label_hi": "यह ज़मीन पर रहने वाला सबसे ऊँचा जानवर है",
           "label_ru": "Это самое высокое наземное животное",
-          "label_pt": "É o animal terrestre mais alto"
+          "label_pt": "É o animal terrestre mais alto",
+          "label_pt_pt": "É o animal terrestre mais alto"
         },
         {
           "id": "fastest",
@@ -195,7 +202,8 @@
           "label_da": "Det er det hurtigste landdyr",
           "label_hi": "यह ज़मीन पर सबसे तेज़ चलने वाला जानवर है",
           "label_ru": "Это самое быстрое наземное животное",
-          "label_pt": "É o animal terrestre mais rápido"
+          "label_pt": "É o animal terrestre mais rápido",
+          "label_pt_pt": "É o animal terrestre mais rápido"
         },
         {
           "id": "smallest",
@@ -214,12 +222,14 @@
           "label_da": "Det er det mindste landdyr",
           "label_hi": "यह ज़मीन पर रहने वाला सबसे छोटा जानवर है",
           "label_ru": "Это самое маленькое наземное животное",
-          "label_pt": "É o mais pequeno animal terrestre"
+          "label_pt": "É o mais pequeno animal terrestre",
+          "label_pt_pt": "É o mais pequeno animal terrestre"
         }
       ],
       "question_hi": "ज़मीनी जानवरों में जिराफ़ को क्या खास बनाता है?",
       "question_ru": "Что делает жирафа особенным среди наземных животных?",
-      "question_pt": "O que torna a girafa especial entre os animais terrestres?"
+      "question_pt": "O que torna a girafa especial entre os animais terrestres?",
+      "question_pt_pt": "O que torna a girafa especial entre os animais terrestres?"
     },
     {
       "id": "home",
@@ -255,7 +265,8 @@
           "label_da": "Afrika",
           "label_hi": "अफ़्रीका",
           "label_ru": "Африка",
-          "label_pt": "África"
+          "label_pt": "África",
+          "label_pt_pt": "África"
         },
         {
           "id": "asia",
@@ -274,7 +285,8 @@
           "label_da": "Asien",
           "label_hi": "एशिया",
           "label_ru": "Азия",
-          "label_pt": "Ásia"
+          "label_pt": "Ásia",
+          "label_pt_pt": "Ásia"
         },
         {
           "id": "australia",
@@ -293,12 +305,14 @@
           "label_da": "Australien",
           "label_hi": "ऑस्ट्रेलिया",
           "label_ru": "Австралия",
-          "label_pt": "Austrália"
+          "label_pt": "Austrália",
+          "label_pt_pt": "Austrália"
         }
       ],
       "question_hi": "जिराफ किस महाद्वीप के जंगल में रहते हैं?",
       "question_ru": "На каком континенте живут жирафы в дикой природе?",
-      "question_pt": "Em que continente vivem as girafas em estado selvagem?"
+      "question_pt": "Em que continente vivem as girafas em estado selvagem?",
+      "question_pt_pt": "Em que continente vivem as girafas em estado selvagem?"
     },
     {
       "id": "baby",
@@ -334,7 +348,8 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "Телёнок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         },
         {
           "id": "cub",
@@ -353,7 +368,8 @@
           "label_da": "En unge",
           "label_hi": "एक शावक",
           "label_ru": "детеныш",
-          "label_pt": "Um filhote"
+          "label_pt": "Um filhote",
+          "label_pt_pt": "Um filhote"
         },
         {
           "id": "chick",
@@ -372,14 +388,16 @@
           "label_da": "En kylling",
           "label_hi": "एक चूजा",
           "label_ru": "Цыплёнок",
-          "label_pt": "Um pintinho"
+          "label_pt": "Um pintinho",
+          "label_pt_pt": "Um pintinho"
         }
       ],
       "question_hi": "जिराफ़ के बच्चे को क्या कहा जाता है?",
       "question_ru": "Как зовут детеныша жирафа?",
-      "question_pt": "Como se chama uma girafa bebé?"
+      "question_pt": "Como se chama uma girafa bebé?",
+      "question_pt_pt": "Como se chama uma girafa bebé?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

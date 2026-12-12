@@ -19,6 +19,7 @@
   "title_hi": "उल्लू",
   "title_ru": "Совы",
   "title_pt": "Corujas",
+  "title_pt_pt": "Corujas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम उल्लुओं के बारे में जानने जा रहे हैं। उल्लू शिकारी पक्षी हैं जो रात में शिकार करते हैं। अपनी बड़ी आँखों, शांत पंखों और गंभीर चेहरों से, उन्होंने हज़ारों वर्षों से लोगों को मोहित किया है।",
       "script_ru": "Сегодня мы будем изучать сов. Совы – хищные птицы, охотящиеся по ночам. Своими большими глазами, гладкими перьями и серьезными лицами они очаровывали людей на протяжении тысячелетий.",
-      "script_pt": "Hoje vamos aprender sobre as corujas. As corujas são aves de rapina que caçam à noite. Com os seus olhos grandes, penas tranquilas e rostos sérios, fascinam as pessoas há milhares de anos."
+      "script_pt": "Hoje vamos aprender sobre as corujas. As corujas são aves de rapina que caçam à noite. Com os seus olhos grandes, penas tranquilas e rostos sérios, fascinam as pessoas há milhares de anos.",
+      "script_pt_pt": "Hoje vamos aprender sobre as corujas. As corujas são aves de rapina que caçam à noite. Com os seus olhos grandes, penas tranquilas e rostos sérios, fascinam as pessoas há milhares de anos."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "उल्लू अंटार्कटिका को छोड़कर हर महाद्वीप पर रहते हैं। कुछ गहरे जंगलों में अपना घर बनाते हैं, कुछ रेगिस्तान में, और कुछ खेतों के पास खलिहानों और पुरानी इमारतों में। जब तक आराम करने के लिए शांत स्थान और खाने के लिए पर्याप्त छोटे जानवर हैं, उल्लू वहां बस सकता है।",
       "script_ru": "Совы живут на всех континентах, кроме Антарктиды. Некоторые строят свои дома в густых лесах, некоторые – в пустынях, а некоторые – в сараях и старых зданиях возле ферм. Пока есть тихие места для отдыха и достаточно мелких животных, чтобы поесть, сова может поселиться.",
-      "script_pt": "As corujas vivem em todos os continentes, exceto na Antártida. Alguns vivem em florestas densas, outros em desertos e outros em celeiros e edifícios antigos perto de quintas. Desde que haja lugares tranquilos para descansar e pequenos animais suficientes para comer, uma coruja pode instalar-se."
+      "script_pt": "As corujas vivem em todos os continentes, exceto na Antártida. Alguns vivem em florestas densas, outros em desertos e outros em celeiros e edifícios antigos perto de quintas. Desde que haja lugares tranquilos para descansar e pequenos animais suficientes para comer, uma coruja pode instalar-se.",
+      "script_pt_pt": "As corujas vivem em todos os continentes, exceto na Antártida. Alguns vivem em florestas densas, outros em desertos e outros em celeiros e edifícios antigos perto de quintas. Desde que haja lugares tranquilos para descansar e pequenos animais suficientes para comer, uma coruja pode instalar-se."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "उल्लू की आंखें उसके सिर में टिकी होती हैं, इसलिए वह चारों ओर देखने के लिए अपना पूरा सिर घुमा लेता है। इसका चेहरा एक डिश के आकार का है जो ध्वनि एकत्र करता है, और शोर को इंगित करने में मदद करने के लिए इसके कान असमान रूप से रखे गए हैं। इसके पंखों पर मुलायम झालरें इसे लगभग चुपचाप उड़ने देती हैं।",
       "script_ru": "Глаза совы сосредоточены на голове, поэтому она поворачивает всю голову, чтобы осмотреться. Его лицо имеет форму тарелки, которая собирает звук, а уши расположены неравномерно, чтобы помочь ему точно определить шум. Мягкая бахрома на его перьях позволяет ему летать почти бесшумно.",
-      "script_pt": "Os olhos de uma coruja estão fixos na sua cabeça, por isso vira toda a cabeça para olhar em redor. O seu rosto tem a forma de um prato que capta o som e os seus ouvidos estão posicionados de forma irregular para o ajudar a identificar o ruído. Franjas macias nas suas penas permitem-lhe voar quase silenciosamente."
+      "script_pt": "Os olhos de uma coruja estão fixos na sua cabeça, por isso vira toda a cabeça para olhar em redor. O seu rosto tem a forma de um prato que capta o som e os seus ouvidos estão posicionados de forma irregular para o ajudar a identificar o ruído. Franjas macias nas suas penas permitem-lhe voar quase silenciosamente.",
+      "script_pt_pt": "Os olhos de uma coruja estão fixos na sua cabeça, por isso vira toda a cabeça para olhar em redor. O seu rosto tem a forma de um prato que capta o som e os seus ouvidos estão posicionados de forma irregular para o ajudar a identificar o ruído. Franjas macias nas suas penas permitem-lhe voar quase silenciosamente."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "उल्लू के बच्चों को उल्लू का शावक कहा जाता है। वे घोंसले या खोखले पेड़ में अंडों से निकलते हैं और मुलायम आवरण से ढके होते हैं। उनके माता-पिता रात भर उनके लिए भोजन लाते हैं, और जल्द ही युवा उल्लू अपने पंख फैलाने का अभ्यास करना शुरू कर देते हैं।",
       "script_ru": "Детёнышей совы называют совятами. Они вылупляются из яиц в гнезде или дупле дерева и покрыты мягким пухом. Родители всю ночь приносят им еду, и вскоре молодые совы начинают практиковаться в расправлении крыльев.",
-      "script_pt": "As crias de coruja chamam-se corujinhas. Eclodem de ovos num ninho ou numa árvore oca e são cobertos por uma penugem macia. Os seus pais trazem-lhes comida durante a noite, e logo as jovens corujas começam a praticar o alongamento das asas."
+      "script_pt": "As crias de coruja chamam-se corujinhas. Eclodem de ovos num ninho ou numa árvore oca e são cobertos por uma penugem macia. Os seus pais trazem-lhes comida durante a noite, e logo as jovens corujas começam a praticar o alongamento das asas.",
+      "script_pt_pt": "As crias de coruja chamam-se corujinhas. Eclodem de ovos num ninho ou numa árvore oca e são cobertos por uma penugem macia. Os seus pais trazem-lhes comida durante a noite, e logo as jovens corujas começam a praticar o alongamento das asas."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज उल्लू चूहों और अन्य छोटे कृन्तकों को पकड़कर किसानों की मदद करते हैं। वे कई कहानियों और संस्कृतियों में ज्ञान के प्रतीक भी हैं। सभी जंगली जानवरों की तरह, वे सबसे अच्छा तब करते हैं जब हम उन्हें रहने और शिकार करने के लिए शांत जगह छोड़ देते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня совы помогают фермерам ловить мышей и других мелких грызунов. Они также являются символами мудрости во многих историях и культурах. Как и все дикие животные, они чувствуют себя лучше, когда мы оставляем им тихие места для жизни и охоты. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje as corujas ajudam os agricultores capturando ratos e outros pequenos roedores. São também símbolos de sabedoria em muitas histórias e culturas. Como todos os animais selvagens, dão-se melhor quando os deixamos em locais tranquilos para viver e caçar. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje as corujas ajudam os agricultores capturando ratos e outros pequenos roedores. São também símbolos de sabedoria em muitas histórias e culturas. Como todos os animais selvagens, dão-se melhor quando os deixamos em locais tranquilos para viver e caçar. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje as corujas ajudam os agricultores capturando ratos e outros pequenos roedores. São também símbolos de sabedoria em muitas histórias e culturas. Como todos os animais selvagens, dão-se melhor quando os deixamos em locais tranquilos para viver e caçar. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Om natten",
           "label_hi": "रात में",
           "label_ru": "Ночью",
-          "label_pt": "À noite"
+          "label_pt": "À noite",
+          "label_pt_pt": "À noite"
         },
         {
           "id": "noon",
@@ -195,7 +202,8 @@
           "label_da": "Ved middagstid",
           "label_hi": "दोपहर के समय",
           "label_ru": "В полдень",
-          "label_pt": "Ao meio-dia"
+          "label_pt": "Ao meio-dia",
+          "label_pt_pt": "Ao meio-dia"
         },
         {
           "id": "winter",
@@ -214,12 +222,14 @@
           "label_da": "Kun om vinteren",
           "label_hi": "केवल सर्दियों में",
           "label_ru": "Только зимой",
-          "label_pt": "Só no inverno"
+          "label_pt": "Só no inverno",
+          "label_pt_pt": "Só no inverno"
         }
       ],
       "question_hi": "उल्लू आमतौर पर कब शिकार करते हैं?",
       "question_ru": "Когда совы обычно охотятся?",
-      "question_pt": "Quando é que as corujas costumam caçar?"
+      "question_pt": "Quando é que as corujas costumam caçar?",
+      "question_pt_pt": "Quando é que as corujas costumam caçar?"
     },
     {
       "id": "baby",
@@ -255,7 +265,8 @@
           "label_da": "En ugleunge",
           "label_hi": "उल्लू का बच्चा",
           "label_ru": "Совёнок",
-          "label_pt": "Uma cria de coruja"
+          "label_pt": "Uma cria de coruja",
+          "label_pt_pt": "Uma cria de coruja"
         },
         {
           "id": "chick",
@@ -274,7 +285,8 @@
           "label_da": "En kylling",
           "label_hi": "एक चूजा",
           "label_ru": "Цыпленок",
-          "label_pt": "Um pintinho"
+          "label_pt": "Um pintinho",
+          "label_pt_pt": "Um pintinho"
         },
         {
           "id": "pup",
@@ -293,12 +305,14 @@
           "label_da": "En hvalp",
           "label_hi": "एक पिल्ला",
           "label_ru": "Щенок",
-          "label_pt": "Um cachorrinho"
+          "label_pt": "Um cachorrinho",
+          "label_pt_pt": "Um cachorrinho"
         }
       ],
       "question_hi": "उल्लू के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут совёнка?",
-      "question_pt": "Como se chama uma coruja bebé?"
+      "question_pt": "Como se chama uma coruja bebé?",
+      "question_pt_pt": "Como se chama uma coruja bebé?"
     },
     {
       "id": "flight",
@@ -334,7 +348,8 @@
           "label_da": "Dens fjer har bløde frynser",
           "label_hi": "इसके पंखों की झालरें मुलायम होती हैं",
           "label_ru": "Его перья имеют мягкую бахрому.",
-          "label_pt": "As suas penas têm franjas macias"
+          "label_pt": "As suas penas têm franjas macias",
+          "label_pt_pt": "As suas penas têm franjas macias"
         },
         {
           "id": "small_wings",
@@ -353,7 +368,8 @@
           "label_da": "Dens vinger er meget små",
           "label_hi": "इसके पंख बहुत छोटे होते हैं",
           "label_ru": "Его крылья очень маленькие",
-          "label_pt": "As suas asas são muito pequenas"
+          "label_pt": "As suas asas são muito pequenas",
+          "label_pt_pt": "As suas asas são muito pequenas"
         },
         {
           "id": "tail",
@@ -372,14 +388,16 @@
           "label_da": "Den bruger halen som ror",
           "label_hi": "यह अपनी पूँछ का उपयोग पतवार के रूप में करता है",
           "label_ru": "Он использует свой хвост как руль",
-          "label_pt": "Ele usa a sua cauda como leme"
+          "label_pt": "Ele usa a sua cauda como leme",
+          "label_pt_pt": "Ele usa a sua cauda como leme"
         }
       ],
       "question_hi": "उल्लू की उड़ान लगभग मौन क्यों होती है?",
       "question_ru": "Почему полет совы почти бесшумен?",
-      "question_pt": "Porque é que o voo de uma coruja é quase silencioso?"
+      "question_pt": "Porque é que o voo de uma coruja é quase silencioso?",
+      "question_pt_pt": "Porque é que o voo de uma coruja é quase silencioso?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

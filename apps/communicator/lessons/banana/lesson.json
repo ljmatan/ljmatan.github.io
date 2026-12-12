@@ -19,6 +19,7 @@
   "title_hi": "केले",
   "title_ru": "Бананы",
   "title_pt": "Bananas",
+  "title_pt_pt": "Bananas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम केले के बारे में जानने जा रहे हैं। केले मोटे छिलके वाले मीठे पीले फल हैं जिन्हें आप अपनी उंगलियों से खींच सकते हैं। वे दुनिया भर के लोगों द्वारा पसंद किए जाते हैं और ग्रह पर सबसे लोकप्रिय फलों में से एक हैं।",
       "script_ru": "Сегодня мы познакомимся с бананами. Бананы — это сладкие желтые фрукты с толстой кожурой, которую можно снять пальцами. Они любимы людьми во всем мире и являются одними из самых популярных фруктов на планете.",
-      "script_pt": "Hoje vamos aprender sobre as bananas. As bananas são frutos doces, amarelos, com casca grossa que se pode retirar com os dedos. São adorados por pessoas de todo o mundo e são uma das frutas mais populares do planeta."
+      "script_pt": "Hoje vamos aprender sobre as bananas. As bananas são frutos doces, amarelos, com casca grossa que se pode retirar com os dedos. São adorados por pessoas de todo o mundo e são uma das frutas mais populares do planeta.",
+      "script_pt_pt": "Hoje vamos aprender sobre as bananas. As bananas são frutos doces, amarelos, com casca grossa que se pode retirar com os dedos. São adorados por pessoas de todo o mundo e são uma das frutas mais populares do planeta."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "केले पहली बार हजारों साल पहले दक्षिण पूर्व एशिया के गर्म जंगलों में उगे थे। वहां के लोगों ने उन्हें जंगली पौधों से चुना और धीरे-धीरे बगीचों और खेतों में उगाना शुरू कर दिया। कई शताब्दियों में, केले अफ्रीका और अमेरिका जैसे दुनिया के अन्य गर्म हिस्सों तक पहुंचे।",
       "script_ru": "Бананы впервые выросли в теплых лесах Юго-Восточной Азии тысячи лет назад. Люди там собирали их из дикорастущих растений и постепенно начали выращивать в садах и полях. На протяжении многих веков бананы путешествовали в другие теплые части мира, такие как Африка и Америка.",
-      "script_pt": "As bananas cresceram pela primeira vez nas florestas quentes do Sudeste Asiático, há milhares de anos. As pessoas colhiam-nas de plantas selvagens e lentamente começaram a cultivá-las em jardins e campos. Ao longo de muitos séculos, as bananas viajaram para outras partes quentes do mundo, como África e Américas."
+      "script_pt": "As bananas cresceram pela primeira vez nas florestas quentes do Sudeste Asiático, há milhares de anos. As pessoas colhiam-nas de plantas selvagens e lentamente começaram a cultivá-las em jardins e campos. Ao longo de muitos séculos, as bananas viajaram para outras partes quentes do mundo, como África e Américas.",
+      "script_pt_pt": "As bananas cresceram pela primeira vez nas florestas quentes do Sudeste Asiático, há milhares de anos. As pessoas colhiam-nas de plantas selvagens e lentamente começaram a cultivá-las em jardins e campos. Ao longo de muitos séculos, as bananas viajaram para outras partes quentes do mundo, como África e Américas."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "केले ऊंचे पौधों पर उगते हैं, पेड़ों पर नहीं, भले ही पौधे पेड़ों की तरह दिख सकते हैं। फल बड़े गुच्छों में एक साथ लटकते हैं जो तने से ऊपर की ओर इशारा करते हैं। वे हरे रंग से शुरू होते हैं और धीरे-धीरे तेज धूप में पककर चमकीले पीले रंग में बदल जाते हैं।",
       "script_ru": "Бананы растут на высоких растениях, а не на деревьях, хотя растения могут выглядеть как деревья. Плоды свисают большими гроздьями, направленными вверх от стебля. Вначале они зеленые, а под теплым солнцем постепенно созревают до ярко-желтого цвета.",
-      "script_pt": "As bananas crescem em plantas altas, e não em árvores, embora as plantas possam parecer árvores. Os frutos estão juntos em grandes cachos que apontam para cima a partir do caule. Começam verdes e amadurecem lentamente até um amarelo brilhante sob o sol quente."
+      "script_pt": "As bananas crescem em plantas altas, e não em árvores, embora as plantas possam parecer árvores. Os frutos estão juntos em grandes cachos que apontam para cima a partir do caule. Começam verdes e amadurecem lentamente até um amarelo brilhante sob o sol quente.",
+      "script_pt_pt": "As bananas crescem em plantas altas, e não em árvores, embora as plantas possam parecer árvores. Os frutos estão juntos em grandes cachos que apontam para cima a partir do caule. Começam verdes e amadurecem lentamente até um amarelo brilhante sob o sol quente."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "दुनिया भर में कई तरह के केले पाए जाते हैं। कुछ छोटे और बहुत मीठे होते हैं, कुछ लंबे और पीले होते हैं जैसे कि हम आम तौर पर दुकानों में देखते हैं, और यहां तक ​​कि अंदर से गुलाबी रंग के लाल केले भी होते हैं। प्लांटैन नामक स्टार्चयुक्त केले भी होते हैं, जिन्हें खाने से पहले पकाया जाता है।",
       "script_ru": "В мире существует много разных видов бананов. Некоторые из них маленькие и очень сладкие, другие — длинные и желтые, как те, которые мы обычно видим в магазинах, а есть даже красные бананы с розоватым оттенком внутри. Есть также крахмалистые бананы, называемые плантайнами, которые готовят перед употреблением.",
-      "script_pt": "Existem muitos tipos diferentes de bananas em todo o mundo. Umas são pequenas e muito doces, outras são compridas e amarelas como as que costumamos ver nas lojas, e até há bananas vermelhas com o interior cor-de-rosa. Existem também bananas ricas em amido, chamadas bananas-da-terra, que são cozidas antes de serem consumidas."
+      "script_pt": "Existem muitos tipos diferentes de bananas em todo o mundo. Umas são pequenas e muito doces, outras são compridas e amarelas como as que costumamos ver nas lojas, e até há bananas vermelhas com o interior cor-de-rosa. Existem também bananas ricas em amido, chamadas bananas-da-terra, que são cozidas antes de serem consumidas.",
+      "script_pt_pt": "Existem muitos tipos diferentes de bananas em todo o mundo. Umas são pequenas e muito doces, outras são compridas e amarelas como as que costumamos ver nas lojas, e até há bananas vermelhas com o interior cor-de-rosa. Existem também bananas ricas em amido, chamadas bananas-da-terra, que são cozidas antes de serem consumidas."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "केले को लोग कई स्वादिष्ट तरीकों से खाते हैं. वे उन्हें छीलते हैं और तुरंत नाश्ते के रूप में ताजा खाते हैं, या सुबह उन्हें अनाज और दही में काटकर खाते हैं। वे केले को ब्रेड, पैनकेक और केक में भी पकाते हैं, या उन्हें चिकनी, मलाईदार स्मूदी में मिलाते हैं।",
       "script_ru": "Люди едят бананы разными вкусными способами. Они очищают их и едят свежими в качестве быстрого перекуса или нарезают утром на хлопья и йогурт. Они также пекут бананы в хлеб, блины и торты или смешивают их для получения гладких сливочных коктейлей.",
-      "script_pt": "As pessoas comem bananas de muitas formas deliciosas. Descascam-nos e comem-nos frescos como um lanche rápido, ou cortam-nos em cereais e iogurte pela manhã. Também assam bananas em pães, panquecas e bolos, ou misturam-nas em batidos suaves e cremosos."
+      "script_pt": "As pessoas comem bananas de muitas formas deliciosas. Descascam-nos e comem-nos frescos como um lanche rápido, ou cortam-nos em cereais e iogurte pela manhã. Também assam bananas em pães, panquecas e bolos, ou misturam-nas em batidos suaves e cremosos.",
+      "script_pt_pt": "As pessoas comem bananas de muitas formas deliciosas. Descascam-nos e comem-nos frescos como um lanche rápido, ou cortam-nos em cereais e iogurte pela manhã. Também assam bananas em pães, panquecas e bolos, ou misturam-nas em batidos suaves e cremosos."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Sydøstasien",
           "label_hi": "दक्षिणपूर्व एशिया",
           "label_ru": "Юго-Восточная Азия",
-          "label_pt": "Sudeste Asiático"
+          "label_pt": "Sudeste Asiático",
+          "label_pt_pt": "Sudeste Asiático"
         },
         {
           "id": "europe",
@@ -195,7 +202,8 @@
           "label_da": "Europa",
           "label_hi": "यूरोप",
           "label_ru": "Европа",
-          "label_pt": "Europa"
+          "label_pt": "Europa",
+          "label_pt_pt": "Europa"
         },
         {
           "id": "antarctica",
@@ -214,12 +222,14 @@
           "label_da": "Antarktis",
           "label_hi": "अंटार्कटिका",
           "label_ru": "Антарктида",
-          "label_pt": "Antártica"
+          "label_pt": "Antártica",
+          "label_pt_pt": "Antártica"
         }
       ],
       "question_hi": "केले सबसे पहले कहाँ उगे थे?",
       "question_ru": "Где впервые выросли бананы?",
-      "question_pt": "Onde cresceram primeiro as bananas?"
+      "question_pt": "Onde cresceram primeiro as bananas?",
+      "question_pt_pt": "Onde cresceram primeiro as bananas?"
     },
     {
       "id": "plant",
@@ -255,7 +265,8 @@
           "label_da": "høje planter — ikke træer",
           "label_hi": "ऊँचे पौधे - पेड़ नहीं",
           "label_ru": "Высокие растения — не деревья",
-          "label_pt": "Plantas altas – não árvores"
+          "label_pt": "Plantas altas – não árvores",
+          "label_pt_pt": "Plantas altas – não árvores"
         },
         {
           "id": "low_bushes",
@@ -274,7 +285,8 @@
           "label_da": "små, lave buske",
           "label_hi": "छोटी नीची झाड़ियाँ",
           "label_ru": "Небольшие невысокие кусты",
-          "label_pt": "Pequenos arbustos baixos"
+          "label_pt": "Pequenos arbustos baixos",
+          "label_pt_pt": "Pequenos arbustos baixos"
         },
         {
           "id": "underground",
@@ -293,12 +305,14 @@
           "label_da": "under jorden ligesom kartofler",
           "label_hi": "आलू की तरह भूमिगत",
           "label_ru": "Под землей, как картошка",
-          "label_pt": "Subterrâneo como as batatas"
+          "label_pt": "Subterrâneo como as batatas",
+          "label_pt_pt": "Subterrâneo como as batatas"
         }
       ],
       "question_hi": "केले उगते हैं...",
       "question_ru": "Бананы растут на…",
-      "question_pt": "As bananas crescem em…"
+      "question_pt": "As bananas crescem em…",
+      "question_pt_pt": "As bananas crescem em…"
     },
     {
       "id": "color",
@@ -334,7 +348,8 @@
           "label_da": "Grøn",
           "label_hi": "हरा",
           "label_ru": "Зеленый",
-          "label_pt": "Verde"
+          "label_pt": "Verde",
+          "label_pt_pt": "Verde"
         },
         {
           "id": "red",
@@ -353,7 +368,8 @@
           "label_da": "Rød",
           "label_hi": "लाल",
           "label_ru": "Красный",
-          "label_pt": "Vermelho"
+          "label_pt": "Vermelho",
+          "label_pt_pt": "Vermelho"
         },
         {
           "id": "blue",
@@ -372,12 +388,14 @@
           "label_da": "Blå",
           "label_hi": "नीला",
           "label_ru": "Синий",
-          "label_pt": "Azul"
+          "label_pt": "Azul",
+          "label_pt_pt": "Azul"
         }
       ],
       "question_hi": "पीला केला किस रंग का होता है जब वह अभी भी पौधे पर है और अभी तक पका नहीं है?",
       "question_ru": "Какого цвета желтый банан, когда он еще на растении и еще не созрел?",
-      "question_pt": "Qual é a cor de uma banana amarela quando ainda está na planta e ainda não está madura?"
+      "question_pt": "Qual é a cor de uma banana amarela quando ainda está na planta e ainda não está madura?",
+      "question_pt_pt": "Qual é a cor de uma banana amarela quando ainda está na planta e ainda não está madura?"
     }
   ],
   "content_version": 20261210,

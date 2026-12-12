@@ -19,6 +19,7 @@
   "title_hi": "घड़ियों",
   "title_ru": "Часы",
   "title_pt": "Relógios",
+  "title_pt_pt": "Relógios",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम घड़ियों के बारे में जानने जा रहे हैं। घड़ी एक ऐसा उपकरण है जो समय बताता है। घड़ियाँ हमें जागने, स्कूल जाने और यह जानने में मदद करती हैं कि दोस्तों से कब मिलना है।",
       "script_ru": "Сегодня мы познакомимся с часами. Часы – это инструмент, показывающий время. Часы помогают нам просыпаться, идти в школу и знать, когда встретиться с друзьями.",
-      "script_pt": "Hoje vamos aprender sobre relógios. Um relógio é uma ferramenta que indica as horas. Os relógios ajudam-nos a acordar, a ir para a escola e a saber quando encontrar os amigos."
+      "script_pt": "Hoje vamos aprender sobre relógios. Um relógio é uma ferramenta que indica as horas. Os relógios ajudam-nos a acordar, a ir para a escola e a saber quando encontrar os amigos.",
+      "script_pt_pt": "Hoje vamos aprender sobre relógios. Um relógio é uma ferramenta que indica as horas. Os relógios ajudam-nos a acordar, a ir para a escola e a saber quando encontrar os amigos."
     },
     {
       "id": "hands",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "कई घड़ियों में दो सूइयां होती हैं। छोटी सुई घंटा दिखाती है, और लंबी सुई मिनट दिखाती है। कुछ घड़ियों में एक पतली सुई भी होती है जो सेकंड गिनती है।",
       "script_ru": "Многие часы имеют две стрелки. Короткая стрелка показывает часы, а длинная — минуты. Некоторые часы также имеют тонкую стрелку, отсчитывающую секунды.",
-      "script_pt": "Muitos relógios têm dois ponteiros. O ponteiro curto mostra as horas e o ponteiro longo mostra os minutos. Alguns relógios possuem também um ponteiro fino que conta os segundos."
+      "script_pt": "Muitos relógios têm dois ponteiros. O ponteiro curto mostra as horas e o ponteiro longo mostra os minutos. Alguns relógios possuem também um ponteiro fino que conta os segundos.",
+      "script_pt_pt": "Muitos relógios têm dois ponteiros. O ponteiro curto mostra as horas e o ponteiro longo mostra os minutos. Alguns relógios possuem também um ponteiro fino que conta os segundos."
     },
     {
       "id": "history",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बहुत पहले, लोग धूपघड़ी और पानी की घड़ियों का इस्तेमाल करते थे। बाद में, गियर और पेंडुलम वाली घड़ियाँ आम हो गईं। आज बहुत से लोग फोन और कंप्यूटर पर डिजिटल घड़ियों का भी उपयोग करते हैं।",
       "script_ru": "Давным-давно люди пользовались солнечными и водяными часами. Позже стали распространены часы с шестернями и маятниками. Сегодня многие люди также используют цифровые часы на телефонах и компьютерах.",
-      "script_pt": "Há muito tempo, as pessoas usavam relógios de sol e de água. Mais tarde, os relógios com engrenagens e pêndulos tornaram-se comuns. Hoje muitas pessoas também usam relógios digitais nos telefones e nos computadores."
+      "script_pt": "Há muito tempo, as pessoas usavam relógios de sol e de água. Mais tarde, os relógios com engrenagens e pêndulos tornaram-se comuns. Hoje muitas pessoas também usam relógios digitais nos telefones e nos computadores.",
+      "script_pt_pt": "Há muito tempo, as pessoas usavam relógios de sol e de água. Mais tarde, os relógios com engrenagens e pêndulos tornaram-se comuns. Hoje muitas pessoas também usam relógios digitais nos telefones e nos computadores."
     },
     {
       "id": "routine",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "घड़ियाँ हमें दिनचर्या बनाने में मदद करती हैं। यह जानने से कि किसी गतिविधि में कितना समय लगता है, हमें योजना बनाने में मदद मिलती है। कक्षा में एक घड़ी हर किसी को पाठ समाप्त करने और समय पर छुट्टी लेने में मदद करती है।",
       "script_ru": "Часы помогают нам выстраивать распорядок дня. Знание того, сколько времени занимает какое-либо действие, помогает нам планировать. Часы в классе помогают каждому закончить уроки и вовремя прийти на перемену.",
-      "script_pt": "Os relógios ajudam-nos a construir rotinas. Saber quanto tempo demora uma atividade ajuda-nos a planear. Um relógio na sala de aula ajuda todos a terminar as aulas e a fazer o intervalo à hora certa."
+      "script_pt": "Os relógios ajudam-nos a construir rotinas. Saber quanto tempo demora uma atividade ajuda-nos a planear. Um relógio na sala de aula ajuda todos a terminar as aulas e a fazer o intervalo à hora certa.",
+      "script_pt_pt": "Os relógios ajudam-nos a construir rotinas. Saber quanto tempo demora uma atividade ajuda-nos a planear. Um relógio na sala de aula ajuda todos a terminar as aulas e a fazer o intervalo à hora certa."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज घड़ियाँ हर जगह हैं, कलाई की घड़ियों से लेकर ओवन तक। वे सूइयों वाली एनालॉग या संख्याओं वाली डिजिटल हो सकती हैं। वे जैसी भी दिखें, वे सभी हमें एक ही समय साझा करने में मदद करती हैं।",
       "script_ru": "Сегодня часы повсюду: от наручных часов до духовок. Они могут быть аналоговыми со стрелками или цифровыми с числами. Как бы они ни выглядели, все они помогают нам жить по одному времени.",
-      "script_pt": "Hoje os relógios estão por todo o lado, desde os relógios de pulso aos fornos. Podem ser analógicos com ponteiros ou digitais com números. Não importa como parecem, todos nos ajudam a partilhar o mesmo tempo."
+      "script_pt": "Hoje os relógios estão por todo o lado, desde os relógios de pulso aos fornos. Podem ser analógicos com ponteiros ou digitais com números. Não importa como parecem, todos nos ajudam a partilhar o mesmo tempo.",
+      "script_pt_pt": "Hoje os relógios estão por todo o lado, desde os relógios de pulso aos fornos. Podem ser analógicos com ponteiros ou digitais com números. Não importa como parecem, todos nos ajudam a partilhar o mesmo tempo."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Tiden",
           "label_hi": "समय",
           "label_ru": "Время",
-          "label_pt": "A hora"
+          "label_pt": "A hora",
+          "label_pt_pt": "A hora"
         },
         {
           "id": "weather",
@@ -195,7 +202,8 @@
           "label_da": "Vejret",
           "label_hi": "मौसम",
           "label_ru": "Погода",
-          "label_pt": "O clima"
+          "label_pt": "O clima",
+          "label_pt_pt": "O clima"
         },
         {
           "id": "food",
@@ -214,12 +222,14 @@
           "label_da": "Hvad skal man spise",
           "label_hi": "क्या खाने के लिए",
           "label_ru": "Что есть",
-          "label_pt": "O que comer"
+          "label_pt": "O que comer",
+          "label_pt_pt": "O que comer"
         }
       ],
       "question_hi": "घड़ी क्या बताती है?",
       "question_ru": "Что говорят часы?",
-      "question_pt": "O que diz um relógio?"
+      "question_pt": "O que diz um relógio?",
+      "question_pt_pt": "O que diz um relógio?"
     },
     {
       "id": "hand",
@@ -255,7 +265,8 @@
           "label_da": "Den korte viser",
           "label_hi": "छोटी सुई",
           "label_ru": "Короткая стрелка",
-          "label_pt": "O ponteiro curto"
+          "label_pt": "O ponteiro curto",
+          "label_pt_pt": "O ponteiro curto"
         },
         {
           "id": "long",
@@ -274,7 +285,8 @@
           "label_da": "Den lange viser",
           "label_hi": "लंबी सुई",
           "label_ru": "Длинная стрелка",
-          "label_pt": "O ponteiro longo"
+          "label_pt": "O ponteiro longo",
+          "label_pt_pt": "O ponteiro longo"
         },
         {
           "id": "thin",
@@ -293,12 +305,14 @@
           "label_da": "Den tynde viser",
           "label_hi": "पतली सुई",
           "label_ru": "Тонкая стрелка",
-          "label_pt": "O ponteiro fino"
+          "label_pt": "O ponteiro fino",
+          "label_pt_pt": "O ponteiro fino"
         }
       ],
       "question_hi": "कौन सा हाथ घंटा दिखाता है?",
       "question_ru": "Какая стрелка показывает час?",
-      "question_pt": "Qual o ponteiro que mostra a hora?"
+      "question_pt": "Qual o ponteiro que mostra a hora?",
+      "question_pt_pt": "Qual o ponteiro que mostra a hora?"
     },
     {
       "id": "history",
@@ -334,7 +348,8 @@
           "label_da": "Solur",
           "label_hi": "धूपघड़ी",
           "label_ru": "Солнечные часы",
-          "label_pt": "Relógios de sol"
+          "label_pt": "Relógios de sol",
+          "label_pt_pt": "Relógios de sol"
         },
         {
           "id": "phones",
@@ -353,7 +368,8 @@
           "label_da": "Telefoner",
           "label_hi": "फ़ोनों",
           "label_ru": "Телефоны",
-          "label_pt": "Telefones"
+          "label_pt": "Telefones",
+          "label_pt_pt": "Telefones"
         },
         {
           "id": "cars",
@@ -372,14 +388,16 @@
           "label_da": "Biler",
           "label_hi": "कारें",
           "label_ru": "Автомобили",
-          "label_pt": "Carros"
+          "label_pt": "Carros",
+          "label_pt_pt": "Carros"
         }
       ],
       "question_hi": "घड़ियों से पहले लोग क्या उपयोग करते थे?",
       "question_ru": "Чем люди пользовались до появления часов?",
-      "question_pt": "O que usavam as pessoas antes dos relógios?"
+      "question_pt": "O que usavam as pessoas antes dos relógios?",
+      "question_pt_pt": "O que usavam as pessoas antes dos relógios?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

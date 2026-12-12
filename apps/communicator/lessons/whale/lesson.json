@@ -19,6 +19,7 @@
   "title_hi": "व्हेल",
   "title_ru": "Киты",
   "title_pt": "Baleias",
+  "title_pt_pt": "Baleias",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम व्हेल के बारे में जानने जा रहे हैं। व्हेल विशाल स्तनधारी हैं जो समुद्र में रहते हैं। वे एक ब्लोहोल के माध्यम से हवा में सांस लेते हैं और समुद्र के माध्यम से भारी दूरी तय कर सकते हैं।",
       "script_ru": "Сегодня мы познакомимся с китами. Киты – огромные млекопитающие, обитающие в океане. Они дышат воздухом через дыхало и могут преодолевать огромные расстояния по морю.",
-      "script_pt": "Hoje vamos aprender sobre as baleias. As baleias são enormes mamíferos que vivem no oceano. Respiram ar através de um respiradouro e podem percorrer enormes distâncias no mar."
+      "script_pt": "Hoje vamos aprender sobre as baleias. As baleias são enormes mamíferos que vivem no oceano. Respiram ar através de um respiradouro e podem percorrer enormes distâncias no mar.",
+      "script_pt_pt": "Hoje vamos aprender sobre as baleias. As baleias são enormes mamíferos que vivem no oceano. Respiram ar através de um respiradouro e podem percorrer enormes distâncias no mar."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "व्हेल बर्फीले ध्रुवीय जल से लेकर गर्म उष्णकटिबंधीय समुद्र तक, हर महासागर में रहती हैं। कुछ एक ही क्षेत्र में रहते हैं, जबकि अन्य हर साल हजारों किलोमीटर की दूरी तय करते हैं। वे सांस लेने के लिए सतह पर आते हैं और भोजन खोजने के लिए गहराई में गोता लगाते हैं।",
       "script_ru": "Киты живут во всех океанах: от ледяных полярных вод до теплых тропических морей. Некоторые остаются в одном регионе, а другие мигрируют на тысячи километров каждый год. Они выходят на поверхность, чтобы подышать, и ныряют глубоко в поисках пищи.",
-      "script_pt": "As baleias vivem em todos os oceanos, desde águas polares geladas a mares tropicais quentes. Alguns permanecem numa região, enquanto outros migram milhares de quilómetros todos os anos. Vêm à superfície para respirar e mergulhar fundo em busca de alimento."
+      "script_pt": "As baleias vivem em todos os oceanos, desde águas polares geladas a mares tropicais quentes. Alguns permanecem numa região, enquanto outros migram milhares de quilómetros todos os anos. Vêm à superfície para respirar e mergulhar fundo em busca de alimento.",
+      "script_pt_pt": "As baleias vivem em todos os oceanos, desde águas polares geladas a mares tropicais quentes. Alguns permanecem numa região, enquanto outros migram milhares de quilómetros todos os anos. Vêm à superfície para respirar e mergulhar fundo em busca de alimento."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "व्हेल का शरीर तैरने के लिए चिकना और सुव्यवस्थित होता है। इसकी शक्तिशाली पूँछ इसे पानी में धकेलने के लिए ऊपर-नीचे चलती रहती है, और इसके फ़्लिपर्स इसे चलाने में मदद करते हैं। वसा की एक मोटी परत जिसे ब्लबर कहा जाता है, ठंडे समुद्रों में इसे गर्म रखती है।",
       "script_ru": "Тело кита гладкое и обтекаемое для плавания. Его мощный хвост движется вверх и вниз, толкая его в воде, а ласты помогают ему управлять. Толстый слой жира, называемый ворванью, сохраняет тепло в холодном море.",
-      "script_pt": "O corpo da baleia é macio e aerodinâmico para nadar. A sua poderosa cauda move-se para cima e para baixo para o empurrar pela água, e as suas barbatanas ajudam-no a conduzir. Uma espessa camada de gordura, chamada banha, mantém-no quente em mares frios."
+      "script_pt": "O corpo da baleia é macio e aerodinâmico para nadar. A sua poderosa cauda move-se para cima e para baixo para o empurrar pela água, e as suas barbatanas ajudam-no a conduzir. Uma espessa camada de gordura, chamada banha, mantém-no quente em mares frios.",
+      "script_pt_pt": "O corpo da baleia é macio e aerodinâmico para nadar. A sua poderosa cauda move-se para cima e para baixo para o empurrar pela água, e as suas barbatanas ajudam-no a conduzir. Uma espessa camada de gordura, chamada banha, mantém-no quente em mares frios."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "व्हेल के बच्चों को व्हेल का शावक कहा जाता है। वे पानी में पैदा होते हैं और उन्हें अपनी पहली सांस के लिए सतह पर तैरना पड़ता है। उनकी मां उन्हें दूध पिलाती हैं और पास ही रहती हैं, और कुछ व्हेल परिवार पॉड्स नामक समूहों में एक साथ यात्रा करते हैं।",
       "script_ru": "Детёнышей кита называют китятами. Они рождаются в воде и должны всплыть на поверхность, чтобы сделать первый вдох. Мать кормит их молоком и держится рядом, а некоторые семьи китов путешествуют вместе группами, называемыми стадами.",
-      "script_pt": "As crias de baleia chamam-se baleiazinhas. Nascem na água e devem nadar até à superfície para respirar pela primeira vez. A mãe alimenta-os com leite e fica por perto, e algumas famílias de baleias viajam juntas em grupos chamados pods."
+      "script_pt": "As crias de baleia chamam-se baleiazinhas. Nascem na água e devem nadar até à superfície para respirar pela primeira vez. A mãe alimenta-os com leite e fica por perto, e algumas famílias de baleias viajam juntas em grupos chamados pods.",
+      "script_pt_pt": "As crias de baleia chamam-se baleiazinhas. Nascem na água e devem nadar até à superfície para respirar pela primeira vez. A mãe alimenta-os com leite e fica por perto, e algumas famílias de baleias viajam juntas em grupos chamados pods."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज व्हेलों को जहाज यातायात, मछली पकड़ने के जाल और प्लास्टिक प्रदूषण से खतरों का सामना करना पड़ता है। दुनिया भर में लोग अपने प्रवास मार्गों और भोजन के मैदानों की रक्षा के लिए काम करते हैं। व्हेल इस बात की याद दिलाती हैं कि समुद्र कितना विशाल और आश्चर्यजनक है। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня киты сталкиваются с опасностями, связанными с движением судов, рыболовными сетями и пластиковым загрязнением. Люди во всем мире работают над защитой своих миграционных маршрутов и мест нагула. Киты — напоминание о том, насколько огромен и удивителен океан. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje as baleias enfrentam perigos decorrentes do tráfego de navios, das redes de pesca e da poluição por plástico. Pessoas em todo o mundo trabalham para proteger as suas rotas de migração e áreas de alimentação. As baleias são um lembrete de quão vasto e surpreendente é o oceano. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje as baleias enfrentam perigos decorrentes do tráfego de navios, das redes de pesca e da poluição por plástico. Pessoas em todo o mundo trabalham para proteger as suas rotas de migração e áreas de alimentação. As baleias são um lembrete de quão vasto e surpreendente é o oceano. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje as baleias enfrentam perigos decorrentes do tráfego de navios, das redes de pesca e da poluição por plástico. Pessoas em todo o mundo trabalham para proteger as suas rotas de migração e áreas de alimentação. As baleias são um lembrete de quão vasto e surpreendente é o oceano. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et pattedyr der indånder luft",
           "label_hi": "एक स्तनपायी जो हवा में सांस लेता है",
           "label_ru": "Млекопитающее, которое дышит воздухом",
-          "label_pt": "Um mamífero que respira ar"
+          "label_pt": "Um mamífero que respira ar",
+          "label_pt_pt": "Um mamífero que respira ar"
         },
         {
           "id": "fish",
@@ -195,7 +202,8 @@
           "label_da": "En fisk med gæller",
           "label_hi": "गलफड़ों वाली एक मछली",
           "label_ru": "Рыба с жабрами",
-          "label_pt": "Um peixe com guelras"
+          "label_pt": "Um peixe com guelras",
+          "label_pt_pt": "Um peixe com guelras"
         },
         {
           "id": "reptile",
@@ -214,12 +222,14 @@
           "label_da": "Et krybdyr",
           "label_hi": "एक सरीसृप",
           "label_ru": "Рептилия",
-          "label_pt": "Um réptil"
+          "label_pt": "Um réptil",
+          "label_pt_pt": "Um réptil"
         }
       ],
       "question_hi": "व्हेल किस प्रकार का जानवर है?",
       "question_ru": "Что за животное такое кит?",
-      "question_pt": "Que tipo de animal é uma baleia?"
+      "question_pt": "Que tipo de animal é uma baleia?",
+      "question_pt_pt": "Que tipo de animal é uma baleia?"
     },
     {
       "id": "breath",
@@ -255,7 +265,8 @@
           "label_da": "Gennem et blæsehul på hovedet",
           "label_hi": "उसके सिर पर एक ब्लोहोल के माध्यम से",
           "label_ru": "Через дыхало на голове",
-          "label_pt": "Através de um respiradouro na sua cabeça"
+          "label_pt": "Através de um respiradouro na sua cabeça",
+          "label_pt_pt": "Através de um respiradouro na sua cabeça"
         },
         {
           "id": "gills",
@@ -274,7 +285,8 @@
           "label_da": "Gennem gæller",
           "label_hi": "गलफड़ों के माध्यम से",
           "label_ru": "Через жабры",
-          "label_pt": "Através de guelras"
+          "label_pt": "Através de guelras",
+          "label_pt_pt": "Através de guelras"
         },
         {
           "id": "skin",
@@ -293,12 +305,14 @@
           "label_da": "Gennem sin hud",
           "label_hi": "इसकी त्वचा के माध्यम से",
           "label_ru": "Сквозь свою кожу",
-          "label_pt": "Através da sua pele"
+          "label_pt": "Através da sua pele",
+          "label_pt_pt": "Através da sua pele"
         }
       ],
       "question_hi": "व्हेल कैसे सांस लेती है?",
       "question_ru": "Как дышит кит?",
-      "question_pt": "Como respira uma baleia?"
+      "question_pt": "Como respira uma baleia?",
+      "question_pt_pt": "Como respira uma baleia?"
     },
     {
       "id": "baby",
@@ -334,7 +348,8 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "Телёнок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         },
         {
           "id": "pup",
@@ -353,7 +368,8 @@
           "label_da": "En hvalp",
           "label_hi": "एक पिल्ला",
           "label_ru": "Щенок",
-          "label_pt": "Um cachorrinho"
+          "label_pt": "Um cachorrinho",
+          "label_pt_pt": "Um cachorrinho"
         },
         {
           "id": "chick",
@@ -372,14 +388,16 @@
           "label_da": "En kylling",
           "label_hi": "एक चूजा",
           "label_ru": "Цыплёнок",
-          "label_pt": "Um pintinho"
+          "label_pt": "Um pintinho",
+          "label_pt_pt": "Um pintinho"
         }
       ],
       "question_hi": "बेबी व्हेल को क्या कहा जाता है?",
       "question_ru": "Как называют детёныша кита?",
-      "question_pt": "Como se chama um filhote de baleia?"
+      "question_pt": "Como se chama um filhote de baleia?",
+      "question_pt_pt": "Como se chama um filhote de baleia?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

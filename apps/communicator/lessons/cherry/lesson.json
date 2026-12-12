@@ -19,6 +19,7 @@
   "title_hi": "चेरी",
   "title_ru": "Вишня",
   "title_pt": "Cerejas",
+  "title_pt_pt": "Cerejas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम चेरी के बारे में जानने जा रहे हैं। चेरी छोटे, गोल फल होते हैं जिनकी त्वचा चमकदार लाल होती है और अंदर एक कठोर गुठली होती है। वे मीठे और रसदार होते हैं, और वे वर्ष के गर्म महीनों में पकते हैं।",
       "script_ru": "Сегодня мы будем изучать вишню. Вишня – это маленькие круглые плоды с блестящей красной кожицей и твердой косточкой внутри. Они сладкие и сочные, созревают в теплые месяцы года.",
-      "script_pt": "Hoje vamos aprender sobre as cerejas. As cerejas são frutos pequenos e redondos com uma casca vermelha brilhante e um caroço duro no interior. São doces e suculentos e amadurecem nos meses mais quentes do ano."
+      "script_pt": "Hoje vamos aprender sobre as cerejas. As cerejas são frutos pequenos e redondos com uma casca vermelha brilhante e um caroço duro no interior. São doces e suculentos e amadurecem nos meses mais quentes do ano.",
+      "script_pt_pt": "Hoje vamos aprender sobre as cerejas. As cerejas são frutos pequenos e redondos com uma casca vermelha brilhante e um caroço duro no interior. São doces e suculentos e amadurecem nos meses mais quentes do ano."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "चेरी सबसे पहले यूरोप और एशिया के कुछ हिस्सों में उगाई गई। लोग हजारों वर्षों से चेरी के पेड़ उगा रहे हैं, उनके फल और उनके सुंदर वसंत फूलों के लिए। आज चेरी कई देशों में ठंडी सर्दियाँ और गर्म ग्रीष्मकाल में उगाई जाती हैं।",
       "script_ru": "Впервые вишня выросла в некоторых частях Европы и Азии. Люди выращивали вишневые деревья на протяжении тысячелетий как ради плодов, так и ради красивого весеннего цветения. Сегодня вишню выращивают во многих странах с прохладной зимой и теплым летом.",
-      "script_pt": "As cerejas cresceram primeiro em partes da Europa e da Ásia. As pessoas cultivam cerejeiras há milhares de anos, tanto pelos seus frutos como pelas suas belas flores primaveris. Hoje as cerejas são cultivadas em muitos países com invernos frios e verões quentes."
+      "script_pt": "As cerejas cresceram primeiro em partes da Europa e da Ásia. As pessoas cultivam cerejeiras há milhares de anos, tanto pelos seus frutos como pelas suas belas flores primaveris. Hoje as cerejas são cultivadas em muitos países com invernos frios e verões quentes.",
+      "script_pt_pt": "As cerejas cresceram primeiro em partes da Europa e da Ásia. As pessoas cultivam cerejeiras há milhares de anos, tanto pelos seus frutos como pelas suas belas flores primaveris. Hoje as cerejas são cultivadas em muitos países com invernos frios e verões quentes."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "चेरी का पेड़ वसंत ऋतु में खिलता है, इसकी शाखाएं सफेद या गुलाबी फूलों से ढकी होती हैं। मधुमक्खियाँ और अन्य कीड़े फूलों पर आते हैं और उन्हें फल बनाने में मदद करते हैं। चेरी गर्मियों में बढ़ती हैं और रंग बदलती हैं जब तक कि वे तोड़ने के लिए तैयार न हो जाएं।",
       "script_ru": "Весной цветет вишня, покрывая свои ветви белыми или розовыми цветами. Пчелы и другие насекомые посещают цветы и помогают им приносить плоды. Вишня растет и меняет цвет в течение лета, пока не будет готова к сбору.",
-      "script_pt": "Uma cerejeira floresce na primavera, cobrindo os seus ramos com flores brancas ou cor-de-rosa. As abelhas e outros insetos visitam as flores e ajudam-nas a produzir frutos. As cerejas crescem e mudam de cor durante o verão até estarem prontas para serem colhidas."
+      "script_pt": "Uma cerejeira floresce na primavera, cobrindo os seus ramos com flores brancas ou cor-de-rosa. As abelhas e outros insetos visitam as flores e ajudam-nas a produzir frutos. As cerejas crescem e mudam de cor durante o verão até estarem prontas para serem colhidas.",
+      "script_pt_pt": "Uma cerejeira floresce na primavera, cobrindo os seus ramos com flores brancas ou cor-de-rosa. As abelhas e outros insetos visitam as flores e ajudam-nas a produzir frutos. As cerejas crescem e mudam de cor durante o verão até estarem prontas para serem colhidas."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "चेरी के दो मुख्य प्रकार हैं: ताजी खाने के लिए मीठी चेरी और खाना पकाने के लिए खट्टी चेरी। वे लाल रंग के विभिन्न आकारों और रंगों में आते हैं, चमकीले लाल रंग से लेकर गहरे बरगंडी तक। प्रत्येक चेरी के बीच में एक छोटी गुठली होती है।",
       "script_ru": "Существует два основных вида вишни: черешня для употребления в свежем виде и вишня для приготовления пищи. Они бывают разных размеров и оттенков красного: от ярко-алого до глубокого бордового. В середине каждой вишни есть маленькая косточка.",
-      "script_pt": "Existem dois tipos principais de cereja: as cerejas doces para comer frescas e as cerejas ácidas para cozinhar. Existem em diferentes tamanhos e tons de vermelho, desde o escarlate brilhante ao bordeaux profundo. Cada cereja tem um pequeno caroço no meio."
+      "script_pt": "Existem dois tipos principais de cereja: as cerejas doces para comer frescas e as cerejas ácidas para cozinhar. Existem em diferentes tamanhos e tons de vermelho, desde o escarlate brilhante ao bordeaux profundo. Cada cereja tem um pequeno caroço no meio.",
+      "script_pt_pt": "Existem dois tipos principais de cereja: as cerejas doces para comer frescas e as cerejas ácidas para cozinhar. Existem em diferentes tamanhos e tons de vermelho, desde o escarlate brilhante ao bordeaux profundo. Cada cereja tem um pequeno caroço no meio."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में चेरी को ताज़ा खाया जाता है या पाई, केक और जैम में इस्तेमाल किया जाता है। खट्टी चेरी को अक्सर चीनी के साथ पकाया जाता है क्योंकि उनका स्वाद तीखा होता है। पकी चेरी का एक कटोरा गर्मियों की एक चमकदार और खुशनुमा मिठाई है। गुठली को हमेशा थूक दें और कभी भी पूरी चेरी मुँह में न डालें। छोटे बच्चों के लिए चेरी को आधा काटने के लिए किसी वयस्क से कहें।",
       "script_ru": "На кухне вишню едят свежей или добавляют в пироги, торты и варенье. Кислую вишню часто варят с сахаром, потому что у неё яркий вкус. Миска спелой вишни — яркое летнее угощение. Всегда выплёвывай косточку и никогда не клади в рот целую вишню. Попроси взрослого разрезать вишни пополам для маленьких детей.",
-      "script_pt": "Na cozinha, as cerejas comem-se frescas ou usam-se em tartes, bolos e compota. As cerejas ácidas são frequentemente cozinhadas com açúcar porque o seu sabor é intenso. Uma taça de cerejas maduras é uma alegre delícia de verão. Cospe sempre o caroço e nunca metas uma cereja inteira na boca. Pede a um adulto para cortar as cerejas ao meio para crianças pequenas."
+      "script_pt": "Na cozinha, as cerejas comem-se frescas ou usam-se em tartes, bolos e compota. As cerejas ácidas são frequentemente cozinhadas com açúcar porque o seu sabor é intenso. Uma taça de cerejas maduras é uma alegre delícia de verão. Cospe sempre o caroço e nunca metas uma cereja inteira na boca. Pede a um adulto para cortar as cerejas ao meio para crianças pequenas.",
+      "script_pt_pt": "Na cozinha, as cerejas comem-se frescas ou usam-se em tartes, bolos e compota. As cerejas ácidas são frequentemente cozinhadas com açúcar porque o seu sabor é intenso. Uma taça de cerejas maduras é uma alegre delícia de verão. Cospe sempre o caroço e nunca metas uma cereja inteira na boca. Pede a um adulto para cortar as cerejas ao meio para crianças pequenas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En hård sten",
           "label_hi": "एक कठोर गुठली",
           "label_ru": "Твёрдая косточка",
-          "label_pt": "Um caroço duro"
+          "label_pt": "Um caroço duro",
+          "label_pt_pt": "Um caroço duro"
         },
         {
           "id": "shell",
@@ -195,7 +202,8 @@
           "label_da": "En hård skal",
           "label_hi": "एक कठोर खोल",
           "label_ru": "Твердая оболочка",
-          "label_pt": "Uma casca dura"
+          "label_pt": "Uma casca dura",
+          "label_pt_pt": "Uma casca dura"
         },
         {
           "id": "juice",
@@ -214,12 +222,14 @@
           "label_da": "Kun juice",
           "label_hi": "केवल रस",
           "label_ru": "Только сок",
-          "label_pt": "Apenas sumo"
+          "label_pt": "Apenas sumo",
+          "label_pt_pt": "Apenas sumo"
         }
       ],
       "question_hi": "चेरी के अंदर क्या है?",
       "question_ru": "Что находится внутри вишни?",
-      "question_pt": "O que está dentro de uma cereja?"
+      "question_pt": "O que está dentro de uma cereja?",
+      "question_pt_pt": "O que está dentro de uma cereja?"
     },
     {
       "id": "tree",
@@ -255,7 +265,8 @@
           "label_da": "Et træ",
           "label_hi": "एक वृक्ष",
           "label_ru": "Дерево",
-          "label_pt": "Uma árvore"
+          "label_pt": "Uma árvore",
+          "label_pt_pt": "Uma árvore"
         },
         {
           "id": "vine",
@@ -274,7 +285,8 @@
           "label_da": "En vinstok",
           "label_hi": "एक लता",
           "label_ru": "виноградная лоза",
-          "label_pt": "Uma videira"
+          "label_pt": "Uma videira",
+          "label_pt_pt": "Uma videira"
         },
         {
           "id": "reed",
@@ -293,12 +305,14 @@
           "label_da": "Et siv",
           "label_hi": "एक ईख",
           "label_ru": "Трость",
-          "label_pt": "Uma cana"
+          "label_pt": "Uma cana",
+          "label_pt_pt": "Uma cana"
         }
       ],
       "question_hi": "चेरी किस प्रकार के पौधे पर उगती है?",
       "question_ru": "На каком растении растет вишня?",
-      "question_pt": "Em que tipo de planta crescem as cerejas?"
+      "question_pt": "Em que tipo de planta crescem as cerejas?",
+      "question_pt_pt": "Em que tipo de planta crescem as cerejas?"
     },
     {
       "id": "kinds",
@@ -334,7 +348,8 @@
           "label_da": "Søde og sure kirsebær",
           "label_hi": "मीठी और खट्टी चेरी",
           "label_ru": "Кисло-сладкая вишня",
-          "label_pt": "Cerejas agridoces"
+          "label_pt": "Cerejas agridoces",
+          "label_pt_pt": "Cerejas agridoces"
         },
         {
           "id": "red_blue",
@@ -353,7 +368,8 @@
           "label_da": "Røde og blå kirsebær",
           "label_hi": "लाल और नीली चेरी",
           "label_ru": "Красная и синяя вишня",
-          "label_pt": "Cerejas vermelhas e azuis"
+          "label_pt": "Cerejas vermelhas e azuis",
+          "label_pt_pt": "Cerejas vermelhas e azuis"
         },
         {
           "id": "big_small",
@@ -372,14 +388,16 @@
           "label_da": "Store og små kirsebær",
           "label_hi": "बड़ी और छोटी चेरी",
           "label_ru": "Большая и маленькая вишня",
-          "label_pt": "Cerejas grandes e pequenas"
+          "label_pt": "Cerejas grandes e pequenas",
+          "label_pt_pt": "Cerejas grandes e pequenas"
         }
       ],
       "question_hi": "चेरी के कौन से दो मुख्य प्रकार हैं?",
       "question_ru": "Какие два основных вида вишни существуют?",
-      "question_pt": "Quais são os dois principais tipos de cereja?"
+      "question_pt": "Quais são os dois principais tipos de cereja?",
+      "question_pt_pt": "Quais são os dois principais tipos de cereja?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

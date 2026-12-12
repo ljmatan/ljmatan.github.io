@@ -19,6 +19,7 @@
   "title_hi": "हवाई जहाज",
   "title_ru": "Самолеты",
   "title_pt": "Aviões",
+  "title_pt_pt": "Aviões",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम हवाई जहाज के बारे में जानने जा रहे हैं। हवाई जहाज पंखों और इंजनों से युक्त एक उड़ने वाली मशीन है। यह लोगों और माल को बादलों के ऊपर, देशों और महासागरों के पार ले जा सकता है।",
       "script_ru": "Сегодня мы будем изучать самолеты. Самолет – летательная машина с крыльями и двигателями. Он может перевозить людей и грузы высоко над облаками, через страны и океаны.",
-      "script_pt": "Hoje vamos aprender sobre os aviões. Um avião é uma máquina voadora com asas e motores. Pode transportar pessoas e carga bem acima das nuvens, através de países e oceanos."
+      "script_pt": "Hoje vamos aprender sobre os aviões. Um avião é uma máquina voadora com asas e motores. Pode transportar pessoas e carga bem acima das nuvens, através de países e oceanos.",
+      "script_pt_pt": "Hoje vamos aprender sobre os aviões. Um avião é uma máquina voadora com asas e motores. Pode transportar pessoas e carga bem acima das nuvens, através de países e oceanos."
     },
     {
       "id": "history",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पहली संचालित हवाई जहाज उड़ान 1903 में राइट बंधुओं द्वारा बनाई गई थी। उनका विमान केवल कुछ सेकंड के लिए हवा में रहा, लेकिन इससे पता चला कि नियंत्रित उड़ान संभव थी। हवाई जहाज जल्द ही बड़े और तेज़ हो गए।",
       "script_ru": "Первый полет на самолете с двигателем совершили братья Райт в 1903 году. Их самолет пробыл в воздухе всего несколько секунд, но это показало, что управляемый полет возможен. Вскоре самолеты стали больше и быстрее.",
-      "script_pt": "O primeiro voo de um avião motorizado foi feito pelos irmãos Wright em 1903. O seu avião permaneceu no ar apenas alguns segundos, mas mostrou que o voo controlado era possível. Os aviões tornaram-se logo maiores e mais rápidos."
+      "script_pt": "O primeiro voo de um avião motorizado foi feito pelos irmãos Wright em 1903. O seu avião permaneceu no ar apenas alguns segundos, mas mostrou que o voo controlado era possível. Os aviões tornaram-se logo maiores e mais rápidos.",
+      "script_pt_pt": "O primeiro voo de um avião motorizado foi feito pelos irmãos Wright em 1903. O seu avião permaneceu no ar apenas alguns segundos, mas mostrou que o voo controlado era possível. Os aviões tornaram-se logo maiores e mais rápidos."
     },
     {
       "id": "parts",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "जैसे ही हवाई जहाज के पंखों पर हवा चलती है, वे लिफ्ट पैदा करते हैं। इसके इंजन इसे आगे की ओर धकेलते हैं, और पूंछ इसे मुड़ने और स्थिर रहने में मदद करती है। कॉकपिट के अंदर, पायलट विमान को निर्देशित करने के लिए कई उपकरणों का उपयोग करते हैं।",
       "script_ru": "Крылья самолета создают подъемную силу, когда над ними движется воздух. Его двигатели толкают его вперед, а хвост помогает ему поворачивать и оставаться устойчивым. Внутри кабины пилоты используют множество инструментов для управления самолетом.",
-      "script_pt": "As asas de um avião criam sustentação à medida que o ar se move sobre elas. Os seus motores empurram-no para a frente e a cauda ajuda-o a girar e a permanecer estável. Dentro da cabine, os pilotos utilizam vários instrumentos para guiar o avião."
+      "script_pt": "As asas de um avião criam sustentação à medida que o ar se move sobre elas. Os seus motores empurram-no para a frente e a cauda ajuda-o a girar e a permanecer estável. Dentro da cabine, os pilotos utilizam vários instrumentos para guiar o avião.",
+      "script_pt_pt": "As asas de um avião criam sustentação à medida que o ar se move sobre elas. Os seus motores empurram-no para a frente e a cauda ajuda-o a girar e a permanecer estável. Dentro da cabine, os pilotos utilizam vários instrumentos para guiar o avião."
     },
     {
       "id": "airport",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "हवाई जहाज़ हवाई अड्डों पर उड़ान भरते और उतरते हैं। लंबे रनवे उन्हें गति बढ़ाने और धीमी गति से चलने के लिए जगह देते हैं। नियंत्रण टावर पायलटों को बताते हैं कि कब चलना सुरक्षित है, और सुरक्षा जांच से सभी को सुरक्षित रखने में मदद मिलती है।",
       "script_ru": "Самолеты взлетают и приземляются в аэропортах. Длинные взлетно-посадочные полосы дают им возможность ускоряться и замедляться. Диспетчерские вышки сообщают пилотам, когда можно безопасно двигаться, а проверки безопасности помогают обеспечить безопасность всех.",
-      "script_pt": "Os aviões levantam voo e aterram nos aeroportos. Pistas longas dão-lhes espaço para acelerar e abrandar. As torres de controlo informam os pilotos quando é seguro deslocar-se e as verificações de segurança ajudam a manter todos em segurança."
+      "script_pt": "Os aviões levantam voo e aterram nos aeroportos. Pistas longas dão-lhes espaço para acelerar e abrandar. As torres de controlo informam os pilotos quando é seguro deslocar-se e as verificações de segurança ajudam a manter todos em segurança.",
+      "script_pt_pt": "Os aviões levantam voo e aterram nos aeroportos. Pistas longas dão-lhes espaço para acelerar e abrandar. As torres de controlo informam os pilotos quando é seguro deslocar-se e as verificações de segurança ajudam a manter todos em segurança."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज हवाई जहाज दुनिया को जोड़ते हैं। वे यात्रियों, मेल, दवाएँ और ताज़ा भोजन को बड़ी दूरी तक ले जाते हैं। इंजीनियर शांत, अधिक कुशल विमानों पर काम कर रहे हैं जो कम ईंधन का उपयोग करते हैं।",
       "script_ru": "Сегодня самолеты соединяют мир. Они перевозят пассажиров, почту, лекарства и свежие продукты на огромные расстояния. Инженеры работают над созданием более тихих и эффективных самолетов, потребляющих меньше топлива.",
-      "script_pt": "Hoje os aviões ligam o mundo. Transportam passageiros, correspondência, medicamentos e alimentos frescos por grandes distâncias. Os engenheiros estão a trabalhar em aviões mais silenciosos e eficientes que consomem menos combustível."
+      "script_pt": "Hoje os aviões ligam o mundo. Transportam passageiros, correspondência, medicamentos e alimentos frescos por grandes distâncias. Os engenheiros estão a trabalhar em aviões mais silenciosos e eficientes que consomem menos combustível.",
+      "script_pt_pt": "Hoje os aviões ligam o mundo. Transportam passageiros, correspondência, medicamentos e alimentos frescos por grandes distâncias. Os engenheiros estão a trabalhar em aviões mais silenciosos e eficientes que consomem menos combustível."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Dens vinger",
           "label_hi": "इसके पंख",
           "label_ru": "Его крылья",
-          "label_pt": "As suas asas"
+          "label_pt": "As suas asas",
+          "label_pt_pt": "As suas asas"
         },
         {
           "id": "wheels",
@@ -195,7 +202,8 @@
           "label_da": "Dens hjul",
           "label_hi": "इसके पहिये",
           "label_ru": "Его колеса",
-          "label_pt": "As suas rodas"
+          "label_pt": "As suas rodas",
+          "label_pt_pt": "As suas rodas"
         },
         {
           "id": "tail",
@@ -214,12 +222,14 @@
           "label_da": "Kun dens hale",
           "label_hi": "इसकी पूँछ ही है",
           "label_ru": "Только его хвост",
-          "label_pt": "A sua cauda apenas"
+          "label_pt": "A sua cauda apenas",
+          "label_pt_pt": "A sua cauda apenas"
         }
       ],
       "question_hi": "हवाई जहाज़ को हवा में बने रहने में क्या मदद करता है?",
       "question_ru": "Что помогает самолету держаться в воздухе?",
-      "question_pt": "O que ajuda um avião a manter-se no ar?"
+      "question_pt": "O que ajuda um avião a manter-se no ar?",
+      "question_pt_pt": "O que ajuda um avião a manter-se no ar?"
     },
     {
       "id": "first",
@@ -255,7 +265,8 @@
           "label_da": "Wright-brødrene",
           "label_hi": "राइट बंधु",
           "label_ru": "Братья Райт",
-          "label_pt": "Os irmãos Wright"
+          "label_pt": "Os irmãos Wright",
+          "label_pt_pt": "Os irmãos Wright"
         },
         {
           "id": "edison",
@@ -274,7 +285,8 @@
           "label_da": "Thomas Edison",
           "label_hi": "थॉमस एडीसन",
           "label_ru": "Томас Эдисон",
-          "label_pt": "Tomás Edison"
+          "label_pt": "Tomás Edison",
+          "label_pt_pt": "Tomás Edison"
         },
         {
           "id": "newton",
@@ -293,12 +305,14 @@
           "label_da": "Isaac Newton",
           "label_hi": "आइजैक न्यूटन",
           "label_ru": "Исаак Ньютон",
-          "label_pt": "Isaac Newton"
+          "label_pt": "Isaac Newton",
+          "label_pt_pt": "Isaac Newton"
         }
       ],
       "question_hi": "प्रथम संचालित हवाई जहाज़ की उड़ान किसने बनाई?",
       "question_ru": "Кто совершил первый полет на самолете с двигателем?",
-      "question_pt": "Quem fez o primeiro voo de avião motorizado?"
+      "question_pt": "Quem fez o primeiro voo de avião motorizado?",
+      "question_pt_pt": "Quem fez o primeiro voo de avião motorizado?"
     },
     {
       "id": "airport",
@@ -334,7 +348,8 @@
           "label_da": "I en lufthavn",
           "label_hi": "एक हवाई अड्डे पर",
           "label_ru": "В аэропорту",
-          "label_pt": "Num aeroporto"
+          "label_pt": "Num aeroporto",
+          "label_pt_pt": "Num aeroporto"
         },
         {
           "id": "garage",
@@ -353,7 +368,8 @@
           "label_da": "I en garage",
           "label_hi": "एक गैराज में",
           "label_ru": "В гараже",
-          "label_pt": "Numa garagem"
+          "label_pt": "Numa garagem",
+          "label_pt_pt": "Numa garagem"
         },
         {
           "id": "harbour",
@@ -372,14 +388,16 @@
           "label_da": "I en havn",
           "label_hi": "एक बंदरगाह में",
           "label_ru": "В гавани",
-          "label_pt": "Num porto"
+          "label_pt": "Num porto",
+          "label_pt_pt": "Num porto"
         }
       ],
       "question_hi": "हवाई जहाज कहाँ से उड़ान भरते और उतरते हैं?",
       "question_ru": "Где взлетают и приземляются самолеты?",
-      "question_pt": "Onde é que os aviões levantam e aterram?"
+      "question_pt": "Onde é que os aviões levantam e aterram?",
+      "question_pt_pt": "Onde é que os aviões levantam e aterram?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

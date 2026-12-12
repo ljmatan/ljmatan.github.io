@@ -19,6 +19,7 @@
   "title_hi": "हाथी",
   "title_ru": "Слоны",
   "title_pt": "Elefantes",
+  "title_pt_pt": "Elefantes",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम हाथियों के बारे में जानने जा रहे हैं। हाथी पृथ्वी पर सबसे बड़े ज़मीनी जानवर हैं, और वे बड़े, गद्देदार पैरों पर धीरे-धीरे चलते हैं। वे अपनी दयालुता, अपने करीबी परिवारों और अपनी उल्लेखनीय बुद्धिमत्ता के लिए भी प्रसिद्ध हैं।",
       "script_ru": "Сегодня мы будем изучать слонов. Слоны — самые крупные наземные животные на Земле, они мягко ходят на больших мягких ногах. Они также известны своей добротой, близкими семьями и замечательным интеллектом.",
-      "script_pt": "Hoje vamos aprender sobre os elefantes. Os elefantes são os maiores animais terrestres da Terra e caminham suavemente sobre pés grandes e almofadados. São também famosos pela sua bondade, pelas suas famílias próximas e pela sua notável inteligência."
+      "script_pt": "Hoje vamos aprender sobre os elefantes. Os elefantes são os maiores animais terrestres da Terra e caminham suavemente sobre pés grandes e almofadados. São também famosos pela sua bondade, pelas suas famílias próximas e pela sua notável inteligência.",
+      "script_pt_pt": "Hoje vamos aprender sobre os elefantes. Os elefantes são os maiores animais terrestres da Terra e caminham suavemente sobre pés grandes e almofadados. São também famosos pela sua bondade, pelas suas famílias próximas e pela sua notável inteligência."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "अफ्रीकी हाथी अफ्रीका के विस्तृत घास के मैदानों और सवाना में रहते हैं, जबकि एशियाई हाथी एशिया के गर्म जंगलों में रहते हैं। दोनों प्रकार के लोगों को हर दिन भरपूर भोजन और पानी की आवश्यकता होती है। वे ताजी पत्तियाँ, फल, घास और पीने के लिए अच्छी जगह ढूँढ़ने के लिए कई किलोमीटर पैदल चलते हैं।",
       "script_ru": "Африканские слоны живут на широких лугах и саваннах Африки, а азиатские слоны живут в теплых лесах Азии. Оба вида нуждаются в большом количестве еды и воды каждый день. Они проходят многие километры в поисках свежих листьев, фруктов, травы и хорошего места для питья.",
-      "script_pt": "Os elefantes africanos vivem nas vastas pastagens e savanas de África, enquanto os elefantes asiáticos vivem nas florestas quentes da Ásia. Ambos os tipos precisam de bastante comida e água todos os dias. Caminham muitos quilómetros para encontrar folhas frescas, frutos, erva e um bom lugar para beber."
+      "script_pt": "Os elefantes africanos vivem nas vastas pastagens e savanas de África, enquanto os elefantes asiáticos vivem nas florestas quentes da Ásia. Ambos os tipos precisam de bastante comida e água todos os dias. Caminham muitos quilómetros para encontrar folhas frescas, frutos, erva e um bom lugar para beber.",
+      "script_pt_pt": "Os elefantes africanos vivem nas vastas pastagens e savanas de África, enquanto os elefantes asiáticos vivem nas florestas quentes da Ásia. Ambos os tipos precisam de bastante comida e água todos os dias. Caminham muitos quilómetros para encontrar folhas frescas, frutos, erva e um bom lugar para beber."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "हाथी के पास एक लंबी, मजबूत सूंड होती है जो एक ही समय में नाक और हाथ की तरह काम करती है। इसके बड़े फ्लॉपी कान इसे गर्मी में ठंडा रहने में मदद करने के लिए आगे-पीछे फड़फड़ाते हैं। यह विशाल पैरों पर धीरे-धीरे चलता है और इसके मुंह के पास दो लंबे हाथी दांत होते हैं।",
       "script_ru": "У слона длинный и сильный хобот, который одновременно действует как нос и рука. Его большие гибкие уши колеблются взад и вперед, помогая ему сохранять прохладу в жару. Он мягко ходит на огромных ногах и держит у рта два длинных бивня из слоновой кости.",
-      "script_pt": "Um elefante tem uma tromba longa e forte que funciona como nariz e mão ao mesmo tempo. As suas grandes orelhas caídas balançam para a frente e para trás para o ajudar a refrescar-se no calor. Caminha suavemente sobre pés enormes e transporta duas longas presas de marfim junto à boca."
+      "script_pt": "Um elefante tem uma tromba longa e forte que funciona como nariz e mão ao mesmo tempo. As suas grandes orelhas caídas balançam para a frente e para trás para o ajudar a refrescar-se no calor. Caminha suavemente sobre pés enormes e transporta duas longas presas de marfim junto à boca.",
+      "script_pt_pt": "Um elefante tem uma tromba longa e forte que funciona como nariz e mão ao mesmo tempo. As suas grandes orelhas caídas balançam para a frente e para trás para o ajudar a refrescar-se no calor. Caminha suavemente sobre pés enormes e transporta duas longas presas de marfim junto à boca."
     },
     {
       "id": "calf",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "हाथी के बच्चों को हाथी का शावक कहा जाता है। एक नवजात बछड़े का वजन पहले से ही लगभग सौ किलोग्राम होता है, जो अधिकांश वयस्कों की तुलना में भारी होता है। उसकी माँ, मौसी और बड़ी बहनें सभी छोटे बछड़े को खिलाने, उसकी रक्षा करने और उसे पढ़ाने में मदद करती हैं।",
       "script_ru": "Детёнышей слона называют слонятами. Новорожденный слонёнок уже весит около ста килограммов, что тяжелее большинства взрослых людей. Его мать, тети и старшие сестры помогают кормить, защищать и обучать маленького теленка.",
-      "script_pt": "As crias de elefante chamam-se elefantinhos. Uma cria recém-nascida já pesa cerca de cem quilos, o que é mais pesado do que a maioria dos adultos. A sua mãe, tias e irmãs mais velhas ajudam a alimentar, proteger e ensinar o vitelo."
+      "script_pt": "As crias de elefante chamam-se elefantinhos. Uma cria recém-nascida já pesa cerca de cem quilos, o que é mais pesado do que a maioria dos adultos. A sua mãe, tias e irmãs mais velhas ajudam a alimentar, proteger e ensinar o vitelo.",
+      "script_pt_pt": "As crias de elefante chamam-se elefantinhos. Uma cria recém-nascida já pesa cerca de cem quilos, o que é mais pesado do que a maioria dos adultos. A sua mãe, tias e irmãs mais velhas ajudam a alimentar, proteger e ensinar o vitelo."
     },
     {
       "id": "memory_and_family",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "हाथी करीबी पारिवारिक झुंडों में रहते हैं जिनका नेतृत्व सबसे बुजुर्ग और सबसे बुद्धिमान महिला करती है, जिसे कुलमाता कहा जाता है। उनकी याददाश्त अद्भुत होती है और वे कई वर्षों तक जलाशयों, रास्तों और चेहरों को याद रख सकते हैं। वे अपने दोस्तों और परिवार का स्वागत कोमल स्पर्श और धीमी आवाज़ के साथ करते हैं, और वे अपने प्रियजनों को जीवन भर पहचानते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Слоны живут тесными семейными стадами, возглавляемыми самой старой и мудрой самкой, называемой матриархом. У них замечательная память, и они могут запоминать водоемы, тропинки и лица на протяжении многих лет. Они приветствуют своих друзей и семью нежными прикосновениями и мягкими звуками и узнают близких на всю жизнь. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Os elefantes vivem em manadas familiares próximas, lideradas pela fêmea mais velha e sábia, chamada matriarca. Têm uma memória notável e podem recordar poços, caminhos e rostos durante muitos anos. Cumprimentam os seus amigos e familiares com toques gentis e sons suaves, e reconhecem os seus entes queridos durante toda a vida. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Os elefantes vivem em manadas familiares próximas, lideradas pela fêmea mais velha e sábia, chamada matriarca. Têm uma memória notável e podem recordar poços, caminhos e rostos durante muitos anos. Cumprimentam os seus amigos e familiares com toques gentis e sons suaves, e reconhecem os seus entes queridos durante toda a vida. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Os elefantes vivem em manadas familiares próximas, lideradas pela fêmea mais velha e sábia, chamada matriarca. Têm uma memória notável e podem recordar poços, caminhos e rostos durante muitos anos. Cumprimentam os seus amigos e familiares com toques gentis e sons suaves, e reconhecem os seus entes queridos durante toda a vida. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "De er det største landdyr",
           "label_hi": "वे सबसे बड़े भूमि जानवर हैं",
           "label_ru": "Это самые крупные наземные животные",
-          "label_pt": "São o maior animal terrestre"
+          "label_pt": "São o maior animal terrestre",
+          "label_pt_pt": "São o maior animal terrestre"
         },
         {
           "id": "medium",
@@ -195,7 +202,8 @@
           "label_da": "De er mellemstore",
           "label_hi": "वे मध्यम आकार के हैं",
           "label_ru": "Они среднего размера",
-          "label_pt": "São de tamanho médio"
+          "label_pt": "São de tamanho médio",
+          "label_pt_pt": "São de tamanho médio"
         },
         {
           "id": "smallest",
@@ -214,12 +222,14 @@
           "label_da": "De er blandt de mindste",
           "label_hi": "वे सबसे छोटे में से हैं",
           "label_ru": "Они являются одними из самых маленьких",
-          "label_pt": "Estão entre os menores"
+          "label_pt": "Estão entre os menores",
+          "label_pt_pt": "Estão entre os menores"
         }
       ],
       "question_hi": "ज़मीन पर हाथियों का आकार किस स्थान पर होता है?",
       "question_ru": "Какое место занимают слоны по размеру на суше?",
-      "question_pt": "Qual é a classificação dos elefantes em tamanho em terra?"
+      "question_pt": "Qual é a classificação dos elefantes em tamanho em terra?",
+      "question_pt_pt": "Qual é a classificação dos elefantes em tamanho em terra?"
     },
     {
       "id": "trunk",
@@ -255,7 +265,8 @@
           "label_da": "At lugte, drikke, løfte og hilse",
           "label_hi": "सूँघना, पीना, उठाना और नमस्कार करना",
           "label_ru": "Обоняние, питье, подъем и приветствие",
-          "label_pt": "Cheirar, beber, levantar e cumprimentar"
+          "label_pt": "Cheirar, beber, levantar e cumprimentar",
+          "label_pt_pt": "Cheirar, beber, levantar e cumprimentar"
         },
         {
           "id": "flying",
@@ -274,7 +285,8 @@
           "label_da": "At flyve",
           "label_hi": "फ्लाइंग",
           "label_ru": "Летающий",
-          "label_pt": "Vôo"
+          "label_pt": "Vôo",
+          "label_pt_pt": "Vôo"
         },
         {
           "id": "running",
@@ -293,12 +305,14 @@
           "label_da": "At løbe hurtigere",
           "label_hi": "तेजी से दौड़ना",
           "label_ru": "Бег быстрее",
-          "label_pt": "Correndo mais depressa"
+          "label_pt": "Correndo mais depressa",
+          "label_pt_pt": "Correndo mais depressa"
         }
       ],
       "question_hi": "हाथी अपनी सूंड का उपयोग किस लिए करता है?",
       "question_ru": "Для чего слон использует свой хобот?",
-      "question_pt": "Para que utiliza um elefante a sua tromba?"
+      "question_pt": "Para que utiliza um elefante a sua tromba?",
+      "question_pt_pt": "Para que utiliza um elefante a sua tromba?"
     },
     {
       "id": "family",
@@ -334,7 +348,8 @@
           "label_da": "Den ældste hun",
           "label_hi": "सबसे उम्रदराज़ मादा",
           "label_ru": "Самая старая самка",
-          "label_pt": "A fêmea mais velha"
+          "label_pt": "A fêmea mais velha",
+          "label_pt_pt": "A fêmea mais velha"
         },
         {
           "id": "youngest_male",
@@ -353,7 +368,8 @@
           "label_da": "Den yngste han",
           "label_hi": "सबसे छोटा नर",
           "label_ru": "Самый молодой самец",
-          "label_pt": "O macho mais jovem"
+          "label_pt": "O macho mais jovem",
+          "label_pt_pt": "O macho mais jovem"
         },
         {
           "id": "youngest_calf",
@@ -372,12 +388,14 @@
           "label_da": "Den yngste kalv",
           "label_hi": "सबसे छोटा बछड़ा",
           "label_ru": "Самый молодой слонёнок",
-          "label_pt": "A cria mais nova"
+          "label_pt": "A cria mais nova",
+          "label_pt_pt": "A cria mais nova"
         }
       ],
       "question_hi": "आमतौर पर हाथियों के झुंड का नेतृत्व कौन करता है?",
       "question_ru": "Кто обычно возглавляет стадо слонов?",
-      "question_pt": "Quem é que geralmente lidera uma manada de elefantes?"
+      "question_pt": "Quem é que geralmente lidera uma manada de elefantes?",
+      "question_pt_pt": "Quem é que geralmente lidera uma manada de elefantes?"
     }
   ],
   "content_version": 20261210,

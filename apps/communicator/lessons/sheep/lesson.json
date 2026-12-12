@@ -19,6 +19,7 @@
   "title_hi": "भेड़",
   "title_ru": "Овца",
   "title_pt": "Ovelha",
+  "title_pt_pt": "Ovelha",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम भेड़ के बारे में जानने जा रहे हैं। भेड़ मोटे ऊन से ढके कोमल खेत के जानवर हैं। वे झुंडों में रहते हैं, एक-दूसरे का बारीकी से अनुसरण करते हैं, और ऊन, दूध और मांस के लिए हजारों वर्षों से लोगों द्वारा पाले गए हैं।",
       "script_ru": "Сегодня мы познакомимся с овцами. Овцы – нежные сельскохозяйственные животные, покрытые густой шерстью. Они живут стаями, тесно следуют друг за другом и тысячелетиями содержатся людьми ради шерсти, молока и мяса.",
-      "script_pt": "Hoje vamos aprender sobre as ovelhas. As ovelhas são animais de quinta gentis, cobertos por uma lã grossa. Vivem em rebanhos, seguem-se uns aos outros de perto e são criados por pessoas há milhares de anos para obter lã, leite e carne."
+      "script_pt": "Hoje vamos aprender sobre as ovelhas. As ovelhas são animais de quinta gentis, cobertos por uma lã grossa. Vivem em rebanhos, seguem-se uns aos outros de perto e são criados por pessoas há milhares de anos para obter lã, leite e carne.",
+      "script_pt_pt": "Hoje vamos aprender sobre as ovelhas. As ovelhas são animais de quinta gentis, cobertos por uma lã grossa. Vivem em rebanhos, seguem-se uns aos outros de perto e são criados por pessoas há milhares de anos para obter lã, leite e carne."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "भेड़ें मौफ्लॉन जैसे जंगली पहाड़ी जानवरों से आती हैं। ये जंगली भेड़ें चट्टानी पहाड़ियों में रहती थीं और बड़ी कुशलता से चढ़ना और कूदना सीखती थीं। लोगों ने उन्हें बहुत पहले ही पालतू बना लिया था, और आज कई नस्लें हैं जो अलग-अलग जलवायु के लिए अनुकूलित हैं।",
       "script_ru": "Овцы происходят от диких горных животных, таких как муфлоны. Эти дикие овцы жили на скалистых холмах и научились с большим мастерством лазать и прыгать. Люди приручили их давно, и сегодня существует множество пород, приспособленных к разному климату.",
-      "script_pt": "As ovelhas descendem de animais selvagens da montanha, como o muflão. Estas ovelhas selvagens viviam em colinas rochosas e aprenderam a trepar e a saltar com grande habilidade. As pessoas domesticaram-nos há muito tempo e hoje existem muitas raças adaptadas a diferentes climas."
+      "script_pt": "As ovelhas descendem de animais selvagens da montanha, como o muflão. Estas ovelhas selvagens viviam em colinas rochosas e aprenderam a trepar e a saltar com grande habilidade. As pessoas domesticaram-nos há muito tempo e hoje existem muitas raças adaptadas a diferentes climas.",
+      "script_pt_pt": "As ovelhas descendem de animais selvagens da montanha, como o muflão. Estas ovelhas selvagens viviam em colinas rochosas e aprenderam a trepar e a saltar com grande habilidade. As pessoas domesticaram-nos há muito tempo e hoje existem muitas raças adaptadas a diferentes climas."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "भेड़ की ऊन ऊन से बनी होती है, जो इसे सर्दियों में गर्म और गर्मियों में ठंडा रखती है। इसके खुर सख्त होते हैं और दो भागों में बंटे होते हैं, जिससे इसे उबड़-खाबड़ जमीन पर चलने में मदद मिलती है। भेड़ों के सिर के किनारों पर चौड़ी आंखें होती हैं, इसलिए वे चरते समय खतरे पर नजर रख सकती हैं।",
       "script_ru": "Овечья шерсть — это густой волосяной покров, который сохраняет тепло зимой и прохладу летом. Копыта у овцы твёрдые и разделены на две части, что помогает ей ходить по неровной земле. У овец большие глаза по бокам головы, поэтому они могут замечать опасность во время пастьбы.",
-      "script_pt": "O velo de ovelha é feito de lã, o que o mantém quente no inverno e fresco no verão. Os seus cascos são duros e divididos em duas partes, ajudando-o a caminhar em terreno acidentado. As ovelhas têm os olhos arregalados nos lados da cabeça, para que possam observar o perigo enquanto pastam."
+      "script_pt": "O velo de ovelha é feito de lã, o que o mantém quente no inverno e fresco no verão. Os seus cascos são duros e divididos em duas partes, ajudando-o a caminhar em terreno acidentado. As ovelhas têm os olhos arregalados nos lados da cabeça, para que possam observar o perigo enquanto pastam.",
+      "script_pt_pt": "O velo de ovelha é feito de lã, o que o mantém quente no inverno e fresco no verão. Os seus cascos são duros e divididos em duas partes, ajudando-o a caminhar em terreno acidentado. As ovelhas têm os olhos arregalados nos lados da cabeça, para que possam observar o perigo enquanto pastam."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "भेड़ के बच्चे को मेमना कहा जाता है। माँ भेड़ अपने मेमनों को पास रखती है और एक विशेष आवाज़ से उन्हें बुलाती है। मेमने चंचल होते हैं और एक साथ दौड़ना और कूदना पसंद करते हैं, लेकिन वे हमेशा झुंड की सुरक्षा के करीब रहते हैं।",
       "script_ru": "Детёнышей овцы называют ягнятами. Мать-овца держит своих ягнят рядом и зовет их особым голосом. Ягнята игривы и любят бегать и прыгать вместе, но они всегда остаются в безопасности стада.",
-      "script_pt": "As crias de ovelha chamam-se cordeiros. A mãe ovelha mantém os seus cordeiros por perto e chama-os com uma voz especial. Os borregos são brincalhões e adoram correr e saltar juntos, mas mantêm-se sempre perto da segurança do rebanho."
+      "script_pt": "As crias de ovelha chamam-se cordeiros. A mãe ovelha mantém os seus cordeiros por perto e chama-os com uma voz especial. Os borregos são brincalhões e adoram correr e saltar juntos, mas mantêm-se sempre perto da segurança do rebanho.",
+      "script_pt_pt": "As crias de ovelha chamam-se cordeiros. A mãe ovelha mantém os seus cordeiros por perto e chama-os com uma voz especial. Os borregos são brincalhões e adoram correr e saltar juntos, mas mantêm-se sempre perto da segurança do rebanho."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कई देशों में भेड़ें पाली जाती हैं। साल में एक बार कतरनी नामक प्रक्रिया में उनका ऊन काटा जाता है, जिससे उन्हें आराम मिलता है और हमें कपड़े और कंबल के लिए ऊन मिलती है। भेड़ें दूध भी देती हैं जिससे पनीर और दही बनाया जा सकता है।",
       "script_ru": "Сегодня овец держат во многих странах. Раз в год их шерсть стригут в процессе, называемом стрижкой, что обеспечивает им комфорт и дает нам шерсть для одежды и одеял. Овцы также дают молоко, из которого можно делать сыр и йогурт.",
-      "script_pt": "Hoje as ovelhas são criadas em muitos países. Uma vez por ano, a sua lã é cortada num processo chamado tosquia, que os mantém confortáveis ​​e nos dá lã para roupas e cobertores. As ovelhas também fornecem leite que pode ser transformado em queijo e iogurte."
+      "script_pt": "Hoje as ovelhas são criadas em muitos países. Uma vez por ano, a sua lã é cortada num processo chamado tosquia, que os mantém confortáveis ​​e nos dá lã para roupas e cobertores. As ovelhas também fornecem leite que pode ser transformado em queijo e iogurte.",
+      "script_pt_pt": "Hoje as ovelhas são criadas em muitos países. Uma vez por ano, a sua lã é cortada num processo chamado tosquia, que os mantém confortáveis ​​e nos dá lã para roupas e cobertores. As ovelhas também fornecem leite que pode ser transformado em queijo e iogurte."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et lam",
           "label_hi": "एक भेड़ का बच्चा",
           "label_ru": "Ягнёнок",
-          "label_pt": "Um cordeiro"
+          "label_pt": "Um cordeiro",
+          "label_pt_pt": "Um cordeiro"
         },
         {
           "id": "piglet",
@@ -195,7 +202,8 @@
           "label_da": "En pattegrise",
           "label_hi": "एक सूअर का बच्चा",
           "label_ru": "Поросенок",
-          "label_pt": "Um leitão"
+          "label_pt": "Um leitão",
+          "label_pt_pt": "Um leitão"
         },
         {
           "id": "foal",
@@ -214,12 +222,14 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "жеребенок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         }
       ],
       "question_hi": "भेड़ के बच्चे को क्या कहते हैं?",
       "question_ru": "Как называют овечку?",
-      "question_pt": "Como se chama um filhote de ovelha?"
+      "question_pt": "Como se chama um filhote de ovelha?",
+      "question_pt_pt": "Como se chama um filhote de ovelha?"
     },
     {
       "id": "wool",
@@ -255,7 +265,8 @@
           "label_da": "Uld",
           "label_hi": "ऊन",
           "label_ru": "Шерсть",
-          "label_pt": "Lã"
+          "label_pt": "Lã",
+          "label_pt_pt": "Lã"
         },
         {
           "id": "silk",
@@ -274,7 +285,8 @@
           "label_da": "Silke",
           "label_hi": "रेशम",
           "label_ru": "Шелк",
-          "label_pt": "Seda"
+          "label_pt": "Seda",
+          "label_pt_pt": "Seda"
         },
         {
           "id": "cotton",
@@ -293,12 +305,14 @@
           "label_da": "Bomuld",
           "label_hi": "कपास",
           "label_ru": "Хлопок",
-          "label_pt": "Algodão"
+          "label_pt": "Algodão",
+          "label_pt_pt": "Algodão"
         }
       ],
       "question_hi": "भेड़ के ऊन से हमें क्या मिलता है?",
       "question_ru": "Что мы получаем из овечьей шерсти?",
-      "question_pt": "O que ganhamos com o velo de uma ovelha?"
+      "question_pt": "O que ganhamos com o velo de uma ovelha?",
+      "question_pt_pt": "O que ganhamos com o velo de uma ovelha?"
     },
     {
       "id": "group",
@@ -334,7 +348,8 @@
           "label_da": "En flok",
           "label_hi": "भेड़ों का झुंड",
           "label_ru": "Отара",
-          "label_pt": "Um rebanho"
+          "label_pt": "Um rebanho",
+          "label_pt_pt": "Um rebanho"
         },
         {
           "id": "pack",
@@ -353,7 +368,8 @@
           "label_da": "En ulveflok",
           "label_hi": "भेड़ियों का झुंड",
           "label_ru": "Стая",
-          "label_pt": "Uma matilha"
+          "label_pt": "Uma matilha",
+          "label_pt_pt": "Uma matilha"
         },
         {
           "id": "school",
@@ -372,14 +388,16 @@
           "label_da": "En fiskestime",
           "label_hi": "मछलियों का झुंड",
           "label_ru": "Стая рыб",
-          "label_pt": "Um cardume"
+          "label_pt": "Um cardume",
+          "label_pt_pt": "Um cardume"
         }
       ],
       "question_hi": "भेड़ों के समूह को क्या कहते हैं?",
       "question_ru": "Как называется группа овец?",
-      "question_pt": "Como se designa um grupo de ovelhas?"
+      "question_pt": "Como se designa um grupo de ovelhas?",
+      "question_pt_pt": "Como se designa um grupo de ovelhas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

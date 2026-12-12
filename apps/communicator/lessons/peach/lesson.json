@@ -19,6 +19,7 @@
   "title_hi": "आड़ू",
   "title_ru": "Персики",
   "title_pt": "Pêssegos",
+  "title_pt_pt": "Pêssegos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम आड़ू के बारे में जानने जा रहे हैं। आड़ू नरम, मीठे फल होते हैं जिनकी त्वचा रोयेंदार होती है और बीच में एक बड़ी गुठली होती है। उनका रसदार गूदा उन्हें गर्मियों का पसंदीदा फल बनाता है।",
       "script_ru": "Сегодня мы познакомимся с персиками. Персики — мягкие, сладкие плоды с бархатистой кожицей и большой косточкой в середине. Их сочная мякоть делает их любимыми летними фруктами.",
-      "script_pt": "Hoje vamos aprender sobre os pêssegos. Os pêssegos são frutos macios e doces, com uma casca felpuda e um grande caroço no meio. A sua polpa suculenta faz deles uma fruta favorita do verão."
+      "script_pt": "Hoje vamos aprender sobre os pêssegos. Os pêssegos são frutos macios e doces, com uma casca felpuda e um grande caroço no meio. A sua polpa suculenta faz deles uma fruta favorita do verão.",
+      "script_pt_pt": "Hoje vamos aprender sobre os pêssegos. Os pêssegos são frutos macios e doces, com uma casca felpuda e um grande caroço no meio. A sua polpa suculenta faz deles uma fruta favorita do verão."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "आड़ू सबसे पहले चीन में उगाए गए, जहां हजारों सालों से लोग इन्हें उगाते रहे हैं। यात्री आड़ू के पेड़ों को व्यापार मार्गों से फारस, यूरोप और अमेरिका तक ले गए। आज आड़ू कई गर्म, धूप वाले क्षेत्रों में उगाए जाते हैं।",
       "script_ru": "Персики впервые выросли в Китае, где люди выращивали их на протяжении тысячелетий. Путешественники везли персиковые деревья по торговым путям в Персию, Европу и Америку. Сегодня персики выращивают во многих теплых и солнечных регионах.",
-      "script_pt": "Os pêssegos cresceram pela primeira vez na China, onde as pessoas os cultivam há milhares de anos. Os viajantes transportavam pessegueiros ao longo das rotas comerciais para a Pérsia, Europa e Américas. Hoje os pêssegos são cultivados em muitas regiões quentes e soalheiras."
+      "script_pt": "Os pêssegos cresceram pela primeira vez na China, onde as pessoas os cultivam há milhares de anos. Os viajantes transportavam pessegueiros ao longo das rotas comerciais para a Pérsia, Europa e Américas. Hoje os pêssegos são cultivados em muitas regiões quentes e soalheiras.",
+      "script_pt_pt": "Os pêssegos cresceram pela primeira vez na China, onde as pessoas os cultivam há milhares de anos. Os viajantes transportavam pessegueiros ao longo das rotas comerciais para a Pérsia, Europa e Américas. Hoje os pêssegos são cultivados em muitas regiões quentes e soalheiras."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक आड़ू का पेड़ वसंत ऋतु में गुलाबी फूलों के साथ खिलता है। मधुमक्खियाँ फूलों को परागित करने में मदद करती हैं, और छोटे हरे आड़ू उगने लगते हैं। गर्मियों में वे फूल जाते हैं, नरम हो जाते हैं और पीले, नारंगी या लाल हो जाते हैं।",
       "script_ru": "Персиковое дерево цветет весной розовыми цветами. Пчелы помогают опылять цветы, и начинают расти маленькие зеленые персики. Летом они набухают, размягчаются и становятся желтыми, оранжевыми или красными.",
-      "script_pt": "Um pessegueiro floresce na primavera com flores cor-de-rosa. As abelhas ajudam a polinizar as flores e começam a crescer pequenos pêssegos verdes. Durante o verão, incham, amolecem e ficam amarelos, laranja ou vermelhos."
+      "script_pt": "Um pessegueiro floresce na primavera com flores cor-de-rosa. As abelhas ajudam a polinizar as flores e começam a crescer pequenos pêssegos verdes. Durante o verão, incham, amolecem e ficam amarelos, laranja ou vermelhos.",
+      "script_pt_pt": "Um pessegueiro floresce na primavera com flores cor-de-rosa. As abelhas ajudam a polinizar as flores e começam a crescer pequenos pêssegos verdes. Durante o verão, incham, amolecem e ficam amarelos, laranja ou vermelhos."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "आड़ू कई प्रकार के होते हैं। कुछ का गूदा सफ़ेद और बहुत मीठा होता है, जबकि अन्य का गूदा पीला और थोड़ा अधिक स्वादिष्ट होता है। आड़ू की कुछ किस्मों में गुठली फल से चिपकी रहती है, और कुछ में वह आसानी से अलग हो जाती है।",
       "script_ru": "Существует много сортов персика. У некоторых мякоть белая и очень сладкая, а у других мякоть жёлтая с чуть более ярким вкусом. Персики также могут быть с неотделяющейся косточкой, когда мякоть прилипает к ней, или с отделяющейся косточкой, когда она легко отделяется.",
-      "script_pt": "Existem muitos tipos de pêssego. Alguns têm polpa branca e são muito doces, enquanto outros têm polpa amarela com um pouco mais de sabor. Os pêssegos podem ter o caroço aderente, quando a fruta se cola a ele, ou o caroço solto, quando sai facilmente."
+      "script_pt": "Existem muitos tipos de pêssego. Alguns têm polpa branca e são muito doces, enquanto outros têm polpa amarela com um pouco mais de sabor. Os pêssegos podem ter o caroço aderente, quando a fruta se cola a ele, ou o caroço solto, quando sai facilmente.",
+      "script_pt_pt": "Existem muitos tipos de pêssego. Alguns têm polpa branca e são muito doces, enquanto outros têm polpa amarela com um pouco mais de sabor. Os pêssegos podem ter o caroço aderente, quando a fruta se cola a ele, ou o caroço solto, quando sai facilmente."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में, आड़ू को ताजा खाया जाता है या फलों के सलाद और दही में मिलाया जाता है। उन्हें पाई और टुकड़ों में पकाया जा सकता है, जैम में पकाया जा सकता है, या स्मूदी में मिश्रित किया जा सकता है। पका हुआ आड़ू मुलायम, सुगंधित और रस से भरपूर होता है।",
       "script_ru": "На кухне персики едят свежими или добавляют во фруктовые салаты и йогурты. Их можно испечь в пироги и крошки, приготовить варенье или смешать с коктейлями. Спелый персик мягкий, ароматный и полный сока.",
-      "script_pt": "Na cozinha, os pêssegos são consumidos frescos ou adicionados a saladas de fruta e iogurtes. Podem ser assados em tartes e crumbles, cozidos em geleia ou misturados em batidos. Um pêssego maduro é macio, perfumado e cheio de sumo."
+      "script_pt": "Na cozinha, os pêssegos são consumidos frescos ou adicionados a saladas de fruta e iogurtes. Podem ser assados em tartes e crumbles, cozidos em geleia ou misturados em batidos. Um pêssego maduro é macio, perfumado e cheio de sumo.",
+      "script_pt_pt": "Na cozinha, os pêssegos são consumidos frescos ou adicionados a saladas de fruta e iogurtes. Podem ser assados em tartes e crumbles, cozidos em geleia ou misturados em batidos. Um pêssego maduro é macio, perfumado e cheio de sumo."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Den er blød og dunet",
           "label_hi": "यह नरम और रोयेंदार है",
           "label_ru": "Она мягкая и бархатистая",
-          "label_pt": "É macia e felpuda"
+          "label_pt": "É macia e felpuda",
+          "label_pt_pt": "É macia e felpuda"
         },
         {
           "id": "scaly",
@@ -195,7 +202,8 @@
           "label_da": "Den er dækket af skæl",
           "label_hi": "यह शल्कों से ढका हुआ है",
           "label_ru": "Она покрыта чешуёй",
-          "label_pt": "Está coberta de escamas"
+          "label_pt": "Está coberta de escamas",
+          "label_pt_pt": "Está coberta de escamas"
         },
         {
           "id": "hard",
@@ -214,12 +222,14 @@
           "label_da": "Den er hård som en skal",
           "label_hi": "यह शंख के समान कठोर होता है",
           "label_ru": "Она твёрдая, как раковина",
-          "label_pt": "É dura como uma concha"
+          "label_pt": "É dura como uma concha",
+          "label_pt_pt": "É dura como uma concha"
         }
       ],
       "question_hi": "आड़ू की त्वचा के बारे में क्या खास है?",
       "question_ru": "Что особенного в кожуре персика?",
-      "question_pt": "O que tem de especial a pele de um pêssego?"
+      "question_pt": "O que tem de especial a pele de um pêssego?",
+      "question_pt_pt": "O que tem de especial a pele de um pêssego?"
     },
     {
       "id": "stone",
@@ -255,7 +265,8 @@
           "label_da": "En stor sten",
           "label_hi": "एक बड़ी गुठली",
           "label_ru": "Большая косточка",
-          "label_pt": "Um caroço grande"
+          "label_pt": "Um caroço grande",
+          "label_pt_pt": "Um caroço grande"
         },
         {
           "id": "water",
@@ -274,7 +285,8 @@
           "label_da": "En pøl af vand",
           "label_hi": "पानी का एक तालाब",
           "label_ru": "Бассейн с водой",
-          "label_pt": "Uma piscina de água"
+          "label_pt": "Uma piscina de água",
+          "label_pt_pt": "Uma piscina de água"
         },
         {
           "id": "seeds",
@@ -293,12 +305,14 @@
           "label_da": "Små frø udenpå",
           "label_hi": "बाहर छोटे-छोटे बीज",
           "label_ru": "Крошечные семена снаружи",
-          "label_pt": "Pequenas sementes do lado de fora"
+          "label_pt": "Pequenas sementes do lado de fora",
+          "label_pt_pt": "Pequenas sementes do lado de fora"
         }
       ],
       "question_hi": "आड़ू के बीच में क्या है?",
       "question_ru": "Что находится в середине персика?",
-      "question_pt": "O que está no meio de um pêssego?"
+      "question_pt": "O que está no meio de um pêssego?",
+      "question_pt_pt": "O que está no meio de um pêssego?"
     },
     {
       "id": "origin",
@@ -334,7 +348,8 @@
           "label_da": "I Kina",
           "label_hi": "चाइना में",
           "label_ru": "В Китае",
-          "label_pt": "Na China"
+          "label_pt": "Na China",
+          "label_pt_pt": "Na China"
         },
         {
           "id": "arctic",
@@ -353,7 +368,8 @@
           "label_da": "I Arktis",
           "label_hi": "आर्कटिक में",
           "label_ru": "В Арктике",
-          "label_pt": "No Ártico"
+          "label_pt": "No Ártico",
+          "label_pt_pt": "No Ártico"
         },
         {
           "id": "australia",
@@ -372,14 +388,16 @@
           "label_da": "I Australien",
           "label_hi": "ऑस्ट्रेलिया मै",
           "label_ru": "В Австралии",
-          "label_pt": "Na Austrália"
+          "label_pt": "Na Austrália",
+          "label_pt_pt": "Na Austrália"
         }
       ],
       "question_hi": "आड़ू सबसे पहले कहाँ उगे?",
       "question_ru": "Где впервые выросли персики?",
-      "question_pt": "Onde cresceram primeiro os pêssegos?"
+      "question_pt": "Onde cresceram primeiro os pêssegos?",
+      "question_pt_pt": "Onde cresceram primeiro os pêssegos?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

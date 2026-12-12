@@ -19,6 +19,7 @@
   "title_hi": "यूरेनस",
   "title_ru": "Уран",
   "title_pt": "Urano",
+  "title_pt_pt": "Urano",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम यूरेनस के बारे में जानने जा रहे हैं। यूरेनस सूर्य से सातवां ग्रह है और एक बर्फ का विशालकाय ग्रह है। इसका हल्का नीला-हरा रंग इसके वायुमंडल में मौजूद मीथेन गैस से आता है।",
       "script_ru": "Сегодня мы познакомимся с Ураном. Уран — седьмая планета от Солнца и ледяной гигант. Его бледный сине-зеленый цвет обусловлен наличием в его атмосфере метана.",
-      "script_pt": "Hoje vamos aprender sobre Urano. Urano é o sétimo planeta a contar do Sol e é um gigante gelado. A sua cor azul esverdeada pálida provém do gás metano na sua atmosfera."
+      "script_pt": "Hoje vamos aprender sobre Urano. Urano é o sétimo planeta a contar do Sol e é um gigante gelado. A sua cor azul esverdeada pálida provém do gás metano na sua atmosfera.",
+      "script_pt_pt": "Hoje vamos aprender sobre Urano. Urano é o sétimo planeta a contar do Sol e é um gigante gelado. A sua cor azul esverdeada pálida provém do gás metano na sua atmosfera."
     },
     {
       "id": "tilt",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "यूरेनस असामान्य है क्योंकि यह लगभग पूरी तरह से अपनी तरफ झुका हुआ है। हो सकता है कि यह बहुत पहले किसी टक्कर से नष्ट हो गया हो। इसका मतलब है कि इसका मौसम एक समय में कई वर्षों तक चलता है।",
       "script_ru": "Уран необычен тем, что почти полностью наклонен на бок. Возможно, его давно опрокинуло в результате столкновения. Это означает, что сезоны длятся много лет.",
-      "script_pt": "Urano é invulgar porque está quase completamente inclinado para o lado. Pode ter sido derrubado por uma colisão há muito tempo. Isto significa que as suas temporadas duram muitos anos seguidos."
+      "script_pt": "Urano é invulgar porque está quase completamente inclinado para o lado. Pode ter sido derrubado por uma colisão há muito tempo. Isto significa que as suas temporadas duram muitos anos seguidos.",
+      "script_pt_pt": "Urano é invulgar porque está quase completamente inclinado para o lado. Pode ter sido derrubado por uma colisão há muito tempo. Isto significa que as suas temporadas duram muitos anos seguidos."
     },
     {
       "id": "cold",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "यूरेनस सौर मंडल के सबसे ठंडे ग्रहों में से एक है। यह सूर्य से बहुत दूर है इसलिए इसे कम गर्मी प्राप्त होती है। इसका वायुमंडल अधिकतर हाइड्रोजन, हीलियम और मीथेन से बना है।",
       "script_ru": "Уран — одна из самых холодных планет Солнечной системы. Оно очень далеко от Солнца, поэтому получает мало тепла. Его атмосфера состоит в основном из водорода, гелия и метана.",
-      "script_pt": "Urano é um dos planetas mais frios do sistema solar. Está muito longe do Sol, por isso recebe pouco calor. A sua atmosfera é composta principalmente por hidrogénio, hélio e metano."
+      "script_pt": "Urano é um dos planetas mais frios do sistema solar. Está muito longe do Sol, por isso recebe pouco calor. A sua atmosfera é composta principalmente por hidrogénio, hélio e metano.",
+      "script_pt_pt": "Urano é um dos planetas mais frios do sistema solar. Está muito longe do Sol, por isso recebe pouco calor. A sua atmosfera é composta principalmente por hidrogénio, hélio e metano."
     },
     {
       "id": "rings",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "यूरेनस में धुंधले छल्ले हैं जिन्हें पृथ्वी से देखना कठिन है। वे धूल और चट्टान के काले कणों से बने होते हैं। इनकी खोज तभी हुई जब एक अंतरिक्ष यान ग्रह के करीब से गुजरा।",
       "script_ru": "У Урана есть слабые кольца, которые трудно увидеть с Земли. Они состоят из темных частиц пыли и камня. Их обнаружили только тогда, когда космический корабль пролетел близко к планете.",
-      "script_pt": "Urano tem anéis fracos que são difíceis de ver a partir da Terra. São feitos de partículas escuras de poeira e rocha. Foram descobertos apenas quando uma nave espacial passou perto do planeta."
+      "script_pt": "Urano tem anéis fracos que são difíceis de ver a partir da Terra. São feitos de partículas escuras de poeira e rocha. Foram descobertos apenas quando uma nave espacial passou perto do planeta.",
+      "script_pt_pt": "Urano tem anéis fracos que são difíceis de ver a partir da Terra. São feitos de partículas escuras de poeira e rocha. Foram descobertos apenas quando uma nave espacial passou perto do planeta."
     },
     {
       "id": "explore",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "अब तक केवल एक ही अंतरिक्ष यान यूरेनस पर गया है। यह वोयाजर 2 था, जिसने 1986 में उड़ान भरी थी। वैज्ञानिकों को उम्मीद है कि वे इस अजीब, झुकी हुई दुनिया का अध्ययन करने के लिए नए मिशन भेजेंगे।",
       "script_ru": "Пока только один космический корабль посетил Уран. Это был «Вояджер-2», пролетевший мимо в 1986 году. Ученые надеются отправить новые миссии для изучения этого странного, наклоненного мира.",
-      "script_pt": "Apenas uma nave espacial visitou Urano até ao momento. Foi a Voyager 2, que passou em 1986. Os cientistas esperam enviar novas missões para estudar este mundo estranho e inclinado."
+      "script_pt": "Apenas uma nave espacial visitou Urano até ao momento. Foi a Voyager 2, que passou em 1986. Os cientistas esperam enviar novas missões para estudar este mundo estranho e inclinado.",
+      "script_pt_pt": "Apenas uma nave espacial visitou Urano até ao momento. Foi a Voyager 2, que passou em 1986. Os cientistas esperam enviar novas missões para estudar este mundo estranho e inclinado."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Den syvende planet",
           "label_hi": "सातवाँ ग्रह",
           "label_ru": "Седьмая планета",
-          "label_pt": "O sétimo planeta"
+          "label_pt": "O sétimo planeta",
+          "label_pt_pt": "O sétimo planeta"
         },
         {
           "id": "fifth",
@@ -195,7 +202,8 @@
           "label_da": "Den femte planet",
           "label_hi": "पाँचवाँ ग्रह",
           "label_ru": "Пятая планета",
-          "label_pt": "O quinto planeta"
+          "label_pt": "O quinto planeta",
+          "label_pt_pt": "O quinto planeta"
         },
         {
           "id": "eighth",
@@ -214,12 +222,14 @@
           "label_da": "Den ottende planet",
           "label_hi": "आठवां ग्रह",
           "label_ru": "Восьмая планета",
-          "label_pt": "O oitavo planeta"
+          "label_pt": "O oitavo planeta",
+          "label_pt_pt": "O oitavo planeta"
         }
       ],
       "question_hi": "यूरेनस सूर्य से कौन सा ग्रह है?",
       "question_ru": "Какая планета находится от Солнца Уран?",
-      "question_pt": "Que planeta é Urano do Sol?"
+      "question_pt": "Que planeta é Urano do Sol?",
+      "question_pt_pt": "Que planeta é Urano do Sol?"
     },
     {
       "id": "tilt",
@@ -255,7 +265,8 @@
           "label_da": "Den er vippet om på siden",
           "label_hi": "यह अपनी तरफ झुका हुआ है",
           "label_ru": "Он наклонен набок",
-          "label_pt": "Está inclinado para o lado"
+          "label_pt": "Está inclinado para o lado",
+          "label_pt_pt": "Está inclinado para o lado"
         },
         {
           "id": "square",
@@ -274,7 +285,8 @@
           "label_da": "Den har en firkantet form",
           "label_hi": "इसका आकार चौकोर है",
           "label_ru": "Имеет квадратную форму",
-          "label_pt": "Tem um formato quadrado"
+          "label_pt": "Tem um formato quadrado",
+          "label_pt_pt": "Tem um formato quadrado"
         },
         {
           "id": "hot",
@@ -293,12 +305,14 @@
           "label_da": "Det er den varmeste planet",
           "label_hi": "यह सबसे गर्म ग्रह है",
           "label_ru": "Это самая жаркая планета",
-          "label_pt": "É o planeta mais quente"
+          "label_pt": "É o planeta mais quente",
+          "label_pt_pt": "É o planeta mais quente"
         }
       ],
       "question_hi": "यूरेनस के बारे में क्या असामान्य है?",
       "question_ru": "Что необычного в Уране?",
-      "question_pt": "O que há de invulgar em Urano?"
+      "question_pt": "O que há de invulgar em Urano?",
+      "question_pt_pt": "O que há de invulgar em Urano?"
     },
     {
       "id": "colour",
@@ -334,7 +348,8 @@
           "label_da": "Metangas",
           "label_hi": "मीथेन गैस",
           "label_ru": "Метан",
-          "label_pt": "Gás metano"
+          "label_pt": "Gás metano",
+          "label_pt_pt": "Gás metano"
         },
         {
           "id": "water",
@@ -353,7 +368,8 @@
           "label_da": "Flydende vand",
           "label_hi": "तरल पानी",
           "label_ru": "Жидкая вода",
-          "label_pt": "Água líquida"
+          "label_pt": "Água líquida",
+          "label_pt_pt": "Água líquida"
         },
         {
           "id": "grass",
@@ -372,14 +388,16 @@
           "label_da": "Grønne planter",
           "label_hi": "हरे पौधे",
           "label_ru": "Зеленые растения",
-          "label_pt": "Plantas verdes"
+          "label_pt": "Plantas verdes",
+          "label_pt_pt": "Plantas verdes"
         }
       ],
       "question_hi": "यूरेनस को नीला-हरा रंग किस कारण से मिलता है?",
       "question_ru": "Что придает Урану сине-зеленый цвет?",
-      "question_pt": "O que dá a Urano a sua cor azul esverdeada?"
+      "question_pt": "O que dá a Urano a sua cor azul esverdeada?",
+      "question_pt_pt": "O que dá a Urano a sua cor azul esverdeada?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

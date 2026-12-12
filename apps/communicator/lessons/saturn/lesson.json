@@ -19,6 +19,7 @@
   "title_hi": "शनि ग्रह",
   "title_ru": "Сатурн",
   "title_pt": "Saturno",
+  "title_pt_pt": "Saturno",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम शनि के बारे में जानने जा रहे हैं। शनि सूर्य से छठा ग्रह है और अपने खूबसूरत छल्लों के लिए प्रसिद्ध है। यह बृहस्पति की तरह हल्का सुनहरा रंग वाला एक गैस दानव है।",
       "script_ru": "Сегодня мы познакомимся с Сатурном. Сатурн – шестая планета от Солнца и славится своими красивыми кольцами. Это газовый гигант, подобный Юпитеру, бледно-золотистого цвета.",
-      "script_pt": "Hoje vamos aprender sobre Saturno. Saturno é o sexto planeta a contar do Sol e é famoso pelos seus belos anéis. É um gigante gasoso, como Júpiter, de cor dourada pálida."
+      "script_pt": "Hoje vamos aprender sobre Saturno. Saturno é o sexto planeta a contar do Sol e é famoso pelos seus belos anéis. É um gigante gasoso, como Júpiter, de cor dourada pálida.",
+      "script_pt_pt": "Hoje vamos aprender sobre Saturno. Saturno é o sexto planeta a contar do Sol e é famoso pelos seus belos anéis. É um gigante gasoso, como Júpiter, de cor dourada pálida."
     },
     {
       "id": "rings",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "शनि के छल्ले बर्फ और चट्टान के अरबों टुकड़ों से बने हैं। कुछ टुकड़े छोटे अनाज के होते हैं, जबकि अन्य घर जितने बड़े होते हैं। छल्ले दूर से ठोस दिखते हैं, लेकिन वास्तव में वे पतले और अलग होते हैं।",
       "script_ru": "Кольца Сатурна состоят из миллиардов кусочков льда и камня. Некоторые кусочки представляют собой крошечные крупинки, а другие размером с дом. Издалека кольца кажутся цельными, но на самом деле они тонкие и отдельные.",
-      "script_pt": "Os anéis de Saturno são constituídos por milhares de milhões de pedaços de gelo e rocha. Algumas peças são grãos minúsculos, enquanto outras são tão grandes como casas. Os anéis parecem sólidos de longe, mas na verdade são finos e separados."
+      "script_pt": "Os anéis de Saturno são constituídos por milhares de milhões de pedaços de gelo e rocha. Algumas peças são grãos minúsculos, enquanto outras são tão grandes como casas. Os anéis parecem sólidos de longe, mas na verdade são finos e separados.",
+      "script_pt_pt": "Os anéis de Saturno são constituídos por milhares de milhões de pedaços de gelo e rocha. Algumas peças são grãos minúsculos, enquanto outras são tão grandes como casas. Os anéis parecem sólidos de longe, mas na verdade são finos e separados."
     },
     {
       "id": "moons",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "शनि के कई चंद्रमा हैं। इसके सबसे बड़े चंद्रमा, टाइटन में गाढ़ा नारंगी वातावरण और तरल मीथेन की झीलें हैं। एक अन्य चंद्रमा, एन्सेलाडस, अपनी सतह की दरारों से बर्फीले पानी को अंतरिक्ष में छोड़ता है।",
       "script_ru": "У Сатурна много спутников. Его самый большой спутник, Титан, имеет плотную оранжевую атмосферу и озера жидкого метана. Другая луна, Энцелад, выбрасывает в космос ледяную воду из трещин на своей поверхности.",
-      "script_pt": "Saturno tem muitas luas. A sua maior lua, Titã, tem uma espessa atmosfera laranja e lagos de metano líquido. Outra lua, Encélado, lança água gelada para o espaço a partir de fendas na sua superfície."
+      "script_pt": "Saturno tem muitas luas. A sua maior lua, Titã, tem uma espessa atmosfera laranja e lagos de metano líquido. Outra lua, Encélado, lança água gelada para o espaço a partir de fendas na sua superfície.",
+      "script_pt_pt": "Saturno tem muitas luas. A sua maior lua, Titã, tem uma espessa atmosfera laranja e lagos de metano líquido. Outra lua, Encélado, lança água gelada para o espaço a partir de fendas na sua superfície."
     },
     {
       "id": "light",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "शनि अपने आकार के हिसाब से बहुत हल्का है। वास्तव में, यदि कोई बाथटब काफी बड़ा होता, तो शनि पानी में तैरता। इसके छल्ले और पीला रंग इसे रात के आकाश में सबसे अधिक पहचाने जाने वाले ग्रहों में से एक बनाते हैं।",
       "script_ru": "Сатурн очень легкий для своего размера. Фактически, если бы была достаточно большая ванна, Сатурн плавал бы в воде. Кольца и бледный цвет делают ее одной из самых узнаваемых планет на ночном небе.",
-      "script_pt": "Saturno é muito leve para o seu tamanho. Na verdade, se houvesse uma banheira suficientemente grande, Saturno flutuaria na água. Os seus anéis e cor pálida fazem dele um dos planetas mais reconhecíveis do céu noturno."
+      "script_pt": "Saturno é muito leve para o seu tamanho. Na verdade, se houvesse uma banheira suficientemente grande, Saturno flutuaria na água. Os seus anéis e cor pálida fazem dele um dos planetas mais reconhecíveis do céu noturno.",
+      "script_pt_pt": "Saturno é muito leve para o seu tamanho. Na verdade, se houvesse uma banheira suficientemente grande, Saturno flutuaria na água. Os seus anéis e cor pálida fazem dele um dos planetas mais reconhecíveis do céu noturno."
     },
     {
       "id": "exploration",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज हम कैसिनी जैसे अंतरिक्ष यान से शनि के बारे में सीखते हैं, जिसने कई वर्षों तक ग्रह की परिक्रमा की। इसने अपना मिशन समाप्त होने से पहले छल्लों, तूफानों और चंद्रमाओं की अद्भुत तस्वीरें भेजीं।",
       "script_ru": "Сегодня мы узнаем о Сатурне от космического корабля, такого как Кассини, который вращался вокруг планеты в течение многих лет. Прежде чем его миссия завершилась, он отправил обратно удивительные фотографии колец, штормов и лун.",
-      "script_pt": "Hoje aprendemos sobre Saturno através de naves espaciais como a Cassini, que orbitou o planeta durante muitos anos. Enviou fotos incríveis dos anéis, tempestades e luas antes de a sua missão terminar."
+      "script_pt": "Hoje aprendemos sobre Saturno através de naves espaciais como a Cassini, que orbitou o planeta durante muitos anos. Enviou fotos incríveis dos anéis, tempestades e luas antes de a sua missão terminar.",
+      "script_pt_pt": "Hoje aprendemos sobre Saturno através de naves espaciais como a Cassini, que orbitou o planeta durante muitos anos. Enviou fotos incríveis dos anéis, tempestades e luas antes de a sua missão terminar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Is og sten",
           "label_hi": "बर्फ और चट्टान",
           "label_ru": "Лед и камень",
-          "label_pt": "Gelo e rocha"
+          "label_pt": "Gelo e rocha",
+          "label_pt_pt": "Gelo e rocha"
         },
         {
           "id": "gas",
@@ -195,7 +202,8 @@
           "label_da": "Kun gas",
           "label_hi": "केवल गैस",
           "label_ru": "Только газ",
-          "label_pt": "Apenas gás"
+          "label_pt": "Apenas gás",
+          "label_pt_pt": "Apenas gás"
         },
         {
           "id": "cloud",
@@ -214,12 +222,14 @@
           "label_da": "Skyer",
           "label_hi": "बादलों",
           "label_ru": "Облака",
-          "label_pt": "Nuvens"
+          "label_pt": "Nuvens",
+          "label_pt_pt": "Nuvens"
         }
       ],
       "question_hi": "शनि के वलय किससे बने होते हैं?",
       "question_ru": "Из чего состоят кольца Сатурна?",
-      "question_pt": "De que são constituídos os anéis de Saturno?"
+      "question_pt": "De que são constituídos os anéis de Saturno?",
+      "question_pt_pt": "De que são constituídos os anéis de Saturno?"
     },
     {
       "id": "moon",
@@ -255,7 +265,8 @@
           "label_da": "Titan",
           "label_hi": "टाइटन",
           "label_ru": "Титан",
-          "label_pt": "Titã"
+          "label_pt": "Titã",
+          "label_pt_pt": "Titã"
         },
         {
           "id": "europa",
@@ -274,7 +285,8 @@
           "label_da": "Europa",
           "label_hi": "यूरोपा",
           "label_ru": "Европа",
-          "label_pt": "Europa"
+          "label_pt": "Europa",
+          "label_pt_pt": "Europa"
         },
         {
           "id": "phobos",
@@ -293,12 +305,14 @@
           "label_da": "Phobos",
           "label_hi": "फ़ोबोस",
           "label_ru": "Фобос",
-          "label_pt": "Fobos"
+          "label_pt": "Fobos",
+          "label_pt_pt": "Fobos"
         }
       ],
       "question_hi": "शनि के सबसे बड़े चंद्रमा को क्या कहा जाता है?",
       "question_ru": "Как называется самый большой спутник Сатурна?",
-      "question_pt": "Como se chama a maior lua de Saturno?"
+      "question_pt": "Como se chama a maior lua de Saturno?",
+      "question_pt_pt": "Como se chama a maior lua de Saturno?"
     },
     {
       "id": "float",
@@ -334,7 +348,8 @@
           "label_da": "Det ville flyde",
           "label_hi": "यह तैरेगा",
           "label_ru": "Оно будет плавать",
-          "label_pt": "Ele flutuaria"
+          "label_pt": "Ele flutuaria",
+          "label_pt_pt": "Ele flutuaria"
         },
         {
           "id": "sink",
@@ -353,7 +368,8 @@
           "label_da": "Det ville synke hurtigt",
           "label_hi": "यह तेजी से डूबेगा",
           "label_ru": "Он быстро утонет",
-          "label_pt": "Iria afundar rapidamente"
+          "label_pt": "Iria afundar rapidamente",
+          "label_pt_pt": "Iria afundar rapidamente"
         },
         {
           "id": "melt",
@@ -372,14 +388,16 @@
           "label_da": "Det ville smelte",
           "label_hi": "यह पिघल जायेगा",
           "label_ru": "Оно бы расплавилось",
-          "label_pt": "Isso iria derreter"
+          "label_pt": "Isso iria derreter",
+          "label_pt_pt": "Isso iria derreter"
         }
       ],
       "question_hi": "शनि जल में विशेष क्यों है?",
       "question_ru": "Почему Сатурн особенный в воде?",
-      "question_pt": "Porque é que Saturno é especial na água?"
+      "question_pt": "Porque é que Saturno é especial na água?",
+      "question_pt_pt": "Porque é que Saturno é especial na água?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

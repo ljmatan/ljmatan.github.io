@@ -19,6 +19,7 @@
   "title_hi": "पढ़ना",
   "title_ru": "Чтение",
   "title_pt": "Leitura",
+  "title_pt_pt": "Leitura",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम पढ़ने के बारे में जानने जा रहे हैं। पढ़ना अक्षरों और शब्दों को देखना और उनका अर्थ समझना है। किताबें, संकेत, मेनू और संदेश सभी पढ़ने का उपयोग करते हैं।",
       "script_ru": "Сегодня мы будем учиться читать. Чтение – это просмотр букв и слов и понимание их значения. Книги, вывески, меню и сообщения используют чтение.",
-      "script_pt": "Hoje vamos aprender sobre a leitura. Ler é olhar para as letras e palavras e perceber o que significam. Livros, placas, menus e mensagens utilizam a leitura."
+      "script_pt": "Hoje vamos aprender sobre a leitura. Ler é olhar para as letras e palavras e perceber o que significam. Livros, placas, menus e mensagens utilizam a leitura.",
+      "script_pt_pt": "Hoje vamos aprender sobre a leitura. Ler é olhar para as letras e palavras e perceber o que significam. Livros, placas, menus e mensagens utilizam a leitura."
     },
     {
       "id": "learn",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पढ़ना सीखने के लिए अभ्यास की आवश्यकता होती है। बच्चे अक्षर ध्वनियाँ सीखते हैं, फिर उन्हें शब्दों में मिलाते हैं। तस्वीरें हमें यह अनुमान लगाने में मदद कर सकती हैं कि कहानी किस बारे में है, लेकिन शब्द हमें बिल्कुल सटीक बताते हैं।",
       "script_ru": "Обучение чтению требует практики. Дети изучают звуки букв, а затем смешивают их в слова. Картинки могут помочь нам догадаться, о чем история, но слова говорят нам точно.",
-      "script_pt": "Aprender a ler requer prática. As crianças aprendem os sons das letras e depois misturam-nos em palavras. As imagens podem ajudar-nos a adivinhar do que se trata uma história, mas as palavras dizem-nos exatamente."
+      "script_pt": "Aprender a ler requer prática. As crianças aprendem os sons das letras e depois misturam-nos em palavras. As imagens podem ajudar-nos a adivinhar do que se trata uma história, mas as palavras dizem-nos exatamente.",
+      "script_pt_pt": "Aprender a ler requer prática. As crianças aprendem os sons das letras e depois misturam-nos em palavras. As imagens podem ajudar-nos a adivinhar do que se trata uma história, mas as palavras dizem-nos exatamente."
     },
     {
       "id": "stories",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "कहानियाँ हमें नई जगहों पर ले जाती हैं। पढ़ने से हमें उन लोगों, जानवरों और विचारों के बारे में जानने में मदद मिलती है जिनसे हम कभी नहीं मिल सकते। यह शब्दावली भी बनाता है और हमें बेहतर लिखने में मदद करता है।",
       "script_ru": "Истории переносят нас в новые места. Чтение помогает нам узнавать о людях, животных и идеях, с которыми мы, возможно, никогда не встретимся. Это также расширяет словарный запас и помогает нам лучше писать.",
-      "script_pt": "As histórias levam-nos a novos lugares. Ler ajuda-nos a aprender sobre pessoas, animais e ideias que talvez nunca viríamos a conhecer. Também constrói vocabulário e ajuda-nos a escrever melhor."
+      "script_pt": "As histórias levam-nos a novos lugares. Ler ajuda-nos a aprender sobre pessoas, animais e ideias que talvez nunca viríamos a conhecer. Também constrói vocabulário e ajuda-nos a escrever melhor.",
+      "script_pt_pt": "As histórias levam-nos a novos lugares. Ler ajuda-nos a aprender sobre pessoas, animais e ideias que talvez nunca viríamos a conhecer. Também constrói vocabulário e ajuda-nos a escrever melhor."
     },
     {
       "id": "anywhere",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "आप लगभग कहीं भी पढ़ सकते हैं. पुस्तकालय मुफ़्त में किताबें उधार देते हैं, और ऑडियोबुक आपको कहानियाँ सुनने की सुविधा देते हैं। प्रतिदिन थोड़ा-थोड़ा पढ़ना इसे आसान और अधिक मनोरंजक बना देता है।",
       "script_ru": "Читать можно практически где угодно. Библиотеки дают книги бесплатно, а аудиокниги позволяют слушать истории. Читать понемногу каждый день становится легче и приятнее.",
-      "script_pt": "Pode ler em quase qualquer lugar. As bibliotecas emprestam livros gratuitamente e os audiolivros permitem ouvir histórias. Ler um pouco todos os dias torna tudo mais fácil e agradável."
+      "script_pt": "Pode ler em quase qualquer lugar. As bibliotecas emprestam livros gratuitamente e os audiolivros permitem ouvir histórias. Ler um pouco todos os dias torna tudo mais fácil e agradável.",
+      "script_pt_pt": "Pode ler em quase qualquer lugar. As bibliotecas emprestam livros gratuitamente e os audiolivros permitem ouvir histórias. Ler um pouco todos os dias torna tudo mais fácil e agradável."
     },
     {
       "id": "share",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "एक साथ पढ़ना समय साझा करने का एक सुंदर तरीका है। आप तस्वीरों के बारे में बात कर सकते हैं और अंदाजा लगा सकते हैं कि आगे क्या होगा। प्रश्न पूछें और बच्चे को पन्ने पलटने दें।",
       "script_ru": "Совместное чтение — прекрасный способ провести время. Можно поговорить о картинках и угадать, что будет дальше. Задавайте вопросы и позволяйте ребенку перелистывать страницы.",
-      "script_pt": "Ler em conjunto é uma ótima forma de partilhar o tempo. Pode falar sobre as fotos e adivinhar o que acontece a seguir. Faça perguntas e deixe a criança virar as páginas."
+      "script_pt": "Ler em conjunto é uma ótima forma de partilhar o tempo. Pode falar sobre as fotos e adivinhar o que acontece a seguir. Faça perguntas e deixe a criança virar as páginas.",
+      "script_pt_pt": "Ler em conjunto é uma ótima forma de partilhar o tempo. Pode falar sobre as fotos e adivinhar o que acontece a seguir. Faça perguntas e deixe a criança virar as páginas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "At forstå skrevne ord",
           "label_hi": "लिखित शब्दों को समझना",
           "label_ru": "Понимание письменных слов",
-          "label_pt": "Compreender palavras escritas"
+          "label_pt": "Compreender palavras escritas",
+          "label_pt_pt": "Compreender palavras escritas"
         },
         {
           "id": "running",
@@ -195,7 +202,8 @@
           "label_da": "At løbe hurtigt",
           "label_hi": "तेज़ी से भाग रहा है",
           "label_ru": "Бег быстро",
-          "label_pt": "Correndo rápido"
+          "label_pt": "Correndo rápido",
+          "label_pt_pt": "Correndo rápido"
         },
         {
           "id": "cooking",
@@ -214,12 +222,14 @@
           "label_da": "At lave mad",
           "label_hi": "खाना पकाना",
           "label_ru": "Приготовление еды",
-          "label_pt": "Cozinhar comida"
+          "label_pt": "Cozinhar comida",
+          "label_pt_pt": "Cozinhar comida"
         }
       ],
       "question_hi": "पढ़ना क्या है?",
       "question_ru": "Что такое чтение?",
-      "question_pt": "O que é ler?"
+      "question_pt": "O que é ler?",
+      "question_pt_pt": "O que é ler?"
     },
     {
       "id": "place",
@@ -255,7 +265,8 @@
           "label_da": "På et bibliotek",
           "label_hi": "एक पुस्तकालय",
           "label_ru": "Библиотека",
-          "label_pt": "Uma biblioteca"
+          "label_pt": "Uma biblioteca",
+          "label_pt_pt": "Uma biblioteca"
         },
         {
           "id": "bakery",
@@ -274,7 +285,8 @@
           "label_da": "På et bageri",
           "label_hi": "एक बेकरी",
           "label_ru": "Пекарня",
-          "label_pt": "Uma padaria"
+          "label_pt": "Uma padaria",
+          "label_pt_pt": "Uma padaria"
         },
         {
           "id": "garage",
@@ -293,12 +305,14 @@
           "label_da": "I en garage",
           "label_hi": "एक गेराज",
           "label_ru": "Гараж",
-          "label_pt": "Uma garagem"
+          "label_pt": "Uma garagem",
+          "label_pt_pt": "Uma garagem"
         }
       ],
       "question_hi": "आप मुफ़्त में किताबें कहाँ से उधार ले सकते हैं?",
       "question_ru": "Где можно взять книги бесплатно?",
-      "question_pt": "Onde pode requisitar livros gratuitamente?"
+      "question_pt": "Onde pode requisitar livros gratuitamente?",
+      "question_pt_pt": "Onde pode requisitar livros gratuitamente?"
     },
     {
       "id": "help",
@@ -334,7 +348,8 @@
           "label_da": "De hjælper os med at forstå historien",
           "label_hi": "कहानी को समझने में हमारी मदद करें",
           "label_ru": "Помогите нам понять историю",
-          "label_pt": "Ajude-nos a compreender a história"
+          "label_pt": "Ajude-nos a compreender a história",
+          "label_pt_pt": "Ajude-nos a compreender a história"
         },
         {
           "id": "hide",
@@ -353,7 +368,8 @@
           "label_da": "De skjuler ordene",
           "label_hi": "शब्द छिपाओ",
           "label_ru": "Скрыть слова",
-          "label_pt": "Esconda as palavras"
+          "label_pt": "Esconda as palavras",
+          "label_pt_pt": "Esconda as palavras"
         },
         {
           "id": "sing",
@@ -372,14 +388,16 @@
           "label_da": "De synger historien",
           "label_hi": "कहानी गाओ",
           "label_ru": "Спой историю",
-          "label_pt": "Cante a história"
+          "label_pt": "Cante a história",
+          "label_pt_pt": "Cante a história"
         }
       ],
       "question_hi": "कहानी की किताब में चित्र क्या कर सकते हैं?",
       "question_ru": "Что могут делать картинки в сборнике рассказов?",
-      "question_pt": "O que podem as imagens fazer num livro de histórias?"
+      "question_pt": "O que podem as imagens fazer num livro de histórias?",
+      "question_pt_pt": "O que podem as imagens fazer num livro de histórias?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

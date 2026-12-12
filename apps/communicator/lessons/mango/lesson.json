@@ -19,6 +19,7 @@
   "title_hi": "आम",
   "title_ru": "Манго",
   "title_pt": "Mangas",
+  "title_pt_pt": "Mangas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम आम के बारे में जानने जा रहे हैं। आम मीठे, रसीले उष्णकटिबंधीय फल हैं जिनका गूदा मुलायम नारंगी रंग का होता है और बीच में एक बड़ी गुठली होती है। वे दुनिया के सबसे लोकप्रिय फलों में से एक हैं।",
       "script_ru": "Сегодня мы познакомимся с манго. Манго — сладкие, сочные тропические фрукты с мягкой оранжевой мякотью и большой косточкой в ​​середине. Это один из самых популярных фруктов в мире.",
-      "script_pt": "Hoje vamos aprender sobre as mangas. As mangas são frutos tropicais doces e suculentos, com uma polpa macia e alaranjada e um grande caroço no meio. São uma das frutas mais populares do mundo."
+      "script_pt": "Hoje vamos aprender sobre as mangas. As mangas são frutos tropicais doces e suculentos, com uma polpa macia e alaranjada e um grande caroço no meio. São uma das frutas mais populares do mundo.",
+      "script_pt_pt": "Hoje vamos aprender sobre as mangas. As mangas são frutos tropicais doces e suculentos, com uma polpa macia e alaranjada e um grande caroço no meio. São uma das frutas mais populares do mundo."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "आम सबसे पहले दक्षिण एशिया में उगे, जहां हजारों वर्षों से लोग इनका आनंद लेते आ रहे हैं। यात्री और किसान आम के पेड़ों को दुनिया के अन्य गर्म हिस्सों में ले गए। आज वे भारत, मैक्सिको, थाईलैंड, ब्राज़ील और कई अन्य देशों में उगते हैं।",
       "script_ru": "Манго впервые выросло в Южной Азии, где люди наслаждались ими на протяжении тысячелетий. Путешественники и фермеры перевезли манговые деревья в другие теплые уголки мира. Сегодня они растут в Индии, Мексике, Таиланде, Бразилии и многих других странах.",
-      "script_pt": "As mangas cresceram pela primeira vez no Sul da Ásia, onde as pessoas as apreciam há milhares de anos. Viajantes e agricultores levaram mangueiras para outras partes quentes do mundo. Hoje crescem na Índia, México, Tailândia, Brasil e muitos outros países."
+      "script_pt": "As mangas cresceram pela primeira vez no Sul da Ásia, onde as pessoas as apreciam há milhares de anos. Viajantes e agricultores levaram mangueiras para outras partes quentes do mundo. Hoje crescem na Índia, México, Tailândia, Brasil e muitos outros países.",
+      "script_pt_pt": "As mangas cresceram pela primeira vez no Sul da Ásia, onde as pessoas as apreciam há milhares de anos. Viajantes e agricultores levaram mangueiras para outras partes quentes do mundo. Hoje crescem na Índia, México, Tailândia, Brasil e muitos outros países."
     },
     {
       "id": "growth",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "आम का पेड़ सदाबहार होता है, जिसमें लंबे पत्ते और छोटे सफेद फूल होते हैं। फूलों के परागण के बाद, छोटे हरे आम दिखाई देते हैं और धीरे-धीरे बढ़ते हैं। वे कई महीनों में पकते हैं, हरे से पीले, नारंगी या लाल रंग में बदलते हैं।",
       "script_ru": "Дерево манго вечнозеленое, с длинными листьями и маленькими белыми цветками. После опыления цветков появляются и медленно растут крошечные зеленые манго. Они созревают в течение нескольких месяцев, меняя цвет с зеленого на желтый, оранжевый или красный.",
-      "script_pt": "A mangueira é perene, com folhas longas e pequenas flores brancas. Depois de as flores serem polinizadas, pequenas mangas verdes aparecem e crescem lentamente. Amadurecem ao longo de vários meses, passando de verde a amarelo, laranja ou vermelho."
+      "script_pt": "A mangueira é perene, com folhas longas e pequenas flores brancas. Depois de as flores serem polinizadas, pequenas mangas verdes aparecem e crescem lentamente. Amadurecem ao longo de vários meses, passando de verde a amarelo, laranja ou vermelho.",
+      "script_pt_pt": "A mangueira é perene, com folhas longas e pequenas flores brancas. Depois de as flores serem polinizadas, pequenas mangas verdes aparecem e crescem lentamente. Amadurecem ao longo de vários meses, passando de verde a amarelo, laranja ou vermelho."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "आम सैकड़ों प्रकार के होते हैं। कुछ छोटे और बहुत मीठे होते हैं, जबकि अन्य बड़े और फाइबर रहित होते हैं। उनकी त्वचा हरी, पीली, नारंगी या लाल हो सकती है और उनका मांस हल्के पीले से लेकर गहरे नारंगी रंग तक होता है।",
       "script_ru": "Существуют сотни видов манго. Некоторые из них маленькие и очень сладкие, а другие большие и не содержат клетчатки. Их кожа может быть зеленой, желтой, оранжевой или красной, а мякоть варьируется от бледно-желтого до темно-оранжевого цвета.",
-      "script_pt": "Existem centenas de tipos de manga. Alguns são pequenos e muito doces, enquanto outros são grandes e sem fibra. A sua pele pode ser verde, amarela, laranja ou vermelha, e a sua polpa varia do amarelo claro ao laranja profundo."
+      "script_pt": "Existem centenas de tipos de manga. Alguns são pequenos e muito doces, enquanto outros são grandes e sem fibra. A sua pele pode ser verde, amarela, laranja ou vermelha, e a sua polpa varia do amarelo claro ao laranja profundo.",
+      "script_pt_pt": "Existem centenas de tipos de manga. Alguns são pequenos e muito doces, enquanto outros são grandes e sem fibra. A sua pele pode ser verde, amarela, laranja ou vermelha, e a sua polpa varia do amarelo claro ao laranja profundo."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रसोई में, आमों को ताजा खाया जाता है या स्मूदी और जूस में मिलाकर खाया जाता है। उन्हें चटनी में बनाया जा सकता है, सलाद में जोड़ा जा सकता है, या उपचार के रूप में जमाया जा सकता है। पका हुआ आम नरम, सुगंधित और अद्भुत मीठा होता है।",
       "script_ru": "На кухне манго едят свежими или добавляют в смузи и соки. Из них можно приготовить чатни, добавить в салаты или заморозить в качестве лакомства. Спелое манго мягкое, ароматное и удивительно сладкое.",
-      "script_pt": "Na cozinha, as mangas são consumidas frescas ou misturadas em batidos e sumos. Podem ser transformados em chutney, adicionados a saladas ou congelados como guloseima. Uma manga madura é macia, perfumada e maravilhosamente doce."
+      "script_pt": "Na cozinha, as mangas são consumidas frescas ou misturadas em batidos e sumos. Podem ser transformados em chutney, adicionados a saladas ou congelados como guloseima. Uma manga madura é macia, perfumada e maravilhosamente doce.",
+      "script_pt_pt": "Na cozinha, as mangas são consumidas frescas ou misturadas em batidos e sumos. Podem ser transformados em chutney, adicionados a saladas ou congelados como guloseima. Uma manga madura é macia, perfumada e maravilhosamente doce."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Varmt tropisk klima",
           "label_hi": "गर्म उष्णकटिबंधीय जलवायु",
           "label_ru": "Теплый тропический климат",
-          "label_pt": "Climas tropicais quentes"
+          "label_pt": "Climas tropicais quentes",
+          "label_pt_pt": "Climas tropicais quentes"
         },
         {
           "id": "arctic",
@@ -195,7 +202,8 @@
           "label_da": "Frysende arktiske klimaer",
           "label_hi": "बर्फ़ीली आर्कटिक जलवायु",
           "label_ru": "Холодный арктический климат",
-          "label_pt": "Climas árticos gelados"
+          "label_pt": "Climas árticos gelados",
+          "label_pt_pt": "Climas árticos gelados"
         },
         {
           "id": "desert",
@@ -214,12 +222,14 @@
           "label_da": "Kun tørre ørkener",
           "label_hi": "केवल शुष्क रेगिस्तान",
           "label_ru": "Только сухие пустыни",
-          "label_pt": "Apenas desertos secos"
+          "label_pt": "Apenas desertos secos",
+          "label_pt_pt": "Apenas desertos secos"
         }
       ],
       "question_hi": "आम किस प्रकार की जलवायु में उगते हैं?",
       "question_ru": "В каком климате растет манго?",
-      "question_pt": "Em que tipo de clima crescem as mangas?"
+      "question_pt": "Em que tipo de clima crescem as mangas?",
+      "question_pt_pt": "Em que tipo de clima crescem as mangas?"
     },
     {
       "id": "tree",
@@ -255,7 +265,8 @@
           "label_da": "Et stedsegrønt træ",
           "label_hi": "एक सदाबहार वृक्ष",
           "label_ru": "Вечнозеленое дерево",
-          "label_pt": "Uma árvore de folha persistente"
+          "label_pt": "Uma árvore de folha persistente",
+          "label_pt_pt": "Uma árvore de folha persistente"
         },
         {
           "id": "vine",
@@ -274,7 +285,8 @@
           "label_da": "En klatrende vinstok",
           "label_hi": "एक चढ़ने वाली लता",
           "label_ru": "Восходящая лоза",
-          "label_pt": "Uma trepadeira"
+          "label_pt": "Uma trepadeira",
+          "label_pt_pt": "Uma trepadeira"
         },
         {
           "id": "bush",
@@ -293,12 +305,14 @@
           "label_da": "En lille tornet busk",
           "label_hi": "एक छोटी कंटीली झाड़ी",
           "label_ru": "Небольшой колючий куст",
-          "label_pt": "Um pequeno arbusto espinhoso"
+          "label_pt": "Um pequeno arbusto espinhoso",
+          "label_pt_pt": "Um pequeno arbusto espinhoso"
         }
       ],
       "question_hi": "आम किस प्रकार के पौधे पर उगते हैं?",
       "question_ru": "На каком растении растет манго?",
-      "question_pt": "Em que tipo de planta crescem as mangas?"
+      "question_pt": "Em que tipo de planta crescem as mangas?",
+      "question_pt_pt": "Em que tipo de planta crescem as mangas?"
     },
     {
       "id": "stone",
@@ -334,7 +348,8 @@
           "label_da": "En stor sten",
           "label_hi": "एक बड़ी गुठली",
           "label_ru": "Большая косточка",
-          "label_pt": "Um caroço grande"
+          "label_pt": "Um caroço grande",
+          "label_pt_pt": "Um caroço grande"
         },
         {
           "id": "shell",
@@ -353,7 +368,8 @@
           "label_da": "En hård skal",
           "label_hi": "एक कठोर खोल",
           "label_ru": "Твердая оболочка",
-          "label_pt": "Uma casca dura"
+          "label_pt": "Uma casca dura",
+          "label_pt_pt": "Uma casca dura"
         },
         {
           "id": "seeds",
@@ -372,14 +388,16 @@
           "label_da": "Små frø udenpå",
           "label_hi": "बाहर छोटे-छोटे बीज",
           "label_ru": "Крошечные семена снаружи",
-          "label_pt": "Pequenas sementes do lado de fora"
+          "label_pt": "Pequenas sementes do lado de fora",
+          "label_pt_pt": "Pequenas sementes do lado de fora"
         }
       ],
       "question_hi": "आम के बीच में क्या होता है?",
       "question_ru": "Что находится в середине манго?",
-      "question_pt": "O que está no meio de uma manga?"
+      "question_pt": "O que está no meio de uma manga?",
+      "question_pt_pt": "O que está no meio de uma manga?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

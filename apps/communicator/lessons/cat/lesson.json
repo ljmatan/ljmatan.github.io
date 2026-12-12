@@ -19,6 +19,7 @@
   "title_hi": "बिल्लियाँ",
   "title_ru": "Кошки",
   "title_pt": "Gatos",
+  "title_pt_pt": "Gatos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बिल्लियों के बारे में जानने जा रहे हैं। बिल्लियाँ नरम, जिज्ञासु और चतुर जानवर हैं जो हजारों वर्षों से लोगों के साथ रहती हैं। उनके चंचल स्वभाव और इंसानों के साथ उनकी घनिष्ठ मित्रता के कारण उन्हें दुनिया भर में प्यार किया जाता है।",
       "script_ru": "Сегодня мы будем изучать кошек. Кошки — мягкие, любопытные и умные животные, которые жили рядом с людьми на протяжении тысячелетий. Их любят во всем мире за игривый характер и близкую дружбу, которую они разделяют с людьми.",
-      "script_pt": "Hoje vamos aprender sobre os gatos. Os gatos são animais dóceis, curiosos e inteligentes que vivem ao lado das pessoas há milhares de anos. São amados em todo o mundo pela sua natureza lúdica e pela estreita amizade que partilham com os humanos."
+      "script_pt": "Hoje vamos aprender sobre os gatos. Os gatos são animais dóceis, curiosos e inteligentes que vivem ao lado das pessoas há milhares de anos. São amados em todo o mundo pela sua natureza lúdica e pela estreita amizade que partilham com os humanos.",
+      "script_pt_pt": "Hoje vamos aprender sobre os gatos. Os gatos são animais dóceis, curiosos e inteligentes que vivem ao lado das pessoas há milhares de anos. São amados em todo o mundo pela sua natureza lúdica e pela estreita amizade que partilham com os humanos."
     },
     {
       "id": "wild_origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पालतू बिल्लियाँ एक जंगली पूर्वज से आती हैं जिसे अफ़्रीकी वाइल्डकैट कहा जाता है। लगभग दस हजार साल पहले, जब लोगों ने पहली बार अनाज का भंडारण करना शुरू किया, तो अनाज खाने वाले चूहों का शिकार करने के लिए जंगली बिल्लियाँ गाँवों के करीब आ गईं। धीरे-धीरे उन्हें इंसानों की आदत हो गई और इस तरह बिल्लियाँ हमारे साथ रहने लगीं।",
       "script_ru": "Домашние кошки происходят от дикого предка, называемого африканской дикой кошкой. Около десяти тысяч лет назад, когда люди впервые начали запасать зерно, дикие кошки приближались к деревням, чтобы охотиться на мышей, которые ели зерно. Постепенно они привыкли к людям, и так кошки стали жить с нами.",
-      "script_pt": "Os gatos de estimação vêm de um antepassado selvagem chamado gato selvagem africano. Há cerca de dez mil anos, quando as pessoas começaram a armazenar cereais, os gatos selvagens aproximavam-se das aldeias para caçar os ratos que comiam os cereais. Aos poucos foram-se habituando aos humanos e foi assim que os gatos começaram a conviver connosco."
+      "script_pt": "Os gatos de estimação vêm de um antepassado selvagem chamado gato selvagem africano. Há cerca de dez mil anos, quando as pessoas começaram a armazenar cereais, os gatos selvagens aproximavam-se das aldeias para caçar os ratos que comiam os cereais. Aos poucos foram-se habituando aos humanos e foi assim que os gatos começaram a conviver connosco.",
+      "script_pt_pt": "Os gatos de estimação vêm de um antepassado selvagem chamado gato selvagem africano. Há cerca de dez mil anos, quando as pessoas começaram a armazenar cereais, os gatos selvagens aproximavam-se das aldeias para caçar os ratos que comiam os cereais. Aos poucos foram-se habituando aos humanos e foi assim que os gatos começaram a conviver connosco."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "एक बिल्ली का शरीर शांत शिकार के लिए बनाया गया एक अद्भुत शरीर होता है। इसकी गहरी आंखें हैं जो अंधेरे में अच्छी तरह से देखती हैं, लंबी मूंछें हैं जो छोटी सी हलचल को भी महसूस कर लेती हैं, और तेज पंजे हैं जो इसके नरम पंजे से अंदर और बाहर निकल सकते हैं। इसकी रीढ़ इतनी लचीली होती है कि यह लगभग किसी भी आकार में मुड़ और खिंच सकती है।",
       "script_ru": "У кошки чудесное тело, созданное для спокойной охоты. У него острые глаза, которые хорошо видят в темноте, длинные усы, которые чувствуют даже малейшее движение, и острые когти, которые могут скользить в его мягких лапах и выниматься из них. Его позвоночник настолько гибок, что может скручиваться и растягиваться практически в любую форму.",
-      "script_pt": "Um gato tem um corpo maravilhoso feito para uma caça silenciosa. Tem olhos apurados que vêem bem no escuro, bigodes compridos que sentem até o mais pequeno movimento e garras afiadas que podem deslizar para dentro e para fora das suas patas macias. A sua coluna é tão flexível que pode torcer e esticar em quase qualquer formato."
+      "script_pt": "Um gato tem um corpo maravilhoso feito para uma caça silenciosa. Tem olhos apurados que vêem bem no escuro, bigodes compridos que sentem até o mais pequeno movimento e garras afiadas que podem deslizar para dentro e para fora das suas patas macias. A sua coluna é tão flexível que pode torcer e esticar em quase qualquer formato.",
+      "script_pt_pt": "Um gato tem um corpo maravilhoso feito para uma caça silenciosa. Tem olhos apurados que vêem bem no escuro, bigodes compridos que sentem até o mais pequeno movimento e garras afiadas que podem deslizar para dentro e para fora das suas patas macias. A sua coluna é tão flexível que pode torcer e esticar em quase qualquer formato."
     },
     {
       "id": "kitten",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बिल्ली के बच्चे को किटेन कहा जाता है। बिल्ली के बच्चे बहुत छोटे पैदा होते हैं और पहली बार में अपनी आँखें नहीं खोल पाते हैं, इसलिए गर्म और सुरक्षित रहने के लिए वे अपनी माँ के करीब सोते हैं। लगभग एक सप्ताह के बाद उनकी आँखें खुलती हैं, और जल्द ही वे अपने भाइयों और बहनों के साथ खेलना शुरू कर देते हैं, झपटना, चढ़ना और अपनी देखभाल करना सीखते हैं।",
       "script_ru": "Детёныша кошки называют котёнком. Котята рождаются очень маленькими и поначалу не могут открыть глаза, поэтому они спят рядом с матерью, чтобы им было тепло и безопасно. Примерно через неделю их глаза открываются, и вскоре они начинают играть со своими братьями и сестрами, учатся прыгать, лазить и заботиться о себе.",
-      "script_pt": "Uma cria de gato chama-se gatinho. Os gatinhos nascem muito pequenos e não conseguem abrir os olhos no início, por isso dormem perto da mãe para se manterem quentes e seguros. Ao fim de cerca de uma semana, os seus olhos abrem-se e depressa começam a brincar com os seus irmãos e irmãs, aprendendo a atacar, a trepar e a cuidar de si próprios."
+      "script_pt": "Uma cria de gato chama-se gatinho. Os gatinhos nascem muito pequenos e não conseguem abrir os olhos no início, por isso dormem perto da mãe para se manterem quentes e seguros. Ao fim de cerca de uma semana, os seus olhos abrem-se e depressa começam a brincar com os seus irmãos e irmãs, aprendendo a atacar, a trepar e a cuidar de si próprios.",
+      "script_pt_pt": "Uma cria de gato chama-se gatinho. Os gatinhos nascem muito pequenos e não conseguem abrir os olhos no início, por isso dormem perto da mãe para se manterem quentes e seguros. Ao fim de cerca de uma semana, os seus olhos abrem-se e depressa começam a brincar com os seus irmãos e irmãs, aprendendo a atacar, a trepar e a cuidar de si próprios."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज बिल्लियाँ दुनिया भर के घरों में पालतू जानवर और साथी के रूप में रहती हैं। वे हर दिन लगभग सोलह घंटे आराम करना और सोना पसंद करते हैं, अक्सर धूप वाले स्थान पर दुबके रहते हैं। वे हमसे कई तरह से बात करते हैं, धीरे-धीरे म्याऊं-म्याऊं, म्याऊं-म्याऊं और अपनी पूंछ और कान हिलाने के तरीके से।",
       "script_ru": "Сегодня кошки живут в качестве домашних животных и компаньонов в домах по всему миру. Они любят отдыхать и спать около шестнадцати часов каждый день, часто свернувшись калачиком в солнечном месте. Они разговаривают с нами по-разному: мягким мурлыканьем, нежным мяуканьем и тем, как они двигают хвостом и ушами.",
-      "script_pt": "Falam connosco de várias formas, com um ronronar baixinho, miados suaves e a forma como movem a cauda e as orelhas."
+      "script_pt": "Falam connosco de várias formas, com um ronronar baixinho, miados suaves e a forma como movem a cauda e as orelhas.",
+      "script_pt_pt": "Falam connosco de várias formas, com um ronronar baixinho, miados suaves e a forma como movem a cauda e as orelhas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Afrikansk vildkat",
           "label_hi": "अफ़्रीकी जंगली बिल्ली",
           "label_ru": "Африканская дикая кошка",
-          "label_pt": "Gato selvagem africano"
+          "label_pt": "Gato selvagem africano",
+          "label_pt_pt": "Gato selvagem africano"
         },
         {
           "id": "lion",
@@ -195,7 +202,8 @@
           "label_da": "Løve",
           "label_hi": "शेर",
           "label_ru": "Лев",
-          "label_pt": "Leão"
+          "label_pt": "Leão",
+          "label_pt_pt": "Leão"
         },
         {
           "id": "wolf",
@@ -214,12 +222,14 @@
           "label_da": "Ulv",
           "label_hi": "भेड़िया",
           "label_ru": "Волк",
-          "label_pt": "Lobo"
+          "label_pt": "Lobo",
+          "label_pt_pt": "Lobo"
         }
       ],
       "question_hi": "पालतू बिल्लियाँ किस जंगली जानवर की संतान हैं?",
       "question_ru": "От какого дикого животного произошли домашние кошки?",
-      "question_pt": "De que animal selvagem descendem os gatos de estimação?"
+      "question_pt": "De que animal selvagem descendem os gatos de estimação?",
+      "question_pt_pt": "De que animal selvagem descendem os gatos de estimação?"
     },
     {
       "id": "body",
@@ -255,7 +265,8 @@
           "label_da": "Særlige øjne, der opfanger lys",
           "label_hi": "विशेष आँखें जो प्रकाश एकत्रित करती हैं",
           "label_ru": "Особые глаза, собирающие свет",
-          "label_pt": "Olhos especiais que captam a luz"
+          "label_pt": "Olhos especiais que captam a luz",
+          "label_pt_pt": "Olhos especiais que captam a luz"
         },
         {
           "id": "whiskers",
@@ -274,7 +285,8 @@
           "label_da": "Deres knurhår",
           "label_hi": "उनकी मूंछें",
           "label_ru": "Их бакенбарды",
-          "label_pt": "Os seus bigodes"
+          "label_pt": "Os seus bigodes",
+          "label_pt_pt": "Os seus bigodes"
         },
         {
           "id": "claws",
@@ -293,12 +305,14 @@
           "label_da": "Deres kløer",
           "label_hi": "उनके पंजे",
           "label_ru": "Их когти",
-          "label_pt": "As suas garras"
+          "label_pt": "As suas garras",
+          "label_pt_pt": "As suas garras"
         }
       ],
       "question_hi": "बिल्लियों को अंधेरे में अच्छी तरह देखने में क्या मदद मिलती है?",
       "question_ru": "Что помогает кошкам хорошо видеть в темноте?",
-      "question_pt": "O que ajuda os gatos a ver bem no escuro?"
+      "question_pt": "O que ajuda os gatos a ver bem no escuro?",
+      "question_pt_pt": "O que ajuda os gatos a ver bem no escuro?"
     },
     {
       "id": "sleep",
@@ -334,7 +348,8 @@
           "label_da": "Omkring 16 timer",
           "label_hi": "लगभग 16 घंटे",
           "label_ru": "Около 16 часов",
-          "label_pt": "Cerca de 16 horas"
+          "label_pt": "Cerca de 16 horas",
+          "label_pt_pt": "Cerca de 16 horas"
         },
         {
           "id": "four",
@@ -353,7 +368,8 @@
           "label_da": "Omkring 4 timer",
           "label_hi": "लगभग 4 घंटे",
           "label_ru": "Около 4 часов",
-          "label_pt": "Cerca de 4 horas"
+          "label_pt": "Cerca de 4 horas",
+          "label_pt_pt": "Cerca de 4 horas"
         },
         {
           "id": "twenty_four",
@@ -372,12 +388,14 @@
           "label_da": "Omkring 24 timer",
           "label_hi": "लगभग 24 घंटे",
           "label_ru": "Около 24 часов",
-          "label_pt": "Cerca de 24 horas"
+          "label_pt": "Cerca de 24 horas",
+          "label_pt_pt": "Cerca de 24 horas"
         }
       ],
       "question_hi": "एक बिल्ली दिन में लगभग कितने घंटे सोती है?",
       "question_ru": "Сколько часов в сутки спит кошка?",
-      "question_pt": "Cerca de quantas horas por dia dorme um gato?"
+      "question_pt": "Cerca de quantas horas por dia dorme um gato?",
+      "question_pt_pt": "Cerca de quantas horas por dia dorme um gato?"
     }
   ],
   "content_version": 20261210,

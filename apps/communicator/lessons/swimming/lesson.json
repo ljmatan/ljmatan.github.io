@@ -19,6 +19,7 @@
   "title_hi": "तैरना",
   "title_ru": "Плавание",
   "title_pt": "Natação",
+  "title_pt_pt": "Natação",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम तैराकी के बारे में सीखने जा रहे हैं। अपने हाथों और पैरों का उपयोग करके पानी में तैरना तैराकी है। यह मज़ेदार, अच्छा व्यायाम और एक महत्वपूर्ण सुरक्षा कौशल है।",
       "script_ru": "Сегодня мы будем учиться плаванию. Плавание – это движение по воде с помощью рук и ног. Это весело, хорошее упражнение и важный навык безопасности.",
-      "script_pt": "Hoje vamos aprender sobre a natação. Nadar é mover-se na água usando os braços e as pernas. É divertido, um bom exercício e uma importante competência de segurança."
+      "script_pt": "Hoje vamos aprender sobre a natação. Nadar é mover-se na água usando os braços e as pernas. É divertido, um bom exercício e uma importante competência de segurança.",
+      "script_pt_pt": "Hoje vamos aprender sobre a natação. Nadar é mover-se na água usando os braços e as pernas. É divertido, um bom exercício e uma importante competência de segurança."
     },
     {
       "id": "safety",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "हमेशा पास में किसी वयस्क या प्रशिक्षित लाइफगार्ड के साथ तैरें। कभी भी अकेले न तैरें, और जब तक आपको पता न हो कि पानी काफी गहरा है, तब तक पानी में न उतरें। प्रशिक्षक के साथ सीखने से आपको सुरक्षित और आत्मविश्वासी रहने में मदद मिलती है।",
       "script_ru": "Всегда плавайте рядом со взрослым или обученным спасателем. Никогда не плавайте в одиночку и никогда не ныряйте в воду, если не уверены, что она достаточно глубока. Обучение с инструктором поможет вам оставаться в безопасности и уверенности.",
-      "script_pt": "Nadar sempre com um adulto ou um nadador-salvador treinado por perto. Nunca nade sozinho e nunca mergulhe na água, a menos que saiba que é suficientemente profunda. Aprender com um instrutor ajuda-o a manter-se seguro e confiante."
+      "script_pt": "Nadar sempre com um adulto ou um nadador-salvador treinado por perto. Nunca nade sozinho e nunca mergulhe na água, a menos que saiba que é suficientemente profunda. Aprender com um instrutor ajuda-o a manter-se seguro e confiante.",
+      "script_pt_pt": "Nadar sempre com um adulto ou um nadador-salvador treinado por perto. Nunca nade sozinho e nunca mergulhe na água, a menos que saiba que é suficientemente profunda. Aprender com um instrutor ajuda-o a manter-se seguro e confiante."
     },
     {
       "id": "strokes",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बहुत सारे स्विमिंग स्ट्रोक्स हैं. फ्रंट क्रॉल तेज़ है, ब्रेस्टस्ट्रोक स्थिर है, और बैकस्ट्रोक आपको आसानी से सांस लेने देता है। अपनी पीठ पर तैरना और पानी पर चलना भी उपयोगी कौशल हैं।",
       "script_ru": "Есть много плавательных стилей. Кроль на груди быстрый, брасс ровный, а плавание на спине позволяет легко дышать. Плавание на спине и хождение по воде — тоже полезные навыки.",
-      "script_pt": "Existem muitas braçadas de natação. O crawl frontal é rápido, o nado de bruços é constante e o nado de costas permite respirar facilmente. Flutuar de costas e pisar água são também habilidades úteis."
+      "script_pt": "Existem muitas braçadas de natação. O crawl frontal é rápido, o nado de bruços é constante e o nado de costas permite respirar facilmente. Flutuar de costas e pisar água são também habilidades úteis.",
+      "script_pt_pt": "Existem muitas braçadas de natação. O crawl frontal é rápido, o nado de bruços é constante e o nado de costas permite respirar facilmente. Flutuar de costas e pisar água são também habilidades úteis."
     },
     {
       "id": "body",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "तैराकी शरीर की लगभग हर मांसपेशी का उपयोग करती है। यह जोड़ों पर दबाव डाले बिना हृदय और फेफड़ों को मजबूत बनाने में मदद कर सकता है। पानी के अंदर धीरे-धीरे सांस छोड़ने से तैरना आसान लगता है।",
       "script_ru": "Плавание задействует практически все мышцы тела. Это может помочь сердцу и легким стать сильнее, не оказывая давления на суставы. Медленный выдох под водой облегчает плавание.",
-      "script_pt": "A natação utiliza quase todos os músculos do corpo. Pode ajudar o coração e os pulmões a ficarem mais fortes sem pressionar as articulações. Expirar lentamente debaixo de água torna a natação mais fácil."
+      "script_pt": "A natação utiliza quase todos os músculos do corpo. Pode ajudar o coração e os pulmões a ficarem mais fortes sem pressionar as articulações. Expirar lentamente debaixo de água torna a natação mais fácil.",
+      "script_pt_pt": "A natação utiliza quase todos os músculos do corpo. Pode ajudar o coração e os pulmões a ficarem mais fortes sem pressionar as articulações. Expirar lentamente debaixo de água torna a natação mais fácil."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लोग तालाबों, झीलों, नदियों और समुद्र में तैरते हैं। तैराक क्लबों में शामिल हो सकते हैं, दौड़ में प्रतिस्पर्धा कर सकते हैं, या बस पानी का आनंद ले सकते हैं। आप जहां भी तैरें, गहराई और मौसम की जांच करना मायने रखता है।",
       "script_ru": "Сегодня люди купаются в бассейнах, озерах, реках и море. Пловцы могут вступать в клубы, участвовать в гонках или просто наслаждаться водой. Где бы вы ни плавали, проверка глубины и погоды имеет значение.",
-      "script_pt": "Hoje as pessoas nadam em piscinas, lagos, rios e no mar. Os nadadores podem juntar-se a clubes, competir em provas ou simplesmente desfrutar da água. Onde quer que nade, verificar a profundidade e o clima é importante."
+      "script_pt": "Hoje as pessoas nadam em piscinas, lagos, rios e no mar. Os nadadores podem juntar-se a clubes, competir em provas ou simplesmente desfrutar da água. Onde quer que nade, verificar a profundidade e o clima é importante.",
+      "script_pt_pt": "Hoje as pessoas nadam em piscinas, lagos, rios e no mar. Os nadadores podem juntar-se a clubes, competir em provas ou simplesmente desfrutar da água. Onde quer que nade, verificar a profundidade e o clima é importante."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Nej, altid med en voksen eller livredder",
           "label_hi": "नहीं, हमेशा किसी वयस्क या लाइफगार्ड के साथ",
           "label_ru": "Нет, всегда в сопровождении взрослого или спасателя.",
-          "label_pt": "Não, sempre acompanhado por um adulto ou nadador-salvador"
+          "label_pt": "Não, sempre acompanhado por um adulto ou nadador-salvador",
+          "label_pt_pt": "Não, sempre acompanhado por um adulto ou nadador-salvador"
         },
         {
           "id": "yes",
@@ -195,7 +202,8 @@
           "label_da": "Ja, altid",
           "label_hi": "हाँ हमेशा",
           "label_ru": "Да, всегда",
-          "label_pt": "Sim, sempre"
+          "label_pt": "Sim, sempre",
+          "label_pt_pt": "Sim, sempre"
         },
         {
           "id": "night",
@@ -214,12 +222,14 @@
           "label_da": "Kun om natten",
           "label_hi": "केवल रात में",
           "label_ru": "Только ночью",
-          "label_pt": "Só à noite"
+          "label_pt": "Só à noite",
+          "label_pt_pt": "Só à noite"
         }
       ],
       "question_hi": "क्या आपको अकेले तैरना चाहिए?",
       "question_ru": "Стоит ли плавать одному?",
-      "question_pt": "Deve nadar sozinho?"
+      "question_pt": "Deve nadar sozinho?",
+      "question_pt_pt": "Deve nadar sozinho?"
     },
     {
       "id": "stroke",
@@ -255,7 +265,8 @@
           "label_da": "Frontcrawl",
           "label_hi": "फ्रंट क्रॉल",
           "label_ru": "Кроль спереди",
-          "label_pt": "Estilo livre"
+          "label_pt": "Estilo livre",
+          "label_pt_pt": "Estilo livre"
         },
         {
           "id": "run",
@@ -274,7 +285,8 @@
           "label_da": "Løb",
           "label_hi": "दौड़ना",
           "label_ru": "Бег",
-          "label_pt": "Corrida"
+          "label_pt": "Corrida",
+          "label_pt_pt": "Corrida"
         },
         {
           "id": "hop",
@@ -293,12 +305,14 @@
           "label_da": "Hopping",
           "label_hi": "हॉपिंग",
           "label_ru": "Прыгающий",
-          "label_pt": "Pulando"
+          "label_pt": "Pulando",
+          "label_pt_pt": "Pulando"
         }
       ],
       "question_hi": "स्विमिंग स्ट्रोक कौन सा है?",
       "question_ru": "Что такое плавательный стиль?",
-      "question_pt": "O que é uma braçada de natação?"
+      "question_pt": "O que é uma braçada de natação?",
+      "question_pt_pt": "O que é uma braçada de natação?"
     },
     {
       "id": "skill",
@@ -334,7 +348,8 @@
           "label_da": "Flydende og trædende vand",
           "label_hi": "पानी पर तैरना और चलना",
           "label_ru": "Плавающая и ступающая по воде",
-          "label_pt": "Flutuando e pisando a água"
+          "label_pt": "Flutuando e pisando a água",
+          "label_pt_pt": "Flutuando e pisando a água"
         },
         {
           "id": "dive",
@@ -353,7 +368,8 @@
           "label_da": "Dykning i lavt vand",
           "label_hi": "उथले पानी में गोता लगाना",
           "label_ru": "Ныряние на мелководье",
-          "label_pt": "Mergulhando em águas pouco profundas"
+          "label_pt": "Mergulhando em águas pouco profundas",
+          "label_pt_pt": "Mergulhando em águas pouco profundas"
         },
         {
           "id": "hold",
@@ -372,14 +388,16 @@
           "label_da": "Holder vejret for evigt",
           "label_hi": "अपनी सांसें हमेशा के लिए रोककर रखना",
           "label_ru": "Затаив дыхание навсегда",
-          "label_pt": "Suster a respiração para sempre"
+          "label_pt": "Suster a respiração para sempre",
+          "label_pt_pt": "Suster a respiração para sempre"
         }
       ],
       "question_hi": "उपयोगी जल सुरक्षा कौशल क्या है?",
       "question_ru": "Что такое полезный навык безопасности на воде?",
-      "question_pt": "Qual é uma competência útil de segurança na água?"
+      "question_pt": "Qual é uma competência útil de segurança na água?",
+      "question_pt_pt": "Qual é uma competência útil de segurança na água?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

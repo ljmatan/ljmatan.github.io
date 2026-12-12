@@ -19,6 +19,7 @@
   "title_hi": "ब्रेड",
   "title_ru": "Хлеб",
   "title_pt": "Pão",
+  "title_pt_pt": "Pão",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "ब्रेड दुनिया के सबसे पुराने और सबसे पसंदीदा खाद्य पदार्थों में से एक है। लोग इसे हजारों वर्षों से खा रहे हैं, और यह लगभग हर संस्कृति में मेज पर दिखाई देता है। चाहे गर्म और नरम हो या परतदार और सुनहरी, रोटी लगभग हर जगह भोजन का हिस्सा है।",
       "script_ru": "Хлеб – один из старейших и самых любимых продуктов питания в мире. Люди ели его на протяжении тысячелетий, и он появляется на столах почти во всех культурах. Будь то теплый и мягкий или хрустящий и золотистый, хлеб почти везде является частью еды.",
-      "script_pt": "O pão é um dos alimentos mais antigos e apreciados em todo o mundo. As pessoas comem-no há milhares de anos e aparece nas mesas de quase todas as culturas. Seja quente e macio ou crocante e dourado, o pão faz parte das refeições em quase todo o lado."
+      "script_pt": "O pão é um dos alimentos mais antigos e apreciados em todo o mundo. As pessoas comem-no há milhares de anos e aparece nas mesas de quase todas as culturas. Seja quente e macio ou crocante e dourado, o pão faz parte das refeições em quase todo o lado.",
+      "script_pt_pt": "O pão é um dos alimentos mais antigos e apreciados em todo o mundo. As pessoas comem-no há milhares de anos e aparece nas mesas de quase todas as culturas. Seja quente e macio ou crocante e dourado, o pão faz parte das refeições em quase todo o lado."
     },
     {
       "id": "origin",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "दस हजार साल से भी पहले लोगों ने पहली बार साधारण फ्लैटब्रेड पकाई थी। यह तब हुआ जब उन्होंने मध्य पूर्व में अनाज उगाना सीख लिया। वे आरंभिक फ्लैटब्रेड हर प्रकार की ब्रेड की शुरुआत थीं जिन्हें हम आज जानते हैं।",
       "script_ru": "Люди впервые испекли простые лепешки более десяти тысяч лет назад. Это произошло вскоре после того, как на Ближнем Востоке научились выращивать зерно. Эти ранние лепешки положили начало всем видам хлеба, которые мы знаем сегодня.",
-      "script_pt": "As pessoas cozeram pães simples pela primeira vez há mais de dez mil anos. Aconteceu logo depois de terem aprendido a cultivar grãos no Médio Oriente. Estes primeiros pães achatados foram o início de todo o tipo de pão que conhecemos hoje."
+      "script_pt": "As pessoas cozeram pães simples pela primeira vez há mais de dez mil anos. Aconteceu logo depois de terem aprendido a cultivar grãos no Médio Oriente. Estes primeiros pães achatados foram o início de todo o tipo de pão que conhecemos hoje.",
+      "script_pt_pt": "As pessoas cozeram pães simples pela primeira vez há mais de dez mil anos. Aconteceu logo depois de terem aprendido a cultivar grãos no Médio Oriente. Estes primeiros pães achatados foram o início de todo o tipo de pão que conhecemos hoje."
     },
     {
       "id": "ingredients",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "अधिकांश ब्रेड केवल चार बुनियादी चीजों से बनाई जाती हैं: आटा, पानी, नमक और खमीर। आटा और पानी आटा बनाते हैं, जबकि नमक इसे स्वाद देता है। खमीर वह है जो आटे को फूलाता है और नरम और हवादार बनाता है।",
       "script_ru": "Большинство хлебов изготавливаются всего из четырех основных ингредиентов: муки, воды, соли и дрожжей. Мука и вода образуют тесто, а соль придает ему вкус. Именно дрожжи заставляют тесто подниматься и становиться мягким и воздушным.",
-      "script_pt": "A maioria dos pães é feita com apenas quatro ingredientes básicos: farinha, água, sal e fermento. A farinha e a água formam a massa, enquanto o sal lhe dá sabor. O fermento é o que faz com que a massa levede e fique macia e arejada."
+      "script_pt": "A maioria dos pães é feita com apenas quatro ingredientes básicos: farinha, água, sal e fermento. A farinha e a água formam a massa, enquanto o sal lhe dá sabor. O fermento é o que faz com que a massa levede e fique macia e arejada.",
+      "script_pt_pt": "A maioria dos pães é feita com apenas quatro ingredientes básicos: farinha, água, sal e fermento. A farinha e a água formam a massa, enquanto o sal lhe dá sabor. O fermento é o que faz com que a massa levede e fique macia e arejada."
     },
     {
       "id": "varieties",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "दुनिया में अनगिनत प्रकार की ब्रेड हैं। नरम रोटियाँ, क्रस्टी बैगुएट, गोल पीटा, डार्क राई, और मीठी ब्रियोच सभी बेकरी की अलमारियों पर रखी हैं। हर कोई एक अलग देश और परंपरा से जुड़ा हुआ है, अपनी कहानी कह रहा है।",
       "script_ru": "В мире существует бесчисленное множество видов хлеба. Мягкие буханки, хрустящие багеты, круглый лаваш, темная рожь и сладкие бриоши — все это можно найти на полках пекарни. Каждый из них связан с отдельной страной и традициями и рассказывает свою историю.",
-      "script_pt": "Existem inúmeros tipos de pão no mundo. Pães macios, baguetes crocantes, pão sírio redondo, centeio escuro e brioche doce estão nas prateleiras das padarias. Cada um está ligado a um país e a uma tradição diferente, contando a sua própria história."
+      "script_pt": "Existem inúmeros tipos de pão no mundo. Pães macios, baguetes crocantes, pão sírio redondo, centeio escuro e brioche doce estão nas prateleiras das padarias. Cada um está ligado a um país e a uma tradição diferente, contando a sua própria história.",
+      "script_pt_pt": "Existem inúmeros tipos de pão no mundo. Pães macios, baguetes crocantes, pão sírio redondo, centeio escuro e brioche doce estão nas prateleiras das padarias. Cada um está ligado a um país e a uma tradição diferente, contando a sua própria história."
     },
     {
       "id": "kitchen",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "ब्रेड को हाथ से आकार दिया जाता है और फिर गर्म स्थान पर फूलने के लिए छोड़ दिया जाता है। उसके बाद यह एक गर्म ओवन में चला जाता है, जहां इसे तब तक पकाया जाता है जब तक कि परत सुनहरे भूरे रंग की न हो जाए। जब तक यह तैयार होता है, पूरी रसोई महक उठती है।",
       "script_ru": "Хлебу формуют вручную, а затем оставляют подниматься в теплом месте. После этого он отправляется в горячую духовку, где запекается до тех пор, пока корочка не станет золотисто-коричневой. К моменту готовности вся кухня пахнет чудесно.",
-      "script_pt": "O pão é moldado à mão e depois deixado levedar num local aquecido. Depois vai ao forno quente, onde coze até a crosta ficar dourada. Quando estiver pronto, toda a cozinha terá um cheiro maravilhoso."
+      "script_pt": "O pão é moldado à mão e depois deixado levedar num local aquecido. Depois vai ao forno quente, onde coze até a crosta ficar dourada. Quando estiver pronto, toda a cozinha terá um cheiro maravilhoso.",
+      "script_pt_pt": "O pão é moldado à mão e depois deixado levedar num local aquecido. Depois vai ao forno quente, onde coze até a crosta ficar dourada. Quando estiver pronto, toda a cozinha terá um cheiro maravilhoso."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Mere end 10.000 år",
           "label_hi": "10,000 वर्ष से अधिक",
           "label_ru": "Более 10 000 лет",
-          "label_pt": "Mais de 10.000 anos"
+          "label_pt": "Mais de 10.000 anos",
+          "label_pt_pt": "Mais de 10.000 anos"
         },
         {
           "id": "one_hundred",
@@ -195,7 +202,8 @@
           "label_da": "Omkring 100 år",
           "label_hi": "लगभग 100 वर्ष",
           "label_ru": "Около 100 лет",
-          "label_pt": "Cerca de 100 anos"
+          "label_pt": "Cerca de 100 anos",
+          "label_pt_pt": "Cerca de 100 anos"
         },
         {
           "id": "one_million",
@@ -214,12 +222,14 @@
           "label_da": "Omkring 1.000.000 år",
           "label_hi": "लगभग 1,000,000 वर्ष",
           "label_ru": "Около 1 000 000 лет",
-          "label_pt": "Cerca de 1.000.000 de anos"
+          "label_pt": "Cerca de 1.000.000 de anos",
+          "label_pt_pt": "Cerca de 1.000.000 de anos"
         }
       ],
       "question_hi": "लोग लगभग कितने समय से रोटी पका रहे हैं?",
       "question_ru": "Как давно люди пекут хлеб?",
-      "question_pt": "Há quanto tempo as pessoas cozem pão?"
+      "question_pt": "Há quanto tempo as pessoas cozem pão?",
+      "question_pt_pt": "Há quanto tempo as pessoas cozem pão?"
     },
     {
       "id": "rise",
@@ -255,7 +265,8 @@
           "label_da": "Gær",
           "label_hi": "यीस्ट",
           "label_ru": "Дрожжи",
-          "label_pt": "Levedura"
+          "label_pt": "Levedura",
+          "label_pt_pt": "Levedura"
         },
         {
           "id": "sugar",
@@ -274,7 +285,8 @@
           "label_da": "Sukker",
           "label_hi": "चीनी",
           "label_ru": "Сахар",
-          "label_pt": "Açúcar"
+          "label_pt": "Açúcar",
+          "label_pt_pt": "Açúcar"
         },
         {
           "id": "oil",
@@ -293,12 +305,14 @@
           "label_da": "Olie",
           "label_hi": "तेल",
           "label_ru": "Масло",
-          "label_pt": "Óleo"
+          "label_pt": "Óleo",
+          "label_pt_pt": "Óleo"
         }
       ],
       "question_hi": "कौन सा घटक ब्रेड के आटे को फूलाता है?",
       "question_ru": "Какой ингредиент заставляет тесто подниматься?",
-      "question_pt": "Que ingrediente faz crescer a massa do pão?"
+      "question_pt": "Que ingrediente faz crescer a massa do pão?",
+      "question_pt_pt": "Que ingrediente faz crescer a massa do pão?"
     },
     {
       "id": "crust",
@@ -334,7 +348,8 @@
           "label_da": "Gyldenbrun",
           "label_hi": "सुनहरा भूरा",
           "label_ru": "золотисто-коричневый",
-          "label_pt": "Castanho dourado"
+          "label_pt": "Castanho dourado",
+          "label_pt_pt": "Castanho dourado"
         },
         {
           "id": "bright_green",
@@ -353,7 +368,8 @@
           "label_da": "Knaldgrøn",
           "label_hi": "चमकीला हरा",
           "label_ru": "Ярко-зеленый",
-          "label_pt": "Verde brilhante"
+          "label_pt": "Verde brilhante",
+          "label_pt_pt": "Verde brilhante"
         },
         {
           "id": "pure_white",
@@ -372,12 +388,14 @@
           "label_da": "Helt hvid",
           "label_hi": "शुद्ध सफ़ेद",
           "label_ru": "Чистый белый",
-          "label_pt": "Branco puro"
+          "label_pt": "Branco puro",
+          "label_pt_pt": "Branco puro"
         }
       ],
       "question_hi": "अच्छी तरह पकी हुई रोटी की परत किस रंग की होती है?",
       "question_ru": "Какого цвета корочка хорошо испеченного хлеба?",
-      "question_pt": "Qual é a cor da côdea de um pão bem cozido?"
+      "question_pt": "Qual é a cor da côdea de um pão bem cozido?",
+      "question_pt_pt": "Qual é a cor da côdea de um pão bem cozido?"
     }
   ],
   "content_version": 20261210,

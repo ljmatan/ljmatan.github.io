@@ -19,6 +19,7 @@
   "title_hi": "रेगिस्तान",
   "title_ru": "Пустыни",
   "title_pt": "Desertos",
+  "title_pt_pt": "Desertos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम रेगिस्तान के बारे में जानने जा रहे हैं। रेगिस्तान एक अत्यंत शुष्क स्थान है जहाँ बहुत कम वर्षा होती है। रेगिस्तान गर्म या ठंडे, रेतीले या चट्टानी हो सकते हैं।",
       "script_ru": "Сегодня мы будем изучать пустыни. Пустыня – это очень засушливое место, в котором выпадает мало дождя. Пустыни могут быть жаркими или холодными, песчаными или каменистыми.",
-      "script_pt": "Hoje vamos aprender sobre os desertos. Um deserto é um local muito seco onde chove pouco. Os desertos podem ser quentes ou frios, arenosos ou rochosos."
+      "script_pt": "Hoje vamos aprender sobre os desertos. Um deserto é um local muito seco onde chove pouco. Os desertos podem ser quentes ou frios, arenosos ou rochosos.",
+      "script_pt_pt": "Hoje vamos aprender sobre os desertos. Um deserto é um local muito seco onde chove pouco. Os desertos podem ser quentes ou frios, arenosos ou rochosos."
     },
     {
       "id": "weather",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "रेगिस्तानों में अक्सर गर्म दिन और ठंडी रातें होती हैं। हवा शुष्क है, इसलिए बादल कम हैं। कुछ रेगिस्तान रेत से ढके होते हैं, जबकि अन्य पत्थर और बजरी से बने होते हैं।",
       "script_ru": "В пустынях часто бывают жаркие дни и холодные ночи. Воздух сухой, поэтому облаков мало. Некоторые пустыни покрыты песком, а другие состоят из камня и гравия.",
-      "script_pt": "Os desertos costumam ter dias quentes e noites frias. O ar está seco, por isso há poucas nuvens. Alguns desertos estão cobertos de areia, enquanto outros são feitos de pedra e cascalho."
+      "script_pt": "Os desertos costumam ter dias quentes e noites frias. O ar está seco, por isso há poucas nuvens. Alguns desertos estão cobertos de areia, enquanto outros são feitos de pedra e cascalho.",
+      "script_pt_pt": "Os desertos costumam ter dias quentes e noites frias. O ar está seco, por isso há poucas nuvens. Alguns desertos estão cobertos de areia, enquanto outros são feitos de pedra e cascalho."
     },
     {
       "id": "life",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "रेगिस्तानी पौधों और जानवरों के पास जीवित रहने के विशेष तरीके होते हैं। कैक्टि में पानी जमा होता है, ऊँट बिना पिए दूर तक यात्रा कर सकते हैं, और कई जानवर दिन के सबसे गर्म समय में आराम करते हैं।",
       "script_ru": "У пустынных растений и животных есть особые способы выживания. Кактусы запасают воду, верблюды могут далеко путешествовать без питья, а многие животные отдыхают в самую жаркую часть дня.",
-      "script_pt": "As plantas e os animais do deserto têm formas especiais de sobreviver. Os cactos armazenam água, os camelos podem viajar muito sem beber e muitos animais descansam durante a parte mais quente do dia."
+      "script_pt": "As plantas e os animais do deserto têm formas especiais de sobreviver. Os cactos armazenam água, os camelos podem viajar muito sem beber e muitos animais descansam durante a parte mais quente do dia.",
+      "script_pt_pt": "As plantas e os animais do deserto têm formas especiais de sobreviver. Os cactos armazenam água, os camelos podem viajar muito sem beber e muitos animais descansam durante a parte mais quente do dia."
     },
     {
       "id": "people",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लोग हजारों वर्षों से रेगिस्तानों में रहते आए हैं। वे छाया के लिए ढीले कपड़े पहनते हैं, ठंडे समय में यात्रा करते हैं, और झरनों और मरुद्यानों में पानी ढूंढते हैं। कुछ रेगिस्तानों में कुओं और बगीचों वाले कस्बे हैं।",
       "script_ru": "Люди жили в пустынях на протяжении тысячелетий. Они носят свободную одежду, чтобы создать тень, путешествуют в прохладное время и находят воду в источниках и оазисах. В некоторых пустынях есть города с колодцами и садами.",
-      "script_pt": "As pessoas vivem em desertos há milhares de anos. Usam roupas largas para fazer sombra, viajam em épocas mais frias e encontram água nas nascentes e nos oásis. Alguns desertos possuem cidades com poços e jardins."
+      "script_pt": "As pessoas vivem em desertos há milhares de anos. Usam roupas largas para fazer sombra, viajam em épocas mais frias e encontram água nas nascentes e nos oásis. Alguns desertos possuem cidades com poços e jardins.",
+      "script_pt_pt": "As pessoas vivem em desertos há milhares de anos. Usam roupas largas para fazer sombra, viajam em épocas mais frias e encontram água nas nascentes e nos oásis. Alguns desertos possuem cidades com poços e jardins."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "रेगिस्तान नाजुक स्थान हैं। बहुत अधिक चराई या लापरवाही से गाड़ी चलाने से भूमि को नुकसान हो सकता है। देशी पेड़ लगाने और पानी बचाने से रेगिस्तानों और वहां रहने वाले लोगों को मदद मिलती है।",
       "script_ru": "Пустыни – хрупкие места. Слишком большой выпас или неосторожное вождение могут повредить землю. Посадка местных деревьев и экономия воды помогают пустыням и людям, которые там живут.",
-      "script_pt": "Os desertos são lugares frágeis. Pastar em demasia ou conduzir descuidadamente pode danificar a terra. Plantar árvores nativas e poupar água ajuda os desertos e as pessoas que lá vivem."
+      "script_pt": "Os desertos são lugares frágeis. Pastar em demasia ou conduzir descuidadamente pode danificar a terra. Plantar árvores nativas e poupar água ajuda os desertos e as pessoas que lá vivem.",
+      "script_pt_pt": "Os desertos são lugares frágeis. Pastar em demasia ou conduzir descuidadamente pode danificar a terra. Plantar árvores nativas e poupar água ajuda os desertos e as pessoas que lá vivem."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Et meget tørt sted",
           "label_hi": "बहुत शुष्क जगह",
           "label_ru": "Очень сухое место",
-          "label_pt": "Um local muito seco"
+          "label_pt": "Um local muito seco",
+          "label_pt_pt": "Um local muito seco"
         },
         {
           "id": "wet",
@@ -195,7 +202,8 @@
           "label_da": "Et meget vådt sted",
           "label_hi": "बहुत गीली जगह",
           "label_ru": "Очень влажное место",
-          "label_pt": "Um lugar muito molhado"
+          "label_pt": "Um lugar muito molhado",
+          "label_pt_pt": "Um lugar muito molhado"
         },
         {
           "id": "cold",
@@ -214,12 +222,14 @@
           "label_da": "Et frosset hav",
           "label_hi": "एक जमे हुए महासागर",
           "label_ru": "Замерзший океан",
-          "label_pt": "Um oceano congelado"
+          "label_pt": "Um oceano congelado",
+          "label_pt_pt": "Um oceano congelado"
         }
       ],
       "question_hi": "रेगिस्तान क्या है?",
       "question_ru": "Что такое пустыня?",
-      "question_pt": "O que é um deserto?"
+      "question_pt": "O que é um deserto?",
+      "question_pt_pt": "O que é um deserto?"
     },
     {
       "id": "life",
@@ -255,7 +265,8 @@
           "label_da": "De opbevarer vand",
           "label_hi": "वे पानी जमा करते हैं",
           "label_ru": "Они хранят воду",
-          "label_pt": "Eles armazenam água"
+          "label_pt": "Eles armazenam água",
+          "label_pt_pt": "Eles armazenam água"
         },
         {
           "id": "snow",
@@ -274,7 +285,8 @@
           "label_da": "De laver sne",
           "label_hi": "वे बर्फ बनाते हैं",
           "label_ru": "Они делают снег",
-          "label_pt": "Eles fazem neve"
+          "label_pt": "Eles fazem neve",
+          "label_pt_pt": "Eles fazem neve"
         },
         {
           "id": "fish",
@@ -293,12 +305,14 @@
           "label_da": "De fanger fisk",
           "label_hi": "वे मछली पकड़ते हैं",
           "label_ru": "Они ловят рыбу",
-          "label_pt": "Eles apanham peixes"
+          "label_pt": "Eles apanham peixes",
+          "label_pt_pt": "Eles apanham peixes"
         }
       ],
       "question_hi": "कैक्टि रेगिस्तान में कैसे जीवित रहते हैं?",
       "question_ru": "Как кактусы выживают в пустыне?",
-      "question_pt": "Como sobrevivem os cactos no deserto?"
+      "question_pt": "Como sobrevivem os cactos no deserto?",
+      "question_pt_pt": "Como sobrevivem os cactos no deserto?"
     },
     {
       "id": "care",
@@ -334,7 +348,8 @@
           "label_da": "Spar på vandet og plant indfødte træer",
           "label_hi": "पानी बचाएं और देशी पेड़ लगाएं",
           "label_ru": "Экономьте воду и сажайте местные деревья",
-          "label_pt": "Poupe água e plante árvores nativas"
+          "label_pt": "Poupe água e plante árvores nativas",
+          "label_pt_pt": "Poupe água e plante árvores nativas"
         },
         {
           "id": "litter",
@@ -353,7 +368,8 @@
           "label_da": "Efterlad affald",
           "label_hi": "कूड़ा छोड़ो",
           "label_ru": "Оставить мусор",
-          "label_pt": "Deixe lixo"
+          "label_pt": "Deixe lixo",
+          "label_pt_pt": "Deixe lixo"
         },
         {
           "id": "burn",
@@ -372,14 +388,16 @@
           "label_da": "Brænd planterne",
           "label_hi": "पौधों को जला दो",
           "label_ru": "Сжечь растения",
-          "label_pt": "Queime as plantas"
+          "label_pt": "Queime as plantas",
+          "label_pt_pt": "Queime as plantas"
         }
       ],
       "question_hi": "लोग रेगिस्तानों की मदद कैसे कर सकते हैं?",
       "question_ru": "Как люди могут помочь пустыням?",
-      "question_pt": "Como podem as pessoas ajudar os desertos?"
+      "question_pt": "Como podem as pessoas ajudar os desertos?",
+      "question_pt_pt": "Como podem as pessoas ajudar os desertos?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

@@ -19,6 +19,7 @@
   "title_hi": "बंदर",
   "title_ru": "Обезьяны",
   "title_pt": "Macacos",
+  "title_pt_pt": "Macacos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बंदरों के बारे में जानने जा रहे हैं। बंदर चतुर हाथ और लंबी पूंछ वाले चतुर, सामाजिक जानवर होते हैं। वे दुनिया के कई गर्म हिस्सों में रहते हैं और अपने चंचल व्यवहार और समस्याओं को हल करने की क्षमता के लिए प्रसिद्ध हैं।",
       "script_ru": "Сегодня мы узнаем об обезьянах. Обезьяны — умные, социальные животные с ловкими руками и длинными хвостами. Они живут во многих теплых уголках мира и славятся своим игривым поведением и способностью решать проблемы.",
-      "script_pt": "Hoje vamos aprender sobre os macacos. Os macacos são animais inteligentes e sociais, com mãos ágeis e caudas compridas. Vivem em muitas partes quentes do mundo e são famosos pelo seu comportamento lúdico e pela sua capacidade de resolver problemas."
+      "script_pt": "Hoje vamos aprender sobre os macacos. Os macacos são animais inteligentes e sociais, com mãos ágeis e caudas compridas. Vivem em muitas partes quentes do mundo e são famosos pelo seu comportamento lúdico e pela sua capacidade de resolver problemas.",
+      "script_pt_pt": "Hoje vamos aprender sobre os macacos. Os macacos são animais inteligentes e sociais, com mãos ágeis e caudas compridas. Vivem em muitas partes quentes do mundo e são famosos pelo seu comportamento lúdico e pela sua capacidade de resolver problemas."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "अधिकांश बंदर उष्णकटिबंधीय जंगलों में रहते हैं, जहाँ वे पेड़ों पर अपना जीवन बिताते हैं। कुछ सवाना और पहाड़ों में भी रहते हैं। वे छत्र पर चढ़कर, छलांग लगाकर और एक शाखा से दूसरी शाखा पर झूलते हुए आगे बढ़ते हैं, हमेशा अपने समूह के करीब रहते हैं।",
       "script_ru": "Большинство обезьян живут в тропических лесах, где проводят свою жизнь на деревьях. Некоторые также живут в саваннах и горах. Они перемещаются по пологу, взбираясь, прыгая и раскачиваясь с ветки на ветку, всегда оставаясь рядом со своей группой.",
-      "script_pt": "A maioria dos macacos vive em florestas tropicais, onde passam a vida nas árvores. Alguns vivem também em savanas e montanhas. Movem-se pela copa subindo, saltando e balançando de galho em galho, mantendo-se sempre próximos do grupo."
+      "script_pt": "A maioria dos macacos vive em florestas tropicais, onde passam a vida nas árvores. Alguns vivem também em savanas e montanhas. Movem-se pela copa subindo, saltando e balançando de galho em galho, mantendo-se sempre próximos do grupo.",
+      "script_pt_pt": "A maioria dos macacos vive em florestas tropicais, onde passam a vida nas árvores. Alguns vivem também em savanas e montanhas. Movem-se pela copa subindo, saltando e balançando de galho em galho, mantendo-se sempre próximos do grupo."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बंदर के हाथ उसके सबसे महान उपहारों में से एक हैं। लचीली उंगलियाँ और अंगूठे इसे शाखाओं को पकड़ने, फल तोड़ने और यहां तक ​​कि सरल उपकरणों का उपयोग करने देते हैं। इसकी आंखें आगे की ओर हैं, जो इसे दूरियों का आकलन करने में मदद करती है, और इसकी लंबी पूंछ इसे जमीन से ऊपर संतुलन बनाए रखने में मदद करती है।",
       "script_ru": "Руки обезьяны — один из ее величайших даров. Гибкие пальцы и большие пальцы позволяют ему захватывать ветки, собирать фрукты и даже использовать простые инструменты. Его глаза обращены вперед, что помогает ему оценивать расстояние, а длинный хвост помогает ему балансировать высоко над землей.",
-      "script_pt": "As mãos de um macaco são um dos seus maiores presentes. Os dedos e polegares flexíveis permitem agarrar ramos, colher frutos e até usar ferramentas simples. Os seus olhos estão virados para a frente, o que o ajuda a avaliar as distâncias, e a sua longa cauda ajuda-o a equilibrar-se bem acima do solo."
+      "script_pt": "As mãos de um macaco são um dos seus maiores presentes. Os dedos e polegares flexíveis permitem agarrar ramos, colher frutos e até usar ferramentas simples. Os seus olhos estão virados para a frente, o que o ajuda a avaliar as distâncias, e a sua longa cauda ajuda-o a equilibrar-se bem acima do solo.",
+      "script_pt_pt": "As mãos de um macaco são um dos seus maiores presentes. Os dedos e polegares flexíveis permitem agarrar ramos, colher frutos e até usar ferramentas simples. Os seus olhos estão virados para a frente, o que o ajuda a avaliar as distâncias, e a sua longa cauda ajuda-o a equilibrar-se bem acima do solo."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "बंदर के बच्चों को बंदर का शावक कहा जाता है। वे पैदा होने के दिन से ही अपनी मां के बालों से चिपके रहते हैं और बड़े होने पर भी करीब ही रहते हैं। युवा बंदर समूह में दूसरों को देखकर और उनके साथ खेलकर सीखते हैं, और वे अक्सर आजीवन दोस्त बनाते हैं।",
       "script_ru": "Детёнышей обезьяны называют обезьянками. Они цепляются за шерсть своей матери с самого рождения и остаются рядом, пока растут. Молодые обезьяны учатся, наблюдая и играя с другими членами группы, и часто заводят друзей на всю жизнь.",
-      "script_pt": "As crias de macaco chamam-se macaquinhos. Agarram-se ao pelo da mãe desde o dia em que nascem e mantêm-se próximos enquanto crescem. Os macacos jovens aprendem observando e brincando com outras pessoas do grupo e, muitas vezes, fazem amigos para a vida."
+      "script_pt": "As crias de macaco chamam-se macaquinhos. Agarram-se ao pelo da mãe desde o dia em que nascem e mantêm-se próximos enquanto crescem. Os macacos jovens aprendem observando e brincando com outras pessoas do grupo e, muitas vezes, fazem amigos para a vida.",
+      "script_pt_pt": "As crias de macaco chamam-se macaquinhos. Agarram-se ao pelo da mãe desde o dia em que nascem e mantêm-se próximos enquanto crescem. Os macacos jovens aprendem observando e brincando com outras pessoas do grupo e, muitas vezes, fazem amigos para a vida."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज अनेक बंदर वनों के नष्ट होने और पालतू पशुओं के व्यापार के कारण खतरे में हैं। वे बुद्धिमान जानवर हैं जिन्हें पनपने के लिए स्थान, पेड़ों और कंपनी की आवश्यकता होती है। जंगलों की रक्षा करने से बंदरों को मदद मिलती है, और यह अनगिनत अन्य पौधों और जानवरों की भी रक्षा करता है जो उनके घर में रहते हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня многим обезьянам угрожает потеря лесов и торговля домашними животными. Это умные животные, которым для процветания нужны пространство, деревья и компания. Защита лесов помогает обезьянам, а также защищает бесчисленное множество других растений и животных, живущих в их доме. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje, muitos macacos estão ameaçados pela perda de florestas e pelo comércio de animais de estimação. São animais inteligentes que precisam de espaço, árvores e companhia para prosperar. Proteger as florestas ajuda os macacos e também protege inúmeras outras plantas e animais que partilham a sua casa. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje, muitos macacos estão ameaçados pela perda de florestas e pelo comércio de animais de estimação. São animais inteligentes que precisam de espaço, árvores e companhia para prosperar. Proteger as florestas ajuda os macacos e também protege inúmeras outras plantas e animais que partilham a sua casa. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje, muitos macacos estão ameaçados pela perda de florestas e pelo comércio de animais de estimação. São animais inteligentes que precisam de espaço, árvores e companhia para prosperar. Proteger as florestas ajuda os macacos e também protege inúmeras outras plantas e animais que partilham a sua casa. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Dens kvikke hænder og tommelfingre",
           "label_hi": "इसके फुर्तीले हाथ और अंगूठे",
           "label_ru": "Его ловкие руки и большие пальцы",
-          "label_pt": "As suas mãos e polegares ágeis"
+          "label_pt": "As suas mãos e polegares ágeis",
+          "label_pt_pt": "As suas mãos e polegares ágeis"
         },
         {
           "id": "wings",
@@ -195,7 +202,8 @@
           "label_da": "Dens vinger",
           "label_hi": "इसके पंख",
           "label_ru": "Его крылья",
-          "label_pt": "As suas asas"
+          "label_pt": "As suas asas",
+          "label_pt_pt": "As suas asas"
         },
         {
           "id": "fins",
@@ -214,12 +222,14 @@
           "label_da": "Dens finner",
           "label_hi": "इसके फिन",
           "label_ru": "Его плавники",
-          "label_pt": "As suas barbatanas"
+          "label_pt": "As suas barbatanas",
+          "label_pt_pt": "As suas barbatanas"
         }
       ],
       "question_hi": "बंदर को शाखाएँ पकड़ने और फल तोड़ने में क्या मदद करता है?",
       "question_ru": "Что помогает обезьяне хвататься за ветки и собирать фрукты?",
-      "question_pt": "O que ajuda um macaco a agarrar ramos e a colher frutos?"
+      "question_pt": "O que ajuda um macaco a agarrar ramos e a colher frutos?",
+      "question_pt_pt": "O que ajuda um macaco a agarrar ramos e a colher frutos?"
     },
     {
       "id": "home",
@@ -255,7 +265,8 @@
           "label_da": "I tropiske skove",
           "label_hi": "उष्णकटिबंधीय जंगलों में",
           "label_ru": "В тропических лесах",
-          "label_pt": "Nas florestas tropicais"
+          "label_pt": "Nas florestas tropicais",
+          "label_pt_pt": "Nas florestas tropicais"
         },
         {
           "id": "ice",
@@ -274,7 +285,8 @@
           "label_da": "På polarisen",
           "label_hi": "ध्रुवीय बर्फ पर",
           "label_ru": "На полярных льдах",
-          "label_pt": "No gelo polar"
+          "label_pt": "No gelo polar",
+          "label_pt_pt": "No gelo polar"
         },
         {
           "id": "desert",
@@ -293,12 +305,14 @@
           "label_da": "Kun i tørre ørkener",
           "label_hi": "केवल शुष्क रेगिस्तानों में",
           "label_ru": "Только в сухих пустынях",
-          "label_pt": "Só em desertos secos"
+          "label_pt": "Só em desertos secos",
+          "label_pt_pt": "Só em desertos secos"
         }
       ],
       "question_hi": "सबसे अधिक बंदर कहाँ रहते हैं?",
       "question_ru": "Где живет больше всего обезьян?",
-      "question_pt": "Onde vive a maioria dos macacos?"
+      "question_pt": "Onde vive a maioria dos macacos?",
+      "question_pt_pt": "Onde vive a maioria dos macacos?"
     },
     {
       "id": "baby",
@@ -334,7 +348,8 @@
           "label_da": "En abeunge",
           "label_hi": "बंदर का बच्चा",
           "label_ru": "Детёныш обезьяны",
-          "label_pt": "Uma cria de macaco"
+          "label_pt": "Uma cria de macaco",
+          "label_pt_pt": "Uma cria de macaco"
         },
         {
           "id": "calf",
@@ -353,7 +368,8 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "теленок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         },
         {
           "id": "foal",
@@ -372,14 +388,16 @@
           "label_da": "Et føl",
           "label_hi": "एक बछेड़ा",
           "label_ru": "жеребенок",
-          "label_pt": "Um potro"
+          "label_pt": "Um potro",
+          "label_pt_pt": "Um potro"
         }
       ],
       "question_hi": "बंदर के बच्चे को क्या कहते हैं?",
       "question_ru": "Как зовут детеныша обезьяны?",
-      "question_pt": "Como se chama um bebé macaco?"
+      "question_pt": "Como se chama um bebé macaco?",
+      "question_pt_pt": "Como se chama um bebé macaco?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

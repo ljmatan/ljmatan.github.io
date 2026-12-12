@@ -19,6 +19,7 @@
   "title_hi": "कुर्सियों",
   "title_ru": "Стулья",
   "title_pt": "Cadeiras",
+  "title_pt_pt": "Cadeiras",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम कुर्सियों के बारे में जानने जा रहे हैं। कुर्सी एक पीठ और पैरों वाली सीट होती है। लोग मेजों पर, कक्षाओं में, काम पर और जब भी उन्हें आराम करने की आवश्यकता होती है, कुर्सियों का उपयोग करते हैं।",
       "script_ru": "Сегодня мы познакомимся со стульями. Стул – это сиденье со спинкой и ножками. Люди используют стулья за столами, в классах, на работе и всякий раз, когда им нужно отдохнуть.",
-      "script_pt": "Hoje vamos aprender sobre as cadeiras. Uma cadeira é um assento com encosto e pernas. As pessoas utilizam as cadeiras nas mesas, nas salas de aula, no trabalho e sempre que necessitam de descansar."
+      "script_pt": "Hoje vamos aprender sobre as cadeiras. Uma cadeira é um assento com encosto e pernas. As pessoas utilizam as cadeiras nas mesas, nas salas de aula, no trabalho e sempre que necessitam de descansar.",
+      "script_pt_pt": "Hoje vamos aprender sobre as cadeiras. Uma cadeira é um assento com encosto e pernas. As pessoas utilizam as cadeiras nas mesas, nas salas de aula, no trabalho e sempre que necessitam de descansar."
     },
     {
       "id": "history",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "पहली कुर्सियाँ बिना पीठ के साधारण स्टूल थीं। समय के साथ, लोगों ने आराम के लिए पीठ और आर्मरेस्ट जोड़े। विशेष कुर्सियाँ एक समय राजा के सिंहासन की तरह महत्व का प्रतीक थीं।",
       "script_ru": "Первые стулья представляли собой простые табуреты без спинок. Со временем для комфорта люди добавили спинки и подлокотники. Специальные стулья когда-то были признаком важности, как королевский трон.",
-      "script_pt": "As primeiras cadeiras eram bancos simples sem costas. Com o tempo, as pessoas foram acrescentando encostos e apoios de braços para maior conforto. As cadeiras especiais já foram um sinal de importância, como o trono de um rei."
+      "script_pt": "As primeiras cadeiras eram bancos simples sem costas. Com o tempo, as pessoas foram acrescentando encostos e apoios de braços para maior conforto. As cadeiras especiais já foram um sinal de importância, como o trono de um rei.",
+      "script_pt_pt": "As primeiras cadeiras eram bancos simples sem costas. Com o tempo, as pessoas foram acrescentando encostos e apoios de braços para maior conforto. As cadeiras especiais já foram um sinal de importância, como o trono de um rei."
     },
     {
       "id": "parts",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "कुर्सी पर बैठने के लिए एक सीट, रीढ़ को सहारा देने के लिए एक पीठ और उसे थामने के लिए पैर होते हैं। कुछ कुर्सियों में आर्मरेस्ट, पहिए या कुशन भी होते हैं। स्थिर कुर्सी को डगमगाना नहीं चाहिए।",
       "script_ru": "У стула есть сиденье, на котором можно сидеть, спинка, поддерживающая позвоночник, и ножки, которые удерживают его. Некоторые стулья также имеют подлокотники, колеса или подушки. Устойчивый стул не должен раскачиваться.",
-      "script_pt": "Uma cadeira tem um assento para sentar, um encosto para apoiar a coluna e pernas para a sustentar. Algumas cadeiras possuem também apoios de braços, rodas ou almofadas. Uma cadeira estável não deve oscilar."
+      "script_pt": "Uma cadeira tem um assento para sentar, um encosto para apoiar a coluna e pernas para a sustentar. Algumas cadeiras possuem também apoios de braços, rodas ou almofadas. Uma cadeira estável não deve oscilar.",
+      "script_pt_pt": "Uma cadeira tem um assento para sentar, um encosto para apoiar a coluna e pernas para a sustentar. Algumas cadeiras possuem também apoios de braços, rodas ou almofadas. Uma cadeira estável não deve oscilar."
     },
     {
       "id": "uses",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कुर्सियाँ हमें एक साथ खाने, पढ़ने, चित्र बनाने और सीखने में मदद करती हैं। कार्यालय की कुर्सियाँ काम के लिए बैठने वाले लोगों को सहारा देती हैं, जबकि व्हीलचेयर लोगों को घूमने-फिरने में मदद करती हैं। सही ऊंचाई चुनने से पैरों को फर्श पर सपाट आराम करने में मदद मिलती है।",
       "script_ru": "Стулья помогают нам вместе есть, читать, рисовать и учиться. Офисные стулья поддерживают людей, которые сидят на работе, а инвалидные коляски помогают людям передвигаться. Выбор правильной высоты помогает ногам ровно стоять на полу.",
-      "script_pt": "As cadeiras ajudam-nos a comer juntos, a ler, a desenhar e a aprender. As cadeiras de escritório apoiam as pessoas que se sentam para trabalhar, enquanto as cadeiras de rodas ajudam as pessoas a movimentar-se. Escolher a altura certa ajuda os pés a ficarem apoiados no chão."
+      "script_pt": "As cadeiras ajudam-nos a comer juntos, a ler, a desenhar e a aprender. As cadeiras de escritório apoiam as pessoas que se sentam para trabalhar, enquanto as cadeiras de rodas ajudam as pessoas a movimentar-se. Escolher a altura certa ajuda os pés a ficarem apoiados no chão.",
+      "script_pt_pt": "As cadeiras ajudam-nos a comer juntos, a ler, a desenhar e a aprender. As cadeiras de escritório apoiam as pessoas que se sentam para trabalhar, enquanto as cadeiras de rodas ajudam as pessoas a movimentar-se. Escolher a altura certa ajuda os pés a ficarem apoiados no chão."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज कुर्सियाँ लकड़ी, धातु, प्लास्टिक और कपड़े से बनाई जाती हैं। डिज़ाइनर आराम और समर्थन के बारे में सोचते हैं, खासकर उन लोगों के लिए जो लंबे समय तक बैठे रहते हैं। अच्छी मुद्रा शरीर को बेहतर महसूस करने में मदद करती है।",
       "script_ru": "Сегодня стулья изготавливают из дерева, металла, пластика и ткани. Дизайнеры думают о комфорте и поддержке, особенно для людей, которые долго сидят. Хорошая осанка помогает телу чувствовать себя лучше.",
-      "script_pt": "Hoje as cadeiras são feitas de madeira, metal, plástico e tecido. Os designers pensam no conforto e no apoio, principalmente para as pessoas que estão sentadas por longos períodos. Uma boa postura ajuda o corpo a sentir-se melhor."
+      "script_pt": "Hoje as cadeiras são feitas de madeira, metal, plástico e tecido. Os designers pensam no conforto e no apoio, principalmente para as pessoas que estão sentadas por longos períodos. Uma boa postura ajuda o corpo a sentir-se melhor.",
+      "script_pt_pt": "Hoje as cadeiras são feitas de madeira, metal, plástico e tecido. Os designers pensam no conforto e no apoio, principalmente para as pessoas que estão sentadas por longos períodos. Uma boa postura ajuda o corpo a sentir-se melhor."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Ryglænet",
           "label_hi": "बाक़ी",
           "label_ru": "Спинка",
-          "label_pt": "O encosto"
+          "label_pt": "O encosto",
+          "label_pt_pt": "O encosto"
         },
         {
           "id": "legs",
@@ -195,7 +202,8 @@
           "label_da": "Benene",
           "label_hi": "पैर",
           "label_ru": "Ноги",
-          "label_pt": "As pernas"
+          "label_pt": "As pernas",
+          "label_pt_pt": "As pernas"
         },
         {
           "id": "seat",
@@ -214,12 +222,14 @@
           "label_da": "Sædet",
           "label_hi": "सीट",
           "label_ru": "Сиденье",
-          "label_pt": "O assento"
+          "label_pt": "O assento",
+          "label_pt_pt": "O assento"
         }
       ],
       "question_hi": "कुर्सी पर आपकी पीठ को कौन सहारा देता है?",
       "question_ru": "Что поддерживает спину на стуле?",
-      "question_pt": "O que sustenta as suas costas numa cadeira?"
+      "question_pt": "O que sustenta as suas costas numa cadeira?",
+      "question_pt_pt": "O que sustenta as suas costas numa cadeira?"
     },
     {
       "id": "legs",
@@ -255,7 +265,8 @@
           "label_da": "dens ben",
           "label_hi": "इसके पैर",
           "label_ru": "Его ноги",
-          "label_pt": "As suas pernas"
+          "label_pt": "As suas pernas",
+          "label_pt_pt": "As suas pernas"
         },
         {
           "id": "cushion",
@@ -274,7 +285,8 @@
           "label_da": "Puden",
           "label_hi": "गद्दी",
           "label_ru": "Подушка",
-          "label_pt": "A almofada"
+          "label_pt": "A almofada",
+          "label_pt_pt": "A almofada"
         },
         {
           "id": "back",
@@ -293,12 +305,14 @@
           "label_da": "Bagsiden",
           "label_hi": "पीठ",
           "label_ru": "Спина",
-          "label_pt": "A parte de trás"
+          "label_pt": "A parte de trás",
+          "label_pt_pt": "A parte de trás"
         }
       ],
       "question_hi": "कुर्सी को ऊपर क्या रखता है?",
       "question_ru": "Что держит стул?",
-      "question_pt": "O que mantém uma cadeira levantada?"
+      "question_pt": "O que mantém uma cadeira levantada?",
+      "question_pt_pt": "O que mantém uma cadeira levantada?"
     },
     {
       "id": "use",
@@ -334,7 +348,8 @@
           "label_da": "Ved borde",
           "label_hi": "मेजों पर",
           "label_ru": "За столами",
-          "label_pt": "Nas mesas"
+          "label_pt": "Nas mesas",
+          "label_pt_pt": "Nas mesas"
         },
         {
           "id": "sky",
@@ -353,7 +368,8 @@
           "label_da": "I himlen",
           "label_hi": "आकाश में",
           "label_ru": "В небе",
-          "label_pt": "No céu"
+          "label_pt": "No céu",
+          "label_pt_pt": "No céu"
         },
         {
           "id": "water",
@@ -372,14 +388,16 @@
           "label_da": "Undervands",
           "label_hi": "पानी के नीचे",
           "label_ru": "Подводный",
-          "label_pt": "Subaquático"
+          "label_pt": "Subaquático",
+          "label_pt_pt": "Subaquático"
         }
       ],
       "question_hi": "लोग अक्सर कुर्सियों का उपयोग कहाँ करते हैं?",
       "question_ru": "Где люди часто используют стулья?",
-      "question_pt": "Onde é que as pessoas costumam usar cadeiras?"
+      "question_pt": "Onde é que as pessoas costumam usar cadeiras?",
+      "question_pt_pt": "Onde é que as pessoas costumam usar cadeiras?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

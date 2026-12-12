@@ -19,6 +19,7 @@
   "title_hi": "खरगोश",
   "title_ru": "Кролики",
   "title_pt": "Coelhos",
+  "title_pt_pt": "Coelhos",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम खरगोशों के बारे में जानने जा रहे हैं। खरगोश छोटे, कोमल जानवर होते हैं जिनके लंबे कान, मुलायम बाल और मजबूत पिछले पैर होते हैं जो उन्हें कूदने में मदद करते हैं। वे दुनिया के कई हिस्सों में रहते हैं और तेज़, शांत और बहुत सतर्क रहने के लिए जाने जाते हैं।",
       "script_ru": "Сегодня мы познакомимся с кроликами. Кролики — маленькие, нежные животные с длинными ушами, мягкой шерстью и сильными задними лапами, которые помогают им прыгать. Они живут во многих частях света и известны своей быстротой, тишиной и очень бдительностью.",
-      "script_pt": "Hoje vamos aprender sobre os coelhos. Os coelhos são animais pequenos e dóceis, com orelhas compridas, pelo macio e patas traseiras fortes que os ajudam a saltar. Vivem em muitas partes do mundo e são conhecidos por serem rápidos, silenciosos e muito alerta."
+      "script_pt": "Hoje vamos aprender sobre os coelhos. Os coelhos são animais pequenos e dóceis, com orelhas compridas, pelo macio e patas traseiras fortes que os ajudam a saltar. Vivem em muitas partes do mundo e são conhecidos por serem rápidos, silenciosos e muito alerta.",
+      "script_pt_pt": "Hoje vamos aprender sobre os coelhos. Os coelhos são animais pequenos e dóceis, com orelhas compridas, pelo macio e patas traseiras fortes que os ajudam a saltar. Vivem em muitas partes do mundo e são conhecidos por serem rápidos, silenciosos e muito alerta."
     },
     {
       "id": "habitat",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "खरगोश घास के मैदानों, खेतों और जंगलों के किनारों पर रहते हैं। वे भूमिगत सुरंग खोदते हैं जिन्हें बिल कहा जाता है, और बिलों के समूह को वॉरेन कहा जाता है। खरगोश अपने कान ऊपर रखता है और ध्यान से सुनता है, ताकि ख़तरा करीब आने पर वह जल्दी से अपने बिल में वापस जा सके।",
       "script_ru": "Кролики живут на лугах, полях и опушках лесов. Они роют под землёй туннели, называемые норами, а группу нор называют колонией. Кролик держит уши поднятыми и внимательно прислушивается, чтобы успеть вернуться в нору, когда опасность близка.",
-      "script_pt": "Os coelhos vivem em prados, campos e orlas de florestas. Escavam túneis subterrâneos chamados tocas, e um grupo de tocas é chamado colónia. Um coelho mantém as orelhas levantadas e ouve com atenção, para poder voltar a correr para a sua toca quando o perigo estiver próximo."
+      "script_pt": "Os coelhos vivem em prados, campos e orlas de florestas. Escavam túneis subterrâneos chamados tocas, e um grupo de tocas é chamado colónia. Um coelho mantém as orelhas levantadas e ouve com atenção, para poder voltar a correr para a sua toca quando o perigo estiver próximo.",
+      "script_pt_pt": "Os coelhos vivem em prados, campos e orlas de florestas. Escavam túneis subterrâneos chamados tocas, e um grupo de tocas é chamado colónia. Um coelho mantém as orelhas levantadas e ouve com atenção, para poder voltar a correr para a sua toca quando o perigo estiver próximo."
     },
     {
       "id": "body",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "खरगोश के लंबे कान दो महत्वपूर्ण काम करते हैं: वे दूर से आने वाली आवाज़ को पकड़ते हैं, और वे खरगोश को ठंडा रहने में मदद करते हैं। इसके शक्तिशाली पिछले पैर इसे बड़े उछालों के साथ आगे की ओर धकेलते हैं, जबकि इसके सिर के किनारों पर स्थित इसकी आँखें इसे लगभग चारों ओर देखने देती हैं। नरम मूंछें उसे संकीर्ण स्थानों में अपना रास्ता महसूस करने में मदद करती हैं।",
       "script_ru": "Длинные уши кролика выполняют две важные функции: улавливают звуки издалека и помогают кролику сохранять хладнокровие. Мощные задние ноги толкают его вперед большими прыжками, а глаза по бокам головы позволяют ему видеть почти все вокруг. Мягкие усы помогают ему ориентироваться в узких пространствах.",
-      "script_pt": "As orelhas compridas de um coelho desempenham duas funções importantes: captam sons distantes e ajudam o coelho a manter a calma. As suas poderosas patas traseiras empurram-no para a frente em grandes saltos, enquanto os seus olhos nas laterais da cabeça lhe permitem ver quase toda a volta. Os bigodes macios ajudam-no a percorrer espaços estreitos."
+      "script_pt": "As orelhas compridas de um coelho desempenham duas funções importantes: captam sons distantes e ajudam o coelho a manter a calma. As suas poderosas patas traseiras empurram-no para a frente em grandes saltos, enquanto os seus olhos nas laterais da cabeça lhe permitem ver quase toda a volta. Os bigodes macios ajudam-no a percorrer espaços estreitos.",
+      "script_pt_pt": "As orelhas compridas de um coelho desempenham duas funções importantes: captam sons distantes e ajudam o coelho a manter a calma. As suas poderosas patas traseiras empurram-no para a frente em grandes saltos, enquanto os seus olhos nas laterais da cabeça lhe permitem ver quase toda a volta. Os bigodes macios ajudam-no a percorrer espaços estreitos."
     },
     {
       "id": "family",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "खरगोश के बच्चों को शावक कहा जाता है। वे अंधे और बिना बालों के पैदा होते हैं, इसलिए वे घास और अपनी माँ के बालों से सजे गर्म घोंसले में रहते हैं। उनकी माँ उन्हें खाना खिलाने के लिए आती है, और कुछ हफ़्तों बाद युवा खरगोश घास खोजना और कुतरना शुरू कर देते हैं।",
       "script_ru": "Детёнышей кроликов называют крольчатами. Они рождаются слепыми и без шерсти, поэтому остаются в тёплом гнезде, выстланном травой и мехом матери. Мать приходит, чтобы покормить их, и через несколько недель молодые кролики начинают исследовать и грызть траву.",
-      "script_pt": "As crias de coelho chamam-se láparos. Nascem cegas e sem pelos, por isso ficam num ninho quentinho forrado com erva e pelo da mãe. A mãe visita-as para as alimentar e, passadas algumas semanas, os coelhos jovens começam a explorar e a mordiscar a erva."
+      "script_pt": "As crias de coelho chamam-se láparos. Nascem cegas e sem pelos, por isso ficam num ninho quentinho forrado com erva e pelo da mãe. A mãe visita-as para as alimentar e, passadas algumas semanas, os coelhos jovens começam a explorar e a mordiscar a erva.",
+      "script_pt_pt": "As crias de coelho chamam-se láparos. Nascem cegas e sem pelos, por isso ficam num ninho quentinho forrado com erva e pelo da mãe. A mãe visita-as para as alimentar e, passadas algumas semanas, os coelhos jovens começam a explorar e a mordiscar a erva."
     },
     {
       "id": "life_today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज खरगोश जंगल में और लोगों के घरों में पालतू जानवर के रूप में रहते हैं। जंगली खरगोश सुबह और शाम को सबसे अधिक सक्रिय होते हैं, जबकि पालतू खरगोशों को खोजबीन करना, खुदाई करना और खेलना पसंद होता है। लोग सदियों से खरगोशों के बारे में कहानियाँ सुनाते आए हैं और ये कोमल जानवर दुनिया भर में पसंदीदा बने हुए हैं। याद रखें: जंगली जानवर पालतू जानवर नहीं होते। उन्हें सुरक्षित दूरी से देखें और कभी उन्हें न छुएँ और न खाना खिलाएँ।",
       "script_ru": "Сегодня кролики живут как в дикой природе, так и в качестве домашних питомцев в домах людей. Дикие кролики наиболее активны ранним утром и вечером, а домашние кролики любят исследовать, копать и играть. Люди рассказывали истории о кроликах на протяжении веков, и эти нежные животные остаются любимцами во всем мире. Помни: дикие животные — не домашние питомцы. Наблюдай за ними с безопасного расстояния и никогда не трогай и не корми их.",
-      "script_pt": "Hoje os coelhos vivem na natureza e como animais de estimação nas casas das pessoas. Os coelhos selvagens são mais ativos de manhã cedo e à noite, enquanto os coelhos de estimação adoram explorar, cavar e brincar. As pessoas contam histórias sobre coelhos há séculos, e estes animais gentis continuam a ser os favoritos em todo o mundo. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
+      "script_pt": "Hoje os coelhos vivem na natureza e como animais de estimação nas casas das pessoas. Os coelhos selvagens são mais ativos de manhã cedo e à noite, enquanto os coelhos de estimação adoram explorar, cavar e brincar. As pessoas contam histórias sobre coelhos há séculos, e estes animais gentis continuam a ser os favoritos em todo o mundo. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes.",
+      "script_pt_pt": "Hoje os coelhos vivem na natureza e como animais de estimação nas casas das pessoas. Os coelhos selvagens são mais ativos de manhã cedo e à noite, enquanto os coelhos de estimação adoram explorar, cavar e brincar. As pessoas contam histórias sobre coelhos há séculos, e estes animais gentis continuam a ser os favoritos em todo o mundo. Lembra-te: os animais selvagens não são animais de estimação. Observa-os de uma distância segura e nunca lhes toques nem os alimentes."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En hule",
           "label_hi": "एक बिल",
           "label_ru": "Нора",
-          "label_pt": "Uma toca"
+          "label_pt": "Uma toca",
+          "label_pt_pt": "Uma toca"
         },
         {
           "id": "nest",
@@ -195,7 +202,8 @@
           "label_da": "En rede i et træ",
           "label_hi": "एक पेड़ पर घोंसला",
           "label_ru": "Гнездо на дереве",
-          "label_pt": "Um ninho numa árvore"
+          "label_pt": "Um ninho numa árvore",
+          "label_pt_pt": "Um ninho numa árvore"
         },
         {
           "id": "web",
@@ -214,12 +222,14 @@
           "label_da": "Et edderkoppespind",
           "label_hi": "एक जाल",
           "label_ru": "Паутина",
-          "label_pt": "Uma teia"
+          "label_pt": "Uma teia",
+          "label_pt_pt": "Uma teia"
         }
       ],
       "question_hi": "खरगोश के भूमिगत घर को क्या कहते हैं?",
       "question_ru": "Как называется подземный дом кролика?",
-      "question_pt": "Como se chama a casa subterrânea de um coelho?"
+      "question_pt": "Como se chama a casa subterrânea de um coelho?",
+      "question_pt_pt": "Como se chama a casa subterrânea de um coelho?"
     },
     {
       "id": "baby",
@@ -255,7 +265,8 @@
           "label_da": "En kaninunge",
           "label_hi": "खरगोश का बच्चा",
           "label_ru": "Крольчонок",
-          "label_pt": "Um láparo"
+          "label_pt": "Um láparo",
+          "label_pt_pt": "Um láparo"
         },
         {
           "id": "cub",
@@ -274,7 +285,8 @@
           "label_da": "En unge",
           "label_hi": "एक शावक",
           "label_ru": "детеныш",
-          "label_pt": "Um filhote"
+          "label_pt": "Um filhote",
+          "label_pt_pt": "Um filhote"
         },
         {
           "id": "calf",
@@ -293,12 +305,14 @@
           "label_da": "En kalv",
           "label_hi": "बछड़ा",
           "label_ru": "теленок",
-          "label_pt": "Um bezerro"
+          "label_pt": "Um bezerro",
+          "label_pt_pt": "Um bezerro"
         }
       ],
       "question_hi": "खरगोश के बच्चे को क्या कहते हैं?",
       "question_ru": "Как называют детёныша кролика?",
-      "question_pt": "Como se chama uma cria de coelho?"
+      "question_pt": "Como se chama uma cria de coelho?",
+      "question_pt_pt": "Como se chama uma cria de coelho?"
     },
     {
       "id": "ears",
@@ -334,7 +348,8 @@
           "label_da": "Hør fare langt væk",
           "label_hi": "दूर से ख़तरा सुनें",
           "label_ru": "Услышьте опасность издалека",
-          "label_pt": "Ouça o perigo de longe"
+          "label_pt": "Ouça o perigo de longe",
+          "label_pt_pt": "Ouça o perigo de longe"
         },
         {
           "id": "fly",
@@ -353,7 +368,8 @@
           "label_da": "Flyv mellem træer",
           "label_hi": "पेड़ों के बीच उड़ो",
           "label_ru": "Летать между деревьями",
-          "label_pt": "Voe entre as árvores"
+          "label_pt": "Voe entre as árvores",
+          "label_pt_pt": "Voe entre as árvores"
         },
         {
           "id": "swim",
@@ -372,14 +388,16 @@
           "label_da": "Svømme dybt under vandet",
           "label_hi": "गहरे पानी के अंदर तैरना",
           "label_ru": "Плавать глубоко под водой",
-          "label_pt": "Nadar fundo debaixo de água"
+          "label_pt": "Nadar fundo debaixo de água",
+          "label_pt_pt": "Nadar fundo debaixo de água"
         }
       ],
       "question_hi": "खरगोश के लंबे कान उसे क्या करने में मदद करते हैं?",
       "question_ru": "Что помогают кролику длинные уши?",
-      "question_pt": "O que é que as orelhas compridas de um coelho o ajudam a fazer?"
+      "question_pt": "O que é que as orelhas compridas de um coelho o ajudam a fazer?",
+      "question_pt_pt": "O que é que as orelhas compridas de um coelho o ajudam a fazer?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

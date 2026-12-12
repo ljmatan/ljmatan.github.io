@@ -19,6 +19,7 @@
   "title_hi": "लैंप",
   "title_ru": "Лампы",
   "title_pt": "Lâmpadas",
+  "title_pt_pt": "Lâmpadas",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम लैंप के बारे में जानने जा रहे हैं। लैंप एक ऐसी रोशनी है जिसे आप चालू और बंद कर सकते हैं। लैंप हमें पढ़ने, काम करने और अंधेरा होने पर सुरक्षित महसूस करने में मदद करते हैं।",
       "script_ru": "Сегодня мы познакомимся с лампами. Лампа – это свет, который можно включать и выключать. Лампы помогают нам читать, работать и чувствовать себя в безопасности в темноте.",
-      "script_pt": "Hoje vamos aprender sobre as lâmpadas. Uma lâmpada é uma luz que pode ligar e desligar. As lâmpadas ajudam-nos a ler, a trabalhar e a sentirmo-nos seguros quando está escuro."
+      "script_pt": "Hoje vamos aprender sobre as lâmpadas. Uma lâmpada é uma luz que pode ligar e desligar. As lâmpadas ajudam-nos a ler, a trabalhar e a sentirmo-nos seguros quando está escuro.",
+      "script_pt_pt": "Hoje vamos aprender sobre as lâmpadas. Uma lâmpada é uma luz que pode ligar e desligar. As lâmpadas ajudam-nos a ler, a trabalhar e a sentirmo-nos seguros quando está escuro."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "एक दीपक में एक बल्ब होता है जो प्रकाश उत्पन्न करता है, एक शेड होता है जो इसे नरम करता है, और एक स्विच होता है जो इसे चालू करता है। बिजली एक केबल के माध्यम से बल्ब तक जाती है। टूटी हुई केबल खतरनाक हो सकती है, इसलिए यदि आपको केबल दिखे तो किसी वयस्क को बताएं।",
       "script_ru": "У лампы есть лампочка, излучающая свет, абажур, смягчающий его, и переключатель, позволяющий его включить. Электричество поступает по кабелю к лампочке. Поврежденный кабель может быть опасен, поэтому если вы его заметите, сообщите об этом взрослому.",
-      "script_pt": "Um candeeiro tem uma lâmpada que faz luz, uma pantalha que suaviza a luz e um interruptor para o acender."
+      "script_pt": "Um candeeiro tem uma lâmpada que faz luz, uma pantalha que suaviza a luz e um interruptor para o acender.",
+      "script_pt_pt": "Um candeeiro tem uma lâmpada que faz luz, uma pantalha que suaviza a luz e um interruptor para o acender."
     },
     {
       "id": "history",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बिजली के लैंप से पहले, लोग मोमबत्तियाँ और तेल के लैंप का इस्तेमाल करते थे। वे मंद थे और आग का कारण बन सकते थे। बिजली के लैंपों ने घरों को उज्जवल और सुरक्षित बना दिया।",
       "script_ru": "До появления электрических ламп люди использовали свечи и масляные лампы. Они были тусклыми и могли вызвать пожар. Электрические лампы сделали дома ярче и безопаснее.",
-      "script_pt": "Antes das lâmpadas elétricas, as pessoas usavam velas e lamparinas a petróleo. Eram escuros e podiam causar incêndios. As lâmpadas elétricas tornaram as casas mais iluminadas e seguras."
+      "script_pt": "Antes das lâmpadas elétricas, as pessoas usavam velas e lamparinas a petróleo. Eram escuros e podiam causar incêndios. As lâmpadas elétricas tornaram as casas mais iluminadas e seguras.",
+      "script_pt_pt": "Antes das lâmpadas elétricas, as pessoas usavam velas e lamparinas a petróleo. Eram escuros e podiam causar incêndios. As lâmpadas elétricas tornaram as casas mais iluminadas e seguras."
     },
     {
       "id": "uses",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "लैंप हर कमरे में उपयोगी होते हैं। एक बेडसाइड लैंप पढ़ने के लिए अच्छा है, और एक डेस्क लैंप होमवर्क में मदद करता है। तेज़ रोशनी से आँखों का तनाव कम हो जाता है, लेकिन रात में बहुत अधिक रोशनी से सोना मुश्किल हो सकता है।",
       "script_ru": "Лампы полезны в каждой комнате. Прикроватная лампа хороша для чтения, а настольная лампа помогает при выполнении домашних заданий. Яркий свет снижает нагрузку на глаза, но слишком яркий свет ночью может помешать заснуть.",
-      "script_pt": "As lâmpadas são úteis em todos os ambientes. Um candeeiro de cabeceira é bom para ler e um candeeiro de mesa ajuda nos trabalhos de casa. A luz forte reduz o cansaço visual, mas demasiada luz à noite pode dificultar o sono."
+      "script_pt": "As lâmpadas são úteis em todos os ambientes. Um candeeiro de cabeceira é bom para ler e um candeeiro de mesa ajuda nos trabalhos de casa. A luz forte reduz o cansaço visual, mas demasiada luz à noite pode dificultar o sono.",
+      "script_pt_pt": "As lâmpadas são úteis em todos os ambientes. Um candeeiro de cabeceira é bom para ler e um candeeiro de mesa ajuda nos trabalhos de casa. A luz forte reduz o cansaço visual, mas demasiada luz à noite pode dificultar o sono."
     },
     {
       "id": "safe",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "पानी को हमेशा लैंप और सॉकेट से दूर रखें। सोने से पहले या कमरे से बाहर निकलते समय लैंप बंद कर दें। यदि कोई बल्ब गर्म है, तो उसे छूने से पहले उसे ठंडा होने दें।",
       "script_ru": "Всегда держите воду подальше от ламп и розеток. Выключайте лампы перед сном или выходом из комнаты. Если лампочка горячая, дайте ей остыть, прежде чем прикасаться к ней.",
-      "script_pt": "Mantenha sempre a água longe de lâmpadas e tomadas. Desligue as lâmpadas antes de dormir ou ao sair do quarto. Se uma lâmpada estiver quente, deixe-a arrefecer antes de lhe tocar."
+      "script_pt": "Mantenha sempre a água longe de lâmpadas e tomadas. Desligue as lâmpadas antes de dormir ou ao sair do quarto. Se uma lâmpada estiver quente, deixe-a arrefecer antes de lhe tocar.",
+      "script_pt_pt": "Mantenha sempre a água longe de lâmpadas e tomadas. Desligue as lâmpadas antes de dormir ou ao sair do quarto. Se uma lâmpada estiver quente, deixe-a arrefecer antes de lhe tocar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Lys",
           "label_hi": "रोशनी",
           "label_ru": "Светлая",
-          "label_pt": "Claro"
+          "label_pt": "Claro",
+          "label_pt_pt": "Claro"
         },
         {
           "id": "water",
@@ -195,7 +202,8 @@
           "label_da": "Vand",
           "label_hi": "पानी",
           "label_ru": "Вода",
-          "label_pt": "Água"
+          "label_pt": "Água",
+          "label_pt_pt": "Água"
         },
         {
           "id": "sound",
@@ -214,12 +222,14 @@
           "label_da": "Høj musik",
           "label_hi": "जोर से संगीत",
           "label_ru": "Громкая музыка",
-          "label_pt": "Música alta"
+          "label_pt": "Música alta",
+          "label_pt_pt": "Música alta"
         }
       ],
       "question_hi": "दीपक क्या बनाता है?",
       "question_ru": "Что делает лампа?",
-      "question_pt": "O que faz uma lâmpada?"
+      "question_pt": "O que faz uma lâmpada?",
+      "question_pt_pt": "O que faz uma lâmpada?"
     },
     {
       "id": "switch",
@@ -255,7 +265,8 @@
           "label_da": "Kontakten",
           "label_hi": "बटन",
           "label_ru": "Переключатель",
-          "label_pt": "O interruptor"
+          "label_pt": "O interruptor",
+          "label_pt_pt": "O interruptor"
         },
         {
           "id": "shade",
@@ -274,7 +285,8 @@
           "label_da": "Skyggen",
           "label_hi": "छाया",
           "label_ru": "Тень",
-          "label_pt": "A sombra"
+          "label_pt": "A sombra",
+          "label_pt_pt": "A sombra"
         },
         {
           "id": "cable",
@@ -293,12 +305,14 @@
           "label_da": "Kablet",
           "label_hi": "केबल",
           "label_ru": "Кабель",
-          "label_pt": "O cabo"
+          "label_pt": "O cabo",
+          "label_pt_pt": "O cabo"
         }
       ],
       "question_hi": "लैंप को कौन जलाता और बंद करता है?",
       "question_ru": "Что включает и выключает лампу?",
-      "question_pt": "O que liga e desliga uma lâmpada?"
+      "question_pt": "O que liga e desliga uma lâmpada?",
+      "question_pt_pt": "O que liga e desliga uma lâmpada?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "Vand",
           "label_hi": "पानी",
           "label_ru": "Вода",
-          "label_pt": "Água"
+          "label_pt": "Água",
+          "label_pt_pt": "Água"
         },
         {
           "id": "book",
@@ -353,7 +368,8 @@
           "label_da": "En bog",
           "label_hi": "एक किताब",
           "label_ru": "Книга",
-          "label_pt": "Um livro"
+          "label_pt": "Um livro",
+          "label_pt_pt": "Um livro"
         },
         {
           "id": "chair",
@@ -372,14 +388,16 @@
           "label_da": "En stol",
           "label_hi": "कुर्सी",
           "label_ru": "Стул",
-          "label_pt": "Uma cadeira"
+          "label_pt": "Uma cadeira",
+          "label_pt_pt": "Uma cadeira"
         }
       ],
       "question_hi": "आपको दीपक से क्या दूर रखना चाहिए?",
       "question_ru": "Что следует держать подальше от лампы?",
-      "question_pt": "O que deve manter longe de uma lâmpada?"
+      "question_pt": "O que deve manter longe de uma lâmpada?",
+      "question_pt_pt": "O que deve manter longe de uma lâmpada?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

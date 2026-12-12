@@ -19,6 +19,7 @@
   "title_hi": "हेलीकाप्टर",
   "title_ru": "Вертолеты",
   "title_pt": "Helicópteros",
+  "title_pt_pt": "Helicópteros",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम हेलीकॉप्टर के बारे में जानने जा रहे हैं। हेलीकॉप्टर एक उड़ने वाली मशीन है जिसके ऊपर घूमने वाले ब्लेड लगे होते हैं। यह सीधे उड़ान भर सकता है और एक स्थान पर मंडरा सकता है।",
       "script_ru": "Сегодня мы будем изучать вертолеты. Вертолет – летательный аппарат с вращающимися лопастями наверху. Он может взлетать прямо вверх и зависать в одном месте.",
-      "script_pt": "Hoje vamos aprender sobre helicópteros. Um helicóptero é uma máquina voadora com pás giratórias no topo. Pode descolar e pairar em um só lugar."
+      "script_pt": "Hoje vamos aprender sobre helicópteros. Um helicóptero é uma máquina voadora com pás giratórias no topo. Pode descolar e pairar em um só lugar.",
+      "script_pt_pt": "Hoje vamos aprender sobre helicópteros. Um helicóptero é uma máquina voadora com pás giratórias no topo. Pode descolar e pairar em um só lugar."
     },
     {
       "id": "rotor",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बड़ा मुख्य रोटर हेलीकॉप्टर को हवा में उठा देता है। छोटा टेल रोटर शरीर को घूमने से रोकता है। दिशा को नियंत्रित करने के लिए पायलट पैडल और एक छड़ी का उपयोग करते हैं।",
       "script_ru": "Большой несущий винт поднимает вертолет в воздух. Небольшой хвостовой винт не дает корпусу вращаться. Пилоты управляют направлением с помощью педалей и ручки управления.",
-      "script_pt": "O grande rotor principal eleva o helicóptero no ar. O pequeno rotor de cauda impede que o corpo gire. Os condutores utilizam pedais e um manche para controlar a direção."
+      "script_pt": "O grande rotor principal eleva o helicóptero no ar. O pequeno rotor de cauda impede que o corpo gire. Os condutores utilizam pedais e um manche para controlar a direção.",
+      "script_pt_pt": "O grande rotor principal eleva o helicóptero no ar. O pequeno rotor de cauda impede que o corpo gire. Os condutores utilizam pedais e um manche para controlar a direção."
     },
     {
       "id": "rescue",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "बचाव कार्य के लिए हेलीकाप्टरों का उपयोग किया जाता है, विशेषकर उन स्थानों पर जहां विमान नहीं उतर सकते। वे पहाड़ों, जहाजों और जंगलों तक पहुँच सकते हैं। मेडिकल हेलीकॉप्टर घायल लोगों को तुरंत अस्पताल ले जाते हैं।",
       "script_ru": "Вертолеты используются для спасательных работ, особенно в местах, где не могут приземлиться самолеты. Они могут добраться до гор, кораблей и лесов. Медицинские вертолеты быстро доставляют раненых в больницу.",
-      "script_pt": "Os helicópteros são utilizados para trabalhos de resgate, principalmente em locais onde os aviões não podem aterrar. Podem alcançar montanhas, navios e florestas. Helicópteros médicos transportam pessoas feridas rapidamente para o hospital."
+      "script_pt": "Os helicópteros são utilizados para trabalhos de resgate, principalmente em locais onde os aviões não podem aterrar. Podem alcançar montanhas, navios e florestas. Helicópteros médicos transportam pessoas feridas rapidamente para o hospital.",
+      "script_pt_pt": "Os helicópteros são utilizados para trabalhos de resgate, principalmente em locais onde os aviões não podem aterrar. Podem alcançar montanhas, navios e florestas. Helicópteros médicos transportam pessoas feridas rapidamente para o hospital."
     },
     {
       "id": "fire",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कुछ हेलीकॉप्टर पानी या फोम गिराकर आग से लड़ने में मदद करते हैं। अन्य लोग दूरदराज के स्थानों तक आपूर्ति पहुंचाते हैं या पुलिस और वैज्ञानिकों की मदद करते हैं। उनकी मंडराने की क्षमता उन्हें बहुत उपयोगी बनाती है।",
       "script_ru": "Некоторые вертолеты помогают тушить пожары, сбрасывая воду или пену. Другие доставляют припасы в отдаленные места или помогают полиции и ученым. Их способность парить делает их очень полезными.",
-      "script_pt": "Alguns helicópteros ajudam a combater os incêndios lançando água ou espuma. Outros transportam mantimentos para locais remotos ou ajudam a polícia e os cientistas. A sua capacidade de pairar torna-os muito úteis."
+      "script_pt": "Alguns helicópteros ajudam a combater os incêndios lançando água ou espuma. Outros transportam mantimentos para locais remotos ou ajudam a polícia e os cientistas. A sua capacidade de pairar torna-os muito úteis.",
+      "script_pt_pt": "Alguns helicópteros ajudam a combater os incêndios lançando água ou espuma. Outros transportam mantimentos para locais remotos ou ajudam a polícia e os cientistas. A sua capacidade de pairar torna-os muito úteis."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज पूरी दुनिया में हेलीकाप्टरों का उपयोग किया जाता है। वे शोर करते हैं और उन्हें बहुत अधिक ईंधन की आवश्यकता होती है, इसलिए इंजीनियर इलेक्ट्रिक और शांत डिज़ाइन का परीक्षण कर रहे हैं। सड़कें अवरुद्ध होने पर हेलीकॉप्टर जीवन रेखा बने रहते हैं।",
       "script_ru": "Сегодня вертолеты используются во всем мире. Они шумные и требуют много топлива, поэтому инженеры тестируют электрические и более тихие модели. Вертолеты остаются спасательным кругом, когда дороги заблокированы.",
-      "script_pt": "Hoje os helicópteros são utilizados em todo o mundo. São barulhentos e precisam de muito combustível, por isso os engenheiros estão a testar projetos elétricos e mais silenciosos. Os helicópteros continuam a ser uma tábua de salvação quando as estradas estão bloqueadas."
+      "script_pt": "Hoje os helicópteros são utilizados em todo o mundo. São barulhentos e precisam de muito combustível, por isso os engenheiros estão a testar projetos elétricos e mais silenciosos. Os helicópteros continuam a ser uma tábua de salvação quando as estradas estão bloqueadas.",
+      "script_pt_pt": "Hoje os helicópteros são utilizados em todo o mundo. São barulhentos e precisam de muito combustível, por isso os engenheiros estão a testar projetos elétricos e mais silenciosos. Os helicópteros continuam a ser uma tábua de salvação quando as estradas estão bloqueadas."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Dens roterende rotorblade",
           "label_hi": "इसके घूमने वाले रोटर ब्लेड",
           "label_ru": "Его вращающиеся лопасти ротора",
-          "label_pt": "As suas pás giratórias do rotor"
+          "label_pt": "As suas pás giratórias do rotor",
+          "label_pt_pt": "As suas pás giratórias do rotor"
         },
         {
           "id": "wheels",
@@ -195,7 +202,8 @@
           "label_da": "Dens hjul",
           "label_hi": "इसके पहिये",
           "label_ru": "Его колеса",
-          "label_pt": "As suas rodas"
+          "label_pt": "As suas rodas",
+          "label_pt_pt": "As suas rodas"
         },
         {
           "id": "sail",
@@ -214,12 +222,14 @@
           "label_da": "Et sejl",
           "label_hi": "एक पाल",
           "label_ru": "Парус",
-          "label_pt": "Uma vela"
+          "label_pt": "Uma vela",
+          "label_pt_pt": "Uma vela"
         }
       ],
       "question_hi": "हेलीकॉप्टर को हवा में कौन उठाता है?",
       "question_ru": "Что поднимает вертолет в воздух?",
-      "question_pt": "O que eleva um helicóptero no ar?"
+      "question_pt": "O que eleva um helicóptero no ar?",
+      "question_pt_pt": "O que eleva um helicóptero no ar?"
     },
     {
       "id": "hover",
@@ -255,7 +265,8 @@
           "label_da": "Svæve på samme sted",
           "label_hi": "एक ही जगह पर हवा में मंडराना",
           "label_ru": "Зависать на одном месте",
-          "label_pt": "Pairar no mesmo lugar"
+          "label_pt": "Pairar no mesmo lugar",
+          "label_pt_pt": "Pairar no mesmo lugar"
         },
         {
           "id": "swim",
@@ -274,7 +285,8 @@
           "label_da": "Svøm under vandet",
           "label_hi": "पानी के अंदर तैरना",
           "label_ru": "Плавать под водой",
-          "label_pt": "Nade debaixo de água"
+          "label_pt": "Nade debaixo de água",
+          "label_pt_pt": "Nade debaixo de água"
         },
         {
           "id": "sing",
@@ -293,12 +305,14 @@
           "label_da": "Synge",
           "label_hi": "गाओ",
           "label_ru": "Петь",
-          "label_pt": "Cantar"
+          "label_pt": "Cantar",
+          "label_pt_pt": "Cantar"
         }
       ],
       "question_hi": "एक हेलीकॉप्टर ऐसा क्या कर सकता है जो एक विमान आमतौर पर नहीं कर सकता?",
       "question_ru": "Что может вертолет такого, чего обычно не может самолет?",
-      "question_pt": "O que é que um helicóptero pode fazer que um avião normalmente não consegue?"
+      "question_pt": "O que é que um helicóptero pode fazer que um avião normalmente não consegue?",
+      "question_pt_pt": "O que é que um helicóptero pode fazer que um avião normalmente não consegue?"
     },
     {
       "id": "rescue",
@@ -334,7 +348,8 @@
           "label_da": "Redningsmissioner på svært tilgængelige steder",
           "label_hi": "दुर्गम स्थानों में बचाव अभियान",
           "label_ru": "Спасательные операции в труднодоступных местах",
-          "label_pt": "Missões de resgate em locais de difícil acesso"
+          "label_pt": "Missões de resgate em locais de difícil acesso",
+          "label_pt_pt": "Missões de resgate em locais de difícil acesso"
         },
         {
           "id": "cooking",
@@ -353,7 +368,8 @@
           "label_da": "Madlavning middag",
           "label_hi": "डिनार के लिये खाना पकाना",
           "label_ru": "Готовим ужин",
-          "label_pt": "Cozinhar o jantar"
+          "label_pt": "Cozinhar o jantar",
+          "label_pt_pt": "Cozinhar o jantar"
         },
         {
           "id": "gardening",
@@ -372,14 +388,16 @@
           "label_da": "Plantning af blomster",
           "label_hi": "फूल लगाना",
           "label_ru": "Посадка цветов",
-          "label_pt": "Plantando flores"
+          "label_pt": "Plantando flores",
+          "label_pt_pt": "Plantando flores"
         }
       ],
       "question_hi": "हेलीकाप्टर विशेष रूप से कहाँ उपयोगी हैं?",
       "question_ru": "Где особенно полезны вертолеты?",
-      "question_pt": "Onde é que os helicópteros são especialmente úteis?"
+      "question_pt": "Onde é que os helicópteros são especialmente úteis?",
+      "question_pt_pt": "Onde é que os helicópteros são especialmente úteis?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

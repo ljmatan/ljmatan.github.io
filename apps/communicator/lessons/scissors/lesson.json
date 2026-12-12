@@ -19,6 +19,7 @@
   "title_hi": "कैंची",
   "title_ru": "Ножницы",
   "title_pt": "Tesouras",
+  "title_pt_pt": "Tesouras",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम कैंची के बारे में जानने जा रहे हैं। कैंची दो तेज ब्लेड वाला एक उपकरण है जो चीजों को काटता है। लोग इनका उपयोग कागज, डोरी और कपड़ा काटने के लिए करते हैं।",
       "script_ru": "Сегодня мы познакомимся с ножницами. Ножницы — это инструмент с двумя острыми лезвиями, которым можно резать предметы. Люди используют их для резки бумаги, веревки и ткани.",
-      "script_pt": "Hoje vamos aprender sobre a tesoura. A tesoura é uma ferramenta com duas lâminas afiadas que cortam coisas. As pessoas utilizam-nos para cortar papel, cordel e tecido."
+      "script_pt": "Hoje vamos aprender sobre a tesoura. A tesoura é uma ferramenta com duas lâminas afiadas que cortam coisas. As pessoas utilizam-nos para cortar papel, cordel e tecido.",
+      "script_pt_pt": "Hoje vamos aprender sobre a tesoura. A tesoura é uma ferramenta com duas lâminas afiadas que cortam coisas. As pessoas utilizam-nos para cortar papel, cordel e tecido."
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "दोनों ब्लेड एक धुरी पेंच पर मिलते हैं। जब आप हैंडल बंद करते हैं, तो ब्लेड आपस में कट जाते हैं। नुकीले ब्लेड सफाई से काटते हैं, जबकि कुंद ब्लेड कागज को फाड़ देते हैं।",
       "script_ru": "Два лезвия встречаются на поворотном винте. Когда вы закрываете ручки, лезвия срезаются вместе. Острые лезвия режут чисто, а тупые рвут бумагу.",
-      "script_pt": "As duas lâminas encontram-se num parafuso de articulação. Quando fecha as pegas, as lâminas cortam em conjunto. As lâminas afiadas cortam de forma limpa, enquanto as cegas rasgam o papel."
+      "script_pt": "As duas lâminas encontram-se num parafuso de articulação. Quando fecha as pegas, as lâminas cortam em conjunto. As lâminas afiadas cortam de forma limpa, enquanto as cegas rasgam o papel.",
+      "script_pt_pt": "As duas lâminas encontram-se num parafuso de articulação. Quando fecha as pegas, as lâminas cortam em conjunto. As lâminas afiadas cortam de forma limpa, enquanto as cegas rasgam o papel."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "कैंची एक तेज़ उपकरण है। किसी वयस्क की अनुमति के बिना कैंची कभी न उठाएँ। ब्लेड को कभी न छुएँ, कैंची लेकर कभी न दौड़ें और हमेशा अपनी उँगलियों और शरीर से दूर काटें।",
       "script_ru": "Ножницы — острый инструмент. Никогда не бери ножницы без разрешения взрослого. Никогда не трогай лезвия, не бегай с ножницами и всегда режь в сторону от пальцев и тела.",
-      "script_pt": "A tesoura é uma ferramenta afiada. Nunca pegues numa tesoura sem a permissão de um adulto. Nunca toques nas lâminas, nunca corras com a tesoura e corta sempre para longe dos dedos e do corpo."
+      "script_pt": "A tesoura é uma ferramenta afiada. Nunca pegues numa tesoura sem a permissão de um adulto. Nunca toques nas lâminas, nunca corras com a tesoura e corta sempre para longe dos dedos e do corpo.",
+      "script_pt_pt": "A tesoura é uma ferramenta afiada. Nunca pegues numa tesoura sem a permissão de um adulto. Nunca toques nas lâminas, nunca corras com a tesoura e corta sempre para longe dos dedos e do corpo."
     },
     {
       "id": "craft",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "कैंची शिल्प परियोजनाओं के लिए उपयोगी हैं। आप सीधी रेखाओं, वक्रों और आकृतियों को काट सकते हैं। यदि आप साफ किनारा चाहते हैं तो पहले एक रेखा खींचें और उसके साथ धीरे-धीरे काटें।",
       "script_ru": "Ножницы пригодятся для поделок. Вы можете вырезать прямые линии, кривые и фигуры. Если вам нужен аккуратный край, сначала нарисуйте линию и медленно разрежьте вдоль нее.",
-      "script_pt": "As tesouras são úteis para projetos artesanais. Pode cortar linhas retas, curvas e formas. Desenhe primeiro uma linha se quiser uma borda perfeita e corte lentamente ao longo da mesma."
+      "script_pt": "As tesouras são úteis para projetos artesanais. Pode cortar linhas retas, curvas e formas. Desenhe primeiro uma linha se quiser uma borda perfeita e corte lentamente ao longo da mesma.",
+      "script_pt_pt": "As tesouras são úteis para projetos artesanais. Pode cortar linhas retas, curvas e formas. Desenhe primeiro uma linha se quiser uma borda perfeita e corte lentamente ao longo da mesma."
     },
     {
       "id": "care",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "जब आपका काम पूरा हो जाए तो कैंची हटा दें। इन्हें दराज या सुरक्षित कंटेनर में रखें। यदि कैंची कुंद या ढीली हो जाती है, तो किसी वयस्क से उन्हें ठीक करने या बदलने के लिए कहें।",
       "script_ru": "Когда закончите, уберите ножницы. Храните их в ящике или безопасном контейнере. Если ножницы затупились или расшатались, попросите взрослого починить или заменить их.",
-      "script_pt": "Guarde a tesoura quando terminar. Guarde-os numa gaveta ou recipiente seguro. Se a tesoura ficar cega ou solta, peça a um adulto para a reparar ou substituir."
+      "script_pt": "Guarde a tesoura quando terminar. Guarde-os numa gaveta ou recipiente seguro. Se a tesoura ficar cega ou solta, peça a um adulto para a reparar ou substituir.",
+      "script_pt_pt": "Guarde a tesoura quando terminar. Guarde-os numa gaveta ou recipiente seguro. Se a tesoura ficar cega ou solta, peça a um adulto para a reparar ou substituir."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "Klipper ting",
           "label_hi": "चीजें काटें",
           "label_ru": "Вырезать вещи",
-          "label_pt": "Cortar coisas"
+          "label_pt": "Cortar coisas",
+          "label_pt_pt": "Cortar coisas"
         },
         {
           "id": "glue",
@@ -195,7 +202,8 @@
           "label_da": "Limer ting",
           "label_hi": "चीजों को गोंद दें",
           "label_ru": "Клеить вещи",
-          "label_pt": "Cole as coisas"
+          "label_pt": "Cole as coisas",
+          "label_pt_pt": "Cole as coisas"
         },
         {
           "id": "paint",
@@ -214,12 +222,14 @@
           "label_da": "Maler ting",
           "label_hi": "चीजों को पेंट करें",
           "label_ru": "Красить вещи",
-          "label_pt": "Pintar coisas"
+          "label_pt": "Pintar coisas",
+          "label_pt_pt": "Pintar coisas"
         }
       ],
       "question_hi": "कैंची क्या करती है?",
       "question_ru": "Что делают ножницы?",
-      "question_pt": "O que faz a tesoura?"
+      "question_pt": "O que faz a tesoura?",
+      "question_pt_pt": "O que faz a tesoura?"
     },
     {
       "id": "safe",
@@ -255,7 +265,8 @@
           "label_da": "Med bladene lukket",
           "label_hi": "ब्लेड बंद होने के साथ",
           "label_ru": "С закрытыми лопастями",
-          "label_pt": "Com as lâminas fechadas"
+          "label_pt": "Com as lâminas fechadas",
+          "label_pt_pt": "Com as lâminas fechadas"
         },
         {
           "id": "open",
@@ -274,7 +285,8 @@
           "label_da": "Med bladene åbne",
           "label_hi": "ब्लेड खुले हुए",
           "label_ru": "С открытыми лезвиями",
-          "label_pt": "Com as lâminas abertas"
+          "label_pt": "Com as lâminas abertas",
+          "label_pt_pt": "Com as lâminas abertas"
         },
         {
           "id": "run",
@@ -293,12 +305,14 @@
           "label_da": "Mens man løber",
           "label_hi": "दौड़ने के दौरान",
           "label_ru": "Во время бега",
-          "label_pt": "Enquanto corre"
+          "label_pt": "Enquanto corre",
+          "label_pt_pt": "Enquanto corre"
         }
       ],
       "question_hi": "आपको कैंची कैसे रखनी चाहिए?",
       "question_ru": "Как носить ножницы?",
-      "question_pt": "Como deve transportar uma tesoura?"
+      "question_pt": "Como deve transportar uma tesoura?",
+      "question_pt_pt": "Como deve transportar uma tesoura?"
     },
     {
       "id": "part",
@@ -334,7 +348,8 @@
           "label_da": "En skrue",
           "label_hi": "एक धुरी पेंच",
           "label_ru": "Поворотный винт",
-          "label_pt": "Um parafuso de pivot"
+          "label_pt": "Um parafuso de pivot",
+          "label_pt_pt": "Um parafuso de pivot"
         },
         {
           "id": "string",
@@ -353,7 +368,8 @@
           "label_da": "En snor",
           "label_hi": "एक स्ट्रिंग",
           "label_ru": "Строка",
-          "label_pt": "Uma corda"
+          "label_pt": "Uma corda",
+          "label_pt_pt": "Uma corda"
         },
         {
           "id": "tape",
@@ -372,14 +388,16 @@
           "label_da": "Tape",
           "label_hi": "फीता",
           "label_ru": "Лента",
-          "label_pt": "Cassete"
+          "label_pt": "Cassete",
+          "label_pt_pt": "Cassete"
         }
       ],
       "question_hi": "दो ब्लेडों को क्या जोड़ता है?",
       "question_ru": "Что соединяет два лезвия?",
-      "question_pt": "O que une as duas lâminas?"
+      "question_pt": "O que une as duas lâminas?",
+      "question_pt_pt": "O que une as duas lâminas?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }

@@ -19,6 +19,7 @@
   "title_hi": "पकाना",
   "title_ru": "Выпечка",
   "title_pt": "Cozimento",
+  "title_pt_pt": "Cozimento",
   "scenes": [
     {
       "id": "intro",
@@ -42,7 +43,8 @@
       ],
       "script_hi": "आज हम बेकिंग के बारे में सीखने जा रहे हैं। बेकिंग एक ओवन में सूखी गर्मी के साथ खाना पकाना है। लोग ब्रेड, केक, बिस्कुट और पाई बनाते हैं।",
       "script_ru": "Сегодня мы будем учиться выпечке. Выпечка – это приготовление пищи на сухом огне в духовке. Люди пекут хлеб, торты, печенье и пироги.",
-      "script_pt": "Hoje vamos aprender sobre a panificação. Assar é cozinhar alimentos com calor seco no forno. As pessoas fazem pão, bolos, bolachas e tartes."
+      "script_pt": "Hoje vamos aprender sobre a panificação. Assar é cozinhar alimentos com calor seco no forno. As pessoas fazem pão, bolos, bolachas e tartes.",
+      "script_pt_pt": "Hoje vamos aprender sobre a panificação. Assar é cozinhar alimentos com calor seco no forno. As pessoas fazem pão, bolos, bolachas e tartes."
     },
     {
       "id": "ingredients",
@@ -66,7 +68,8 @@
       ],
       "script_hi": "बेकिंग में आटा, चीनी, अंडे और मक्खन जैसी सामग्री का उपयोग किया जाता है। सावधानीपूर्वक मापने से नुस्खा अच्छा बनने में मदद मिलती है। बेकिंग पाउडर या यीस्ट आटे को फूला देता है।",
       "script_ru": "Для выпечки используются такие ингредиенты, как мука, сахар, яйца и масло. Тщательное измерение поможет рецепту получиться удачным. Разрыхлитель или дрожжи заставляют тесто подниматься.",
-      "script_pt": "A cozedura utiliza ingredientes como farinha, açúcar, ovos e manteiga. Medir com cuidado ajuda a receita a ficar bem. O fermento em pó ou o fermento fazem a massa levedar."
+      "script_pt": "A cozedura utiliza ingredientes como farinha, açúcar, ovos e manteiga. Medir com cuidado ajuda a receita a ficar bem. O fermento em pó ou o fermento fazem a massa levedar.",
+      "script_pt_pt": "A cozedura utiliza ingredientes como farinha, açúcar, ovos e manteiga. Medir com cuidado ajuda a receita a ficar bem. O fermento em pó ou o fermento fazem a massa levedar."
     },
     {
       "id": "safety",
@@ -90,7 +93,8 @@
       ],
       "script_hi": "ओवन और ट्रे बहुत गर्म हो जाते हैं। ओवन का उपयोग करने से पहले हमेशा किसी वयस्क से पूछें। ओवन के दस्तानों का उपयोग करें, हैंडल को अंदर की ओर रखें और पके हुए भोजन को छूने से पहले ठंडा होने दें।",
       "script_ru": "Духовки и противни сильно нагреваются. Всегда спрашивайте взрослых, прежде чем использовать духовку. Используйте кухонные рукавицы, держите ручки повернутыми внутрь и дайте выпечке остыть, прежде чем прикасаться к ней.",
-      "script_pt": "Os fornos e bandejas ficam muito quentes. Pergunte sempre a um adulto antes de utilizar o forno. Use luvas de forno, mantenha os cabos virados para dentro e deixe os alimentos assados ​​arrefecerem antes de lhes tocar."
+      "script_pt": "Os fornos e bandejas ficam muito quentes. Pergunte sempre a um adulto antes de utilizar o forno. Use luvas de forno, mantenha os cabos virados para dentro e deixe os alimentos assados ​​arrefecerem antes de lhes tocar.",
+      "script_pt_pt": "Os fornos e bandejas ficam muito quentes. Pergunte sempre a um adulto antes de utilizar o forno. Use luvas de forno, mantenha os cabos virados para dentro e deixe os alimentos assados ​​arrefecerem antes de lhes tocar."
     },
     {
       "id": "process",
@@ -114,7 +118,8 @@
       ],
       "script_hi": "एक नुस्खा आपको चरण दर चरण बताता है कि क्या करना है। सामग्री को मिलाएं, आटे को आकार दें और इसे सही समय पर बेक करें। रैक पर ठंडा करने से तली कुरकुरी रहती है।",
       "script_ru": "Рецепт расскажет вам, что делать шаг за шагом. Смешайте ингредиенты, сформируйте тесто и выпекайте его нужное время. Охлаждение на решетке сохраняет нижнюю часть хрустящей.",
-      "script_pt": "Uma receita diz o que fazer passo a passo. Misture os ingredientes, molde a massa e leve ao forno na altura certa. O arrefecimento numa gradinha mantém o fundo crocante."
+      "script_pt": "Uma receita diz o que fazer passo a passo. Misture os ingredientes, molde a massa e leve ao forno na altura certa. O arrefecimento numa gradinha mantém o fundo crocante.",
+      "script_pt_pt": "Uma receita diz o que fazer passo a passo. Misture os ingredientes, molde a massa e leve ao forno na altura certa. O arrefecimento numa gradinha mantém o fundo crocante."
     },
     {
       "id": "today",
@@ -138,7 +143,8 @@
       ],
       "script_hi": "आज लोग मनोरंजन के लिए और साझा करने के लिए घर पर ही बेक करते हैं। एक साथ पकाना माप और धैर्य सिखाता है। बचे हुए खाने को अच्छे से लपेटने से भोजन की बर्बादी कम हो जाती है।",
       "script_ru": "Сегодня люди пекут дома для развлечения и для того, чтобы поделиться. Совместная выпечка учит размеренности и терпению. Хорошая упаковка остатков сокращает пищевые отходы.",
-      "script_pt": "Hoje as pessoas cozinham em casa para se divertirem e partilharem. Cozinhar em conjunto ensina medição e paciência. Embrulhar bem as sobras reduz o desperdício alimentar."
+      "script_pt": "Hoje as pessoas cozinham em casa para se divertirem e partilharem. Cozinhar em conjunto ensina medição e paciência. Embrulhar bem as sobras reduz o desperdício alimentar.",
+      "script_pt_pt": "Hoje as pessoas cozinham em casa para se divertirem e partilharem. Cozinhar em conjunto ensina medição e paciência. Embrulhar bem as sobras reduz o desperdício alimentar."
     }
   ],
   "quiz": [
@@ -176,7 +182,8 @@
           "label_da": "En ovn",
           "label_hi": "एक ओवन",
           "label_ru": "Духовка",
-          "label_pt": "Um forno"
+          "label_pt": "Um forno",
+          "label_pt_pt": "Um forno"
         },
         {
           "id": "fridge",
@@ -195,7 +202,8 @@
           "label_da": "Et køleskab",
           "label_hi": "एक फ्रिज",
           "label_ru": "Холодильник",
-          "label_pt": "Uma geladeira"
+          "label_pt": "Uma geladeira",
+          "label_pt_pt": "Um frigorífico"
         },
         {
           "id": "sink",
@@ -214,12 +222,14 @@
           "label_da": "En vask",
           "label_hi": "एक डूबन",
           "label_ru": "Раковина",
-          "label_pt": "Uma pia"
+          "label_pt": "Uma pia",
+          "label_pt_pt": "Uma pia"
         }
       ],
       "question_hi": "कौन सा उपकरण सूखी गर्मी से खाना पकाता है?",
       "question_ru": "Какой инструмент запекает еду сухим жаром?",
-      "question_pt": "Qual a ferramenta que assa alimentos com calor seco?"
+      "question_pt": "Qual a ferramenta que assa alimentos com calor seco?",
+      "question_pt_pt": "Qual a ferramenta que assa alimentos com calor seco?"
     },
     {
       "id": "measure",
@@ -255,7 +265,8 @@
           "label_da": "Så opskriften bliver godt",
           "label_hi": "तो रेसिपी अच्छी बनती है",
           "label_ru": "Так что рецепт получается удачный",
-          "label_pt": "Assim a receita ficou boa"
+          "label_pt": "Assim a receita ficou boa",
+          "label_pt_pt": "Assim a receita ficou boa"
         },
         {
           "id": "noise",
@@ -274,7 +285,8 @@
           "label_da": "At lave larm",
           "label_hi": "शोर मचाने के लिए",
           "label_ru": "Чтобы шуметь",
-          "label_pt": "Para fazer barulho"
+          "label_pt": "Para fazer barulho",
+          "label_pt_pt": "Para fazer barulho"
         },
         {
           "id": "cold",
@@ -293,12 +305,14 @@
           "label_da": "For at holde maden kold",
           "label_hi": "भोजन को ठंडा रखने के लिए",
           "label_ru": "Чтобы еда оставалась холодной",
-          "label_pt": "Para manter a comida fria"
+          "label_pt": "Para manter a comida fria",
+          "label_pt_pt": "Para manter a comida fria"
         }
       ],
       "question_hi": "बेकर्स सामग्री क्यों मापते हैं?",
       "question_ru": "Почему пекари измеряют ингредиенты?",
-      "question_pt": "Porque é que os padeiros medem os ingredientes?"
+      "question_pt": "Porque é que os padeiros medem os ingredientes?",
+      "question_pt_pt": "Porque é que os padeiros medem os ingredientes?"
     },
     {
       "id": "safe",
@@ -334,7 +348,8 @@
           "label_da": "En voksen",
           "label_hi": "एक वयस्क",
           "label_ru": "взрослый",
-          "label_pt": "Um adulto"
+          "label_pt": "Um adulto",
+          "label_pt_pt": "Um adulto"
         },
         {
           "id": "nobody",
@@ -353,7 +368,8 @@
           "label_da": "Ingen",
           "label_hi": "कोई नहीं",
           "label_ru": "Никто",
-          "label_pt": "Ninguém"
+          "label_pt": "Ninguém",
+          "label_pt_pt": "Ninguém"
         },
         {
           "id": "pet",
@@ -372,14 +388,16 @@
           "label_da": "Et kæledyr",
           "label_hi": "एक पालतू जानवर",
           "label_ru": "Домашнее животное",
-          "label_pt": "Um animal de estimação"
+          "label_pt": "Um animal de estimação",
+          "label_pt_pt": "Um animal de estimação"
         }
       ],
       "question_hi": "गर्म ओवन में किसकी मदद करनी चाहिए?",
       "question_ru": "Кто должен помочь с горячей духовкой?",
-      "question_pt": "Quem deve ajudar com um forno quente?"
+      "question_pt": "Quem deve ajudar com um forno quente?",
+      "question_pt_pt": "Quem deve ajudar com um forno quente?"
     }
   ],
-  "content_version": 20261210,
-  "version": 20261210
+  "content_version": 20261212,
+  "version": 20261212
 }
